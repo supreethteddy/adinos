@@ -58,6 +58,8 @@ const Home = () => {
       title: 'Fuel Solutions',
       description: 'Advanced renewable and conventional fuel solutions for diverse applications.',
       gradient: 'from-blue-600 via-blue-500 to-adinos-green',
+      cardGradient: 'from-blue-500/20 via-blue-400/15 to-adinos-green/20',
+      textGradient: 'from-blue-400 to-adinos-green',
       delay: '0s'
     },
     {
@@ -65,6 +67,8 @@ const Home = () => {
       title: 'Lubricants',
       description: 'High-performance industrial and automotive lubricants for optimal efficiency.',
       gradient: 'from-adinos-green via-emerald-500 to-teal-600',
+      cardGradient: 'from-adinos-green/20 via-emerald-400/15 to-teal-500/20',
+      textGradient: 'from-adinos-green to-emerald-400',
       delay: '0.2s'
     },
     {
@@ -72,6 +76,8 @@ const Home = () => {
       title: 'Specialty Chemicals',
       description: 'Innovative chemical solutions for oil & gas, water treatment, and manufacturing.',
       gradient: 'from-purple-600 via-blue-600 to-adinos-navy',
+      cardGradient: 'from-purple-500/20 via-blue-500/15 to-adinos-navy/20',
+      textGradient: 'from-purple-400 to-blue-400',
       delay: '0.4s'
     },
     {
@@ -79,6 +85,8 @@ const Home = () => {
       title: 'Technical Consultancy',
       description: 'Expert technical guidance and consulting services for complex challenges.',
       gradient: 'from-adinos-navy via-blue-700 to-indigo-600',
+      cardGradient: 'from-adinos-navy/20 via-blue-600/15 to-indigo-500/20',
+      textGradient: 'from-adinos-navy to-blue-400',
       delay: '0.6s'
     },
   ];
@@ -225,7 +233,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Enhanced Solutions Section with Advanced Animations */}
+      {/* Enhanced Solutions Section with Advanced Animations and Gradients */}
       <section 
         id="solutions"
         data-animate
@@ -233,40 +241,45 @@ const Home = () => {
           isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Multi-layered Background with Moving Elements */}
+        {/* Multi-layered Gradient Background */}
         <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-adinos-navy to-slate-800"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/10 via-transparent to-blue-600/10"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/15 via-purple-600/10 to-blue-600/15"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-purple-900/10"></div>
         
-        {/* Animated Background Particles */}
+        {/* Animated Gradient Overlays */}
+        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-adinos-green/5 to-transparent animate-pulse"></div>
+        <div className="absolute inset-0 bg-gradient-to-l from-transparent via-blue-500/5 to-transparent animate-pulse" style={{ animationDelay: '2s' }}></div>
+        
+        {/* Animated Background Particles with Gradients */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-adinos-green/30 rounded-full animate-ping" style={{ animationDelay: '0s' }}></div>
-          <div className="absolute top-3/4 right-1/4 w-3 h-3 bg-blue-400/40 rounded-full animate-ping" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-3/4 w-1 h-1 bg-emerald-400/50 rounded-full animate-ping" style={{ animationDelay: '4s' }}></div>
-          <div className="absolute bottom-1/4 left-1/2 w-2 h-2 bg-cyan-400/30 rounded-full animate-ping" style={{ animationDelay: '6s' }}></div>
+          <div className="absolute top-1/4 left-1/4 w-4 h-4 bg-gradient-to-r from-adinos-green to-emerald-400 rounded-full animate-ping opacity-30" style={{ animationDelay: '0s' }}></div>
+          <div className="absolute top-3/4 right-1/4 w-6 h-6 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full animate-ping opacity-40" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/2 left-3/4 w-2 h-2 bg-gradient-to-r from-emerald-400 to-cyan-400 rounded-full animate-ping opacity-50" style={{ animationDelay: '4s' }}></div>
+          <div className="absolute bottom-1/4 left-1/2 w-3 h-3 bg-gradient-to-r from-cyan-400 to-blue-400 rounded-full animate-ping opacity-30" style={{ animationDelay: '6s' }}></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
-          {/* Enhanced Header with Floating Elements */}
+          {/* Enhanced Header with Gradient Text */}
           <div className="text-center mb-20 relative">
             <div className="absolute -top-10 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-gradient-to-r from-transparent via-adinos-green to-transparent animate-pulse"></div>
             
-            <h2 className={`text-6xl md:text-7xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 to-adinos-green bg-clip-text mb-8 leading-tight transform transition-all duration-1000 ${
+            <h2 className={`text-6xl md:text-7xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-tight transform transition-all duration-1000 animate-gradient-x ${
               isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
             }`}>
               Our Solutions
             </h2>
             
             <div className="relative">
-              <p className={`text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
+              <p className={`text-xl md:text-2xl text-transparent bg-gradient-to-r from-gray-300 via-blue-200 to-gray-300 bg-clip-text max-w-3xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
                 isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-5 opacity-0'
               }`}>
                 Comprehensive solutions tailored to your industry needs with cutting-edge technology
               </p>
-              <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-transparent via-blue-400 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
+              <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-transparent via-blue-400 via-purple-400 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
             </div>
           </div>
 
-          {/* Enhanced Solutions Grid with Staggered Animations */}
+          {/* Enhanced Solutions Grid with Gradient Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {solutions.map((solution, index) => (
               <div
@@ -276,36 +289,36 @@ const Home = () => {
                 }`}
                 style={{ transitionDelay: `${0.1 + index * 0.15}s` }}
               >
-                {/* Floating Background Elements */}
+                {/* Floating Gradient Background Elements */}
                 <div 
-                  className={`absolute -inset-4 bg-gradient-to-r ${solution.gradient} opacity-20 rounded-3xl blur-xl group-hover:opacity-40 transition-all duration-700 animate-pulse`}
+                  className={`absolute -inset-4 bg-gradient-to-r ${solution.gradient} opacity-20 rounded-3xl blur-xl group-hover:opacity-50 transition-all duration-700 animate-pulse`}
                   style={{ animationDelay: solution.delay }}
                 ></div>
                 
-                {/* Main Card */}
-                <Card className="relative overflow-hidden bg-white/5 backdrop-blur-xl border border-white/10 group-hover:border-white/30 shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-110 group-hover:-translate-y-4 group-hover:rotate-1 cursor-pointer h-full">
-                  {/* Animated Border */}
-                  <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} opacity-0 group-hover:opacity-20 transition-opacity duration-500 rounded-lg`}></div>
+                {/* Main Card with Gradient Background */}
+                <Card className={`relative overflow-hidden bg-gradient-to-br ${solution.cardGradient} backdrop-blur-xl border border-white/10 group-hover:border-white/30 shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-110 group-hover:-translate-y-4 group-hover:rotate-1 cursor-pointer h-full`}>
+                  {/* Animated Gradient Border */}
+                  <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} opacity-0 group-hover:opacity-30 transition-opacity duration-500 rounded-lg`}></div>
                   
-                  {/* Shine Effect */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-lg"></div>
+                  {/* Gradient Shine Effect */}
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-lg"></div>
                   
                   <CardContent className="p-8 text-center relative z-10 h-full flex flex-col justify-between">
-                    {/* Icon Section with Enhanced Animation */}
+                    {/* Icon Section with Enhanced Gradient Animation */}
                     <div className="relative mb-8">
-                      <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-60 group-hover:scale-125 transition-all duration-700`}></div>
-                      <div className="relative p-4 rounded-full bg-white/10 group-hover:bg-white/20 transition-colors duration-500">
+                      <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-70 group-hover:scale-125 transition-all duration-700`}></div>
+                      <div className={`relative p-4 rounded-full bg-gradient-to-r ${solution.cardGradient} group-hover:from-white/20 group-hover:to-white/10 transition-all duration-500 border border-white/10 group-hover:border-white/30`}>
                         <solution.icon className="w-12 h-12 text-white mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-700" />
                       </div>
                       
-                      {/* Orbiting Elements */}
-                      <div className="absolute top-0 right-0 w-2 h-2 bg-white/50 rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping transition-opacity duration-500"></div>
-                      <div className="absolute bottom-0 left-0 w-1 h-1 bg-adinos-green/60 rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping transition-opacity duration-500" style={{ animationDelay: '0.5s' }}></div>
+                      {/* Orbiting Gradient Elements */}
+                      <div className={`absolute top-0 right-0 w-3 h-3 bg-gradient-to-r ${solution.textGradient} rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping transition-opacity duration-500`}></div>
+                      <div className={`absolute bottom-0 left-0 w-2 h-2 bg-gradient-to-r ${solution.textGradient} rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-ping transition-opacity duration-500`} style={{ animationDelay: '0.5s' }}></div>
                     </div>
                     
-                    {/* Content Section */}
+                    {/* Content Section with Gradient Text */}
                     <div className="space-y-4 flex-grow">
-                      <h3 className="text-2xl md:text-3xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-adinos-green group-hover:bg-clip-text transition-all duration-500 transform group-hover:scale-105">
+                      <h3 className={`text-2xl md:text-3xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:${solution.textGradient} group-hover:bg-clip-text transition-all duration-500 transform group-hover:scale-105`}>
                         {solution.title}
                       </h3>
                       <p className="text-gray-300 group-hover:text-gray-200 transition-all duration-500 leading-relaxed text-base group-hover:transform group-hover:translate-y-1">
@@ -313,29 +326,29 @@ const Home = () => {
                       </p>
                     </div>
                     
-                    {/* Hover Indicator */}
+                    {/* Gradient Hover Indicator */}
                     <div className="mt-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                      <div className="w-full h-1 bg-gradient-to-r from-transparent via-white/50 to-transparent rounded-full"></div>
+                      <div className={`w-full h-1 bg-gradient-to-r ${solution.textGradient} rounded-full`}></div>
                     </div>
                   </CardContent>
                 </Card>
                 
-                {/* Floating Elements Around Card */}
-                <div className="absolute -top-2 -right-2 w-4 h-4 bg-gradient-to-r from-adinos-green to-blue-400 rounded-full opacity-0 group-hover:opacity-70 group-hover:animate-bounce transition-all duration-500"></div>
-                <div className="absolute -bottom-2 -left-2 w-3 h-3 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full opacity-0 group-hover:opacity-60 group-hover:animate-bounce transition-all duration-500" style={{ animationDelay: '0.2s' }}></div>
+                {/* Floating Gradient Elements Around Card */}
+                <div className={`absolute -top-2 -right-2 w-4 h-4 bg-gradient-to-r from-adinos-green to-blue-400 rounded-full opacity-0 group-hover:opacity-70 group-hover:animate-bounce transition-all duration-500`}></div>
+                <div className={`absolute -bottom-2 -left-2 w-3 h-3 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full opacity-0 group-hover:opacity-60 group-hover:animate-bounce transition-all duration-500`} style={{ animationDelay: '0.2s' }}></div>
               </div>
             ))}
           </div>
           
-          {/* Call to Action with Animation */}
+          {/* Call to Action with Gradient Animation */}
           <div className={`text-center mt-16 transform transition-all duration-1000 delay-700 ${
             isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}>
             <Button 
               size="lg" 
-              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-10 py-4 text-lg font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden"
+              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 via-blue-500 to-purple-600 hover:from-emerald-600 hover:via-blue-500 hover:via-purple-500 hover:to-adinos-green text-white px-10 py-4 text-lg font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden animate-gradient-x"
             >
-              <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+              <span className="absolute inset-0 bg-gradient-to-r from-white/20 via-white/10 to-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
               <span className="relative z-10">Explore All Solutions</span>
               <ChevronRight className="ml-3 w-5 h-5 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
             </Button>
