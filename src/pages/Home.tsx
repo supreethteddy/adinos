@@ -133,13 +133,15 @@ const Home = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
         
-        {/* Fixed Background Image - Removed parallax and scaling issues */}
+        {/* Background Image with Enhanced Dark Overlay */}
         <div className="absolute inset-0 opacity-30">
           <img 
             src="/lovable-uploads/231ab981-06e0-4c14-bc3a-bdccacc5e372.png"
             alt="Adinos sustainability"
             className="w-full h-full object-cover object-center"
           />
+          {/* Dark overlay for better text visibility */}
+          <div className="absolute inset-0 bg-black/60"></div>
         </div>
 
         {/* Animated Overlay Patterns */}
