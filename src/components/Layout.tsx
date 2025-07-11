@@ -25,8 +25,12 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <header className="bg-white shadow-lg sticky top-0 z-50">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center py-4">
-            <Link to="/" className="text-2xl font-bold text-adinos-navy">
-              ADINOS
+            <Link to="/" className="flex items-center">
+              <img 
+                src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
+                alt="Adinos Logo" 
+                className="h-12 w-auto"
+              />
             </Link>
             
             <nav className="hidden md:flex space-x-8">
@@ -68,7 +72,13 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {/* Company Info */}
             <div className="col-span-1 md:col-span-2">
-              <h3 className="text-2xl font-bold mb-4">ADINOS</h3>
+              <div className="flex items-center mb-4">
+                <img 
+                  src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
+                  alt="Adinos Logo" 
+                  className="h-10 w-auto mr-3"
+                />
+              </div>
               <p className="text-gray-300 mb-4">
                 Powering Progress, Sustaining the Planet. Smart energy, advanced chemicals, 
                 and sustainable systems — delivered globally, with purpose.
