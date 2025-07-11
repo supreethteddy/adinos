@@ -133,15 +133,12 @@ const Home = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
         
-        {/* Parallax Background Image */}
-        <div 
-          className="absolute inset-0 opacity-30"
-          style={{ transform: `translateY(${scrollY * 0.5}px)` }}
-        >
+        {/* Fixed Background Image - Removed parallax and scaling issues */}
+        <div className="absolute inset-0 opacity-30">
           <img 
             src="/lovable-uploads/231ab981-06e0-4c14-bc3a-bdccacc5e372.png"
             alt="Adinos sustainability"
-            className="w-full h-full object-cover scale-110"
+            className="w-full h-full object-cover object-center"
           />
         </div>
 
