@@ -1,30 +1,62 @@
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { ChevronRight, Fuel, Wrench, Beaker, Users, Recycle, Leaf, Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 
 const Home = () => {
+  const [scrollY, setScrollY] = useState(0);
+  const [isVisible, setIsVisible] = useState({});
+
+  useEffect(() => {
+    const handleScroll = () => setScrollY(window.scrollY);
+    window.addEventListener('scroll', handleScroll);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          setIsVisible(prev => ({
+            ...prev,
+            [entry.target.id]: entry.isIntersecting
+          }));
+        });
+      },
+      { threshold: 0.1, rootMargin: '50px' }
+    );
+
+    const sections = document.querySelectorAll('[data-animate]');
+    sections.forEach(section => observer.observe(section));
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      observer.disconnect();
+    };
+  }, []);
+
   const solutions = [
     {
       icon: Fuel,
       title: 'Fuel Solutions',
       description: 'Advanced renewable and conventional fuel solutions for diverse applications.',
+      gradient: 'from-blue-600 via-blue-500 to-adinos-green'
     },
     {
       icon: Wrench,
       title: 'Lubricants',
       description: 'High-performance industrial and automotive lubricants for optimal efficiency.',
+      gradient: 'from-adinos-green via-emerald-500 to-teal-600'
     },
     {
       icon: Beaker,
       title: 'Specialty Chemicals',
       description: 'Innovative chemical solutions for oil & gas, water treatment, and manufacturing.',
+      gradient: 'from-purple-600 via-blue-600 to-adinos-navy'
     },
     {
       icon: Users,
       title: 'Technical Consultancy',
       description: 'Expert technical guidance and consulting services for complex challenges.',
+      gradient: 'from-adinos-navy via-blue-700 to-indigo-600'
     },
   ];
 
@@ -33,121 +65,181 @@ const Home = () => {
       icon: Recycle,
       title: 'Circular Packaging',
       description: 'Sustainable packaging solutions that minimize environmental impact.',
+      gradient: 'from-green-400 to-emerald-600'
     },
     {
       icon: Fuel,
       title: 'Base Oil Recycling',
       description: 'Advanced recycling processes for sustainable oil management.',
+      gradient: 'from-blue-400 to-cyan-600'
     },
     {
       icon: Leaf,
       title: 'Biofuels',
       description: 'Clean, renewable fuel alternatives for a greener future.',
+      gradient: 'from-green-500 to-lime-600'
     },
     {
       icon: Beaker,
       title: 'Innovation',
       description: 'Cutting-edge research and development in sustainable technologies.',
+      gradient: 'from-purple-500 to-pink-600'
     },
   ];
 
   return (
-    <div className="overflow-hidden">
-      {/* Hero Section with Parallax */}
-      <section className="relative h-screen flex items-center justify-center bg-gradient-to-br from-adinos-navy via-blue-800 to-adinos-green">
-        <div className="absolute inset-0 hero-overlay animate-pulse"></div>
+    <div className="overflow-hidden relative">
+      {/* Animated Background Elements */}
+      <div className="fixed inset-0 z-0">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-adinos-green/10 to-blue-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '0s' }}></div>
+        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-adinos-navy/10 to-purple-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute bottom-20 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '4s' }}></div>
+      </div>
+
+      {/* Hero Section with Enhanced Parallax */}
+      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+        {/* Multi-layered Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-900"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
         
-        {/* Background with Parallax Effect */}
-        <div className="absolute inset-0 opacity-20">
+        {/* Parallax Background Image */}
+        <div 
+          className="absolute inset-0 opacity-30"
+          style={{ transform: `translateY(${scrollY * 0.5}px)` }}
+        >
           <img 
             src="/lovable-uploads/231ab981-06e0-4c14-bc3a-bdccacc5e372.png"
             alt="Adinos sustainability"
-            className="w-full h-full object-cover animate-fade-in"
+            className="w-full h-full object-cover scale-110"
           />
         </div>
 
-        <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto animate-fade-in">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-green-100 to-green-200 bg-clip-text text-transparent animate-[fade-in_1s_ease-out]">
-            Powering Progress, Sustaining the Planet
-          </h1>
-          <p className="text-xl md:text-2xl mb-8 opacity-90 animate-[fade-in_1.5s_ease-out]">
-            Smart energy, advanced chemicals, and sustainable systems — delivered globally, with purpose.
-          </p>
-          <Button 
-            size="lg" 
-            className="bg-gradient-to-r from-adinos-green to-green-600 hover:from-green-600 hover:to-adinos-green text-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-500 hover:scale-110 hover:shadow-2xl animate-[fade-in_2s_ease-out] transform"
-          >
-            Discover Our Solutions
-            <ChevronRight className="ml-2 w-5 h-5 animate-bounce" />
-          </Button>
+        {/* Animated Overlay Patterns */}
+        <div className="absolute inset-0">
+          <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-adinos-green/50 to-transparent animate-pulse"></div>
+          <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-400/30 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
+          <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-adinos-green/40 to-transparent animate-pulse" style={{ animationDelay: '2s' }}></div>
         </div>
 
-        {/* Floating Elements */}
-        <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <ChevronRight className="w-8 h-8 text-white rotate-90" />
+        <div className="relative z-10 text-center text-white px-4 max-w-5xl mx-auto">
+          <div className="animate-[slide-in-up_1.5s_ease-out]">
+            <h1 className="text-5xl md:text-8xl font-bold mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-white via-blue-100 to-adinos-green bg-clip-text text-transparent animate-gradient-x">
+                Powering Progress,
+              </span>
+              <br />
+              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-gradient-x" style={{ animationDelay: '0.5s' }}>
+                Sustaining the Planet
+              </span>
+            </h1>
+          </div>
+          
+          <div className="animate-[slide-in-up_1.5s_ease-out_0.3s_both]">
+            <p className="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed max-w-4xl mx-auto">
+              Smart energy, advanced chemicals, and sustainable systems — delivered globally, with purpose.
+            </p>
+          </div>
+          
+          <div className="animate-[slide-in-up_1.5s_ease-out_0.6s_both]">
+            <Button 
+              size="lg" 
+              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-12 py-6 text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden"
+            >
+              <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+              <span className="relative z-10">Discover Our Solutions</span>
+              <ChevronRight className="ml-3 w-6 h-6 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
+            </Button>
+          </div>
+        </div>
+
+        {/* Floating Scroll Indicator */}
+        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+          <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
+            <div className="w-1 h-3 bg-gradient-to-b from-adinos-green to-transparent rounded-full mt-2 animate-pulse"></div>
+          </div>
         </div>
       </section>
 
-      {/* Company Intro with Image */}
-      <section className="py-20 bg-gradient-to-r from-white via-gray-50 to-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-transparent via-adinos-green/5 to-transparent"></div>
+      {/* Company Intro with Parallax */}
+      <section 
+        id="intro"
+        data-animate
+        className={`py-24 relative overflow-hidden transition-all duration-1000 ${
+          isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-white to-blue-50/30"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/5 via-transparent to-adinos-navy/5"></div>
+        
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="animate-[slide-in-left_1s_ease-out]">
-              <h2 className="text-4xl font-bold text-adinos-navy mb-8 bg-gradient-to-r from-adinos-navy to-blue-600 bg-clip-text text-transparent">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-8">
+              <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
                 Leading the Future of Energy
               </h2>
-              <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                At Adinos, we deliver performance-driven, environmentally conscious solutions that power industries 
-                while protecting our planet. Our comprehensive portfolio spans renewable fuels, advanced lubricants, 
-                specialty chemicals, and technical consultancy services, all designed to meet the evolving needs of 
-                a sustainable future.
-              </p>
-              <p className="text-lg text-gray-700 leading-relaxed">
-                With decades of expertise and a commitment to innovation, we bridge the gap between traditional 
-                energy solutions and tomorrow's sustainable technologies.
-              </p>
+              <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+                <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-blue-50 hover:to-green-50">
+                  At Adinos, we deliver performance-driven, environmentally conscious solutions that power industries 
+                  while protecting our planet. Our comprehensive portfolio spans renewable fuels, advanced lubricants, 
+                  specialty chemicals, and technical consultancy services.
+                </p>
+                <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-green-50 hover:to-blue-50">
+                  With decades of expertise and a commitment to innovation, we bridge the gap between traditional 
+                  energy solutions and tomorrow's sustainable technologies.
+                </p>
+              </div>
             </div>
-            <div className="animate-[slide-in-right_1s_ease-out]">
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500"></div>
               <img 
                 src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
                 alt="Adinos facility"
-                className="rounded-lg shadow-2xl w-full h-96 object-cover hover:scale-105 transition-transform duration-500"
+                className="relative rounded-2xl shadow-2xl w-full h-96 object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
               />
             </div>
           </div>
         </div>
       </section>
 
-      {/* Our Solutions with Enhanced Animation */}
-      <section className="py-20 bg-gradient-to-br from-adinos-lightGray via-white to-adinos-lightGray relative">
-        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-adinos-navy/5 to-transparent"></div>
+      {/* Solutions with Staggered Animation */}
+      <section 
+        id="solutions"
+        data-animate
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-200 ${
+          isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-adinos-navy to-slate-800"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/10 via-transparent to-blue-600/10"></div>
+        
         <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-16 animate-[fade-in_1s_ease-out]">
-            <h2 className="text-4xl font-bold text-adinos-navy mb-4 bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text text-transparent">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 to-adinos-green bg-clip-text mb-6 leading-tight">
               Our Solutions
             </h2>
-            <p className="text-lg text-gray-600">
-              Comprehensive solutions tailored to your industry needs
+            <p className="text-xl text-gray-300 max-w-2xl mx-auto">
+              Comprehensive solutions tailored to your industry needs with cutting-edge technology
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {solutions.map((solution, index) => (
               <Card 
-                key={index} 
-                className="hover-scale bg-gradient-to-br from-white to-gray-50 shadow-lg hover:shadow-2xl transition-all duration-500 border-0 hover:border-adinos-green/20 animate-[fade-in_1s_ease-out] group"
+                key={index}
+                className={`group relative overflow-hidden bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border-white/20 hover:border-white/40 shadow-2xl hover:shadow-3xl transition-all duration-700 transform hover:scale-105 hover:-translate-y-2 animate-[slide-in-up_0.8s_ease-out] cursor-pointer`}
                 style={{ animationDelay: `${index * 0.2}s` }}
               >
-                <CardContent className="p-6 text-center">
-                  <div className="relative mb-4">
-                    <solution.icon className="w-12 h-12 text-adinos-green mx-auto group-hover:scale-110 transition-transform duration-300" />
-                    <div className="absolute inset-0 bg-adinos-green/10 rounded-full blur-xl group-hover:bg-adinos-green/20 transition-all duration-300"></div>
+                <div className={`absolute inset-0 bg-gradient-to-br ${solution.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
+                <CardContent className="p-8 text-center relative z-10">
+                  <div className="relative mb-6">
+                    <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500`}></div>
+                    <solution.icon className="relative w-16 h-16 text-white mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
                   </div>
-                  <h3 className="text-xl font-semibold text-adinos-navy mb-3 group-hover:text-adinos-green transition-colors duration-300">
+                  <h3 className="text-2xl font-semibold text-white mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-adinos-green group-hover:bg-clip-text transition-all duration-300">
                     {solution.title}
                   </h3>
-                  <p className="text-gray-600">
+                  <p className="text-gray-300 group-hover:text-gray-200 transition-colors duration-300 leading-relaxed">
                     {solution.description}
                   </p>
                 </CardContent>
@@ -157,32 +249,41 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Global Sourcing with Fuel Station Image */}
-      <section className="py-20 bg-gradient-to-r from-white via-green-50/30 to-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-green/5 via-transparent to-adinos-navy/5"></div>
+      {/* Global Sourcing with Enhanced Effects */}
+      <section 
+        id="sourcing"
+        data-animate
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-300 ${
+          isVisible.sourcing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/50 to-green-50/30"></div>
+        
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="animate-[slide-in-left_1s_ease-out]">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="relative group order-2 lg:order-1">
+              <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               <img 
                 src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
                 alt="Adinos fuel station"
-                className="rounded-lg shadow-2xl w-full h-96 object-cover hover:scale-105 transition-transform duration-500"
+                className="relative rounded-2xl shadow-2xl w-full h-96 object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
               />
             </div>
-            <div className="animate-[slide-in-right_1s_ease-out]">
-              <h2 className="text-4xl font-bold text-adinos-navy mb-6 bg-gradient-to-r from-adinos-navy to-adinos-green bg-clip-text text-transparent">
+            <div className="space-y-8 order-1 lg:order-2">
+              <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
                 Global Sourcing Excellence
               </h2>
-              <p className="text-lg text-gray-700 mb-6">
-                We strategically deliver oil and chemical solutions by leveraging technical expertise, 
-                global partnerships, and innovative supply chain management. Our worldwide network ensures 
-                reliable access to premium products while maintaining the highest quality standards.
-              </p>
-              <p className="text-lg text-gray-700 mb-8">
-                From sourcing raw materials to delivering finished products, we optimize every step 
-                of the process to provide cost-effective, sustainable solutions that meet your specific requirements.
-              </p>
-              <Button className="bg-gradient-to-r from-adinos-navy to-blue-700 hover:from-blue-700 hover:to-adinos-navy text-white hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+              <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+                <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-blue-50 hover:to-green-50">
+                  We strategically deliver oil and chemical solutions by leveraging technical expertise, 
+                  global partnerships, and innovative supply chain management.
+                </p>
+                <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-green-50 hover:to-blue-50">
+                  From sourcing raw materials to delivering finished products, we optimize every step 
+                  of the process to provide cost-effective, sustainable solutions.
+                </p>
+              </div>
+              <Button className="bg-gradient-to-r from-adinos-navy via-blue-700 to-indigo-800 hover:from-blue-800 hover:via-adinos-navy hover:to-purple-700 text-white px-8 py-4 text-lg hover:scale-110 hover:shadow-xl transition-all duration-500 transform hover:rotate-1">
                 Learn More About Our Network
               </Button>
             </div>
@@ -190,15 +291,23 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Sustainability Section with Enhanced Gradients */}
-      <section className="py-20 bg-gradient-to-br from-adinos-navy via-blue-800 to-adinos-green text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent"></div>
+      {/* Sustainability with Floating Cards */}
+      <section 
+        id="sustainability"
+        data-animate
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-400 ${
+          isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-emerald-900"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
+        
         <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-16 animate-[fade-in_1s_ease-out]">
-            <h2 className="text-4xl font-bold mb-4 bg-gradient-to-r from-white via-green-100 to-white bg-clip-text text-transparent">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-white via-green-200 to-emerald-400 bg-clip-text mb-6 leading-tight">
               Sustainability at Our Core
             </h2>
-            <p className="text-lg opacity-90">
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
               Building a sustainable future through innovative solutions and responsible practices
             </p>
           </div>
@@ -206,84 +315,84 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {sustainability.map((item, index) => (
               <div 
-                key={index} 
-                className="text-center bg-gradient-to-br from-white/10 via-white/5 to-transparent backdrop-blur-sm rounded-lg p-6 hover-scale group border border-white/10 hover:border-white/30 transition-all duration-500 animate-[fade-in_1s_ease-out]"
+                key={index}
+                className={`group relative bg-gradient-to-br from-white/10 via-white/5 to-transparent backdrop-blur-sm rounded-2xl p-8 hover:bg-white/20 border border-white/10 hover:border-white/30 transition-all duration-700 transform hover:scale-110 hover:-translate-y-4 animate-[slide-in-up_0.8s_ease-out] cursor-pointer`}
                 style={{ animationDelay: `${index * 0.15}s` }}
               >
-                <div className="relative mb-4">
-                  <item.icon className="w-12 h-12 mx-auto group-hover:scale-110 transition-transform duration-300" />
-                  <div className="absolute inset-0 bg-white/10 rounded-full blur-xl group-hover:bg-white/20 transition-all duration-300"></div>
+                <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-20 rounded-2xl transition-opacity duration-500`}></div>
+                <div className="relative z-10 text-center text-white">
+                  <div className="relative mb-6">
+                    <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-full blur-xl opacity-30 group-hover:opacity-60 transition-opacity duration-500`}></div>
+                    <item.icon className="relative w-16 h-16 mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                  </div>
+                  <h3 className="text-2xl font-semibold mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-green-300 group-hover:bg-clip-text transition-all duration-300">
+                    {item.title}
+                  </h3>
+                  <p className="opacity-90 group-hover:opacity-100 transition-opacity duration-300 leading-relaxed">
+                    {item.description}
+                  </p>
                 </div>
-                <h3 className="text-xl font-semibold mb-3 group-hover:text-green-200 transition-colors duration-300">
-                  {item.title}
-                </h3>
-                <p className="opacity-90 group-hover:opacity-100 transition-opacity duration-300">
-                  {item.description}
-                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* CSR Initiative - Jeevanam with Team Image */}
-      <section className="py-20 bg-gradient-to-r from-white via-blue-50/30 to-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-green/5 via-transparent to-adinos-navy/5"></div>
+      {/* CSR Initiative with Team Image */}
+      <section 
+        id="csr"
+        data-animate
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-500 ${
+          isVisible.csr ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="absolute inset-0 bg-gradient-to-br from-white via-green-50/50 to-blue-50/30"></div>
+        
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <div className="mb-12 animate-[fade-in_1s_ease-out]">
+          <div className="max-w-6xl mx-auto text-center">
+            <div className="mb-16 relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               <img 
                 src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
                 alt="Adinos team"
-                className="rounded-lg shadow-2xl w-full h-64 object-cover hover:scale-105 transition-transform duration-500 mb-8"
+                className="relative rounded-2xl shadow-2xl w-full h-80 object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
               />
             </div>
             
-            <h2 className="text-4xl font-bold text-adinos-navy mb-8 bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text text-transparent animate-[fade-in_1s_ease-out]">
+            <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text mb-8 leading-tight">
               Jeevanam Initiative
             </h2>
-            <p className="text-lg text-gray-700 mb-8 animate-[fade-in_1.2s_ease-out]">
+            <p className="text-xl text-gray-700 mb-16 max-w-4xl mx-auto leading-relaxed">
               Our commitment to Corporate Social Responsibility extends beyond business through our 
               Jeevanam initiative, focusing on creating positive impact in communities and environment.
             </p>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
-              <div className="text-center group animate-[fade-in_1s_ease-out]" style={{ animationDelay: '0.2s' }}>
-                <div className="relative mb-4">
-                  <Heart className="w-12 h-12 text-adinos-green mx-auto group-hover:scale-110 transition-all duration-300" />
-                  <div className="absolute inset-0 bg-adinos-green/10 rounded-full blur-xl group-hover:bg-adinos-green/20 transition-all duration-300"></div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {[
+                { icon: Heart, title: 'Animal Rescue', desc: 'Supporting wildlife conservation and animal welfare programs in local communities.', gradient: 'from-pink-500 to-red-600' },
+                { icon: Users, title: 'Community Care', desc: 'Empowering communities through education, healthcare, and sustainable development initiatives.', gradient: 'from-blue-500 to-purple-600' },
+                { icon: Leaf, title: 'Greenery Projects', desc: 'Environmental restoration and green space development for healthier ecosystems.', gradient: 'from-green-500 to-emerald-600' }
+              ].map((item, index) => (
+                <div 
+                  key={index}
+                  className={`group relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border hover:border-adinos-green/20 transition-all duration-700 transform hover:scale-105 hover:-translate-y-2 animate-[slide-in-up_0.8s_ease-out]`}
+                  style={{ animationDelay: `${index * 0.2}s` }}
+                >
+                  <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-500`}></div>
+                  <div className="relative z-10 text-center">
+                    <div className="relative mb-6">
+                      <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-full blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500`}></div>
+                      <item.icon className="relative w-16 h-16 text-adinos-green mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                    </div>
+                    <h3 className="text-2xl font-semibold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-adinos-green group-hover:bg-clip-text transition-all duration-300">
+                      {item.title}
+                    </h3>
+                    <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
                 </div>
-                <h3 className="text-xl font-semibold text-adinos-navy mb-3 group-hover:text-adinos-green transition-colors duration-300">
-                  Animal Rescue
-                </h3>
-                <p className="text-gray-600">
-                  Supporting wildlife conservation and animal welfare programs in local communities.
-                </p>
-              </div>
-              <div className="text-center group animate-[fade-in_1s_ease-out]" style={{ animationDelay: '0.4s' }}>
-                <div className="relative mb-4">
-                  <Users className="w-12 h-12 text-adinos-green mx-auto group-hover:scale-110 transition-all duration-300" />
-                  <div className="absolute inset-0 bg-adinos-green/10 rounded-full blur-xl group-hover:bg-adinos-green/20 transition-all duration-300"></div>
-                </div>
-                <h3 className="text-xl font-semibold text-adinos-navy mb-3 group-hover:text-adinos-green transition-colors duration-300">
-                  Community Care
-                </h3>
-                <p className="text-gray-600">
-                  Empowering communities through education, healthcare, and sustainable development initiatives.
-                </p>
-              </div>
-              <div className="text-center group animate-[fade-in_1s_ease-out]" style={{ animationDelay: '0.6s' }}>
-                <div className="relative mb-4">
-                  <Leaf className="w-12 h-12 text-adinos-green mx-auto group-hover:scale-110 transition-all duration-300" />
-                  <div className="absolute inset-0 bg-adinos-green/10 rounded-full blur-xl group-hover:bg-adinos-green/20 transition-all duration-300"></div>
-                </div>
-                <h3 className="text-xl font-semibold text-adinos-navy mb-3 group-hover:text-adinos-green transition-colors duration-300">
-                  Greenery Projects
-                </h3>
-                <p className="text-gray-600">
-                  Environmental restoration and green space development for healthier ecosystems.
-                </p>
-              </div>
+              ))}
             </div>
           </div>
         </div>
