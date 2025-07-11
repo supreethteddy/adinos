@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from 'react';
 import { ChevronRight, Fuel, Wrench, Beaker, Users, Recycle, Leaf, Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -28,19 +29,22 @@ const Home = () => {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.target.id) {
+          if (entry.target.id && entry.target.id in isVisible) {
             setIsVisible(prev => ({
               ...prev,
-              [entry.target.id]: entry.isIntersecting
+              [entry.target.id as keyof VisibilityState]: entry.isIntersecting
             }));
           }
         });
       },
-      { threshold: 0.1, rootMargin: '50px' }
+      { threshold: 0.1, rootMargin: '0px 0px -100px 0px' }
     );
 
-    const sections = document.querySelectorAll('[data-animate]');
-    sections.forEach(section => observer.observe(section));
+    // Wait for DOM to be ready
+    setTimeout(() => {
+      const sections = document.querySelectorAll('[data-animate]');
+      sections.forEach(section => observer.observe(section));
+    }, 100);
 
     return () => {
       window.removeEventListener('scroll', handleScroll);
@@ -180,7 +184,7 @@ const Home = () => {
       <section 
         id="intro"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 ${
+        className={`py-24 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -221,7 +225,7 @@ const Home = () => {
       <section 
         id="solutions"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-200 ${
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
           isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -268,7 +272,7 @@ const Home = () => {
       <section 
         id="sourcing"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-300 ${
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-300 transform ${
           isVisible.sourcing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -310,7 +314,7 @@ const Home = () => {
       <section 
         id="sustainability"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-400 ${
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-400 transform ${
           isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -357,7 +361,7 @@ const Home = () => {
       <section 
         id="csr"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-500 ${
+        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-500 transform ${
           isVisible.csr ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
