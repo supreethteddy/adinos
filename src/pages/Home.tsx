@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from 'react';
 import { ChevronRight, Fuel, Wrench, Beaker, Users, Recycle, Leaf, Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -321,7 +320,7 @@ const Home = () => {
                       <h3 className={`text-2xl md:text-3xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:${solution.textGradient} group-hover:bg-clip-text transition-all duration-500 transform group-hover:scale-105`}>
                         {solution.title}
                       </h3>
-                      <p className="text-gray-300 group-hover:text-gray-200 transition-all duration-500 leading-relaxed text-base group-hover:transform group-hover:translate-y-1">
+                      <p className="text-black group-hover:text-gray-800 transition-all duration-500 leading-relaxed text-base group-hover:transform group-hover:translate-y-1">
                         {solution.description}
                       </p>
                     </div>
