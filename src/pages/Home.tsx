@@ -58,7 +58,7 @@ const Home = () => {
       description: 'Advanced renewable and conventional fuel solutions for diverse applications.',
       gradient: 'from-blue-600 via-blue-500 to-adinos-green',
       cardGradient: 'from-blue-500/20 via-blue-400/15 to-adinos-green/20',
-      textGradient: 'from-blue-400 to-adinos-green',
+      textGradient: 'from-gray-900 to-black',
       delay: '0s'
     },
     {
@@ -67,7 +67,7 @@ const Home = () => {
       description: 'High-performance industrial and automotive lubricants for optimal efficiency.',
       gradient: 'from-adinos-green via-emerald-500 to-teal-600',
       cardGradient: 'from-adinos-green/20 via-emerald-400/15 to-teal-500/20',
-      textGradient: 'from-adinos-green to-emerald-400',
+      textGradient: 'from-black to-gray-900',
       delay: '0.2s'
     },
     {
@@ -76,7 +76,7 @@ const Home = () => {
       description: 'Innovative chemical solutions for oil & gas, water treatment, and manufacturing.',
       gradient: 'from-purple-600 via-blue-600 to-adinos-navy',
       cardGradient: 'from-purple-500/20 via-blue-500/15 to-adinos-navy/20',
-      textGradient: 'from-purple-400 to-blue-400',
+      textGradient: 'from-gray-900 to-black',
       delay: '0.4s'
     },
     {
@@ -85,7 +85,7 @@ const Home = () => {
       description: 'Expert technical guidance and consulting services for complex challenges.',
       gradient: 'from-adinos-navy via-blue-700 to-indigo-600',
       cardGradient: 'from-adinos-navy/20 via-blue-600/15 to-indigo-500/20',
-      textGradient: 'from-adinos-navy to-blue-400',
+      textGradient: 'from-black to-gray-900',
       delay: '0.6s'
     },
   ];
@@ -317,7 +317,7 @@ const Home = () => {
                     
                     {/* Content Section with Gradient Text */}
                     <div className="space-y-4 flex-grow">
-                      <h3 className={`text-2xl md:text-3xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:${solution.textGradient} group-hover:bg-clip-text transition-all duration-500 transform group-hover:scale-105`}>
+                      <h3 className={`text-2xl md:text-3xl font-semibold text-transparent bg-gradient-to-r ${solution.textGradient} bg-clip-text group-hover:scale-105 transition-all duration-500 transform`}>
                         {solution.title}
                       </h3>
                       <p className="text-black group-hover:text-gray-800 transition-all duration-500 leading-relaxed text-base group-hover:transform group-hover:translate-y-1">
