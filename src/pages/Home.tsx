@@ -1,12 +1,25 @@
-
 import React, { useEffect, useState } from 'react';
 import { ChevronRight, Fuel, Wrench, Beaker, Users, Recycle, Leaf, Heart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 
+interface VisibilityState {
+  intro: boolean;
+  solutions: boolean;
+  sourcing: boolean;
+  sustainability: boolean;
+  csr: boolean;
+}
+
 const Home = () => {
   const [scrollY, setScrollY] = useState(0);
-  const [isVisible, setIsVisible] = useState({});
+  const [isVisible, setIsVisible] = useState<VisibilityState>({
+    intro: false,
+    solutions: false,
+    sourcing: false,
+    sustainability: false,
+    csr: false
+  });
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
@@ -15,10 +28,12 @@ const Home = () => {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          setIsVisible(prev => ({
-            ...prev,
-            [entry.target.id]: entry.isIntersecting
-          }));
+          if (entry.target.id) {
+            setIsVisible(prev => ({
+              ...prev,
+              [entry.target.id]: entry.isIntersecting
+            }));
+          }
         });
       },
       { threshold: 0.1, rootMargin: '50px' }
