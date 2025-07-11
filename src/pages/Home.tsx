@@ -508,13 +508,13 @@ const Home = () => {
         </div>
       </section>
 
-      {/* CTA Section with Video Background */}
+      {/* CTA Section with Gas Station Background */}
       <section className="relative py-32 overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
-            alt="Fuel drops background"
+            src="/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"
+            alt="Gas station at night"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/80"></div>
