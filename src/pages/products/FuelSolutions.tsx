@@ -134,11 +134,11 @@ const FuelSolutions = () => {
       <section className="relative min-h-screen">
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png"
-            alt="Fuel solutions"
+            src="/lovable-uploads/3b5dfd05-6ff9-4c94-9cbf-4740f730d8cc.png"
+            alt="Adinos eco-friendly fuel station"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/50"></div>
+          <div className="absolute inset-0 bg-black/40"></div>
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
@@ -182,6 +182,15 @@ const FuelSolutions = () => {
           <div className="text-center mb-16">
             <h2 className="text-5xl font-bold text-adinos-navy mb-6">Renewable Fuel Products</h2>
             <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
+            
+            {/* Environmental Impact Image */}
+            <div className="relative max-w-md mx-auto mb-8">
+              <img 
+                src="/lovable-uploads/92e8f1b4-bdde-4b75-bf05-d1526e4d0eb6.png"
+                alt="Adinos sustainable fuel droplet in nature"
+                className="w-full h-auto rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300"
+              />
+            </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -251,6 +260,15 @@ const FuelSolutions = () => {
       <section className="py-20 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center text-white">
+            {/* Team Image */}
+            <div className="mb-12">
+              <img 
+                src="/lovable-uploads/b1d68c4a-74db-4d72-9452-a55e7482f928.png"
+                alt="Adinos team working together for sustainable fuel solutions"
+                className="w-full max-w-2xl mx-auto rounded-2xl shadow-2xl hover:scale-105 transition-transform duration-300"
+              />
+            </div>
+            
             <h2 className="text-4xl lg:text-5xl font-bold mb-6">
               Transform Your Fuel Strategy
             </h2>
