@@ -339,7 +339,7 @@ const Home = () => {
                                 index === 2 ? "/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png" :
                                 "/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"}
                            alt={`${solution.title} image`}
-                           className="w-full h-64 object-cover transition-transform duration-500 group-hover/img:scale-110"
+                           className="w-full h-80 object-cover transition-transform duration-500 group-hover/img:scale-110"
                          />
                        </div>
                      </div>
