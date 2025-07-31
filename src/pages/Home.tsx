@@ -402,76 +402,95 @@ const Home = () => {
       >
         <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/50 to-green-50/30"></div>
         
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="relative group order-2 lg:order-1">
-              {/* Enhanced floating elements */}
-              <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-full blur-xl animate-float"></div>
-              <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-adinos-green/15 to-blue-600/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
-              
-              <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
-              
-              {/* Enhanced image frame */}
-              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
-                <img 
-                  src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
-                  alt="Adinos fuel station"
-                  className="relative rounded-2xl shadow-2xl w-full h-96 object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
-                />
-                {/* Corner decorations */}
-                <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-navy rounded-tl-lg"></div>
-                <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-adinos-green rounded-tr-lg"></div>
-                <div className="absolute bottom-4 left-4 w-6 h-6 border-l-3 border-b-3 border-adinos-green rounded-bl-lg"></div>
-                <div className="absolute bottom-4 right-4 w-6 h-6 border-r-3 border-b-3 border-adinos-navy rounded-br-lg"></div>
-              </div>
-            </div>
-            <div className="space-y-8 order-1 lg:order-2">
-              {/* Enhanced header */}
-              <div className="flex items-center gap-4 mb-6">
-                <div className="w-12 h-1 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-full animate-pulse"></div>
-                <Globe className="w-8 h-8 text-adinos-navy animate-float" />
-                <div className="w-12 h-1 bg-gradient-to-r from-adinos-green to-adinos-navy rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
-              </div>
-              
-              <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
-                One Roof. One Partner. Worldwide Reach.
-              </h2>
-              
-              <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
-                <div className="relative group">
-                  <div className="absolute -inset-1 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed">
-                    Adinos is more than a manufacturer — we're your complete solutions partner. We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
-                  </p>
-                </div>
-                
-                {/* Enhanced grid with better styling */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
-                  {[
-                    'Fuels & Biofuels that cut emissions and drive efficiency.',
-                    'Lubricants & Additives engineered for protection and performance.',
-                    'Specialty Chemicals & Petrochemicals powering diverse industries.',
-                    'Global sourcing strength delivering on time, every time.'
-                  ].map((item, index) => (
-                    <div key={index} className="relative group">
-                      <div className="absolute -inset-1 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                      <div className="relative flex items-start gap-3 p-4 rounded-lg bg-white/60 backdrop-blur-sm border border-gray-100 group-hover:bg-white/80 group-hover:shadow-md transition-all duration-300">
-                        <div className="w-3 h-3 bg-gradient-to-r from-adinos-green to-blue-600 rounded-full mt-1 animate-pulse" style={{ animationDelay: `${index * 0.2}s` }}></div>
-                        <p className="leading-relaxed">{item}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div className="relative group">
-                  <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <p className="relative text-center font-medium text-adinos-navy mt-8 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg transition-all duration-300 text-justify leading-relaxed">
-                    Wherever your operations are, whatever your scale — Adinos delivers with precision, reliability, and a worldwide presence you can trust.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+         <div className="container mx-auto px-4 relative z-10">
+           {/* Title Section */}
+           <div className="text-center mb-16">
+             <div className="flex items-center gap-4 justify-center mb-6">
+               <div className="w-12 h-1 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-full animate-pulse"></div>
+               <Globe className="w-8 h-8 text-adinos-navy animate-float" />
+               <div className="w-12 h-1 bg-gradient-to-r from-adinos-green to-adinos-navy rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
+             </div>
+             
+             <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
+               One Roof. One Partner. Worldwide Reach.
+             </h2>
+           </div>
+
+           {/* Two Container Layout */}
+           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+             {/* Left Container - Image + Quote */}
+             <div className="space-y-8">
+               <div className="relative group">
+                 {/* Enhanced floating elements */}
+                 <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-full blur-xl animate-float"></div>
+                 <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-adinos-green/15 to-blue-600/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+                 
+                 <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
+                 
+                 {/* Enhanced image frame */}
+                 <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
+                   <img 
+                     src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
+                     alt="Adinos fuel station"
+                     className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
+                   />
+                   {/* Corner decorations */}
+                   <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-navy rounded-tl-lg"></div>
+                   <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-adinos-green rounded-tr-lg"></div>
+                   <div className="absolute bottom-4 left-4 w-6 h-6 border-l-3 border-b-3 border-adinos-green rounded-bl-lg"></div>
+                   <div className="absolute bottom-4 right-4 w-6 h-6 border-r-3 border-b-3 border-adinos-navy rounded-br-lg"></div>
+                 </div>
+               </div>
+               
+               {/* Quote below image */}
+               <div className="relative group">
+                 <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-navy/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                 <p className="relative text-center font-medium text-adinos-navy p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg transition-all duration-300 text-justify leading-relaxed text-lg">
+                   Wherever your operations are, whatever your scale — Adinos delivers with precision, reliability, and a worldwide presence you can trust.
+                 </p>
+               </div>
+             </div>
+
+             {/* Right Container - Description + Points */}
+             <div className="space-y-8">
+               <div className="relative group">
+                 <div className="absolute -inset-1 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                 <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed text-lg text-gray-700">
+                   Adinos is more than a manufacturer — we're your complete solutions partner. We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
+                 </p>
+               </div>
+               
+               <div className="relative group">
+                 <div className="absolute -inset-1 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                 <div className="relative p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg transition-all duration-300">
+                   <p className="text-lg font-semibold text-adinos-navy mb-6">Under one roof, you'll find everything you need:</p>
+                   
+                   <div className="space-y-4">
+                     <div className="flex items-start gap-4 p-4 rounded-lg bg-white/60 backdrop-blur-sm border border-gray-100 hover:bg-white/80 hover:shadow-md transition-all duration-300">
+                       <div className="w-3 h-3 bg-gradient-to-r from-adinos-green to-blue-600 rounded-full mt-2 animate-pulse"></div>
+                       <p className="leading-relaxed text-gray-700 w-full">Fuels & Biofuels that cut emissions and drive efficiency.</p>
+                     </div>
+                     
+                     <div className="flex items-start gap-4 p-4 rounded-lg bg-white/60 backdrop-blur-sm border border-gray-100 hover:bg-white/80 hover:shadow-md transition-all duration-300">
+                       <div className="w-3 h-3 bg-gradient-to-r from-adinos-green to-blue-600 rounded-full mt-2 animate-pulse" style={{ animationDelay: '0.2s' }}></div>
+                       <p className="leading-relaxed text-gray-700 w-full">Lubricants & Additives engineered for protection and performance.</p>
+                     </div>
+                     
+                     <div className="flex items-start gap-4 p-4 rounded-lg bg-white/60 backdrop-blur-sm border border-gray-100 hover:bg-white/80 hover:shadow-md transition-all duration-300">
+                       <div className="w-3 h-3 bg-gradient-to-r from-adinos-green to-blue-600 rounded-full mt-2 animate-pulse" style={{ animationDelay: '0.4s' }}></div>
+                       <p className="leading-relaxed text-gray-700 w-full">Specialty Chemicals & Petrochemicals powering diverse industries.</p>
+                     </div>
+                     
+                     <div className="flex items-start gap-4 p-4 rounded-lg bg-white/60 backdrop-blur-sm border border-gray-100 hover:bg-white/80 hover:shadow-md transition-all duration-300">
+                       <div className="w-3 h-3 bg-gradient-to-r from-adinos-green to-blue-600 rounded-full mt-2 animate-pulse" style={{ animationDelay: '0.6s' }}></div>
+                       <p className="leading-relaxed text-gray-700 w-full">Global sourcing strength delivering on time, every time.</p>
+                     </div>
+                   </div>
+                 </div>
+               </div>
+             </div>
+           </div>
+         </div>
       </section>
 
       {/* Enhanced Sustainability Section */}
