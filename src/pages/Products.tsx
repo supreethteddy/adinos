@@ -136,7 +136,11 @@ const Products = () => {
             {products.map((product, index) => (
               <div 
                 key={index}
-                className="group relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105"
+                onClick={() => {
+                  console.log('Card clicked, navigating to:', product.route);
+                  navigate(product.route);
+                }}
+                className="group relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105 cursor-pointer"
               >
                 {/* Background Image */}
                 <div className="relative h-64 overflow-hidden">
