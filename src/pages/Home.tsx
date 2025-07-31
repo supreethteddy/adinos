@@ -381,15 +381,15 @@ const Home = () => {
                     
                     {/* Enhanced button */}
                     <div className="mt-6">
-                      <Button 
-                        variant="outline"
-                        size="sm"
-                        className="group/btn relative bg-white/10 border-white/30 text-white hover:bg-white/20 hover:border-white/50 transition-all duration-300 hover:scale-105 overflow-hidden"
-                      >
-                        <span className="absolute inset-0 bg-gradient-to-r from-white/10 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></span>
-                        <span className="relative z-10">Explore Products</span>
-                        <ChevronRight className="ml-2 w-4 h-4 group-hover/btn:translate-x-1 transition-transform duration-300" />
-                      </Button>
+                       <Button 
+                         variant="outline"
+                         size="sm"
+                         className="group/btn relative bg-adinos-green hover:bg-emerald-600 border-adinos-green hover:border-emerald-600 text-white hover:text-white transition-all duration-300 hover:scale-105 overflow-hidden"
+                       >
+                         <span className="absolute inset-0 bg-gradient-to-r from-white/10 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></span>
+                         <span className="relative z-10 text-white">Explore Products</span>
+                         <ChevronRight className="ml-2 w-4 h-4 group-hover/btn:translate-x-1 transition-transform duration-300 text-white" />
+                       </Button>
                     </div>
                   </CardContent>
                 </Card>
