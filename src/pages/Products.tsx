@@ -109,9 +109,6 @@ const Products = () => {
                 <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
                   Adinos Solutions
                 </span>
-                <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-                  Solutions
-                </span>
               </h1>
               
               <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
