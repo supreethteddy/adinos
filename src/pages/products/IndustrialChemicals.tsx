@@ -153,7 +153,7 @@ const IndustrialChemicals = () => {
             <Button 
               onClick={() => navigate('/products')}
               variant="outline"
-              className="mb-8 border-white/30 text-white hover:bg-white/10 hover:text-white backdrop-blur-sm transition-all duration-300"
+              className="mb-8 border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
             >
               <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Products
