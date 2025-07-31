@@ -336,7 +336,7 @@ const Home = () => {
                          <img 
                            src={index === 0 ? "/lovable-uploads/0e9a83b4-0434-4e25-97aa-3831fef61001.png" : 
                                 index === 1 ? "/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png" :
-                                index === 2 ? "/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png" :
+                                index === 2 ? "/lovable-uploads/90a1eba5-ab1e-43a0-96ff-32c714c71ee0.png" :
                                 "/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"}
                            alt={`${solution.title} image`}
                            className="w-full h-80 object-cover transition-transform duration-500 group-hover/img:scale-110"
