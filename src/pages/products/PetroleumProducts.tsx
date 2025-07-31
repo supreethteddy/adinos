@@ -372,7 +372,7 @@ const PetroleumProducts = () => {
             <img 
               src="/lovable-uploads/0f2c5f01-81d0-409d-8e8b-24874c748b81.png"
               alt="Adinos ZYFROST - Built To Flow Through Ice"
-              className="w-3/4 mx-auto h-auto rounded-3xl shadow-2xl"
+              className="w-1/2 mx-auto h-auto rounded-3xl shadow-2xl"
             />
           </div>
 
