@@ -204,6 +204,15 @@ All colors MUST be HSL.
   }
 }
 
+@keyframes zoom-loop {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
 @keyframes pulse-glow {
   0%, 100% {
     box-shadow: 0 0 20px rgba(5, 150, 105, 0.3);

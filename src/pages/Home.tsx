@@ -200,7 +200,7 @@ const Home = () => {
           <img 
             src="/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png"
             alt="Sustainable energy and environmental protection"
-            className="w-full h-full object-cover animate-[zoom-in_3s_ease-out] scale-110"
+            className="w-full h-full object-cover animate-[zoom-loop_6s_ease-in-out_infinite] scale-100"
           />
           {/* Dark overlay for better text visibility */}
           <div className="absolute inset-0 bg-black/50"></div>
