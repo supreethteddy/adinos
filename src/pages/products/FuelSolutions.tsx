@@ -395,7 +395,7 @@ const FuelSolutions = () => {
                   </div>
                 </div>
                 
-                <div className="flex flex-col sm:flex-row gap-6">
+                <div className="flex justify-center">
                   <Button 
                     size="lg" 
                     onClick={() => navigate('/contact')}
@@ -403,14 +403,6 @@ const FuelSolutions = () => {
                   >
                     Request Quote
                     <ChevronRight className="ml-3 w-6 h-6" />
-                  </Button>
-                  <Button 
-                    size="lg" 
-                    variant="outline" 
-                    className="border-white/30 text-white hover:bg-white hover:text-adinos-navy px-12 py-4 rounded-full backdrop-blur-sm bg-white/10 transition-all duration-300"
-                  >
-                    Technical Datasheet
-                    <Shield className="ml-3 w-6 h-6" />
                   </Button>
                 </div>
               </div>
