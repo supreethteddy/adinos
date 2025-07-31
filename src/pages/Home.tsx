@@ -525,29 +525,33 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Enhanced sustainability cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {/* Enhanced sustainability points */}
+          <div className="max-w-4xl mx-auto space-y-8">
             {sustainability.map((item, index) => (
               <div 
                 key={index}
-                className={`group relative bg-gradient-to-br from-white/10 via-white/5 to-transparent backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 border border-white/10 hover:border-white/30 transition-all duration-700 transform hover:scale-110 hover:-translate-y-4 animate-[slide-in-up_0.8s_ease-out] h-full flex flex-col`}
+                className={`group relative flex items-start gap-6 p-6 bg-gradient-to-r from-white/10 via-white/5 to-transparent backdrop-blur-sm rounded-2xl border border-white/10 hover:border-white/30 transition-all duration-700 animate-[slide-in-up_0.8s_ease-out]`}
                 style={{ animationDelay: `${index * 0.15}s` }}
               >
                 {/* Enhanced background effects */}
                 <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-20 rounded-2xl transition-opacity duration-500`}></div>
-                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
                 
-                <div className="relative z-10 text-center text-white flex-1 flex flex-col justify-between">
-                  <div className="relative mb-4">
+                <div className="relative z-10 flex items-start gap-6 w-full">
+                  {/* Icon as bullet point */}
+                  <div className="relative flex-shrink-0 mt-1">
                     <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-full blur-xl opacity-30 group-hover:opacity-60 transition-opacity duration-500`}></div>
-                    <item.icon className="relative w-10 h-10 mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                    <item.icon className="relative w-8 h-8 text-white group-hover:scale-125 transition-all duration-500" />
                   </div>
-                  <h3 className="text-xl font-semibold mb-3 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-green-300 group-hover:bg-clip-text transition-all duration-300 leading-tight">
-                    {item.title}
-                  </h3>
-                  <p className="opacity-90 group-hover:opacity-100 transition-opacity duration-300 leading-relaxed text-left text-sm flex-1">
-                    {item.description}
-                  </p>
+                  
+                  {/* Content */}
+                  <div className="flex-1 text-white">
+                    <h3 className="text-xl font-semibold mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-green-300 group-hover:bg-clip-text transition-all duration-300">
+                      {item.title}
+                    </h3>
+                    <p className="opacity-90 group-hover:opacity-100 transition-opacity duration-300 leading-relaxed text-left">
+                      {item.description}
+                    </p>
+                  </div>
                 </div>
               </div>
             ))}
