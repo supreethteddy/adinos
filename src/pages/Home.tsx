@@ -432,7 +432,7 @@ const Home = () => {
                    <img 
                      src="/lovable-uploads/96d5f7d7-7248-4059-9273-6c986e077ed6.png"
                      alt="Adinos sustainability - logo in water droplet over natural environment"
-                     className="relative rounded-2xl shadow-2xl w-full h-[32rem] object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
+                     className="relative rounded-2xl shadow-2xl w-full h-[40rem] object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
                    />
                    {/* Corner decorations */}
                    <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-navy rounded-tl-lg"></div>
