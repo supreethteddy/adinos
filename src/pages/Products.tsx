@@ -51,7 +51,7 @@ const Products = () => {
       icon: Fuel,
       title: 'Fuel Solutions',
       description: 'Renewable biofuels and advanced additives designed to lower emissions and reduce carbon footprint without compromising performance.',
-      image: '/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png',
+      image: '/lovable-uploads/4904be2a-7dcc-4130-b6ee-68927d7b99a6.png',
       route: '/products/fuel-solutions',
       gradient: 'from-green-600 to-emerald-600'
     },
