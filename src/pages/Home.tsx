@@ -430,8 +430,8 @@ const Home = () => {
                  {/* Enhanced image frame */}
                  <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
                    <img 
-                     src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
-                     alt="Adinos fuel station"
+                     src="/lovable-uploads/96d5f7d7-7248-4059-9273-6c986e077ed6.png"
+                     alt="Adinos sustainability - logo in water droplet over natural environment"
                      className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
                    />
                    {/* Corner decorations */}
