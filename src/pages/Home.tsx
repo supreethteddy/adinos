@@ -139,34 +139,15 @@ const Home = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
         <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
         
-        {/* Responsive Background - Video for Desktop, Image for Mobile */}
+        {/* Responsive Background with Sustainability Image */}
         <div className="absolute inset-0">
-          {!isMobile ? (
-            <>
-              <video 
-                autoPlay 
-                muted 
-                loop 
-                playsInline
-                className="w-full h-full object-cover"
-              >
-                <source src="https://videos.pexels.com/video-files/3195394/3195394-uhd_2560_1440_25fps.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-              {/* Dark overlay for better text visibility */}
-              <div className="absolute inset-0 bg-black/70"></div>
-            </>
-          ) : (
-            <>
-              <img 
-                src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
-                alt="Industrial energy facility"
-                className="w-full h-full object-cover"
-              />
-              {/* Dark overlay for better text visibility on mobile */}
-              <div className="absolute inset-0 bg-black/75"></div>
-            </>
-          )}
+          <img 
+            src="/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png"
+            alt="Sustainable energy and environmental protection"
+            className="w-full h-full object-cover"
+          />
+          {/* Dark overlay for better text visibility */}
+          <div className="absolute inset-0 bg-black/50"></div>
         </div>
 
         {/* Animated Overlay Patterns */}
