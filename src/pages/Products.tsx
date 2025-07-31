@@ -165,7 +165,11 @@ const Products = () => {
                   </p>
                   
                   <Button 
-                    onClick={() => navigate(product.route)}
+                    onClick={() => {
+                      console.log('Button clicked, navigating to:', product.route);
+                      console.log('Product title:', product.title);
+                      navigate(product.route);
+                    }}
                     className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-6 py-3 rounded-full transition-all duration-300 group-hover:shadow-lg`}
                   >
                     <Eye className="mr-2 w-4 h-4" />
