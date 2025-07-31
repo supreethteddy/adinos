@@ -7,11 +7,16 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
+import Products from "./pages/Products";
 import OurSolutions from "./pages/OurSolutions";
 import Sustainability from "./pages/Sustainability";
 import Career from "./pages/Career";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import FuelSolutions from "./pages/products/FuelSolutions";
+import LubricantSolutions from "./pages/products/LubricantSolutions";
+import IndustrialChemicals from "./pages/products/IndustrialChemicals";
+import PetroleumProducts from "./pages/products/PetroleumProducts";
 
 const queryClient = new QueryClient();
 
@@ -25,6 +30,11 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
+            <Route path="/products" element={<Products />} />
+            <Route path="/products/fuel-solutions" element={<FuelSolutions />} />
+            <Route path="/products/lubricant-solutions" element={<LubricantSolutions />} />
+            <Route path="/products/industrial-chemicals" element={<IndustrialChemicals />} />
+            <Route path="/products/petroleum-products" element={<PetroleumProducts />} />
             <Route path="/our-solutions" element={<OurSolutions />} />
             <Route path="/sustainability" element={<Sustainability />} />
             <Route path="/career" element={<Career />} />

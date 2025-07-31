@@ -1,133 +1,193 @@
-
-import React from 'react';
-import { Fuel, Wrench, Beaker, Users, Recycle, ChevronRight } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import React, { useEffect, useState } from 'react';
+import { Fuel, Wrench, Beaker, Droplets, ArrowRight, Eye } from 'lucide-react';
+import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { useNavigate } from 'react-router-dom';
+import { useIsMobile } from '@/hooks/use-mobile';
+
+interface VisibilityState {
+  solutions: boolean;
+}
 
 const Products = () => {
+  const navigate = useNavigate();
+  const [scrollY, setScrollY] = useState(0);
+  const isMobile = useIsMobile();
+  const [isVisible, setIsVisible] = useState<VisibilityState>({
+    solutions: false,
+  });
+
+  useEffect(() => {
+    const handleScroll = () => setScrollY(window.scrollY);
+    window.addEventListener('scroll', handleScroll);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.target.id && entry.target.id in isVisible) {
+            setIsVisible(prev => ({
+              ...prev,
+              [entry.target.id as keyof VisibilityState]: entry.isIntersecting
+            }));
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -100px 0px' }
+    );
+
+    setTimeout(() => {
+      const sections = document.querySelectorAll('[data-animate]');
+      sections.forEach(section => observer.observe(section));
+    }, 100);
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      observer.disconnect();
+    };
+  }, []);
+
   const products = [
     {
       icon: Fuel,
       title: 'Fuel Solutions',
-      description: 'Comprehensive range of renewable and conventional fuel solutions designed for optimal performance and environmental compliance.',
-      features: [
-        'Renewable diesel and biodiesel blends',
-        'High-performance aviation fuels',
-        'Marine fuel solutions',
-        'Custom fuel additives'
-      ],
-      image: 'https://images.unsplash.com/photo-1531297484001-80022131f5a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+      description: 'Renewable biofuels and advanced additives designed to lower emissions and reduce carbon footprint without compromising performance.',
+      image: '/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png',
+      route: '/products/fuel-solutions',
+      gradient: 'from-green-600 to-emerald-600'
     },
     {
       icon: Wrench,
-      title: 'Lubricants',
-      description: 'Advanced lubricant technologies for industrial and automotive applications, engineered for maximum efficiency and equipment protection.',
-      features: [
-        'Industrial gear oils',
-        'Automotive engine oils',
-        'Hydraulic fluids',
-        'Specialty greases'
-      ],
-      image: 'https://images.unsplash.com/photo-1482938289607-e9573fc25ebb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+      title: 'Lubricant Solutions',
+      description: 'High-performance lubricants engineered for durability, efficiency, and sustainability across automotive and industrial applications.',
+      image: '/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png',
+      route: '/products/lubricant-solutions',
+      gradient: 'from-blue-600 to-indigo-600'
     },
     {
       icon: Beaker,
-      title: 'Specialty Chemicals',
-      description: 'Innovative chemical solutions for oil & gas operations, water treatment, and manufacturing processes.',
-      features: [
-        'Drilling fluids and additives',
-        'Water treatment chemicals',
-        'Process chemicals',
-        'Custom formulations'
-      ],
-      image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+      title: 'Industrial & Specialty Chemicals',
+      description: 'Advanced additives for performance and reliability, engineered to meet stringent global standards.',
+      image: '/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png',
+      route: '/products/industrial-chemicals',
+      gradient: 'from-purple-600 to-violet-600'
     },
     {
-      icon: Users,
-      title: 'Consultancy Services',
-      description: 'Expert technical consulting and engineering services to optimize operations and implement sustainable solutions.',
-      features: [
-        'Process optimization',
-        'Environmental compliance',
-        'Technology integration',
-        'Sustainability planning'
-      ],
-      image: 'https://images.unsplash.com/photo-1500673922987-e212871fec22?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
-    },
-    {
-      icon: Recycle,
-      title: 'Recycled Oils & Circular Products',
-      description: 'Sustainable circular economy solutions including recycled base oils and reprocessed petroleum products.',
-      features: [
-        'Recycled base oils',
-        'Reprocessed lubricants',
-        'Waste oil recovery',
-        'Circular packaging solutions'
-      ],
-      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+      icon: Droplets,
+      title: 'Petroleum Products',
+      description: 'Premium petroleum components sourced globally, forming the backbone of high-quality fuels and lubricants.',
+      image: '/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png',
+      route: '/products/petroleum-products',
+      gradient: 'from-orange-600 to-red-600'
     }
   ];
 
   return (
-    <div>
-      {/* Hero Section */}
-      <section className="py-20 gradient-bg text-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl font-bold mb-6">Our Products & Services</h1>
-            <p className="text-xl opacity-90">
-              Comprehensive solutions engineered for performance, sustainability, and innovation
-            </p>
+    <div className="overflow-hidden">
+      {/* Hero Section with Background Image */}
+      <section className="relative min-h-screen">
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/2730d2e4-aa38-435b-ac5f-70169b3e09e2.png"
+            alt="Adinos solutions overview"
+            className="w-full h-full object-cover"
+          />
+          {/* Dark overlay for text readability */}
+          <div className="absolute inset-0 bg-black/60"></div>
+        </div>
+        
+        {/* Content */}
+        <div className="relative h-screen flex items-center justify-center z-10">
+          <div className="max-w-4xl mx-auto text-center text-white px-4">
+            <div className="mb-8">
+              <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 mb-8">
+                <Beaker className="w-6 h-6 text-adinos-green" />
+                <span className="text-lg font-medium">Our Solutions</span>
+              </div>
+              
+              <h1 className="text-5xl lg:text-7xl font-bold mb-8 leading-tight">
+                <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
+                  Innovative
+                </span>
+                <br />
+                <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
+                  Chemical
+                </span>
+                <br />
+                <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                  Solutions
+                </span>
+              </h1>
+              
+              <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
+                Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Products Grid */}
-      <section className="py-20 bg-white">
+      {/* Solutions Grid Section */}
+      <section 
+        id="solutions"
+        data-animate
+        className={`py-20 bg-white transition-all duration-1000 transform ${
+          isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
         <div className="container mx-auto px-4">
-          <div className="space-y-16">
+          <div className="text-center mb-16">
+            <h2 className="text-5xl font-bold text-adinos-navy mb-6">Our Product Portfolio</h2>
+            <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Discover our comprehensive range of solutions designed to meet the evolving needs of modern industries.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {products.map((product, index) => (
-              <div key={index} className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${index % 2 === 1 ? 'lg:grid-flow-col-dense' : ''}`}>
-                <div className={index % 2 === 1 ? 'lg:col-start-2' : ''}>
-                  <Card className="bg-white shadow-lg border-0">
-                    <CardHeader>
-                      <div className="flex items-center mb-4">
-                        <product.icon className="w-8 h-8 text-adinos-green mr-3" />
-                        <CardTitle className="text-2xl text-adinos-navy">{product.title}</CardTitle>
-                      </div>
-                    </CardHeader>
-                    <CardContent>
-                      <p className="text-gray-700 mb-6 text-lg">
-                        {product.description}
-                      </p>
-                      
-                      <div className="mb-6">
-                        <h4 className="font-semibold text-adinos-navy mb-3">Key Features:</h4>
-                        <ul className="space-y-2">
-                          {product.features.map((feature, featureIndex) => (
-                            <li key={featureIndex} className="flex items-start">
-                              <ChevronRight className="w-4 h-4 text-adinos-green mr-2 mt-1 flex-shrink-0" />
-                              <span className="text-gray-700">{feature}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                      
-                      <Button className="bg-adinos-green hover:bg-green-600 text-white">
-                        Learn More
-                        <ChevronRight className="ml-2 w-4 h-4" />
-                      </Button>
-                    </CardContent>
-                  </Card>
-                </div>
-                
-                <div className={index % 2 === 1 ? 'lg:col-start-1 lg:row-start-1' : ''}>
+              <div 
+                key={index}
+                className="group relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105"
+              >
+                {/* Background Image */}
+                <div className="relative h-64 overflow-hidden">
                   <img 
                     src={product.image}
                     alt={product.title}
-                    className="rounded-lg shadow-lg w-full h-80 object-cover hover-scale"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
+                  <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors duration-300"></div>
+                  
+                  {/* Icon Overlay */}
+                  <div className="absolute top-6 left-6">
+                    <div className={`w-16 h-16 bg-gradient-to-r ${product.gradient} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
+                      <product.icon className="w-8 h-8 text-white" />
+                    </div>
+                  </div>
                 </div>
+
+                {/* Content */}
+                <div className="p-8">
+                  <h3 className="text-2xl font-bold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-blue-600 group-hover:bg-clip-text transition-all duration-300">
+                    {product.title}
+                  </h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed">
+                    {product.description}
+                  </p>
+                  
+                  <Button 
+                    onClick={() => navigate(product.route)}
+                    className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-6 py-3 rounded-full transition-all duration-300 group-hover:shadow-lg`}
+                  >
+                    <Eye className="mr-2 w-4 h-4" />
+                    View Details
+                    <ArrowRight className="ml-2 w-4 h-4" />
+                  </Button>
+                </div>
+
+                {/* Hover Glow Effect */}
+                <div className={`absolute inset-0 bg-gradient-to-r ${product.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-3xl`}></div>
               </div>
             ))}
           </div>
@@ -135,21 +195,35 @@ const Products = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-adinos-lightGray">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl font-bold text-adinos-navy mb-6">
-              Ready to Explore Our Solutions?
+      <section className="py-20 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900 relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-adinos-green/30 to-blue-500/30 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-20 w-48 h-48 bg-gradient-to-r from-purple-500/30 to-pink-500/30 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
+        </div>
+
+        <div className="relative z-10 container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center text-white">
+            <h2 className="text-4xl lg:text-5xl font-bold mb-6">
+              Ready to Transform Your Operations?
             </h2>
-            <p className="text-lg text-gray-700 mb-8">
-              Contact our team of experts to discuss how our products and services 
-              can meet your specific requirements and sustainability goals.
+            <p className="text-xl text-gray-300 mb-8 leading-relaxed">
+              Partner with Adinos to access cutting-edge solutions that drive performance, efficiency, and sustainability.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-adinos-navy hover:bg-blue-800 text-white">
-                Request Consultation
+              <Button 
+                size="lg" 
+                onClick={() => navigate('/contact')}
+                className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105"
+              >
+                Get Consultation
+                <ArrowRight className="ml-3 w-6 h-6" />
               </Button>
-              <Button size="lg" variant="outline" className="border-adinos-green text-adinos-green hover:bg-adinos-green hover:text-white">
+              <Button 
+                size="lg" 
+                variant="outline" 
+                className="border-white text-white hover:bg-white hover:text-adinos-navy px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105"
+              >
                 Download Catalog
               </Button>
             </div>
