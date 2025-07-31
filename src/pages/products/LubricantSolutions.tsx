@@ -216,11 +216,6 @@ const LubricantSolutions = () => {
               Back to Products
             </Button>
             
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full border border-white/20 mb-10 hover:bg-white/20 transition-all duration-300">
-              <Wrench className="w-7 h-7 text-adinos-green" />
-              <span className="text-xl font-medium">Lubricant Solutions</span>
-            </div>
-            
             <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
               <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
                 Advanced Lubricant Solutions
