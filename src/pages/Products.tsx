@@ -207,13 +207,6 @@ const Products = () => {
                 Get Consultation
                 <ArrowRight className="ml-3 w-6 h-6" />
               </Button>
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className="border-white text-white hover:bg-white hover:text-adinos-navy px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105"
-              >
-                Download Catalog
-              </Button>
             </div>
           </div>
         </div>
