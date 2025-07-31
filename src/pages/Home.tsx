@@ -15,7 +15,7 @@ interface VisibilityState {
 }
 
 const JeevanamCarousel = () => {
-  const [emblaRef] = useEmblaCarousel({ loop: true }, [Autoplay({ delay: 3000 })]);
+  const [emblaRef] = useEmblaCarousel({ loop: true, slidesToScroll: 1, containScroll: 'trimSnaps' }, [Autoplay({ delay: 4000 })]);
   
   const carouselImages = [
     {
@@ -44,11 +44,11 @@ const JeevanamCarousel = () => {
     <div className="embla relative overflow-hidden rounded-2xl" ref={emblaRef}>
       <div className="embla__container flex">
         {carouselImages.map((image, index) => (
-          <div key={index} className="embla__slide flex-none w-full h-80">
+          <div key={index} className="embla__slide flex-none w-1/2 px-2">
             <img 
               src={image.src}
               alt={image.alt}
-              className="w-full h-full object-cover rounded-2xl shadow-2xl"
+              className="w-full h-96 object-cover rounded-xl shadow-xl"
             />
           </div>
         ))}
