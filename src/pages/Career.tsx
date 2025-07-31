@@ -84,8 +84,8 @@ const Career = () => {
         {/* Full Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/photo-1519389950473-47ba0277781c"
-            alt="Team collaboration and innovation"
+            src="/lovable-uploads/180e0851-2047-41d3-a1d0-2910b75e2fe5.png"
+            alt="Adinos manufacturing facility"
             className="w-full h-full object-cover"
           />
           {/* Dark overlay for text readability */}
