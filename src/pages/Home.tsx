@@ -330,34 +330,16 @@ const Home = () => {
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-lg"></div>
                   
                   <CardContent className="p-8 relative z-10 h-full flex flex-col justify-between">
-                     {/* 2x2 Image Grid */}
-                     <div className="grid grid-cols-2 gap-4 mb-8">
+                     {/* Single Large Image */}
+                     <div className="mb-8">
                        <div className="relative group/img overflow-hidden rounded-xl">
                          <img 
-                           src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
-                           alt="Solution image 1"
-                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
-                         />
-                       </div>
-                       <div className="relative group/img overflow-hidden rounded-xl">
-                         <img 
-                           src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
-                           alt="Solution image 2"
-                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
-                         />
-                       </div>
-                       <div className="relative group/img overflow-hidden rounded-xl">
-                         <img 
-                           src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
-                           alt="Solution image 3"
-                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
-                         />
-                       </div>
-                       <div className="relative group/img overflow-hidden rounded-xl">
-                         <img 
-                           src="/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"
-                           alt="Solution image 4"
-                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
+                           src={index === 0 ? "/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png" : 
+                                index === 1 ? "/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png" :
+                                index === 2 ? "/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png" :
+                                "/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"}
+                           alt={`${solution.title} image`}
+                           className="w-full h-64 object-cover transition-transform duration-500 group-hover/img:scale-110"
                          />
                        </div>
                      </div>
