@@ -1,6 +1,6 @@
 
 import React, { useEffect, useState } from 'react';
-import { ChevronRight, Fuel, Wrench, Beaker, Users, Recycle, Leaf, Heart, Play } from 'lucide-react';
+import { ChevronRight, Fuel, Wrench, Beaker, Droplet, Recycle, Globe, Zap, Lightbulb, Heart, Users, Leaf, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { useIsMobile } from '@/hooks/use-mobile';
@@ -58,38 +58,42 @@ const Home = () => {
     {
       icon: Fuel,
       title: 'Fuel Solutions',
-      description: 'Advanced renewable and conventional fuel solutions for diverse applications.',
+      description: 'Advanced biofuels and high performance additives — engineered to reduce emissions, improve efficiency, and power cleaner energy.',
       gradient: 'from-blue-600 via-blue-500 to-adinos-green',
       cardGradient: 'from-blue-500/20 via-blue-400/15 to-adinos-green/20',
       textGradient: 'from-gray-900 to-black',
-      delay: '0s'
+      delay: '0s',
+      link: '/our-solutions#fuel'
     },
     {
       icon: Wrench,
-      title: 'Lubricants',
-      description: 'High-performance industrial and automotive lubricants for optimal efficiency.',
+      title: 'Lubricant Solutions',
+      description: 'High performance engine, transmission, and industrial lubricants that deliver durability, protection, and sustainability across applications.',
       gradient: 'from-adinos-green via-emerald-500 to-teal-600',
       cardGradient: 'from-adinos-green/20 via-emerald-400/15 to-teal-500/20',
       textGradient: 'from-black to-gray-900',
-      delay: '0.2s'
+      delay: '0.2s',
+      link: '/our-solutions#lubricant'
     },
     {
       icon: Beaker,
-      title: 'Specialty Chemicals',
-      description: 'Innovative chemical solutions for oil & gas, water treatment, and manufacturing.',
+      title: 'Industrial & Specialty Chemicals',
+      description: 'From fuel and lubricant additives to critical petrochemical feedstocks, we supply the molecules that enhance performance and enable innovation.',
       gradient: 'from-purple-600 via-blue-600 to-adinos-navy',
       cardGradient: 'from-purple-500/20 via-blue-500/15 to-adinos-navy/20',
       textGradient: 'from-gray-900 to-black',
-      delay: '0.4s'
+      delay: '0.4s',
+      link: '/our-solutions#chemicals'
     },
     {
-      icon: Users,
-      title: 'Technical Consultancy',
-      description: 'Expert technical guidance and consulting services for complex challenges.',
+      icon: Droplet,
+      title: 'Petroleum Products',
+      description: 'Premium base oils and blending components, sourced with technical expertise and delivered with consistent quality worldwide.',
       gradient: 'from-adinos-navy via-blue-700 to-indigo-600',
       cardGradient: 'from-adinos-navy/20 via-blue-600/15 to-indigo-500/20',
       textGradient: 'from-black to-gray-900',
-      delay: '0.6s'
+      delay: '0.6s',
+      link: '/our-solutions#petroleum'
     },
   ];
 
@@ -97,25 +101,25 @@ const Home = () => {
     {
       icon: Recycle,
       title: 'Circular Packaging',
-      description: 'Sustainable packaging solutions that minimize environmental impact.',
+      description: 'Through our Adinos "ReLoop program", we collect, refurbish, and reuse industrial drums and IBCs — turning packaging into purpose and reducing waste.',
       gradient: 'from-green-400 to-emerald-600'
     },
     {
-      icon: Fuel,
-      title: 'Base Oil Recycling',
-      description: 'Advanced recycling processes for sustainable oil management.',
+      icon: Globe,
+      title: 'Base Oil Recovery',
+      description: 'We recycle and re-refine used base oils into valuable, high quality products, conserving resources and cutting carbon footprints.',
       gradient: 'from-blue-400 to-cyan-600'
     },
     {
-      icon: Leaf,
-      title: 'Biofuels',
-      description: 'Clean, renewable fuel alternatives for a greener future.',
+      icon: Zap,
+      title: 'Cleaner Energy',
+      description: 'Our biofuels and renewable fuel additives reduce emissions and power industries with cleaner, future ready energy solutions.',
       gradient: 'from-green-500 to-lime-600'
     },
     {
-      icon: Beaker,
-      title: 'Innovation',
-      description: 'Cutting-edge research and development in sustainable technologies.',
+      icon: Lightbulb,
+      title: 'Relentless Innovation for Impact',
+      description: 'From emissions reduction to efficiency breakthroughs, we relentlessly pursue technologies and processes that elevate global sustainability standards.',
       gradient: 'from-purple-500 to-pink-600'
     },
   ];
@@ -177,18 +181,18 @@ const Home = () => {
           <div className="animate-[slide-in-up_1.5s_ease-out]">
             <h1 className="text-5xl md:text-8xl font-bold mb-8 leading-tight">
               <span className="bg-gradient-to-r from-white via-blue-100 to-adinos-green bg-clip-text text-transparent animate-gradient-x">
-                Powering Progress,
+                At Adinos,
               </span>
               <br />
               <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-gradient-x" style={{ animationDelay: '0.5s' }}>
-                Sustaining the Planet
+                Progress Meets Purpose
               </span>
             </h1>
           </div>
           
           <div className="animate-[slide-in-up_1.5s_ease-out_0.3s_both]">
             <p className="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed max-w-4xl mx-auto">
-              Smart energy, advanced chemicals, and sustainable systems — delivered globally, with purpose.
+              We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
             </p>
           </div>
           
@@ -227,17 +231,14 @@ const Home = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-8">
               <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
-                Leading the Future of Energy
+                Company Snapshot
               </h2>
               <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
                 <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-blue-50 hover:to-green-50">
-                  At Adinos, we deliver performance-driven, environmentally conscious solutions that power industries 
-                  while protecting our planet. Our comprehensive portfolio spans renewable fuels, advanced lubricants, 
-                  specialty chemicals, and technical consultancy services.
+                  With a global presence, in-house technical expertise, and our circular initiative — Adinos ReLoop — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
                 </p>
                 <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-green-50 hover:to-blue-50">
-                  With decades of expertise and a commitment to innovation, we bridge the gap between traditional 
-                  energy solutions and tomorrow's sustainable technologies.
+                  Because progress matters most when it respects the planet.
                 </p>
               </div>
             </div>
@@ -286,14 +287,14 @@ const Home = () => {
             <h2 className={`text-6xl md:text-7xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-tight transform transition-all duration-1000 animate-gradient-x ${
               isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
             }`}>
-              Our Solutions
+              Solutions Driving the Future
             </h2>
             
             <div className="relative">
               <p className={`text-xl md:text-2xl text-transparent bg-gradient-to-r from-gray-300 via-blue-200 to-gray-300 bg-clip-text max-w-3xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
                 isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-5 opacity-0'
               }`}>
-                Comprehensive solutions tailored to your industry needs with cutting-edge technology
+                At Adinos, innovation meets global reach. We deliver advanced products and expertise that power industries forward — with purpose, precision, and sustainability.
               </p>
               <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-transparent via-blue-400 via-purple-400 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
             </div>
@@ -398,21 +399,34 @@ const Home = () => {
             </div>
             <div className="space-y-8 order-1 lg:order-2">
               <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
-                Global Sourcing Excellence
+                One Roof. One Partner. Worldwide Reach.
               </h2>
               <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
                 <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-blue-50 hover:to-green-50">
-                  We strategically deliver oil and chemical solutions by leveraging technical expertise, 
-                  global partnerships, and innovative supply chain management.
+                  Adinos is more than a manufacturer — we're your complete solutions partner. We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
                 </p>
-                <p className="transform hover:scale-105 transition-transform duration-300 p-4 rounded-lg hover:bg-gradient-to-r hover:from-green-50 hover:to-blue-50">
-                  From sourcing raw materials to delivering finished products, we optimize every step 
-                  of the process to provide cost-effective, sustainable solutions.
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 bg-adinos-green rounded-full mt-2"></div>
+                    <p>Fuels & Biofuels that cut emissions and drive efficiency.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 bg-adinos-green rounded-full mt-2"></div>
+                    <p>Lubricants & Additives engineered for protection and performance.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 bg-adinos-green rounded-full mt-2"></div>
+                    <p>Specialty Chemicals & Petrochemicals powering diverse industries.</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-2 h-2 bg-adinos-green rounded-full mt-2"></div>
+                    <p>Global sourcing strength delivering on time, every time.</p>
+                  </div>
+                </div>
+                <p className="text-center font-medium text-adinos-navy mt-8">
+                  Wherever your operations are, whatever your scale — Adinos delivers with precision, reliability, and a worldwide presence you can trust.
                 </p>
               </div>
-              <Button className="bg-gradient-to-r from-adinos-navy via-blue-700 to-indigo-800 hover:from-blue-800 hover:via-adinos-navy hover:to-purple-700 text-white px-8 py-4 text-lg hover:scale-110 hover:shadow-xl transition-all duration-500 transform hover:rotate-1">
-                Learn More About Our Network
-              </Button>
             </div>
           </div>
         </div>
@@ -435,7 +449,7 @@ const Home = () => {
               Sustainability at Our Core
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              Building a sustainable future through innovative solutions and responsible practices
+              Together with our customers, we drive innovation and responsible practices — building a cleaner, sustainable future.
             </p>
           </div>
 
@@ -462,6 +476,18 @@ const Home = () => {
               </div>
             ))}
           </div>
+          
+          <div className="text-center mt-16">
+            <Button 
+              size="lg" 
+              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-12 py-6 text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden"
+              onClick={() => window.location.href = '/sustainability'}
+            >
+              <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+              <span className="relative z-10">Discover Our Sustainability Initiatives</span>
+              <ChevronRight className="ml-3 w-6 h-6 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -487,18 +513,21 @@ const Home = () => {
             </div>
             
             <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text mb-8 leading-tight">
-              Jeevanam Initiative
+              💛 Jeevanam — Dignity in Every Moment
             </h2>
-            <p className="text-xl text-gray-700 mb-16 max-w-4xl mx-auto leading-relaxed">
-              Our commitment to Corporate Social Responsibility extends beyond business through our 
-              Jeevanam initiative, focusing on creating positive impact in communities and environment.
-            </p>
+            <div className="text-lg text-gray-700 mb-16 max-w-4xl mx-auto leading-relaxed space-y-4">
+              <p>At Adinos, responsibility is not something we speak about — it's something we live quietly every day.</p>
+              <p>Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.</p>
+              <p>It is not an initiative we run; it is a part of who we are.</p>
+              <p>Each act, however small, carries with it a belief that kindness can restore dignity and that compassion can heal wounds that are unseen.</p>
+              <p className="font-medium text-adinos-navy">Through Jeevanam, we remind ourselves every day that business is not only about progress, but about humanity.</p>
+            </div>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
-                { icon: Heart, title: 'Animal Rescue', desc: 'Supporting wildlife conservation and animal welfare programs in local communities.', gradient: 'from-pink-500 to-red-600' },
-                { icon: Users, title: 'Community Care', desc: 'Empowering communities through education, healthcare, and sustainable development initiatives.', gradient: 'from-blue-500 to-purple-600' },
-                { icon: Leaf, title: 'Greenery Projects', desc: 'Environmental restoration and green space development for healthier ecosystems.', gradient: 'from-green-500 to-emerald-600' }
+                { icon: Heart, title: 'Compassionate Care', desc: 'Standing beside people in moments of hardship and animals in distress.', gradient: 'from-pink-500 to-red-600' },
+                { icon: Leaf, title: 'Green Spaces', desc: 'Nurturing green spaces that give life back to the earth.', gradient: 'from-green-500 to-emerald-600' },
+                { icon: Heart, title: 'Quiet Dignity', desc: 'Honouring those who leave this world with no one else to remember them.', gradient: 'from-purple-500 to-indigo-600' }
               ].map((item, index) => (
                 <div 
                   key={index}
