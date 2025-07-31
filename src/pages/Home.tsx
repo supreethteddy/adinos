@@ -335,7 +335,7 @@ const Home = () => {
                        <div className="relative group/img overflow-hidden rounded-xl">
                          <img 
                            src={index === 0 ? "/lovable-uploads/2730d2e4-aa38-435b-ac5f-70169b3e09e2.png" : 
-                                index === 1 ? "/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png" :
+                                index === 1 ? "/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png" :
                                 index === 2 ? "/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png" :
                                 "/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"}
                            alt={`${solution.title} image`}
