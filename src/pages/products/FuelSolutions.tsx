@@ -178,24 +178,6 @@ const FuelSolutions = () => {
               At Adinos, we craft biofuels that serve more than energy — they serve the planet. Designed to lower emissions and reduce carbon footprint, our fuels help industries move forward sustainably, without compromising performance.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-              <Button 
-                size="lg" 
-                onClick={() => navigate('/contact')}
-                className="bg-gradient-to-r from-adinos-green to-emerald-600 hover:from-emerald-600 hover:to-adinos-green text-white px-12 py-4 rounded-full text-lg font-semibold transform hover:scale-105 transition-all duration-300 shadow-xl"
-              >
-                Get Started Today
-                <ChevronRight className="ml-3 w-6 h-6" />
-              </Button>
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className="border-white/30 text-white hover:bg-white hover:text-adinos-navy px-12 py-4 rounded-full backdrop-blur-sm bg-white/10 transition-all duration-300"
-              >
-                Learn More
-                <Leaf className="ml-3 w-6 h-6" />
-              </Button>
-            </div>
           </div>
         </div>
       </section>
