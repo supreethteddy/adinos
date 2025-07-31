@@ -162,15 +162,15 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <div className="space-y-2 text-gray-300">
                 <div className="flex items-center">
                   <MapPin className="w-4 h-4 mr-2" />
-                  <span className="text-sm">123 Business District, City</span>
+                  <span className="text-sm">E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802</span>
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-4 h-4 mr-2" />
-                  <span className="text-sm">+1 (555) 123-4567</span>
+                  <span className="text-sm">+91 98203 86287</span>
                 </div>
                 <div className="flex items-center">
                   <Mail className="w-4 h-4 mr-2" />
-                  <span className="text-sm">info@adinos.com</span>
+                  <span className="text-sm">connect@adinosnewgen.com</span>
                 </div>
               </div>
             </div>
@@ -178,7 +178,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
 
           <div className="border-t border-gray-700 mt-8 pt-8 text-center">
             <p className="text-gray-300">
-              © 2024 Adinos Petroleum Company. All rights reserved.
+              © 2025 Adinos Newgen LLP. All rights reserved.
             </p>
           </div>
         </div>
