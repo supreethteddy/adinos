@@ -193,17 +193,10 @@ const LubricantSolutions = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section with Enhanced Design */}
+      {/* Simplified Hero Section */}
       <section className="relative min-h-screen">
-        {/* Background Image - Heavy Duty Engines Image */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/c743360d-8dc6-4d88-a772-52f8b32f1aac.png"
-            alt="Constant Protection for Heavy-Duty Engines"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-br from-blue-900/90 via-indigo-800/80 to-purple-900/90"></div>
-        </div>
+        {/* Simple gradient background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900"></div>
         
         {/* Floating Animation Elements */}
         <div className="absolute inset-0 overflow-hidden">
@@ -223,28 +216,25 @@ const LubricantSolutions = () => {
               Back to Products
             </Button>
             
-            <h1 className="text-6xl lg:text-8xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-yellow-300 via-orange-300 to-red-400 bg-clip-text text-transparent">
-                CONSTANT
-              </span>
-              <br />
-              <span className="bg-gradient-to-r from-white to-blue-200 bg-clip-text text-transparent">
-                PROTECTION
+            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full border border-white/20 mb-10 hover:bg-white/20 transition-all duration-300">
+              <Wrench className="w-7 h-7 text-adinos-green" />
+              <span className="text-xl font-medium">Lubricant Solutions</span>
+            </div>
+            
+            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
+                Advanced Lubricant Solutions
               </span>
             </h1>
             
-            <p className="text-xl lg:text-2xl mb-4 text-white font-semibold">
-              FOR HEAVY-DUTY ENGINES
-            </p>
-            
-            <p className="text-lg lg:text-xl mb-12 text-blue-100 leading-relaxed max-w-4xl mx-auto">
+            <p className="text-xl text-blue-100 leading-relaxed max-w-4xl mx-auto mb-12">
               Engineered for excellence. Our high-performance lubricants deliver superior protection, enhanced efficiency, and extended equipment life across automotive and industrial applications.
             </p>
 
             {/* Stats Cards */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <div className="text-3xl font-bold text-yellow-300 mb-2">50+</div>
+                <div className="text-3xl font-bold text-adinos-green mb-2">50+</div>
                 <div className="text-blue-100">Product Variants</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
@@ -260,13 +250,64 @@ const LubricantSolutions = () => {
          </div>
        </section>
 
-       {/* Performance Excellence Section */}
+       {/* Heavy-Duty Protection Section */}
        <section 
          id="performance"
          data-animate
          className={`py-20 bg-white transition-all duration-1000 transform ${
            isVisible.performance ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
          }`}
+       >
+         <div className="container mx-auto px-4">
+           <div className="text-center mb-16">
+             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
+               Constant Protection for Heavy-Duty Engines
+             </h2>
+             <div className="w-24 h-1 bg-adinos-green mx-auto mb-8"></div>
+             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+               Delivering uncompromising protection and performance for the most demanding applications.
+             </p>
+           </div>
+           
+           <div className="mb-16">
+             <img 
+               src="/lovable-uploads/c743360d-8dc6-4d88-a772-52f8b32f1aac.png"
+               alt="Constant Protection for Heavy-Duty Engines"
+               className="w-full h-auto rounded-3xl shadow-2xl"
+             />
+           </div>
+
+           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+             <div className="text-center p-6">
+               <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                 <Truck className="w-8 h-8 text-white" />
+               </div>
+               <h3 className="text-xl font-bold text-adinos-navy mb-3">Heavy-Duty Engines</h3>
+               <p className="text-gray-600">Superior protection for trucks, construction equipment, and industrial machinery</p>
+             </div>
+             
+             <div className="text-center p-6">
+               <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                 <Shield className="w-8 h-8 text-white" />
+               </div>
+               <h3 className="text-xl font-bold text-adinos-navy mb-3">Constant Protection</h3>
+               <p className="text-gray-600">24/7 lubrication performance under extreme operating conditions</p>
+             </div>
+             
+             <div className="text-center p-6">
+               <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-green-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                 <Award className="w-8 h-8 text-white" />
+               </div>
+               <h3 className="text-xl font-bold text-adinos-navy mb-3">Proven Performance</h3>
+               <p className="text-gray-600">Industry-tested formulations meeting the highest standards</p>
+             </div>
+           </div>
+         </div>
+       </section>
+
+       {/* Performance Excellence Section */}
+       <section 
+         className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 transform`}
        >
          <div className="container mx-auto px-4">
            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
