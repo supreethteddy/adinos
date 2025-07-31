@@ -75,7 +75,7 @@ const Products = () => {
       icon: Droplets,
       title: 'Petroleum Products',
       description: 'Premium petroleum components sourced globally, forming the backbone of high-quality fuels and lubricants.',
-      image: '/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png',
+      image: '/lovable-uploads/48ef8a6e-d3bc-41e6-8ccc-189620e4be75.png',
       route: '/products/petroleum-products',
       gradient: 'from-orange-600 to-red-600'
     }
