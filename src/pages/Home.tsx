@@ -210,12 +210,12 @@ const Home = () => {
 
         <div className="relative z-10 text-center text-white px-4 max-w-5xl mx-auto">
           <div className="animate-[slide-in-up_1.5s_ease-out]">
-            <h1 className="text-5xl md:text-8xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-white via-blue-100 to-adinos-green bg-clip-text text-transparent animate-gradient-x">
+            <h1 className="text-5xl md:text-8xl font-bold mb-8 leading-tight text-white">
+              <span>
                 At Adinos,
               </span>
               <br />
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-gradient-x" style={{ animationDelay: '0.5s' }}>
+              <span>
                 Progress Meets Purpose
               </span>
             </h1>
