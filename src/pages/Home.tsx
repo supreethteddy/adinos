@@ -3,6 +3,8 @@ import { ChevronRight, Fuel, Wrench, Beaker, Droplet, Recycle, Globe, Zap, Light
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { useIsMobile } from '@/hooks/use-mobile';
+import useEmblaCarousel from 'embla-carousel-react';
+import Autoplay from 'embla-carousel-autoplay';
 
 interface VisibilityState {
   intro: boolean;
@@ -11,6 +13,60 @@ interface VisibilityState {
   sustainability: boolean;
   csr: boolean;
 }
+
+const JeevanamCarousel = () => {
+  const [emblaRef] = useEmblaCarousel({ loop: true }, [Autoplay({ delay: 3000 })]);
+  
+  const carouselImages = [
+    {
+      src: "/lovable-uploads/8aec4179-9095-48b3-aebd-265a43605f7b.png",
+      alt: "Jeevanam - Caring for animals in need"
+    },
+    {
+      src: "/lovable-uploads/2afeb08e-5502-41c7-8619-8c8c4060f0c8.png", 
+      alt: "Jeevanam - Compassionate care for animals"
+    },
+    {
+      src: "/lovable-uploads/e496009a-91af-45e8-8c9e-ae68bbc93997.png",
+      alt: "Jeevanam - Supporting elderly community members"
+    },
+    {
+      src: "/lovable-uploads/9ba56f37-2b22-43bc-9001-facf21092845.png",
+      alt: "Jeevanam - Community dining and care"
+    },
+    {
+      src: "/lovable-uploads/f8567bec-b51b-42fd-bf21-ef7ef83e6b60.png",
+      alt: "Jeevanam - Food distribution and community service"
+    }
+  ];
+
+  return (
+    <div className="embla relative" ref={emblaRef}>
+      <div className="embla__container flex">
+        {carouselImages.map((image, index) => (
+          <div key={index} className="embla__slide flex-none w-full">
+            <img 
+              src={image.src}
+              alt={image.alt}
+              className="relative rounded-2xl shadow-2xl w-full h-80 object-cover"
+            />
+          </div>
+        ))}
+      </div>
+      
+      {/* Carousel indicators */}
+      <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-2">
+        {carouselImages.map((_, index) => (
+          <div 
+            key={index}
+            className="w-2 h-2 rounded-full bg-white/50 animate-pulse"
+            style={{ animationDelay: `${index * 0.2}s` }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
 
 const Home = () => {
   const [scrollY, setScrollY] = useState(0);
@@ -597,13 +653,9 @@ const Home = () => {
               
               <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               
-              {/* Enhanced image frame */}
+              {/* Enhanced carousel frame */}
               <div className="relative p-2 bg-gradient-to-br from-white via-yellow-50 to-orange-50 rounded-3xl shadow-xl">
-                <img 
-                  src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
-                  alt="Adinos team"
-                  className="relative rounded-2xl shadow-2xl w-full h-80 object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
-                />
+                <JeevanamCarousel />
                 {/* Corner decorations with warm colors */}
                 <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-yellow-500 rounded-tl-lg"></div>
                 <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-orange-500 rounded-tr-lg"></div>
