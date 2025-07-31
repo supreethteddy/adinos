@@ -1,17 +1,21 @@
 
 import React, { useState } from 'react';
-import { MapPin, Phone, Mail, Clock, Send } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Users, Target, Sparkles } from 'lucide-react';
+import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Label } from '@/components/ui/label';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     phone: '',
-    message: ''
+    company: '',
+    message: '',
+    agreedToPrivacy: false
   });
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -22,146 +26,217 @@ const Contact = () => {
     }));
   };
 
+  const handleCheckboxChange = (checked: boolean) => {
+    setFormData(prev => ({
+      ...prev,
+      agreedToPrivacy: checked
+    }));
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log('Form submitted:', formData);
     // Handle form submission logic here
   };
 
-  const contactInfo = [
-    {
-      icon: MapPin,
-      title: 'Our Location',
-      details: ['123 Business District', 'Innovation City, State 12345', 'United States']
-    },
-    {
-      icon: Phone,
-      title: 'Phone Numbers',
-      details: ['+1 (555) 123-4567', '+1 (555) 123-4568', 'Toll Free: 1-800-ADINOS']
-    },
-    {
-      icon: Mail,
-      title: 'Email Addresses',
-      details: ['info@adinos.com', 'sales@adinos.com', 'support@adinos.com']
-    },
-    {
-      icon: Clock,
-      title: 'Business Hours',
-      details: ['Monday - Friday: 8:00 AM - 6:00 PM', 'Saturday: 9:00 AM - 4:00 PM', 'Sunday: Closed']
-    }
-  ];
-
   return (
     <div>
-      {/* Hero Section */}
-      <section className="py-20 gradient-bg text-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl font-bold mb-6">Contact Us</h1>
-            <p className="text-xl opacity-90">
-              Get in touch with our team of experts to discuss your energy solution needs
-            </p>
+      {/* Hero Section - Diagonal Split Design */}
+      <section className="relative h-screen overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-secondary"></div>
+        <div className="absolute inset-0 bg-[url('/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png')] bg-cover bg-center opacity-10"></div>
+        
+        {/* Diagonal Split */}
+        <div className="absolute inset-0" style={{
+          background: 'linear-gradient(135deg, transparent 0%, transparent 45%, rgba(255,255,255,0.95) 45%, rgba(255,255,255,0.95) 100%)'
+        }}></div>
+        
+        {/* Floating Animation Icons */}
+        <div className="absolute top-20 left-20 animate-bounce delay-1000">
+          <MessageSquare className="w-8 h-8 text-white/60" />
+        </div>
+        <div className="absolute top-32 right-32 animate-pulse delay-2000">
+          <Sparkles className="w-6 h-6 text-white/40" />
+        </div>
+        <div className="absolute bottom-40 left-40 animate-bounce delay-3000">
+          <Target className="w-10 h-10 text-white/50" />
+        </div>
+        
+        <div className="relative h-full flex items-center">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              {/* Left Side - Text Content */}
+              <div className="text-white z-10 animate-fade-in">
+                <h1 className="text-6xl font-bold mb-6 leading-tight">
+                  Let's <span className="text-accent">Connect</span>
+                </h1>
+                <p className="text-xl mb-8 leading-relaxed opacity-90">
+                  At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
+                  and more sustainable future. Whether you're exploring a partnership, looking for 
+                  custom solutions, or simply want to learn more — we're always ready to connect.
+                </p>
+                <div className="flex space-x-6">
+                  <div className="flex items-center space-x-2">
+                    <Phone className="w-5 h-5" />
+                    <span>Quick Response</span>
+                  </div>
+                  <div className="flex items-center space-x-2">
+                    <Users className="w-5 h-5" />
+                    <span>Expert Team</span>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Right Side - Contact Card */}
+              <div className="z-10 animate-fade-in delay-300">
+                <Card className="backdrop-blur-sm bg-white/95 shadow-2xl border-0">
+                  <CardContent className="p-8">
+                    <div className="text-center mb-6">
+                      <Building2 className="w-12 h-12 text-primary mx-auto mb-3" />
+                      <h3 className="text-xl font-semibold text-foreground">Quick Contact</h3>
+                      <p className="text-muted-foreground">Get in touch instantly</p>
+                    </div>
+                    <div className="space-y-4">
+                      <div className="flex items-center space-x-3 p-3 rounded-lg bg-muted/50">
+                        <MapPin className="w-5 h-5 text-primary" />
+                        <div>
+                          <p className="font-medium text-sm">Our Location</p>
+                          <p className="text-xs text-muted-foreground">E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802</p>
+                        </div>
+                      </div>
+                      <div className="flex items-center space-x-3 p-3 rounded-lg bg-muted/50">
+                        <Mail className="w-5 h-5 text-primary" />
+                        <div>
+                          <p className="font-medium text-sm">Email Us</p>
+                          <p className="text-xs text-muted-foreground">connect@adinosnewgen.com</p>
+                        </div>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Contact Information */}
-      <section className="py-20 bg-white">
+      {/* Message Form Section - Zigzag Layout */}
+      <section className="py-20 bg-background">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            {contactInfo.map((info, index) => (
-              <Card key={index} className="text-center hover-scale shadow-lg">
-                <CardContent className="p-6">
-                  <info.icon className="w-12 h-12 text-adinos-green mx-auto mb-4" />
-                  <h3 className="text-lg font-semibold text-adinos-navy mb-3">
-                    {info.title}
-                  </h3>
-                  <div className="space-y-1">
-                    {info.details.map((detail, detailIndex) => (
-                      <p key={detailIndex} className="text-gray-600 text-sm">
-                        {detail}
-                      </p>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+          <div className="max-w-4xl mx-auto">
+            {/* Section Header */}
+            <div className="text-center mb-16 animate-fade-in">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/10 rounded-full mb-6">
+                <MessageSquare className="w-8 h-8 text-primary" />
+              </div>
+              <h2 className="text-4xl font-bold mb-4">📝 Drop Us a Message</h2>
+              <p className="text-xl text-muted-foreground leading-relaxed">
+                Got a question, idea, or opportunity? Let's talk — we're here to help.<br />
+                Please fill out the form below, and a member of our team will get back to you shortly.
+              </p>
+            </div>
 
-          {/* Contact Form and Map */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
-            <Card className="shadow-lg">
-              <CardHeader>
-                <CardTitle className="text-2xl text-adinos-navy">Send Us a Message</CardTitle>
-              </CardHeader>
-              <CardContent>
+            <Card className="shadow-xl border-0 bg-card/50 backdrop-blur-sm animate-fade-in delay-300">
+              <CardContent className="p-8">
                 <form onSubmit={handleSubmit} className="space-y-6">
-                  <div>
-                    <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                      Full Name *
-                    </label>
-                    <Input
-                      id="name"
-                      name="name"
-                      type="text"
-                      required
-                      value={formData.name}
-                      onChange={handleInputChange}
-                      className="w-full"
-                      placeholder="Enter your full name"
-                    />
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className="space-y-2">
+                      <Label htmlFor="name" className="text-sm font-medium">
+                        Full Name *
+                      </Label>
+                      <Input
+                        id="name"
+                        name="name"
+                        type="text"
+                        required
+                        value={formData.name}
+                        onChange={handleInputChange}
+                        placeholder="Enter your full name"
+                        className="h-12"
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <Label htmlFor="email" className="text-sm font-medium">
+                        Email Address *
+                      </Label>
+                      <Input
+                        id="email"
+                        name="email"
+                        type="email"
+                        required
+                        value={formData.email}
+                        onChange={handleInputChange}
+                        placeholder="Enter your email address"
+                        className="h-12"
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <Label htmlFor="phone" className="text-sm font-medium">
+                        Phone Number <span className="text-muted-foreground">(optional)</span>
+                      </Label>
+                      <Input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        value={formData.phone}
+                        onChange={handleInputChange}
+                        placeholder="Enter your phone number"
+                        className="h-12"
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <Label htmlFor="company" className="text-sm font-medium">
+                        Company Name <span className="text-muted-foreground">(optional)</span>
+                      </Label>
+                      <Input
+                        id="company"
+                        name="company"
+                        type="text"
+                        value={formData.company}
+                        onChange={handleInputChange}
+                        placeholder="Enter your company name"
+                        className="h-12"
+                      />
+                    </div>
                   </div>
 
-                  <div>
-                    <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                      Email Address *
-                    </label>
-                    <Input
-                      id="email"
-                      name="email"
-                      type="email"
-                      required
-                      value={formData.email}
-                      onChange={handleInputChange}
-                      className="w-full"
-                      placeholder="Enter your email address"
-                    />
-                  </div>
-
-                  <div>
-                    <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
-                      Phone Number
-                    </label>
-                    <Input
-                      id="phone"
-                      name="phone"
-                      type="tel"
-                      value={formData.phone}
-                      onChange={handleInputChange}
-                      className="w-full"
-                      placeholder="Enter your phone number"
-                    />
-                  </div>
-
-                  <div>
-                    <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
+                  <div className="space-y-2">
+                    <Label htmlFor="message" className="text-sm font-medium">
                       Message *
-                    </label>
+                    </Label>
                     <Textarea
                       id="message"
                       name="message"
                       required
                       value={formData.message}
                       onChange={handleInputChange}
-                      className="w-full h-32"
-                      placeholder="Tell us about your requirements or questions..."
+                      placeholder="Tell us about your requirements, questions, or how we can help you..."
+                      className="min-h-[120px] resize-none"
                     />
+                  </div>
+
+                  <div className="flex items-center space-x-2">
+                    <Checkbox
+                      id="privacy"
+                      checked={formData.agreedToPrivacy}
+                      onCheckedChange={handleCheckboxChange}
+                    />
+                    <Label
+                      htmlFor="privacy"
+                      className="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                    >
+                      ✅ I agree to the privacy policy
+                    </Label>
                   </div>
 
                   <Button 
                     type="submit" 
-                    className="w-full bg-adinos-green hover:bg-green-600 text-white"
+                    className="w-full h-12 bg-primary hover:bg-primary/90 text-primary-foreground font-medium"
+                    disabled={!formData.agreedToPrivacy}
                   >
                     Send Message
                     <Send className="ml-2 w-4 h-4" />
@@ -169,59 +244,73 @@ const Contact = () => {
                 </form>
               </CardContent>
             </Card>
-
-            {/* Map Placeholder */}
-            <Card className="shadow-lg">
-              <CardHeader>
-                <CardTitle className="text-2xl text-adinos-navy">Find Us</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="bg-gray-200 rounded-lg h-96 flex items-center justify-center">
-                  <div className="text-center text-gray-600">
-                    <MapPin className="w-12 h-12 mx-auto mb-4" />
-                    <p className="text-lg font-semibold">Interactive Map</p>
-                    <p className="text-sm">Map integration would be placed here</p>
-                  </div>
-                </div>
-                
-                <div className="mt-6 p-4 bg-adinos-lightGray rounded-lg">
-                  <h4 className="font-semibold text-adinos-navy mb-2">Directions</h4>
-                  <p className="text-gray-700 text-sm">
-                    Located in the heart of the business district, our office is easily accessible 
-                    by public transportation and offers ample parking for visitors.
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </section>
 
-      {/* Social Media Links */}
-      <section className="py-12 bg-adinos-lightGray">
-        <div className="container mx-auto px-4">
-          <div className="text-center">
-            <h3 className="text-2xl font-bold text-adinos-navy mb-6">Connect With Us</h3>
-            <p className="text-gray-700 mb-8">
-              Follow us on social media for the latest updates on our products, services, and industry insights.
+      {/* Map Section - Full Width Background */}
+      <section className="relative py-20 bg-gradient-to-r from-primary/5 to-secondary/5">
+        <div className="absolute inset-0 bg-[url('/lovable-uploads/2730d2e4-aa38-435b-ac5f-70169b3e09e2.png')] bg-cover bg-center opacity-5"></div>
+        
+        <div className="relative container mx-auto px-4">
+          <div className="text-center mb-12 animate-fade-in">
+            <h2 className="text-4xl font-bold mb-4">Find Us on the Map</h2>
+            <p className="text-xl text-muted-foreground">
+              Located in the heart of MIDC, Pune - easily accessible and ready to welcome you
             </p>
-            <div className="flex justify-center space-x-6">
-              <a href="#" className="text-adinos-navy hover:text-adinos-green transition-colors">
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
-                </svg>
-              </a>
-              <a href="#" className="text-adinos-navy hover:text-adinos-green transition-colors">
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
-                </svg>
-              </a>
-              <a href="#" className="text-adinos-navy hover:text-adinos-green transition-colors">
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-              </a>
-            </div>
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <Card className="shadow-xl border-0 overflow-hidden animate-fade-in delay-300">
+              <CardContent className="p-0">
+                {/* Map Placeholder */}
+                <div className="relative h-96 bg-gradient-to-br from-muted/30 to-muted/60 flex items-center justify-center">
+                  <div className="text-center">
+                    <MapPin className="w-16 h-16 mx-auto mb-4 text-primary" />
+                    <h3 className="text-xl font-semibold mb-2">Interactive Map</h3>
+                    <p className="text-muted-foreground mb-4">
+                      E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
+                    </p>
+                    <p className="text-sm text-muted-foreground">
+                      To display an interactive map, you'll need to integrate with a mapping service like Mapbox or Google Maps
+                    </p>
+                  </div>
+                  
+                  {/* Location marker animation */}
+                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                    <div className="w-4 h-4 bg-primary rounded-full animate-ping"></div>
+                    <div className="absolute top-0 left-0 w-4 h-4 bg-primary rounded-full"></div>
+                  </div>
+                </div>
+                
+                {/* Location Details */}
+                <div className="p-6 bg-card">
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div className="text-center">
+                      <MapPin className="w-8 h-8 text-primary mx-auto mb-2" />
+                      <h4 className="font-semibold mb-1">Address</h4>
+                      <p className="text-sm text-muted-foreground">
+                        E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
+                      </p>
+                    </div>
+                    <div className="text-center">
+                      <Phone className="w-8 h-8 text-primary mx-auto mb-2" />
+                      <h4 className="font-semibold mb-1">Contact</h4>
+                      <p className="text-sm text-muted-foreground">
+                        connect@adinosnewgen.com
+                      </p>
+                    </div>
+                    <div className="text-center">
+                      <Building2 className="w-8 h-8 text-primary mx-auto mb-2" />
+                      <h4 className="font-semibold mb-1">Industrial Area</h4>
+                      <p className="text-sm text-muted-foreground">
+                        MIDC Industrial Zone
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
