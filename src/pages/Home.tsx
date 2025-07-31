@@ -305,9 +305,9 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Enhanced Solutions Grid - 2 Cards with 2x2 Images */}
+          {/* Enhanced Solutions Grid - 2x2 Layout (2 rows, 2 columns) */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {solutions.slice(0, 2).map((solution, index) => (
+            {solutions.map((solution, index) => (
               <div
                 key={index}
                 className={`group relative transform transition-all duration-1000 ${
