@@ -210,7 +210,7 @@ const LubricantSolutions = () => {
             <Button 
               onClick={() => navigate('/products')}
               variant="outline"
-              className="mb-8 border-white/30 text-white hover:bg-white/10 hover:text-white backdrop-blur-sm transition-all duration-300"
+              className="mb-8 border-white/30 text-blue-300 hover:bg-white/10 hover:text-blue-200 backdrop-blur-sm transition-all duration-300"
             >
               <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Products
