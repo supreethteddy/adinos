@@ -41,14 +41,14 @@ const JeevanamCarousel = () => {
   ];
 
   return (
-    <div className="embla relative" ref={emblaRef}>
+    <div className="embla relative overflow-hidden rounded-2xl" ref={emblaRef}>
       <div className="embla__container flex">
         {carouselImages.map((image, index) => (
-          <div key={index} className="embla__slide flex-none w-full">
+          <div key={index} className="embla__slide flex-none w-full h-80">
             <img 
               src={image.src}
               alt={image.alt}
-              className="relative rounded-2xl shadow-2xl w-full h-80 object-cover"
+              className="w-full h-full object-cover rounded-2xl shadow-2xl"
             />
           </div>
         ))}
