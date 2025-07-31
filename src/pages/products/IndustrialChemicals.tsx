@@ -390,7 +390,7 @@ const IndustrialChemicals = () => {
             <img 
               src="/lovable-uploads/2b393686-d807-4d97-8247-885768558b73.png"
               alt="Used Oil to RRBO Transformation Process"
-              className="w-full h-auto rounded-3xl shadow-2xl"
+              className="w-3/4 mx-auto h-auto rounded-3xl shadow-2xl"
             />
           </div>
 
