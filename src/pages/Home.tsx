@@ -384,10 +384,10 @@ const Home = () => {
                          </div>
                        </div>
                        
-                       <h3 className="text-2xl font-semibold text-gray-900 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-700 group-hover:bg-clip-text transition-all duration-300 mb-4">
-                         {solution.title}
-                       </h3>
-                       <p className="text-gray-700 group-hover:text-gray-900 transition-colors duration-300 leading-relaxed text-justify">
+                        <h3 className="text-lg sm:text-xl md:text-2xl font-semibold text-gray-900 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-700 group-hover:bg-clip-text transition-all duration-300 mb-4">
+                          {solution.title}
+                        </h3>
+                        <p className="text-sm sm:text-base text-gray-700 group-hover:text-gray-900 transition-colors duration-300 leading-relaxed text-justify">
                          {solution.description}
                        </p>
                      </div>
