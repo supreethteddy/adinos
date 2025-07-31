@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Beaker, ArrowLeft, TestTube, Shield, Zap, ChevronRight } from 'lucide-react';
+import { Beaker, ArrowLeft, TestTube, Shield, Zap, ChevronRight, Globe, Droplets, Factory, Recycle, Award, Star } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
@@ -8,6 +8,10 @@ import { useIsMobile } from '@/hooks/use-mobile';
 interface VisibilityState {
   applications: boolean;
   products: boolean;
+  research: boolean;
+  manufacturing: boolean;
+  sustainability: boolean;
+  recycling: boolean;
 }
 
 const IndustrialChemicals = () => {
@@ -17,6 +21,10 @@ const IndustrialChemicals = () => {
   const [isVisible, setIsVisible] = useState<VisibilityState>({
     applications: false,
     products: false,
+    research: false,
+    manufacturing: false,
+    sustainability: false,
+    recycling: false,
   });
 
   useEffect(() => {
@@ -128,23 +136,16 @@ const IndustrialChemicals = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section with Enhanced Design */}
+      {/* Simplified Hero Section */}
       <section className="relative min-h-screen">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img 
-            src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
-            alt="Industrial chemical laboratory"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-br from-purple-900/80 via-indigo-800/75 to-blue-900/80"></div>
-        </div>
+        {/* Simple gradient background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900"></div>
         
-        {/* Animated Elements */}
+        {/* Floating Animation Elements */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-20 left-16 w-24 h-24 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-lg animate-float"></div>
-          <div className="absolute bottom-32 right-20 w-40 h-40 bg-gradient-to-r from-cyan-400/20 to-blue-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '1.5s' }}></div>
-          <div className="absolute top-1/3 right-1/4 w-16 h-16 bg-gradient-to-r from-emerald-400/20 to-teal-400/20 rounded-full blur-md animate-float" style={{ animationDelay: '3s' }}></div>
+          <div className="absolute top-1/4 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-xl animate-float"></div>
+          <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/2 left-1/3 w-20 h-20 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
@@ -158,22 +159,13 @@ const IndustrialChemicals = () => {
               Back to Products
             </Button>
             
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full border border-white/20 mb-10 hover:bg-white/20 transition-all duration-300">
-              <Beaker className="w-7 h-7 text-purple-300" />
-              <span className="text-xl font-medium">Industrial & Specialty Chemicals</span>
-            </div>
-            
-            <h1 className="text-6xl lg:text-8xl font-bold mb-8 leading-tight">
+            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
               <span className="bg-gradient-to-r from-purple-300 via-pink-300 to-cyan-300 bg-clip-text text-transparent">
-                Chemical
-              </span>
-              <br />
-              <span className="bg-gradient-to-r from-white to-purple-200 bg-clip-text text-transparent">
-                Innovation
+                Industrial & Specialty Chemicals
               </span>
             </h1>
             
-            <p className="text-xl lg:text-2xl mb-12 text-purple-100 leading-relaxed max-w-4xl mx-auto">
+            <p className="text-xl text-purple-100 leading-relaxed max-w-4xl mx-auto mb-12">
               Advanced specialty chemicals and additives engineered for performance, reliability, and precision. Meeting the most stringent global standards across diverse industries.
             </p>
 
@@ -199,30 +191,233 @@ const IndustrialChemicals = () => {
         </div>
       </section>
 
-      {/* Applications Section */}
+      {/* Research & Development Section */}
       <section 
-        id="applications"
+        id="research"
         data-animate
         className={`py-20 bg-white transition-all duration-1000 transform ${
-          isVisible.applications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+          isVisible.research ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="order-2 lg:order-1">
+              <div className="flex items-center gap-3 mb-6">
+                <TestTube className="w-8 h-8 text-blue-500" />
+                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Research & Development</span>
+              </div>
+              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+                Cutting-Edge 
+                <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent"> Chemical Innovation</span>
+              </h2>
+              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+                Our state-of-the-art research laboratory is equipped with advanced analytical instruments and staffed by experienced chemists dedicated to developing next-generation specialty chemicals and additives.
+              </p>
+              <div className="grid grid-cols-2 gap-6">
+                <div className="flex items-center gap-3">
+                  <Award className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">ISO Certified</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Star className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Premium Quality</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <TestTube className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Advanced Testing</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Shield className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Global Standards</span>
+                </div>
+              </div>
+            </div>
+            <div className="order-1 lg:order-2">
+              <div className="relative">
+                <img 
+                  src="/lovable-uploads/52b9cacc-7cd0-42de-96b1-7ee0cdd70c69.png"
+                  alt="Adinos Research Laboratory - Chemical Innovation"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
+                <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Manufacturing Excellence Section */}
+      <section 
+        id="manufacturing"
+        data-animate
+        className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 delay-300 transform ${
+          isVisible.manufacturing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <div className="relative">
+                <img 
+                  src="/lovable-uploads/965a9861-34a3-443f-a661-8456f2254e6a.png"
+                  alt="Adinos Manufacturing Facility"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full opacity-30 blur-xl"></div>
+              </div>
+            </div>
+            <div>
+              <div className="flex items-center gap-3 mb-6">
+                <Factory className="w-8 h-8 text-indigo-500" />
+                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Manufacturing Excellence</span>
+              </div>
+              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+                World-Class 
+                <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent"> Production Facilities</span>
+              </h2>
+              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+                Our modern manufacturing facility combines advanced technology with stringent quality control to produce specialty chemicals that meet the highest international standards.
+              </p>
+              <div className="space-y-4">
+                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
+                  <div className="w-3 h-3 bg-indigo-500 rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-semibold text-adinos-navy mb-1">Advanced Processing</h4>
+                    <p className="text-gray-600">State-of-the-art equipment for precise chemical formulation</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
+                  <div className="w-3 h-3 bg-purple-500 rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-semibold text-adinos-navy mb-1">Quality Assurance</h4>
+                    <p className="text-gray-600">Rigorous testing protocols ensuring consistent excellence</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
+                  <div className="w-3 h-3 bg-blue-500 rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-semibold text-adinos-navy mb-1">Global Standards</h4>
+                    <p className="text-gray-600">ISO certified processes and environmental compliance</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Sustainability Section */}
+      <section 
+        id="sustainability"
+        data-animate
+        className={`py-20 bg-white transition-all duration-1000 delay-500 transform ${
+          isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="order-2 lg:order-1">
+              <div className="flex items-center gap-3 mb-6">
+                <Globe className="w-8 h-8 text-green-500" />
+                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Environmental Stewardship</span>
+              </div>
+              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+                Committed to a 
+                <span className="bg-gradient-to-r from-green-500 to-blue-500 bg-clip-text text-transparent"> Sustainable Future</span>
+              </h2>
+              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+                Our dedicated team is committed to developing environmentally responsible chemical solutions that support a sustainable future while maintaining the highest performance standards.
+              </p>
+              <div className="grid grid-cols-2 gap-6">
+                <div className="flex items-center gap-3">
+                  <Globe className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Global Impact</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Recycle className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Circular Economy</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Shield className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Eco-Friendly</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <Star className="w-6 h-6 text-adinos-green" />
+                  <span className="font-semibold text-adinos-navy">Innovation</span>
+                </div>
+              </div>
+            </div>
+            <div className="order-1 lg:order-2">
+              <div className="relative">
+                <img 
+                  src="/lovable-uploads/41c647f1-4334-458d-9dcd-1d67a8c8e9f8.png"
+                  alt="Adinos Team Environmental Commitment"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-green-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
+                <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-blue-400 to-green-500 rounded-full opacity-20 blur-xl"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Oil Recycling Innovation Section */}
+      <section 
+        id="recycling"
+        data-animate
+        className={`py-20 bg-gradient-to-br from-gray-900 via-blue-900 to-indigo-900 relative overflow-hidden transition-all duration-1000 delay-700 transform ${
+          isVisible.recycling ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="absolute inset-0">
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-900/90 via-blue-900/95 to-indigo-900/90"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-6">Applications</h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
+            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+              From Used Oil to Premium RRBO
+            </h2>
+            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-8"></div>
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+              Transforming waste into valuable resources through our advanced Re-Refined Base Oil (RRBO) technology.
+            </p>
+          </div>
+          
+          <div className="mb-16">
+            <img 
+              src="/lovable-uploads/2b393686-d807-4d97-8247-885768558b73.png"
+              alt="Used Oil to RRBO Transformation Process"
+              className="w-full h-auto rounded-3xl shadow-2xl"
+            />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {applications.map((app, index) => (
-              <div key={index} className="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
-                <div className={`w-16 h-16 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                  <app.icon className="w-8 h-8 text-white" />
-                </div>
-                <h3 className="text-2xl font-bold text-adinos-navy mb-4">{app.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{app.description}</p>
+            <div className="text-center">
+              <div className="w-20 h-20 bg-gradient-to-r from-red-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Droplets className="w-10 h-10 text-white" />
               </div>
-            ))}
+              <h3 className="text-2xl font-bold text-white mb-4">Used Oil Collection</h3>
+              <p className="text-gray-300">Efficient collection and processing of waste lubricants from various sources</p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-20 h-20 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Recycle className="w-10 h-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-4">Advanced Processing</h3>
+              <p className="text-gray-300">State-of-the-art re-refining technology to produce high-quality base oils</p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-20 h-20 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Award className="w-10 h-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-4">Premium RRBO</h3>
+              <p className="text-gray-300">Superior quality re-refined base oils meeting virgin oil specifications</p>
+            </div>
           </div>
         </div>
       </section>
@@ -237,8 +432,21 @@ const IndustrialChemicals = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-6">Key Products</h2>
+            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">Key Products & Applications</h2>
             <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
+          </div>
+
+          {/* Applications Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            {applications.map((app, index) => (
+              <div key={index} className="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
+                <div className={`w-16 h-16 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                  <app.icon className="w-8 h-8 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-adinos-navy mb-4">{app.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{app.description}</p>
+              </div>
+            ))}
           </div>
 
           {/* Products Table */}
@@ -279,37 +487,6 @@ const IndustrialChemicals = () => {
                   <p className="text-gray-700">{reason.description}</p>
                 </div>
               ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center text-white">
-            <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-              Elevate Your Formulations
-            </h2>
-            <p className="text-xl text-gray-300 mb-8">
-              Explore our specialty additives and discover how we can enhance your products' performance and reliability.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                size="lg" 
-                onClick={() => navigate('/contact')}
-                className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-4 rounded-full"
-              >
-                Explore Specialty Additives
-                <ChevronRight className="ml-3 w-6 h-6" />
-              </Button>
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className="border-white text-white hover:bg-white hover:text-adinos-navy px-8 py-4 rounded-full"
-              >
-                Technical Specifications
-              </Button>
             </div>
           </div>
         </div>
