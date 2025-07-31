@@ -79,12 +79,21 @@ const Career = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section - Angular Split Design */}
+      {/* Hero Section with Background Image */}
       <section className="relative min-h-screen">
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-purple-900 to-indigo-900"></div>
+        {/* Full Background Image */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/photo-1519389950473-47ba0277781c"
+            alt="Team collaboration and innovation"
+            className="w-full h-full object-cover"
+          />
+          {/* Dark overlay for text readability */}
+          <div className="absolute inset-0 bg-black/50"></div>
+        </div>
         
         {/* Angular Split Design */}
-        <div className="relative h-screen flex">
+        <div className="relative h-screen flex z-10">
           {/* Left Side - Angled Content */}
           <div className="w-full lg:w-2/3 flex items-center justify-start p-8 lg:p-16 relative z-10">
             <div className="max-w-2xl text-white">
