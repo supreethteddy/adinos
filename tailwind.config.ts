@@ -63,33 +63,12 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				'adinos-navy': 'hsl(var(--adinos-navy))',
-				'adinos-green': 'hsl(var(--adinos-green))',
-				'adinos-blue': 'hsl(var(--adinos-blue))',
-				'adinos-light-green': 'hsl(var(--adinos-light-green))',
-				'adinos-dark-navy': 'hsl(var(--adinos-dark-navy))'
-			},
-			backgroundImage: {
-				'gradient-primary': 'var(--gradient-primary)',
-				'gradient-secondary': 'var(--gradient-secondary)',
-				'gradient-dark': 'var(--gradient-dark)',
-				'gradient-hero': 'var(--gradient-hero)',
-				'gradient-text-primary': 'var(--gradient-text-primary)',
-				'gradient-text-accent': 'var(--gradient-text-accent)'
-			},
-			boxShadow: {
-				'elegant': 'var(--shadow-elegant)',
-				'glow': 'var(--shadow-glow)',
-				'card': 'var(--shadow-card)'
-			},
-			fontFamily: {
-				'sans': ['Inter', 'system-ui', 'sans-serif'],
-				'display': ['Inter', 'system-ui', 'sans-serif']
-			},
-			spacing: {
-				'18': '4.5rem',
-				'88': '22rem',
-				'128': '32rem'
+				adinos: {
+					navy: '#1e3a8a',
+					green: '#059669',
+					lightGray: '#f8fafc',
+					darkGray: '#64748b'
+				}
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
