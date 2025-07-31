@@ -190,7 +190,7 @@ const Home = () => {
 
         <div className="relative z-10 text-center text-white px-4 max-w-5xl mx-auto">
           <div className="animate-[slide-in-up_1.5s_ease-out]">
-            <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-8xl font-bold mb-8 leading-tight text-white">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl xl:text-8xl font-bold mb-8 leading-tight text-white">
               <span>
                 At Adinos,
               </span>
@@ -202,7 +202,7 @@ const Home = () => {
           </div>
           
           <div className="animate-[slide-in-up_1.5s_ease-out_0.3s_both]">
-            <p className="text-lg sm:text-xl md:text-2xl mb-12 opacity-90 leading-relaxed max-w-4xl mx-auto text-justify">
+            <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-12 opacity-90 leading-relaxed max-w-4xl mx-auto text-justify">
               We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
             </p>
           </div>
@@ -210,11 +210,11 @@ const Home = () => {
           <div className="animate-[slide-in-up_1.5s_ease-out_0.6s_both]">
             <Button 
               size="lg" 
-              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-12 py-6 text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/20"
+              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-6 sm:px-8 md:px-12 py-3 sm:py-4 md:py-6 text-sm sm:text-base md:text-lg lg:text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/20"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
               <span className="relative z-10">Discover Our Solutions</span>
-              <ChevronRight className="ml-3 w-6 h-6 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
+              <ChevronRight className="ml-2 sm:ml-3 w-4 sm:w-5 md:w-6 h-4 sm:h-5 md:h-6 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
             </Button>
           </div>
         </div>
@@ -248,7 +248,7 @@ const Home = () => {
                 <div className="w-12 h-1 bg-gradient-to-r from-blue-600 to-adinos-green rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
               </div>
               
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
                 Company Snapshot
               </h2>
               
@@ -320,14 +320,14 @@ const Home = () => {
               <div className="w-16 h-1 bg-gradient-to-l from-transparent to-adinos-green rounded-full animate-pulse"></div>
             </div>
             
-            <h2 className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-tight transform transition-all duration-1000 animate-gradient-x ${
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-tight transform transition-all duration-1000 animate-gradient-x ${
               isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
             }`}>
               Solutions Driving the Future
             </h2>
             
             <div className="relative">
-              <p className={`text-lg sm:text-xl md:text-2xl text-transparent bg-gradient-to-r from-gray-300 via-blue-200 to-gray-300 bg-clip-text max-w-3xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
+              <p className={`text-sm sm:text-base md:text-lg lg:text-xl text-transparent bg-gradient-to-r from-gray-300 via-blue-200 to-gray-300 bg-clip-text max-w-3xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
                 isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-5 opacity-0'
               }`}>
                 At Adinos, innovation meets global reach. We deliver advanced products and expertise that power industries forward — with purpose, precision, and sustainability.

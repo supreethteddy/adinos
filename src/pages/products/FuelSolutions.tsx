@@ -160,12 +160,12 @@ const FuelSolutions = () => {
             </Button>
             
             
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-8xl font-bold mb-12 leading-tight">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-8xl font-bold mb-12 leading-tight">
               <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-fade-in">
                 Renewable Fuels
               </span>
               <br />
-              <span className="text-white/90 text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+              <span className="text-white/90 text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl">
                 for a Sustainable Future
               </span>
             </h1>

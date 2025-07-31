@@ -138,7 +138,7 @@ const Contact = () => {
                   <span className="text-sm font-medium">Contact Adinos</span>
                 </div>
                 
-                <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
                   <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
                     Let's
                   </span>
@@ -148,7 +148,7 @@ const Contact = () => {
                   </span>
                 </h1>
                 
-                <p className="text-lg leading-relaxed mb-8 text-gray-300">
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300">
                   At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
                   and more sustainable future. Whether you're exploring a partnership, looking for 
                   custom solutions, or simply want to learn more — we're always ready to connect.
@@ -185,7 +185,7 @@ const Contact = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-adinos-navy mb-6">Get in Touch</h2>
+            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">Get in Touch</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Think you'd be a great fit? We're here to help with any questions, partnerships, or opportunities.
             </p>

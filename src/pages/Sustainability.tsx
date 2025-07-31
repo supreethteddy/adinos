@@ -39,7 +39,7 @@ const Sustainability = () => {
         <div className="absolute inset-0 bg-black/20" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
               <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent">
                 Sustainability at the Core
               </span>

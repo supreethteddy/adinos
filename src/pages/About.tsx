@@ -114,7 +114,7 @@ const About = () => {
                   <span className="text-sm font-medium">About Adinos</span>
                 </div>
                 
-                <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
                   <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
                     Molecules in
                   </span>
@@ -124,11 +124,11 @@ const About = () => {
                   </span>
                 </h1>
                 
-                <h2 className="text-lg sm:text-xl lg:text-2xl mb-8 text-gray-300">
+                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
                   Powering Industry with Purpose
                 </h2>
                 
-                <p className="text-lg leading-relaxed mb-8 text-gray-300">
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300">
                   Adinos was born from a simple belief: industry can grow without compromising the planet. 
                   What began as a trusted name in global trading has transformed into a new age manufacturer.
                 </p>
@@ -180,7 +180,7 @@ const About = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="bg-gradient-to-br from-blue-50 to-green-50 p-8 rounded-3xl">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-adinos-navy mb-6">Excellence Through Innovation</h2>
+                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">Excellence Through Innovation</h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   Our processes are built on world class standards — <span className="font-semibold text-adinos-green">API, ISO, ASTM</span>, 
                   and leading European benchmarks — ensuring every solution we deliver meets the highest levels of safety, 

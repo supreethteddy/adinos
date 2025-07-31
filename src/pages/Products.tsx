@@ -101,13 +101,13 @@ const Products = () => {
           <div className="max-w-4xl mx-auto text-center text-white px-4">
             <div className="mb-8">
               
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-8 leading-tight">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
               <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
                 Adinos Solutions
               </span>
             </h1>
               
-            <p className="text-lg sm:text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
+            <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
               Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation.
             </p>
             </div>
