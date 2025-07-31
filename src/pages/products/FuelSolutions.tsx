@@ -159,10 +159,6 @@ const FuelSolutions = () => {
               Back to Products
             </Button>
             
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-md px-8 py-4 rounded-full border border-white/20 mb-12 hover:bg-white/20 transition-all duration-300">
-              <Fuel className="w-8 h-8 text-adinos-green animate-pulse" />
-              <span className="text-xl font-medium">Fuel Solutions</span>
-            </div>
             
             <h1 className="text-6xl lg:text-8xl font-bold mb-12 leading-tight">
               <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-fade-in">
