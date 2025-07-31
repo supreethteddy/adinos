@@ -110,46 +110,78 @@ const PetroleumProducts = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section */}
+      {/* Hero Section with Enhanced Design */}
       <section className="relative min-h-screen">
+        {/* Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
-            alt="Petroleum products"
+            src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+            alt="Petroleum products and refinery"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-orange-900/80 via-red-800/75 to-purple-900/80"></div>
+        </div>
+        
+        {/* Animated Elements */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-32 left-20 w-28 h-28 bg-gradient-to-r from-orange-400/20 to-red-400/20 rounded-full blur-lg animate-float"></div>
+          <div className="absolute bottom-40 right-16 w-36 h-36 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/2 left-1/4 w-20 h-20 bg-gradient-to-r from-red-400/20 to-pink-400/20 rounded-full blur-md animate-float" style={{ animationDelay: '1s' }}></div>
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center text-white px-4">
+          <div className="max-w-6xl mx-auto text-center text-white px-4">
             <Button 
               onClick={() => navigate('/products')}
               variant="outline"
-              className="mb-8 border-white text-white hover:bg-white hover:text-adinos-navy"
+              className="mb-8 border-white/30 text-white hover:bg-white/10 hover:text-white backdrop-blur-sm transition-all duration-300"
             >
               <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Products
             </Button>
             
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 mb-8">
-              <Droplets className="w-6 h-6 text-adinos-green" />
-              <span className="text-lg font-medium">Petroleum Products</span>
+            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full border border-white/20 mb-10 hover:bg-white/20 transition-all duration-300">
+              <Droplets className="w-7 h-7 text-orange-300" />
+              <span className="text-xl font-medium">Petroleum Products</span>
             </div>
             
-            <h1 className="text-5xl lg:text-7xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-orange-400 via-red-400 to-pink-400 bg-clip-text text-transparent">
-                Global Sourcing
+            <h1 className="text-6xl lg:text-8xl font-bold mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent">
+                Premium
               </span>
               <br />
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
-                for Excellence
+              <span className="bg-gradient-to-r from-white to-orange-200 bg-clip-text text-transparent">
+                Petroleum
               </span>
             </h1>
             
-            <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
-              Adinos brings you a curated portfolio of petroleum components that form the backbone of premium fuels and lubricants. Leveraging our international network and technical oversight, we ensure every shipment meets the highest quality benchmarks.
+            <p className="text-xl lg:text-2xl mb-12 text-orange-100 leading-relaxed max-w-4xl mx-auto">
+              High-quality petroleum components sourced globally, forming the backbone of superior fuels and lubricants. Ensuring reliability, performance, and consistency across all applications.
             </p>
+
+            {/* Global Network Stats */}
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Globe className="w-10 h-10 text-blue-300 mx-auto mb-2" />
+                <div className="text-2xl font-bold text-yellow-300 mb-1">Global</div>
+                <div className="text-orange-100 text-sm">Supply Network</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Factory className="w-10 h-10 text-emerald-300 mx-auto mb-2" />
+                <div className="text-2xl font-bold text-cyan-300 mb-1">Premium</div>
+                <div className="text-orange-100 text-sm">Quality Standards</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Truck className="w-10 h-10 text-purple-300 mx-auto mb-2" />
+                <div className="text-2xl font-bold text-pink-300 mb-1">Reliable</div>
+                <div className="text-orange-100 text-sm">Logistics</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <div className="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg mx-auto mb-2">✓</div>
+                <div className="text-2xl font-bold text-orange-300 mb-1">Certified</div>
+                <div className="text-orange-100 text-sm">Quality Assurance</div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

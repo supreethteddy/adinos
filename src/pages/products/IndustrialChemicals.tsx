@@ -128,46 +128,73 @@ const IndustrialChemicals = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section */}
+      {/* Hero Section with Enhanced Design */}
       <section className="relative min-h-screen">
+        {/* Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
-            alt="Industrial chemicals"
+            src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+            alt="Industrial chemical laboratory"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/50"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-purple-900/80 via-indigo-800/75 to-blue-900/80"></div>
+        </div>
+        
+        {/* Animated Elements */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-20 left-16 w-24 h-24 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-lg animate-float"></div>
+          <div className="absolute bottom-32 right-20 w-40 h-40 bg-gradient-to-r from-cyan-400/20 to-blue-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '1.5s' }}></div>
+          <div className="absolute top-1/3 right-1/4 w-16 h-16 bg-gradient-to-r from-emerald-400/20 to-teal-400/20 rounded-full blur-md animate-float" style={{ animationDelay: '3s' }}></div>
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center text-white px-4">
+          <div className="max-w-6xl mx-auto text-center text-white px-4">
             <Button 
               onClick={() => navigate('/products')}
               variant="outline"
-              className="mb-8 border-white text-white hover:bg-white hover:text-adinos-navy"
+              className="mb-8 border-white/30 text-white hover:bg-white/10 hover:text-white backdrop-blur-sm transition-all duration-300"
             >
               <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Products
             </Button>
             
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 mb-8">
-              <Beaker className="w-6 h-6 text-adinos-green" />
-              <span className="text-lg font-medium">Industrial & Specialty Chemicals</span>
+            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full border border-white/20 mb-10 hover:bg-white/20 transition-all duration-300">
+              <Beaker className="w-7 h-7 text-purple-300" />
+              <span className="text-xl font-medium">Industrial & Specialty Chemicals</span>
             </div>
             
-            <h1 className="text-5xl lg:text-7xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-purple-400 via-violet-400 to-pink-400 bg-clip-text text-transparent">
-                Advanced Additives
+            <h1 className="text-6xl lg:text-8xl font-bold mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-purple-300 via-pink-300 to-cyan-300 bg-clip-text text-transparent">
+                Chemical
               </span>
               <br />
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
-                for Performance
+              <span className="bg-gradient-to-r from-white to-purple-200 bg-clip-text text-transparent">
+                Innovation
               </span>
             </h1>
             
-            <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
-              At Adinos, we engineer and supply specialty additives that drive measurable improvements in fuels, lubricants, and process fluids. Each formulation is developed to meet stringent global standards, ensuring consistent quality and superior operational results.
+            <p className="text-xl lg:text-2xl mb-12 text-purple-100 leading-relaxed max-w-4xl mx-auto">
+              Advanced specialty chemicals and additives engineered for performance, reliability, and precision. Meeting the most stringent global standards across diverse industries.
             </p>
+
+            {/* Feature Highlights */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <TestTube className="w-12 h-12 text-cyan-300 mx-auto mb-3" />
+                <div className="text-lg font-semibold text-white mb-2">R&D Excellence</div>
+                <div className="text-purple-100 text-sm">Cutting-edge research facility</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Shield className="w-12 h-12 text-emerald-300 mx-auto mb-3" />
+                <div className="text-lg font-semibold text-white mb-2">Global Standards</div>
+                <div className="text-purple-100 text-sm">ISO certified quality systems</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Zap className="w-12 h-12 text-yellow-300 mx-auto mb-3" />
+                <div className="text-lg font-semibold text-white mb-2">Performance</div>
+                <div className="text-purple-100 text-sm">Enhanced efficiency solutions</div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

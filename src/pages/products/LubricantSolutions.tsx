@@ -187,49 +187,73 @@ const LubricantSolutions = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section */}
-      <section className="relative min-h-screen">
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png"
-            alt="Lubricant solutions"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-black/50"></div>
-        </div>
-        
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center text-white px-4">
-            <Button 
-              onClick={() => navigate('/products')}
-              variant="outline"
-              className="mb-8 border-white text-white hover:bg-white hover:text-adinos-navy"
-            >
-              <ArrowLeft className="mr-2 w-4 h-4" />
-              Back to Products
-            </Button>
-            
-            <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 mb-8">
-              <Wrench className="w-6 h-6 text-adinos-green" />
-              <span className="text-lg font-medium">Lubricant Solutions</span>
-            </div>
-            
-            <h1 className="text-5xl lg:text-7xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">
-                High-Performance
-              </span>
-              <br />
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
-                Lubricants
-              </span>
-            </h1>
-            
-            <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
-              High-performance formulations for every application — engineered for durability, efficiency, and sustainability.
-            </p>
+       {/* Hero Section with Enhanced Design */}
+       <section className="relative min-h-screen">
+         {/* Background Image */}
+         <div className="absolute inset-0">
+           <img 
+             src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+             alt="Advanced lubricant technology"
+             className="w-full h-full object-cover"
+           />
+           <div className="absolute inset-0 bg-gradient-to-br from-blue-900/80 via-indigo-800/70 to-purple-900/80"></div>
+         </div>
+         
+         {/* Floating Animation Elements */}
+         <div className="absolute inset-0 overflow-hidden">
+           <div className="absolute top-1/4 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-xl animate-float"></div>
+           <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+           <div className="absolute top-1/2 left-1/3 w-20 h-20 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
+         </div>
+         
+         <div className="relative h-screen flex items-center justify-center z-10">
+           <div className="max-w-6xl mx-auto text-center text-white px-4">
+             <Button 
+               onClick={() => navigate('/products')}
+               variant="outline"
+               className="mb-8 border-white/30 text-white hover:bg-white/10 hover:text-white backdrop-blur-sm transition-all duration-300"
+             >
+               <ArrowLeft className="mr-2 w-4 h-4" />
+               Back to Products
+             </Button>
+             
+             <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-8 py-4 rounded-full border border-white/20 mb-10 hover:bg-white/20 transition-all duration-300">
+               <Wrench className="w-7 h-7 text-blue-300" />
+               <span className="text-xl font-medium">Lubricant Solutions</span>
+             </div>
+             
+             <h1 className="text-6xl lg:text-8xl font-bold mb-8 leading-tight">
+               <span className="bg-gradient-to-r from-blue-300 via-cyan-300 to-emerald-300 bg-clip-text text-transparent">
+                 Advanced
+               </span>
+               <br />
+               <span className="bg-gradient-to-r from-white to-blue-200 bg-clip-text text-transparent">
+                 Lubrication
+               </span>
+             </h1>
+             
+             <p className="text-xl lg:text-2xl mb-12 text-blue-100 leading-relaxed max-w-4xl mx-auto">
+               Engineered for excellence. Our high-performance lubricants deliver superior protection, enhanced efficiency, and extended equipment life across automotive and industrial applications.
+             </p>
+
+             {/* Stats Cards */}
+             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                 <div className="text-3xl font-bold text-cyan-300 mb-2">50+</div>
+                 <div className="text-blue-100">Product Variants</div>
+               </div>
+               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                 <div className="text-3xl font-bold text-emerald-300 mb-2">99.9%</div>
+                 <div className="text-blue-100">Purity Standards</div>
+               </div>
+               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                 <div className="text-3xl font-bold text-purple-300 mb-2">24/7</div>
+                 <div className="text-blue-100">Technical Support</div>
+               </div>
+             </div>
+           </div>
           </div>
-        </div>
-      </section>
+        </section>
 
       {/* Automotive Lubricants */}
       <section 
