@@ -141,37 +141,37 @@ const PetroleumProducts = () => {
               Back to Products
             </Button>
             
-            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
+            <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight">
               <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent">
                 Premium Petroleum Products
               </span>
             </h1>
             
-            <p className="text-xl text-orange-100 leading-relaxed max-w-4xl mx-auto mb-12">
+            <p className="text-sm md:text-lg lg:text-xl text-orange-100 leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2">
               High-quality petroleum components sourced globally, forming the backbone of superior fuels and lubricants. Ensuring reliability, performance, and consistency across all applications.
             </p>
 
             {/* Global Network Stats */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <Globe className="w-10 h-10 text-blue-300 mx-auto mb-2" />
-                <div className="text-2xl font-bold text-yellow-300 mb-1">Global</div>
-                <div className="text-orange-100 text-sm">Supply Network</div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 max-w-6xl mx-auto">
+              <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Globe className="w-6 h-6 md:w-10 md:h-10 text-blue-300 mx-auto mb-1 md:mb-2" />
+                <div className="text-sm md:text-2xl font-bold text-yellow-300 mb-1">Global</div>
+                <div className="text-orange-100 text-xs md:text-sm">Supply Network</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <Factory className="w-10 h-10 text-emerald-300 mx-auto mb-2" />
-                <div className="text-2xl font-bold text-cyan-300 mb-1">Premium</div>
-                <div className="text-orange-100 text-sm">Quality Standards</div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Factory className="w-6 h-6 md:w-10 md:h-10 text-emerald-300 mx-auto mb-1 md:mb-2" />
+                <div className="text-sm md:text-2xl font-bold text-cyan-300 mb-1">Premium</div>
+                <div className="text-orange-100 text-xs md:text-sm">Quality Standards</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <Truck className="w-10 h-10 text-purple-300 mx-auto mb-2" />
-                <div className="text-2xl font-bold text-pink-300 mb-1">Reliable</div>
-                <div className="text-orange-100 text-sm">Logistics</div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Truck className="w-6 h-6 md:w-10 md:h-10 text-purple-300 mx-auto mb-1 md:mb-2" />
+                <div className="text-sm md:text-2xl font-bold text-pink-300 mb-1">Reliable</div>
+                <div className="text-orange-100 text-xs md:text-sm">Logistics</div>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <div className="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-lg mx-auto mb-2">✓</div>
-                <div className="text-2xl font-bold text-orange-300 mb-1">Certified</div>
-                <div className="text-orange-100 text-sm">Quality Assurance</div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <div className="w-6 h-6 md:w-10 md:h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-sm md:text-lg mx-auto mb-1 md:mb-2">✓</div>
+                <div className="text-sm md:text-2xl font-bold text-orange-300 mb-1">Certified</div>
+                <div className="text-orange-100 text-xs md:text-sm">Quality Assurance</div>
               </div>
             </div>
           </div>
@@ -188,11 +188,11 @@ const PetroleumProducts = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
               Power That Wins The Fight
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-8"></div>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
+            <p className="text-sm md:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
               Engineering excellence that delivers unmatched performance in the most demanding applications.
             </p>
           </div>
@@ -205,29 +205,29 @@ const PetroleumProducts = () => {
             />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="text-center p-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Zap className="w-8 h-8 text-white" />
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+            <div className="text-center p-4 md:p-6">
+              <div className="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-3 md:mb-4">
+                <Zap className="w-6 h-6 md:w-8 md:h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-adinos-navy mb-3">Superior Performance</h3>
-              <p className="text-gray-600">Engineered for maximum efficiency and reliability in extreme conditions</p>
+              <h3 className="text-lg md:text-xl font-bold text-adinos-navy mb-2 md:mb-3">Superior Performance</h3>
+              <p className="text-sm md:text-base text-gray-600">Engineered for maximum efficiency and reliability in extreme conditions</p>
             </div>
             
-            <div className="text-center p-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Shield className="w-8 h-8 text-white" />
+            <div className="text-center p-4 md:p-6">
+              <div className="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-3 md:mb-4">
+                <Shield className="w-6 h-6 md:w-8 md:h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-adinos-navy mb-3">Proven Protection</h3>
-              <p className="text-gray-600">Advanced formulations that protect equipment and extend service life</p>
+              <h3 className="text-lg md:text-xl font-bold text-adinos-navy mb-2 md:mb-3">Proven Protection</h3>
+              <p className="text-sm md:text-base text-gray-600">Advanced formulations that protect equipment and extend service life</p>
             </div>
             
-            <div className="text-center p-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-red-500 to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Award className="w-8 h-8 text-white" />
+            <div className="text-center p-4 md:p-6">
+              <div className="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-r from-red-500 to-pink-500 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-3 md:mb-4">
+                <Award className="w-6 h-6 md:w-8 md:h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-adinos-navy mb-3">Industry Leading</h3>
-              <p className="text-gray-600">Setting new standards for quality and performance in the industry</p>
+              <h3 className="text-lg md:text-xl font-bold text-adinos-navy mb-2 md:mb-3">Industry Leading</h3>
+              <p className="text-sm md:text-base text-gray-600">Setting new standards for quality and performance in the industry</p>
             </div>
           </div>
         </div>
@@ -242,7 +242,7 @@ const PetroleumProducts = () => {
         }`}
       >
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 items-center">
             <div>
               <div className="relative">
                 <img 
@@ -254,15 +254,15 @@ const PetroleumProducts = () => {
               </div>
             </div>
             <div>
-              <div className="flex items-center gap-3 mb-6">
-                <Factory className="w-8 h-8 text-blue-500" />
-                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Infrastructure Excellence</span>
+              <div className="flex items-center gap-2 md:gap-3 mb-4 md:mb-6">
+                <Factory className="w-6 h-6 md:w-8 md:h-8 text-blue-500" />
+                <span className="text-sm md:text-lg font-semibold text-adinos-green uppercase tracking-wide">Infrastructure Excellence</span>
               </div>
-              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-6 md:mb-8 leading-tight">
                 ADINOS 
                 <span className="bg-gradient-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent"> TRIBOOST®</span>
               </h2>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+              <p className="text-sm md:text-base lg:text-lg text-gray-600 mb-6 md:mb-8 leading-relaxed">
                 Our state-of-the-art storage and distribution infrastructure ensures product integrity and reliable supply chain management for our premium petroleum products.
               </p>
               <div className="space-y-4">
@@ -302,17 +302,17 @@ const PetroleumProducts = () => {
         }`}
       >
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 items-center">
             <div className="order-2 lg:order-1">
-              <div className="flex items-center gap-3 mb-6">
-                <Zap className="w-8 h-8 text-yellow-500" />
-                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Engineering Excellence</span>
+              <div className="flex items-center gap-2 md:gap-3 mb-4 md:mb-6">
+                <Zap className="w-6 h-6 md:w-8 md:h-8 text-yellow-500" />
+                <span className="text-sm md:text-lg font-semibold text-adinos-green uppercase tracking-wide">Engineering Excellence</span>
               </div>
-              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-6 md:mb-8 leading-tight">
                 ENGINEERED TO 
                 <span className="bg-gradient-to-r from-yellow-500 to-orange-500 bg-clip-text text-transparent"> PERFORM</span>
               </h2>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+              <p className="text-sm md:text-base lg:text-lg text-gray-600 mb-6 md:mb-8 leading-relaxed">
                 Our petroleum products are engineered with precision to deliver consistent performance across all operating conditions, ensuring maximum efficiency and reliability.
               </p>
               <div className="grid grid-cols-2 gap-6">
@@ -358,17 +358,17 @@ const PetroleumProducts = () => {
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+          <div className="text-center mb-12 md:mb-16">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-white mb-4 md:mb-6">
               Built To Flow Through Ice
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto mb-8"></div>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto mb-6 md:mb-8"></div>
+            <p className="text-sm md:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto px-2">
               ADINOS ZYFROST - Advanced cold-weather performance lubricants designed to maintain optimal flow characteristics even in extreme freezing conditions.
             </p>
           </div>
           
-          <div className="mb-16">
+          <div className="mb-12 md:mb-16">
             <img 
               src="/lovable-uploads/0f2c5f01-81d0-409d-8e8b-24874c748b81.png"
               alt="Adinos ZYFROST - Built To Flow Through Ice"
@@ -376,29 +376,29 @@ const PetroleumProducts = () => {
             />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             <div className="text-center">
-              <div className="w-20 h-20 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Snowflake className="w-10 h-10 text-white" />
+              <div className="w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full flex items-center justify-center mx-auto mb-4 md:mb-6">
+                <Snowflake className="w-8 h-8 md:w-10 md:h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Extreme Cold Performance</h3>
-              <p className="text-gray-300">Maintains fluidity and performance in temperatures as low as -40°C</p>
+              <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white mb-3 md:mb-4">Extreme Cold Performance</h3>
+              <p className="text-sm md:text-base text-gray-300">Maintains fluidity and performance in temperatures as low as -40°C</p>
             </div>
             
             <div className="text-center">
-              <div className="w-20 h-20 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Droplets className="w-10 h-10 text-white" />
+              <div className="w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full flex items-center justify-center mx-auto mb-4 md:mb-6">
+                <Droplets className="w-8 h-8 md:w-10 md:h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Superior Flow Properties</h3>
-              <p className="text-gray-300">Advanced viscosity modifiers ensure consistent flow in all conditions</p>
+              <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white mb-3 md:mb-4">Superior Flow Properties</h3>
+              <p className="text-sm md:text-base text-gray-300">Advanced viscosity modifiers ensure consistent flow in all conditions</p>
             </div>
             
             <div className="text-center">
-              <div className="w-20 h-20 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Shield className="w-10 h-10 text-white" />
+              <div className="w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-4 md:mb-6">
+                <Shield className="w-8 h-8 md:w-10 md:h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Equipment Protection</h3>
-              <p className="text-gray-300">Comprehensive protection against wear, corrosion, and cold-start damage</p>
+              <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white mb-3 md:mb-4">Equipment Protection</h3>
+              <p className="text-sm md:text-base text-gray-300">Comprehensive protection against wear, corrosion, and cold-start damage</p>
             </div>
           </div>
         </div>
@@ -413,7 +413,7 @@ const PetroleumProducts = () => {
         }`}
       >
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 items-center">
             <div>
               <div className="relative">
                 <img 
@@ -425,37 +425,37 @@ const PetroleumProducts = () => {
               </div>
             </div>
             <div>
-              <div className="flex items-center gap-3 mb-6">
-                <Leaf className="w-8 h-8 text-green-500" />
-                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Environmental Commitment</span>
+              <div className="flex items-center gap-2 md:gap-3 mb-4 md:mb-6">
+                <Leaf className="w-6 h-6 md:w-8 md:h-8 text-green-500" />
+                <span className="text-sm md:text-lg font-semibold text-adinos-green uppercase tracking-wide">Environmental Commitment</span>
               </div>
-              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-6 md:mb-8 leading-tight">
                 Sustainable 
                 <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Future Solutions</span>
               </h2>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+              <p className="text-sm md:text-base lg:text-lg text-gray-600 mb-6 md:mb-8 leading-relaxed">
                 Our commitment to environmental stewardship drives us to develop sustainable petroleum products that minimize environmental impact while maintaining superior performance standards.
               </p>
-              <div className="space-y-4">
-                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
+              <div className="space-y-3 md:space-y-4">
+                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
                   <div className="w-3 h-3 bg-green-500 rounded-full mt-2"></div>
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1">Renewable Energy Integration</h4>
-                    <p className="text-gray-600">Supporting the transition to clean energy technologies</p>
+                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Renewable Energy Integration</h4>
+                    <p className="text-gray-600 text-xs md:text-sm">Supporting the transition to clean energy technologies</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
+                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
                   <div className="w-3 h-3 bg-emerald-500 rounded-full mt-2"></div>
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1">Circular Economy Practices</h4>
-                    <p className="text-gray-600">Promoting recycling and sustainable resource utilization</p>
+                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Circular Economy Practices</h4>
+                    <p className="text-gray-600 text-xs md:text-sm">Promoting recycling and sustainable resource utilization</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
+                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
                   <div className="w-3 h-3 bg-blue-500 rounded-full mt-2"></div>
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1">Carbon Footprint Reduction</h4>
-                    <p className="text-gray-600">Implementing strategies to minimize environmental impact</p>
+                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Carbon Footprint Reduction</h4>
+                    <p className="text-gray-600 text-xs md:text-sm">Implementing strategies to minimize environmental impact</p>
                   </div>
                 </div>
               </div>
