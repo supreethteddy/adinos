@@ -67,7 +67,7 @@ const Products = () => {
       icon: Beaker,
       title: 'Industrial & Specialty Chemicals',
       description: 'Advanced additives for performance and reliability, engineered to meet stringent global standards.',
-      image: '/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png',
+      image: '/lovable-uploads/8309a182-6c29-4371-9893-bbeff2da30ad.png',
       route: '/products/industrial-chemicals',
       gradient: 'from-purple-600 to-violet-600'
     },
