@@ -250,7 +250,7 @@ const Home = () => {
                 <img 
                   src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
                   alt="Adinos facility"
-                  className="relative rounded-2xl shadow-2xl w-full h-96 object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
+                  className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
                 />
                 {/* Corner decorations */}
                 <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-green rounded-tl-lg"></div>
