@@ -305,9 +305,9 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Enhanced Solutions Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {solutions.map((solution, index) => (
+          {/* Enhanced Solutions Grid - 2 Cards with 2x2 Images */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            {solutions.slice(0, 2).map((solution, index) => (
               <div
                 key={index}
                 className={`group relative transform transition-all duration-1000 ${
@@ -329,24 +329,55 @@ const Home = () => {
                   {/* Enhanced shine effect */}
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-lg"></div>
                   
-                  <CardContent className="p-8 text-center relative z-10 h-full flex flex-col justify-between">
-                    {/* Enhanced icon section */}
-                    <div className="relative mb-8">
-                      <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-60 transition-opacity duration-500 scale-150`}></div>
-                      <div className="relative p-4 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20 group-hover:bg-white/20 group-hover:border-white/40 transition-all duration-500">
-                        <solution.icon className="w-12 h-12 text-white mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
-                      </div>
-                    </div>
-                    
-                    {/* Enhanced content */}
-                    <div className="space-y-4">
-                      <h3 className="text-2xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-blue-200 group-hover:bg-clip-text transition-all duration-300">
-                        {solution.title}
-                      </h3>
-                      <p className="text-gray-200 group-hover:text-white transition-colors duration-300 leading-relaxed text-justify">
-                        {solution.description}
-                      </p>
-                    </div>
+                  <CardContent className="p-8 relative z-10 h-full flex flex-col justify-between">
+                     {/* 2x2 Image Grid */}
+                     <div className="grid grid-cols-2 gap-4 mb-8">
+                       <div className="relative group/img overflow-hidden rounded-xl">
+                         <img 
+                           src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
+                           alt="Solution image 1"
+                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
+                         />
+                       </div>
+                       <div className="relative group/img overflow-hidden rounded-xl">
+                         <img 
+                           src="/lovable-uploads/6d7f4c96-4250-409c-ade1-47e0941ead7a.png"
+                           alt="Solution image 2"
+                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
+                         />
+                       </div>
+                       <div className="relative group/img overflow-hidden rounded-xl">
+                         <img 
+                           src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
+                           alt="Solution image 3"
+                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
+                         />
+                       </div>
+                       <div className="relative group/img overflow-hidden rounded-xl">
+                         <img 
+                           src="/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"
+                           alt="Solution image 4"
+                           className="w-full h-32 object-cover transition-transform duration-500 group-hover/img:scale-110"
+                         />
+                       </div>
+                     </div>
+
+                     {/* Icon and Title Section */}
+                     <div className="text-center mb-6">
+                       <div className="relative mb-6">
+                         <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-60 transition-opacity duration-500 scale-150`}></div>
+                         <div className="relative p-4 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20 group-hover:bg-white/20 group-hover:border-white/40 transition-all duration-500 mx-auto w-fit">
+                           <solution.icon className="w-12 h-12 text-white mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                         </div>
+                       </div>
+                       
+                       <h3 className="text-2xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-blue-200 group-hover:bg-clip-text transition-all duration-300 mb-4">
+                         {solution.title}
+                       </h3>
+                       <p className="text-gray-200 group-hover:text-white transition-colors duration-300 leading-relaxed text-justify">
+                         {solution.description}
+                       </p>
+                     </div>
                     
                     {/* Enhanced button */}
                     <div className="mt-6">
