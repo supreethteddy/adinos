@@ -146,7 +146,7 @@ const FuelSolutions = () => {
             <Button 
               onClick={() => navigate('/products')}
               variant="outline"
-              className="mb-8 border-white text-white hover:bg-white hover:text-adinos-navy"
+              className="mb-8 border-white text-blue-400 hover:bg-white hover:text-adinos-navy"
             >
               <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Products
