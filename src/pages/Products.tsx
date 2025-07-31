@@ -88,7 +88,7 @@ const Products = () => {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/a5b0ec91-658a-4a83-9743-6ffb025ff21e.png"
+            src="/lovable-uploads/02f4f459-4eca-468c-8e29-c1d3923b6a45.png"
             alt="Adinos solutions overview"
             className="w-full h-full object-cover"
           />
