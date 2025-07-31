@@ -406,7 +406,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Why Choose Us - Horizontal Scroll Cards */}
+      {/* Why Choose Us - Clean Grid Layout */}
       <section 
         id="why"
         data-animate
@@ -420,111 +420,62 @@ const About = () => {
             <p className="text-xl text-gray-600">Experience the Adinos advantage across every aspect of our service</p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {whyChooseUs.map((item, index) => (
-              <div key={index} className="group">
-                {/* Image */}
-                <div className="relative h-64 rounded-3xl overflow-hidden mb-6">
-                  <img 
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-adinos-navy/80 to-transparent"></div>
-                  <div className="absolute top-4 left-4">
-                    <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center">
-                      <item.icon className="w-6 h-6 text-white" />
-                    </div>
-                  </div>
-                  <div className="absolute bottom-4 left-4">
-                    <CheckCircle className="w-8 h-8 text-green-400" />
-                  </div>
-                </div>
-                
-                {/* Content */}
-                <div className="bg-gradient-to-br from-gray-50 to-white p-6 rounded-3xl shadow-lg group-hover:shadow-xl transition-all duration-300">
-                  <h3 className="text-xl font-bold text-adinos-navy mb-3">✅ {item.title}</h3>
-                  <p className="text-gray-600 leading-relaxed">{item.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Additional Why Choose Points */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+          {/* Main Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
             {[
+              { icon: Factory, title: 'Everything Under One Roof', desc: 'From manufacturing to global sourcing and supply.' },
+              { icon: Award, title: 'World Class Standards', desc: 'API, ISO, ASTM, and leading global benchmarks.' },
+              { icon: Recycle, title: 'Sustainability at Heart', desc: 'Circular practices, recycling, and clean energy focus.' },
               { icon: Beaker, title: 'Technical Expertise', desc: 'Decades of know-how and on-site training support.' },
               { icon: Globe, title: 'Global Reach, Local Commitment', desc: 'Seamless supply chain with a personal touch.' },
               { icon: Lightbulb, title: 'Innovation That Delivers', desc: 'Next generation solutions designed for performance and purpose.' }
             ].map((item, index) => (
-              <div key={index} className="flex items-start gap-4 p-6 bg-gradient-to-r from-blue-50 to-green-50 rounded-2xl">
-                <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center flex-shrink-0">
-                  <item.icon className="w-6 h-6 text-white" />
+              <div key={index} className="group bg-gradient-to-br from-gray-50 to-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-adinos-green/20">
+                <div className="flex items-start gap-4 mb-4">
+                  <div className="w-14 h-14 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                    <item.icon className="w-7 h-7 text-white" />
+                  </div>
+                  <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
                 </div>
-                <div>
-                  <h4 className="font-bold text-adinos-navy mb-2">✅ {item.title}</h4>
-                  <p className="text-sm text-gray-600">{item.desc}</p>
-                </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-3 group-hover:text-adinos-green transition-colors duration-300">
+                  {item.title}
+                </h3>
+                <p className="text-gray-600 leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Certifications - Split Layout */}
+      {/* Certifications - Compact Layout */}
       <section 
         id="certifications"
         data-animate
-        className={`py-20 bg-gradient-to-br from-adinos-navy to-blue-900 transition-all duration-1000 delay-500 transform ${
+        className={`py-16 bg-gradient-to-r from-adinos-navy to-blue-900 transition-all duration-1000 delay-500 transform ${
           isVisible.certifications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            {/* Left Content */}
-            <div className="text-white">
-              <h2 className="text-5xl font-bold mb-6">Certified for Excellence.</h2>
-              <h3 className="text-3xl font-semibold text-adinos-green mb-8">Committed to Standards.</h3>
-              
-              <div className="space-y-6">
-                {[
-                  { title: 'ISO 9001:2015', desc: 'Quality Management System', icon: Award },
-                  { title: 'ISO 14001:2015', desc: 'Environmental Management System', icon: Leaf },
-                  { title: 'ISO 45001:2018', desc: 'Occupational Health & Safety Management System', icon: Shield },
-                  { title: 'ISO 22000:2018', desc: 'Food Safety Management System', icon: CheckCircle }
-                ].map((cert, index) => (
-                  <div key={index} className="flex items-center gap-4 p-4 bg-white/10 backdrop-blur-sm rounded-2xl border border-white/20">
-                    <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center">
-                      <cert.icon className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-lg">✔ {cert.title}</h4>
-                      <p className="text-gray-300">{cert.desc}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-white mb-2">Certified for Excellence.</h2>
+            <h3 className="text-2xl font-semibold text-adinos-green">Committed to Standards.</h3>
+          </div>
 
-            {/* Right Image Grid */}
-            <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-4">
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 h-32 flex items-center justify-center border border-white/20">
-                  <Award className="w-16 h-16 text-adinos-green" />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+            {[
+              { title: 'ISO 9001:2015', desc: 'Quality Management System', icon: Award, color: 'text-yellow-400' },
+              { title: 'ISO 14001:2015', desc: 'Environmental Management System', icon: Leaf, color: 'text-green-400' },
+              { title: 'ISO 45001:2018', desc: 'Occupational Health & Safety Management System', icon: Shield, color: 'text-blue-400' },
+              { title: 'ISO 22000:2018', desc: 'Food Safety Management System', icon: CheckCircle, color: 'text-emerald-400' }
+            ].map((cert, index) => (
+              <div key={index} className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/15 transition-all duration-300 group text-center">
+                <div className={`w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                  <cert.icon className={`w-8 h-8 ${cert.color}`} />
                 </div>
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 h-40 flex items-center justify-center border border-white/20">
-                  <Leaf className="w-20 h-20 text-green-400" />
-                </div>
+                <h4 className="font-bold text-white text-lg mb-2">✔ {cert.title}</h4>
+                <p className="text-gray-300 text-sm leading-relaxed">{cert.desc}</p>
               </div>
-              <div className="space-y-4 mt-8">
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 h-40 flex items-center justify-center border border-white/20">
-                  <Shield className="w-20 h-20 text-blue-400" />
-                </div>
-                <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 h-32 flex items-center justify-center border border-white/20">
-                  <CheckCircle className="w-16 h-16 text-emerald-400" />
-                </div>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
