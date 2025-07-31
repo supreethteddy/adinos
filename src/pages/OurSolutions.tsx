@@ -148,7 +148,7 @@ const OurSolutions = () => {
       <section className="relative py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 leading-tight">
               <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
                 Our Solutions
               </span>
@@ -188,7 +188,7 @@ const OurSolutions = () => {
                 <div className={`w-20 h-20 rounded-lg bg-gradient-to-r ${solution.gradient} flex items-center justify-center mx-auto mb-6`}>
                   <solution.icon className="h-10 w-10 text-white" />
                 </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-800 mb-4">{solution.title}</h2>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-800 mb-4">{solution.title}</h2>
                 <p className="text-xl text-slate-600">{solution.description}</p>
               </div>
 

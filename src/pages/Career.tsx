@@ -103,7 +103,7 @@ const Career = () => {
                   <span className="text-lg font-medium">Careers at Adinos</span>
                 </div>
                 
-                <h1 className="text-5xl lg:text-7xl font-bold mb-8 leading-tight">
+                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-8 leading-tight">
                   <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
                     Join the
                   </span>
@@ -117,7 +117,7 @@ const Career = () => {
                   </span>
                 </h1>
                 
-                <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed">
+                <p className="text-lg sm:text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed">
                   Where Purpose Meets Progress, and Your Career Shapes the Future
                 </p>
                 
@@ -162,7 +162,7 @@ const Career = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-4">Our Culture</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-adinos-navy mb-4">Our Culture</h2>
             <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               At Adinos, we believe that the best work happens when people feel valued, challenged, and inspired.
@@ -263,7 +263,7 @@ const Career = () => {
 
         <div className="relative z-10 container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-white mb-6">Why Choose Adinos?</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">Why Choose Adinos?</h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
               Be part of a team that's redefining what it means to be a responsible industry leader.
             </p>
@@ -307,7 +307,7 @@ const Career = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-4">Your Journey Awaits</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-adinos-navy mb-4">Your Journey Awaits</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Ready to make an impact? Here's how your career at Adinos can unfold.
             </p>
@@ -380,7 +380,7 @@ const Career = () => {
             {/* Main Contact Card */}
             <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-12 border border-white/20 shadow-2xl">
               <div className="mb-8">
-                <h2 className="text-5xl font-bold text-white mb-6">Get in Touch</h2>
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">Get in Touch</h2>
                 <div className="w-24 h-1 bg-adinos-green mx-auto mb-8"></div>
               </div>
 

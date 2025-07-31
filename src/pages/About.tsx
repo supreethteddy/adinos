@@ -114,7 +114,7 @@ const About = () => {
                   <span className="text-sm font-medium">About Adinos</span>
                 </div>
                 
-                <h1 className="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
                   <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
                     Molecules in
                   </span>
@@ -124,7 +124,7 @@ const About = () => {
                   </span>
                 </h1>
                 
-                <h2 className="text-xl lg:text-2xl mb-8 text-gray-300">
+                <h2 className="text-lg sm:text-xl lg:text-2xl mb-8 text-gray-300">
                   Powering Industry with Purpose
                 </h2>
                 
@@ -180,7 +180,7 @@ const About = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="bg-gradient-to-br from-blue-50 to-green-50 p-8 rounded-3xl">
-                <h2 className="text-4xl font-bold text-adinos-navy mb-6">Excellence Through Innovation</h2>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-adinos-navy mb-6">Excellence Through Innovation</h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   Our processes are built on world class standards — <span className="font-semibold text-adinos-green">API, ISO, ASTM</span>, 
                   and leading European benchmarks — ensuring every solution we deliver meets the highest levels of safety, 
@@ -276,7 +276,7 @@ const About = () => {
 
         <div className="relative z-10 container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-white mb-4">Our Direction</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Our Direction</h2>
             <div className="w-24 h-1 bg-adinos-green mx-auto"></div>
           </div>
 
@@ -289,7 +289,7 @@ const About = () => {
                   <div className="w-20 h-20 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Globe className="w-10 h-10 text-white" />
                   </div>
-                  <h3 className="text-3xl font-bold text-white mb-2">🌍 Vision</h3>
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2">🌍 Vision</h3>
                   <div className="w-16 h-1 bg-blue-400 mx-auto"></div>
                 </div>
                 <p className="text-xl text-gray-200 leading-relaxed">

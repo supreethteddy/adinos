@@ -160,17 +160,17 @@ const FuelSolutions = () => {
             </Button>
             
             
-            <h1 className="text-6xl lg:text-8xl font-bold mb-12 leading-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-8xl font-bold mb-12 leading-tight">
               <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-fade-in">
                 Renewable Fuels
               </span>
               <br />
-              <span className="text-white/90 text-4xl lg:text-5xl">
+              <span className="text-white/90 text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
                 for a Sustainable Future
               </span>
             </h1>
             
-            <p className="text-xl lg:text-2xl mb-12 text-gray-300 leading-relaxed max-w-4xl mx-auto">
+            <p className="text-lg sm:text-xl lg:text-2xl mb-12 text-gray-300 leading-relaxed max-w-4xl mx-auto">
               At Adinos, we craft biofuels that serve more than energy — they serve the planet. Designed to lower emissions and reduce carbon footprint, our fuels help industries move forward sustainably, without compromising performance.
             </p>
 
@@ -195,7 +195,7 @@ const FuelSolutions = () => {
               </div>
               
               <div className="space-y-8">
-                <h2 className="text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
                   <span className="bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text text-transparent">
                     Nature's Power
                   </span>
@@ -235,7 +235,7 @@ const FuelSolutions = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-20">
-            <h2 className="text-6xl font-bold text-adinos-navy mb-8">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
               <span className="bg-gradient-to-r from-adinos-navy to-blue-600 bg-clip-text text-transparent">
                 Renewable Fuel Products
               </span>
@@ -281,7 +281,7 @@ const FuelSolutions = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-20">
-            <h2 className="text-6xl font-bold text-adinos-navy mb-8">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
               <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
                 Advanced Fuel Additives
               </span>
@@ -348,7 +348,7 @@ const FuelSolutions = () => {
               </div>
               
               <div className="text-white space-y-8">
-                <h2 className="text-5xl lg:text-6xl font-bold mb-8">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
                   <span className="bg-gradient-to-r from-adinos-green to-emerald-400 bg-clip-text text-transparent">
                     Transform Your
                   </span>

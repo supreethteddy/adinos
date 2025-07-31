@@ -39,7 +39,7 @@ const Sustainability = () => {
         <div className="absolute inset-0 bg-black/20" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 leading-tight">
               <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent">
                 Sustainability at the Core
               </span>
@@ -60,7 +60,7 @@ const Sustainability = () => {
           <div className="max-w-4xl mx-auto text-center">
             <div className="flex items-center justify-center mb-6">
               <Recycle className="h-16 w-16 text-green-600 mr-4" />
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-800">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-800">
                 ♻️ Adinos ReLoop — Circular Thinking. In Motion.
               </h2>
             </div>
@@ -86,7 +86,7 @@ const Sustainability = () => {
             <div className="text-center mb-12">
               <div className="flex items-center justify-center mb-6">
                 <Recycle className="h-12 w-12 text-green-600 mr-4" />
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-800">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-800">
                   🛢️ Adinos ReLoop = Circular Packaging
                 </h2>
               </div>

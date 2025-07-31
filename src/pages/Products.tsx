@@ -101,15 +101,15 @@ const Products = () => {
           <div className="max-w-4xl mx-auto text-center text-white px-4">
             <div className="mb-8">
               
-              <h1 className="text-5xl lg:text-7xl font-bold mb-8 leading-tight">
-                <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
-                  Adinos Solutions
-                </span>
-              </h1>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
+                Adinos Solutions
+              </span>
+            </h1>
               
-              <p className="text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
-                Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation.
-              </p>
+            <p className="text-lg sm:text-xl lg:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
+              Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation.
+            </p>
             </div>
           </div>
         </div>
@@ -125,7 +125,7 @@ const Products = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-6">Our Product Portfolio</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-adinos-navy mb-6">Our Product Portfolio</h2>
             <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Discover our comprehensive range of solutions designed to meet the evolving needs of modern industries.
@@ -200,7 +200,7 @@ const Products = () => {
 
         <div className="relative z-10 container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center text-white">
-            <h2 className="text-4xl lg:text-5xl font-bold mb-6">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
               Ready to Transform Your Operations?
             </h2>
             <p className="text-xl text-gray-300 mb-8 leading-relaxed">
