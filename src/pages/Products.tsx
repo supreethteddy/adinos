@@ -88,8 +88,8 @@ const Products = () => {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/02f4f459-4eca-468c-8e29-c1d3923b6a45.png"
-            alt="Adinos solutions overview"
+            src="/lovable-uploads/5193919f-8f51-4dd9-8b4e-a6b191920274.png"
+            alt="Adinos fuel station with eco-friendly green environment"
             className="w-full h-full object-cover"
           />
           {/* Dark overlay for text readability */}
