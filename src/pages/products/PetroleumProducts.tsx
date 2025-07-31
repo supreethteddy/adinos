@@ -201,7 +201,7 @@ const PetroleumProducts = () => {
             <img 
               src="/lovable-uploads/7c55ce65-69ba-4756-bfb0-b8188c6c57c5.png"
               alt="Power That Wins The Fight - Adinos GEARON XP320"
-              className="w-full h-auto rounded-3xl shadow-2xl"
+              className="w-3/4 mx-auto h-auto rounded-3xl shadow-2xl"
             />
           </div>
 
