@@ -130,26 +130,6 @@ const Home = () => {
       delay: '0.2s',
       link: '/our-solutions#lubricant'
     },
-    {
-      icon: Beaker,
-      title: 'Industrial & Specialty Chemicals',
-      description: 'From fuel and lubricant additives to critical petrochemical feedstocks, we supply the molecules that enhance performance and enable innovation.',
-      gradient: 'from-purple-600 via-blue-600 to-adinos-navy',
-      cardGradient: 'from-purple-500/20 via-blue-500/15 to-adinos-navy/20',
-      textGradient: 'from-gray-900 to-black',
-      delay: '0.4s',
-      link: '/our-solutions#chemicals'
-    },
-    {
-      icon: Droplet,
-      title: 'Petroleum Products',
-      description: 'Premium base oils and blending components, sourced with technical expertise and delivered with consistent quality worldwide.',
-      gradient: 'from-adinos-navy via-blue-700 to-indigo-600',
-      cardGradient: 'from-adinos-navy/20 via-blue-600/15 to-indigo-500/20',
-      textGradient: 'from-black to-gray-900',
-      delay: '0.6s',
-      link: '/our-solutions#petroleum'
-    },
   ];
 
   const sustainability = [
