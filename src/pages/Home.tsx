@@ -367,14 +367,14 @@ const Home = () => {
                        <div className="relative mb-6">
                          <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-60 transition-opacity duration-500 scale-150`}></div>
                          <div className="relative p-4 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20 group-hover:bg-white/20 group-hover:border-white/40 transition-all duration-500 mx-auto w-fit">
-                           <solution.icon className="w-12 h-12 text-white mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                           <solution.icon className="w-12 h-12 text-gray-800 mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
                          </div>
                        </div>
                        
-                       <h3 className="text-2xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-blue-200 group-hover:bg-clip-text transition-all duration-300 mb-4">
+                       <h3 className="text-2xl font-semibold text-gray-900 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-700 group-hover:bg-clip-text transition-all duration-300 mb-4">
                          {solution.title}
                        </h3>
-                       <p className="text-gray-200 group-hover:text-white transition-colors duration-300 leading-relaxed text-justify">
+                       <p className="text-gray-700 group-hover:text-gray-900 transition-colors duration-300 leading-relaxed text-justify">
                          {solution.description}
                        </p>
                      </div>
