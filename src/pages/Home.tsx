@@ -188,22 +188,17 @@ const Home = () => {
         <div className="absolute bottom-20 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '4s' }}></div>
       </div>
 
-      {/* Hero Section with Responsive Background */}
+      {/* Hero Section with Full Background Image */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        {/* Multi-layered Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-900"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
-        
-        {/* Responsive Background with Sustainability Image */}
+        {/* Full Background Image */}
         <div className="absolute inset-0">
           <img 
             src="/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png"
             alt="Sustainable energy and environmental protection"
-            className="w-full h-full object-cover animate-[zoom-loop_6s_ease-in-out_infinite] scale-100"
+            className="w-full h-full object-cover"
           />
-          {/* Dark overlay for better text visibility */}
-          <div className="absolute inset-0 bg-black/50"></div>
+          {/* Light overlay for text readability */}
+          <div className="absolute inset-0 bg-black/30"></div>
         </div>
 
         {/* Animated Overlay Patterns */}
