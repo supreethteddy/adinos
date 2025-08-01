@@ -476,7 +476,7 @@ const Home = () => {
                {/* Quote below image */}
                <div className="relative group">
                  <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-navy/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                 <p className="relative text-center font-medium text-adinos-navy p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg transition-all duration-300 text-justify leading-relaxed text-lg">
+                 <p className="relative text-center font-medium text-adinos-navy p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg transition-all duration-300 text-justify leading-relaxed text-sm sm:text-base md:text-lg">
                    Wherever your operations are, whatever your scale — Adinos delivers with precision, reliability, and a worldwide presence you can trust.
                  </p>
                </div>
