@@ -651,7 +651,7 @@ const Home = () => {
                   <Heart className="w-12 h-12 text-yellow-500 animate-pulse" />
                   <div className="absolute inset-0 bg-yellow-400/20 rounded-full blur-lg animate-pulse"></div>
                 </div>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
+                <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
                   💛 Jeevanam
                 </h2>
                 <div className="relative">
@@ -665,7 +665,7 @@ const Home = () => {
               </div>
               
               <div className="relative">
-                <h3 className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-transparent bg-gradient-to-r from-gray-700 via-yellow-600 to-orange-600 bg-clip-text font-semibold mb-8">
+                <h3 className="text-2xl md:text-3xl text-transparent bg-gradient-to-r from-gray-700 via-yellow-600 to-orange-600 bg-clip-text font-semibold mb-8">
                   Dignity in Every Moment
                 </h3>
                 <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 rounded-full"></div>
