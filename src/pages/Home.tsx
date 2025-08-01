@@ -486,7 +486,7 @@ const Home = () => {
              <div className="space-y-8">
                <div className="relative group">
                  <div className="absolute -inset-1 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                 <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed text-lg text-gray-700">
+                 <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed text-sm sm:text-base md:text-lg text-gray-700">
                    Adinos is more than a manufacturer — we're your complete solutions partner. We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
                  </p>
                </div>
