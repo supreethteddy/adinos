@@ -3,6 +3,7 @@ import { ChevronRight, Fuel, Wrench, Beaker, Droplet, Recycle, Globe, Zap, Light
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { useIsMobile } from '@/hooks/use-mobile';
+import { useNavigate } from 'react-router-dom';
 import useEmblaCarousel from 'embla-carousel-react';
 import Autoplay from 'embla-carousel-autoplay';
 
@@ -13,6 +14,55 @@ interface VisibilityState {
   sustainability: boolean;
   csr: boolean;
 }
+
+// Banner Carousel Component
+const BannerCarousel = () => {
+  const [emblaRef] = useEmblaCarousel({ loop: true, slidesToScroll: 1 }, [Autoplay({ delay: 5000 })]);
+  
+  // Placeholder banner images - user will provide actual images
+  const bannerImages = [
+    {
+      src: "/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png",
+      alt: "Sustainable energy and environmental protection"
+    },
+    {
+      src: "/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png",
+      alt: "Adinos facility and operations"
+    },
+    {
+      src: "/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png",
+      alt: "Advanced industrial solutions"
+    }
+  ];
+
+  return (
+    <div className="embla absolute inset-0" ref={emblaRef}>
+      <div className="embla__container flex h-full">
+        {bannerImages.map((image, index) => (
+          <div key={index} className="embla__slide flex-none w-full h-full relative">
+            <img 
+              src={image.src}
+              alt={image.alt}
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-black/30"></div>
+          </div>
+        ))}
+      </div>
+      
+      {/* Carousel indicators */}
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex gap-3 z-20">
+        {bannerImages.map((_, index) => (
+          <div 
+            key={index}
+            className="w-3 h-3 rounded-full bg-white/60 border border-white/40 animate-pulse"
+            style={{ animationDelay: `${index * 0.3}s` }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
 
 const JeevanamCarousel = () => {
   const [emblaRef] = useEmblaCarousel({ loop: true, slidesToScroll: 1, containScroll: 'trimSnaps' }, [Autoplay({ delay: 4000 })]);
@@ -44,11 +94,11 @@ const JeevanamCarousel = () => {
     <div className="embla relative overflow-hidden rounded-2xl" ref={emblaRef}>
       <div className="embla__container flex">
         {carouselImages.map((image, index) => (
-          <div key={index} className="embla__slide flex-none w-1/2 px-2">
+          <div key={index} className="embla__slide flex-none w-full sm:w-1/2 px-1 sm:px-2">
             <img 
               src={image.src}
               alt={image.alt}
-              className="w-full h-96 object-cover rounded-xl shadow-xl"
+              className="w-full h-64 sm:h-80 md:h-96 object-cover rounded-xl shadow-xl"
             />
           </div>
         ))}
@@ -69,6 +119,7 @@ const JeevanamCarousel = () => {
 };
 
 const Home = () => {
+  const navigate = useNavigate();
   const [scrollY, setScrollY] = useState(0);
   const isMobile = useIsMobile();
   const [isVisible, setIsVisible] = useState<VisibilityState>({
@@ -118,7 +169,7 @@ const Home = () => {
       cardGradient: 'from-blue-500/20 via-blue-400/15 to-adinos-green/20',
       textGradient: 'from-gray-900 to-black',
       delay: '0s',
-      link: '/our-solutions#fuel'
+      link: '/products/fuel-solutions'
     },
     {
       icon: Wrench,
@@ -128,7 +179,27 @@ const Home = () => {
       cardGradient: 'from-adinos-green/20 via-emerald-400/15 to-teal-500/20',
       textGradient: 'from-black to-gray-900',
       delay: '0.2s',
-      link: '/our-solutions#lubricant'
+      link: '/products/lubricant-solutions'
+    },
+    {
+      icon: Beaker,
+      title: 'Industrial & Specialty Chemicals',
+      description: 'Advanced additives for performance and reliability, engineered to meet stringent global standards.',
+      gradient: 'from-purple-600 via-violet-500 to-indigo-600',
+      cardGradient: 'from-purple-500/20 via-violet-400/15 to-indigo-500/20',
+      textGradient: 'from-gray-900 to-black',
+      delay: '0.4s',
+      link: '/products/industrial-chemicals'
+    },
+    {
+      icon: Droplet,
+      title: 'Petroleum Products',
+      description: 'Premium petroleum components sourced globally, forming the backbone of high-quality fuels and lubricants.',
+      gradient: 'from-orange-600 via-red-500 to-pink-600',
+      cardGradient: 'from-orange-500/20 via-red-400/15 to-pink-500/20',
+      textGradient: 'from-gray-900 to-black',
+      delay: '0.6s',
+      link: '/products/petroleum-products'
     },
   ];
 
@@ -168,18 +239,10 @@ const Home = () => {
         <div className="absolute bottom-20 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '4s' }}></div>
       </div>
 
-      {/* Hero Section with Full Background Image */}
+      {/* Hero Section with Banner Carousel */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        {/* Full Background Image */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png"
-            alt="Sustainable energy and environmental protection"
-            className="w-full h-full object-cover"
-          />
-          {/* Light overlay for text readability */}
-          <div className="absolute inset-0 bg-black/30"></div>
-        </div>
+        {/* Banner Carousel Background */}
+        <BannerCarousel />
 
         {/* Animated Overlay Patterns */}
         <div className="absolute inset-0 bg-black/50">
@@ -279,8 +342,8 @@ const Home = () => {
               {/* Enhanced image frame */}
               <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
                 <img 
-                  src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
-                  alt="Adinos facility"
+                  src="/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png"
+                  alt="Adinos global operations and solutions"
                   className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
                 />
                 {/* Corner decorations */}
@@ -336,12 +399,13 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Enhanced Solutions Grid - 2x2 Layout (2 rows, 2 columns) */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Enhanced Solutions Grid - 2x2 Layout with Icons and Clickable Links */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {solutions.map((solution, index) => (
               <div
                 key={index}
-                className={`group relative transform transition-all duration-1000 ${
+                onClick={() => navigate(solution.link)}
+                className={`group relative transform transition-all duration-1000 cursor-pointer ${
                   isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-20 opacity-0 scale-95'
                 }`}
                 style={{ transitionDelay: `${0.1 + index * 0.15}s` }}
@@ -353,34 +417,20 @@ const Home = () => {
                 ></div>
                 
                 {/* Enhanced card with improved hover effects */}
-                <Card className={`relative overflow-hidden bg-gradient-to-br ${solution.cardGradient} backdrop-blur-xl border border-white/10 group-hover:border-white/30 shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-110 group-hover:-translate-y-4 group-hover:rotate-1 cursor-pointer h-full`}>
+                <Card className={`relative overflow-hidden bg-gradient-to-br ${solution.cardGradient} backdrop-blur-xl border border-white/10 group-hover:border-white/30 shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105 group-hover:-translate-y-4 group-hover:rotate-1 h-full`}>
                   {/* Enhanced gradient border */}
                   <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} opacity-0 group-hover:opacity-30 transition-opacity duration-500 rounded-lg`}></div>
                   
                   {/* Enhanced shine effect */}
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-lg"></div>
                   
-                  <CardContent className="p-8 relative z-10 h-full flex flex-col justify-between">
-                     {/* Single Large Image */}
-                     <div className="mb-8">
-                       <div className="relative group/img overflow-hidden rounded-xl">
-                         <img 
-                           src={index === 0 ? "/lovable-uploads/0e9a83b4-0434-4e25-97aa-3831fef61001.png" : 
-                                index === 1 ? "/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png" :
-                                index === 2 ? "/lovable-uploads/90a1eba5-ab1e-43a0-96ff-32c714c71ee0.png" :
-                                "/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"}
-                           alt={`${solution.title} image`}
-                           className="w-full h-80 object-cover transition-transform duration-500 group-hover/img:scale-110"
-                         />
-                       </div>
-                     </div>
-
-                     {/* Icon and Title Section */}
+                  <CardContent className="p-6 relative z-10 h-full flex flex-col justify-between">
+                     {/* Icon Section - Using pictograms instead of large images */}
                      <div className="text-center mb-6">
                        <div className="relative mb-6">
                          <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-60 transition-opacity duration-500 scale-150`}></div>
-                         <div className="relative p-4 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20 group-hover:bg-white/20 group-hover:border-white/40 transition-all duration-500 mx-auto w-fit">
-                           <solution.icon className="w-12 h-12 text-gray-800 mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                         <div className="relative p-6 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20 group-hover:bg-white/20 group-hover:border-white/40 transition-all duration-500 mx-auto w-fit">
+                           <solution.icon className="w-16 h-16 text-gray-800 mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
                          </div>
                        </div>
                        
@@ -393,11 +443,15 @@ const Home = () => {
                      </div>
                     
                     {/* Enhanced button */}
-                    <div className="mt-6">
+                    <div className="mt-auto">
                        <Button 
                          variant="outline"
                          size="sm"
-                         className="group/btn relative bg-adinos-green hover:bg-emerald-600 border-adinos-green hover:border-emerald-600 text-white hover:text-white transition-all duration-300 hover:scale-105 overflow-hidden"
+                         onClick={(e) => {
+                           e.stopPropagation();
+                           navigate(solution.link);
+                         }}
+                         className="group/btn relative bg-adinos-green hover:bg-emerald-600 border-adinos-green hover:border-emerald-600 text-white hover:text-white transition-all duration-300 hover:scale-105 overflow-hidden w-full"
                        >
                          <span className="absolute inset-0 bg-gradient-to-r from-white/10 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></span>
                          <span className="relative z-10 text-white">Explore Products</span>
@@ -447,42 +501,9 @@ const Home = () => {
              </h2>
            </div>
 
-           {/* Two Container Layout */}
-           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-             {/* Left Container - Image + Quote */}
-             <div className="space-y-8">
-               <div className="relative group">
-                 {/* Enhanced floating elements */}
-                 <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-full blur-xl animate-float"></div>
-                 <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-adinos-green/15 to-blue-600/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
-                 
-                 <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
-                 
-                 {/* Enhanced image frame */}
-                 <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
-                   <img 
-                     src="/lovable-uploads/96d5f7d7-7248-4059-9273-6c986e077ed6.png"
-                     alt="Adinos sustainability - logo in water droplet over natural environment"
-                     className="relative rounded-2xl shadow-2xl w-full h-[36rem] object-cover transform group-hover:scale-105 group-hover:-rotate-1 transition-all duration-700"
-                   />
-                   {/* Corner decorations */}
-                   <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-navy rounded-tl-lg"></div>
-                   <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-adinos-green rounded-tr-lg"></div>
-                   <div className="absolute bottom-4 left-4 w-6 h-6 border-l-3 border-b-3 border-adinos-green rounded-bl-lg"></div>
-                   <div className="absolute bottom-4 right-4 w-6 h-6 border-r-3 border-b-3 border-adinos-navy rounded-br-lg"></div>
-                 </div>
-               </div>
-               
-               {/* Quote below image */}
-               <div className="relative group">
-                 <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-navy/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                 <p className="relative text-center font-medium text-adinos-navy p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg transition-all duration-300 text-justify leading-relaxed text-sm sm:text-base md:text-lg">
-                   Wherever your operations are, whatever your scale — Adinos delivers with precision, reliability, and a worldwide presence you can trust.
-                 </p>
-               </div>
-             </div>
-
-             {/* Right Container - Description + Points */}
+           {/* Single Container Layout - Content Only */}
+           <div className="max-w-4xl mx-auto">
+             {/* Description + Points */}
              <div className="space-y-8">
                <div className="relative group">
                  <div className="absolute -inset-1 bg-gradient-to-r from-adinos-navy/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
