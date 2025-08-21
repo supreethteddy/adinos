@@ -135,15 +135,15 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             ? 'max-h-[500px] opacity-100' 
             : 'max-h-0 opacity-0 overflow-hidden'
         }`}>
-          <nav className="bg-white border-t border-gray-200 px-4 py-2">
+          <nav className="bg-background border-t border-border px-4 py-2">
             {navigation.map((item) => (
               <div key={item.name}>
                 <Link
                   to={item.href}
-                  className={`block py-3 px-2 font-medium transition-colors duration-200 border-b border-gray-100 ${
+                  className={`block py-3 px-2 font-medium transition-colors duration-200 border-b border-border/50 ${
                     isActive(item.href) || (item.hasDropdown && location.pathname.startsWith('/products/'))
-                      ? 'text-adinos-green bg-green-50'
-                      : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                      ? 'text-adinos-green bg-accent'
+                      : 'text-adinos-navy hover:text-adinos-green hover:bg-accent/50'
                   }`}
                   onClick={closeMobileMenu}
                 >
@@ -155,10 +155,10 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                       <Link
                         key={subItem.name}
                         to={subItem.href}
-                        className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-gray-50 last:border-b-0 ${
+                        className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 last:border-b-0 ${
                           isActive(subItem.href)
-                            ? 'text-adinos-green bg-green-50'
-                            : 'text-gray-600 hover:text-adinos-green hover:bg-gray-50'
+                            ? 'text-adinos-green bg-accent'
+                            : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'
                         }`}
                         onClick={closeMobileMenu}
                       >
