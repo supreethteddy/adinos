@@ -22,21 +22,21 @@ const BannerCarousel = () => {
   
   const bannerSlides = [
     {
-      image: "/lovable-uploads/986f55b2-a8a9-4347-85c5-a0b6e564382f.png",
+      image: "/lovable-uploads/0f2c5f01-81d0-409d-8e8b-24874c748b81.png",
       title: "Progress Meets Purpose",
       subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength.",
       description: "With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
       alt: "Plant banner - Sustainable energy and environmental protection"
     },
     {
-      image: "/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png",
+      image: "/lovable-uploads/2730d2e4-aa38-435b-ac5f-70169b3e09e2.png",
       title: "Now is the time to take action — together.",
       subtitle: "From farm to fuel, our renewable biodiesel cuts emissions, reduces dependency on fossil fuels, and powers a cleaner tomorrow.",
       description: "",
       alt: "Fuel banner - Renewable biodiesel solutions"
     },
     {
-      image: "/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png",
+      image: "/lovable-uploads/3b5dfd05-6ff9-4c94-9cbf-4740f730d8cc.png",
       title: "Performance that protects — for today and tomorrow.",
       subtitle: "",
       description: "",
@@ -245,7 +245,7 @@ const Home = () => {
     {
       icon: Beaker,
       title: 'Industrial & Specialty Chemicals',
-      description: 'Advanced additives for performance and reliability, engineered to meet stringent global standards.',
+      description: 'From fuel and lubricant additives to critical petrochemical feedstocks, we supply the molecules that enhance performance and enable innovation.',
       gradient: 'from-purple-600 via-violet-500 to-indigo-600',
       cardGradient: 'from-purple-500/20 via-violet-400/15 to-indigo-500/20',
       textGradient: 'from-gray-900 to-black',
@@ -255,7 +255,7 @@ const Home = () => {
     {
       icon: Droplet,
       title: 'Petroleum Products',
-      description: 'Premium petroleum components sourced globally, forming the backbone of high-quality fuels and lubricants.',
+      description: 'Premium base oils and blending components, sourced with technical expertise and delivered with consistent quality worldwide.',
       gradient: 'from-orange-600 via-red-500 to-pink-600',
       cardGradient: 'from-orange-500/20 via-red-400/15 to-pink-500/20',
       textGradient: 'from-gray-900 to-black',
@@ -342,12 +342,19 @@ const Home = () => {
               </div>
               
               <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
-                Company Snapshot
+                🌍 At Adinos, Progress Meets Purpose
               </h2>
               
               <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
                 <div className="relative group">
                   <div className="absolute -inset-1 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed">
+                    We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
+                  </p>
+                </div>
+                
+                <div className="relative group">
+                  <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed">
                     With a global presence, in-house technical expertise, and our circular initiative — 
                     <span className="font-semibold text-adinos-green"> Adinos ReLoop</span> — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
@@ -356,7 +363,7 @@ const Home = () => {
                 
                 <div className="relative group">
                   <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed font-medium text-adinos-navy">
+                  <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed font-medium text-adinos-green">
                     Because progress matters most when it respects the planet.
                   </p>
                 </div>
@@ -372,7 +379,7 @@ const Home = () => {
               {/* Enhanced image frame */}
               <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
                 <img 
-                  src="/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png"
+                  src="/lovable-uploads/231ab981-06e0-4c14-bc3a-bdccacc5e372.png"
                   alt="Adinos global operations and solutions"
                   className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
                 />
@@ -416,7 +423,7 @@ const Home = () => {
             <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-tight transform transition-all duration-1000 animate-gradient-x ${
               isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
             }`}>
-              Solutions Driving the Future
+              ✅ Solutions Driving the Future
             </h2>
             
             <div className="relative">
@@ -526,9 +533,9 @@ const Home = () => {
                <div className="w-12 h-1 bg-gradient-to-r from-adinos-green to-adinos-navy rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
              </div>
              
-              <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
-               One Roof. One Partner. Worldwide Reach.
-             </h2>
+               <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
+                🌐 One Roof. One Partner. Worldwide Reach.
+              </h2>
            </div>
 
            {/* Single Container Layout - Content Only */}
@@ -597,7 +604,7 @@ const Home = () => {
               <Recycle className="w-8 h-8 text-teal-400 animate-float" style={{ animationDelay: '1s' }} />
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-transparent bg-gradient-to-r from-white via-green-200 to-emerald-400 bg-clip-text mb-6 leading-tight">
-              Sustainability at Our Core
+              SUSTAINABILITY AT OUR CORE
             </h2>
             <div className="relative">
               <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed text-justify">

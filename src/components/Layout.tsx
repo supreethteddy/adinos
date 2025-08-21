@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Menu, X } from 'lucide-react';
+import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Menu, X, ChevronDown } from 'lucide-react';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -10,11 +10,23 @@ interface LayoutProps {
 const Layout: React.FC<LayoutProps> = ({ children }) => {
   const location = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isProductsOpen, setIsProductsOpen] = useState(false);
 
   const navigation = [
     { name: 'Home', href: '/' },
     { name: 'About Us', href: '/about' },
-    { name: 'Products', href: '/products' },
+    { 
+      name: 'Products', 
+      href: '/products',
+      hasDropdown: true,
+      subItems: [
+        { name: 'Fuel Solutions', href: '/products/fuel-solutions' },
+        { name: 'Lubricant Solutions', href: '/products/lubricant-solutions' },
+        { name: 'Industrial & Specialty Chemicals', href: '/products/industrial-chemicals' },
+        { name: 'Petroleum Products', href: '/products/petroleum-products' },
+      ]
+    },
+    { name: 'Sustainable Initiatives', href: '/sustainability' },
     { name: 'Career', href: '/career' },
     { name: 'Contact Us', href: '/contact' },
   ];
@@ -46,17 +58,57 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             {/* Desktop Navigation */}
             <nav className="hidden md:flex space-x-8">
               {navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  to={item.href}
-                  className={`font-medium transition-colors duration-200 ${
-                    isActive(item.href)
-                      ? 'text-adinos-green border-b-2 border-adinos-green'
-                      : 'text-adinos-navy hover:text-adinos-green'
-                  }`}
-                >
-                  {item.name}
-                </Link>
+                <div key={item.name} className="relative">
+                  {item.hasDropdown ? (
+                    <div 
+                      className="relative"
+                      onMouseEnter={() => setIsProductsOpen(true)}
+                      onMouseLeave={() => setIsProductsOpen(false)}
+                    >
+                      <Link
+                        to={item.href}
+                        className={`font-medium transition-colors duration-200 flex items-center ${
+                          isActive(item.href) || location.pathname.startsWith('/products/')
+                            ? 'text-adinos-green border-b-2 border-adinos-green'
+                            : 'text-adinos-navy hover:text-adinos-green'
+                        }`}
+                      >
+                        {item.name}
+                        <ChevronDown className={`ml-1 w-4 h-4 transition-transform duration-200 ${isProductsOpen ? 'rotate-180' : ''}`} />
+                      </Link>
+                      
+                      {/* Dropdown Menu */}
+                      <div className={`absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-gray-200 py-2 transition-all duration-200 ${
+                        isProductsOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
+                      }`}>
+                        {item.subItems?.map((subItem) => (
+                          <Link
+                            key={subItem.name}
+                            to={subItem.href}
+                            className={`block px-4 py-2 text-sm transition-colors duration-200 ${
+                              isActive(subItem.href)
+                                ? 'text-adinos-green bg-green-50'
+                                : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                            }`}
+                          >
+                            {subItem.name}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  ) : (
+                    <Link
+                      to={item.href}
+                      className={`font-medium transition-colors duration-200 ${
+                        isActive(item.href)
+                          ? 'text-adinos-green border-b-2 border-adinos-green'
+                          : 'text-adinos-navy hover:text-adinos-green'
+                      }`}
+                    >
+                      {item.name}
+                    </Link>
+                  )}
+                </div>
               ))}
             </nav>
 
@@ -80,23 +132,42 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {/* Mobile Navigation Menu */}
         <div className={`md:hidden transition-all duration-300 ease-in-out ${
           isMobileMenuOpen 
-            ? 'max-h-96 opacity-100' 
+            ? 'max-h-[500px] opacity-100' 
             : 'max-h-0 opacity-0 overflow-hidden'
         }`}>
           <nav className="bg-white border-t border-gray-200 px-4 py-2">
             {navigation.map((item) => (
-              <Link
-                key={item.name}
-                to={item.href}
-                className={`block py-3 px-2 font-medium transition-colors duration-200 border-b border-gray-100 last:border-b-0 ${
-                  isActive(item.href)
-                    ? 'text-adinos-green bg-green-50'
-                    : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
-                }`}
-                onClick={closeMobileMenu}
-              >
-                {item.name}
-              </Link>
+              <div key={item.name}>
+                <Link
+                  to={item.href}
+                  className={`block py-3 px-2 font-medium transition-colors duration-200 border-b border-gray-100 ${
+                    isActive(item.href) || (item.hasDropdown && location.pathname.startsWith('/products/'))
+                      ? 'text-adinos-green bg-green-50'
+                      : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                  }`}
+                  onClick={closeMobileMenu}
+                >
+                  {item.name}
+                </Link>
+                {item.hasDropdown && item.subItems && (
+                  <div className="pl-4">
+                    {item.subItems.map((subItem) => (
+                      <Link
+                        key={subItem.name}
+                        to={subItem.href}
+                        className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-gray-50 last:border-b-0 ${
+                          isActive(subItem.href)
+                            ? 'text-adinos-green bg-green-50'
+                            : 'text-gray-600 hover:text-adinos-green hover:bg-gray-50'
+                        }`}
+                        onClick={closeMobileMenu}
+                      >
+                        {subItem.name}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
             ))}
           </nav>
         </div>
@@ -129,8 +200,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 />
               </div>
               <p className="text-gray-300 mb-4">
-                Powering Progress, Sustaining the Planet. Smart energy, advanced chemicals, 
-                and sustainable systems — delivered globally, with purpose.
+                Adinos Newgen LLP - Molecules in Momentum. Powering industry with purpose through sustainable fuels, advanced lubricants, and specialty chemicals.
               </p>
               <div className="flex space-x-4">
                 <Facebook className="w-5 h-5 hover:text-adinos-green cursor-pointer transition-colors" />
@@ -161,17 +231,17 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             <div>
               <h4 className="text-lg font-semibold mb-4">Contact</h4>
               <div className="space-y-2 text-gray-300">
-                <div className="flex items-center">
-                  <MapPin className="w-4 h-4 mr-2" />
+                <div className="flex items-start">
+                  <MapPin className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
                   <span className="text-sm">E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802</span>
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-4 h-4 mr-2" />
-                  <span className="text-sm">+91 98203 86287</span>
+                  <a href="tel:+919820386287" className="text-sm hover:text-adinas-green transition-colors">+91 98203 86287</a>
                 </div>
                 <div className="flex items-center">
                   <Mail className="w-4 h-4 mr-2" />
-                  <span className="text-sm">connect@adinosnewgen.com</span>
+                  <a href="mailto:connect@adinosnewgen.com" className="text-sm hover:text-adinas-green transition-colors">connect@adinosnewgen.com</a>
                 </div>
               </div>
             </div>
