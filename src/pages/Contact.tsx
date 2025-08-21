@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Users, Target, Sparkles, Clock, Globe, ArrowRight } from 'lucide-react';
+import GoogleMap from '@/components/GoogleMap';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -364,62 +365,44 @@ const Contact = () => {
           </div>
 
           <div className="max-w-6xl mx-auto">
-            <Card className="shadow-2xl border-0 overflow-hidden">
-              <CardContent className="p-0">
-                {/* Map Placeholder */}
-                <div className="relative h-96 bg-gradient-to-br from-adinos-navy/10 to-adinos-green/10 flex items-center justify-center">
-                  <div className="text-center">
-                    <MapPin className="w-16 h-16 mx-auto mb-4 text-adinos-green" />
-                    <h3 className="text-2xl font-bold text-adinos-navy mb-2">Interactive Map</h3>
-                    <p className="text-gray-600 mb-4 text-lg font-medium">
-                      E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
-                    </p>
-                    <p className="text-sm text-gray-500 max-w-md mx-auto">
-                      To display an interactive map, you'll need to integrate with a mapping service like Mapbox or Google Maps
-                    </p>
-                  </div>
-                  
-                  {/* Location marker animation */}
-                  <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-                    <div className="w-6 h-6 bg-adinos-green rounded-full animate-ping opacity-75"></div>
-                    <div className="absolute top-0 left-0 w-6 h-6 bg-adinos-green rounded-full"></div>
-                  </div>
-                </div>
+            <GoogleMap 
+              address="E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802"
+              title="Adinos Newgen LLP"
+              coordinates={{ lat: 18.6161, lng: 73.7286 }}
+            />
                 
-                {/* Location Details */}
-                <div className="p-8 bg-gradient-to-br from-blue-50 to-green-50">
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div className="text-center">
-                      <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center mx-auto mb-4">
-                        <MapPin className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-adinos-navy mb-2">Address</h4>
-                      <p className="text-gray-600">
-                        E47, MIDC, Daund,<br />Kurkumbh MIDC, Pune – 413802
-                      </p>
-                    </div>
-                    <div className="text-center">
-                      <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center mx-auto mb-4">
-                        <Mail className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-adinos-navy mb-2">Contact</h4>
-                      <p className="text-gray-600">
-                        connect@adinosnewgen.com
-                      </p>
-                    </div>
-                    <div className="text-center">
-                      <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center mx-auto mb-4">
-                        <Building2 className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-adinos-navy mb-2">Industrial Zone</h4>
-                      <p className="text-gray-600">
-                        MIDC Industrial Area
-                      </p>
-                    </div>
+            {/* Location Details */}
+            <div className="mt-8 p-8 bg-gradient-to-br from-blue-50 to-green-50 rounded-lg">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center mx-auto mb-4">
+                    <MapPin className="w-6 h-6 text-white" />
                   </div>
+                  <h4 className="font-bold text-adinos-navy mb-2">Address</h4>
+                  <p className="text-gray-600">
+                    E47, MIDC, Daund,<br />Kurkumbh MIDC, Pune – 413802
+                  </p>
                 </div>
-              </CardContent>
-            </Card>
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center mx-auto mb-4">
+                    <Mail className="w-6 h-6 text-white" />
+                  </div>
+                  <h4 className="font-bold text-adinos-navy mb-2">Contact</h4>
+                  <p className="text-gray-600">
+                    connect@adinosnewgen.com
+                  </p>
+                </div>
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-adinos-green rounded-xl flex items-center justify-center mx-auto mb-4">
+                    <Building2 className="w-6 h-6 text-white" />
+                  </div>
+                  <h4 className="font-bold text-adinos-navy mb-2">Industrial Zone</h4>
+                  <p className="text-gray-600">
+                    MIDC Industrial Area
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
