@@ -51,7 +51,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <img 
                 src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
                 alt="Adinos Logo" 
-                className="h-12 w-auto"
+                className="h-16 w-auto"
               />
             </Link>
             
@@ -196,7 +196,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 <img 
                   src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
                   alt="Adinos Logo" 
-                  className="h-10 w-auto mr-3"
+                  className="h-12 w-auto mr-3"
                 />
               </div>
               <p className="text-gray-300 mb-4">
