@@ -22,25 +22,25 @@ const BannerCarousel = () => {
   
   const bannerSlides = [
     {
-      image: "/lovable-uploads/0f2c5f01-81d0-409d-8e8b-24874c748b81.png",
-      title: "Progress Meets Purpose",
-      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength.",
-      description: "With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
-      alt: "Plant banner - Sustainable energy and environmental protection"
+      image: "/lovable-uploads/4a2a4bd3-524d-45c0-a5af-77f8070ec894.png",
+      title: "Manufacturing Excellence",
+      subtitle: "State-of-the-art facilities delivering premium petroleum products and industrial solutions with uncompromising quality standards.",
+      description: "Our advanced manufacturing infrastructure ensures consistent, reliable production that meets global industry demands.",
+      alt: "Adinos industrial facility - Manufacturing excellence"
     },
     {
-      image: "/lovable-uploads/2730d2e4-aa38-435b-ac5f-70169b3e09e2.png",
-      title: "Now is the time to take action — together.",
-      subtitle: "From farm to fuel, our renewable biodiesel cuts emissions, reduces dependency on fossil fuels, and powers a cleaner tomorrow.",
-      description: "",
-      alt: "Fuel banner - Renewable biodiesel solutions"
+      image: "/lovable-uploads/052a37aa-75fc-40f5-8ffb-4c25ae1bb162.png",
+      title: "Sustainability at Our Core",
+      subtitle: "Protecting our planet through innovative green solutions and responsible manufacturing practices.",
+      description: "Every drop counts towards a sustainable future - where environmental stewardship meets industrial progress.",
+      alt: "Sustainability banner - Environmental protection and green solutions"
     },
     {
-      image: "/lovable-uploads/3b5dfd05-6ff9-4c94-9cbf-4740f730d8cc.png",
-      title: "Performance that protects — for today and tomorrow.",
-      subtitle: "",
-      description: "",
-      alt: "Lubricants banner - High performance solutions"
+      image: "/lovable-uploads/f087fd28-2879-43f9-8290-510c17808d5b.png",
+      title: "Power That Wins The Fight",
+      subtitle: "Premium lubricants and performance solutions engineered to deliver superior protection and efficiency.",
+      description: "Experience the difference with ADINOS GEARON - where advanced technology meets unmatched performance.",
+      alt: "Adinos premium lubricants - Power that wins the fight"
     }
   ];
 
