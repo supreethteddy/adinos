@@ -320,7 +320,7 @@ const About = () => {
         </div>
       </section>
 
-{/* Core Values - Masonry Style Layout */}
+{/* Core Values - Clean Grid Layout */}
       <section 
         id="values"
         data-animate
@@ -330,110 +330,88 @@ const About = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-4">🔷 Our Core Values</h2>
+            <h2 className="text-4xl sm:text-5xl font-bold text-adinos-navy mb-4">🔷 Our Core Values</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               These six principles guide how we think, act, and grow — across every molecule we move and every market we serve.
             </p>
           </div>
 
-          {/* Top Row Masonry Layout */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
-            {/* Large Integrity Card */}
-            <div className="lg:col-span-2">
-              <div className="relative h-80 rounded-3xl overflow-hidden group cursor-pointer shadow-xl">
-                <img 
-                  src="/lovable-uploads/ac6af625-618e-41d8-8bbd-87bd0733dc73.png"
-                  alt="Adinos Industrial Facility"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-blue-900/90 via-blue-900/40 to-transparent"></div>
-                <div className="absolute bottom-6 left-6 right-6 text-white">
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="p-2 bg-white/20 backdrop-blur-sm rounded-lg">
-                      <Shield className="w-6 h-6" />
-                    </div>
-                    <h3 className="text-2xl font-bold">🛡️ Integrity That Endures</h3>
-                  </div>
-                  <p className="text-lg leading-relaxed">
-                    Building trust through honest, transparent, and ethical practices in every partnership and transaction.
-                  </p>
+          {/* 6 Core Values Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            {/* Integrity */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Shield className="w-8 h-8 text-white" />
                 </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">🛡️ Integrity That Endures</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Building trust through honest, transparent, and ethical practices in every partnership and transaction.
+                </p>
               </div>
             </div>
 
-            {/* Right Column Stacked Cards */}
-            <div className="space-y-6">
-              {/* Sustainability Card */}
-              <div className="relative h-36 rounded-3xl overflow-hidden group cursor-pointer shadow-lg">
-                <div className="absolute inset-0 bg-gradient-to-br from-adinos-green to-green-600"></div>
-                <div className="relative p-6 text-white h-full flex flex-col justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-2 bg-white/20 rounded-lg">
-                      <Leaf className="w-5 h-5" />
-                    </div>
-                    <h3 className="text-lg font-bold">🌱 Sustainability at the Core</h3>
-                  </div>
-                  <p className="text-sm leading-relaxed">
-                    Environmental responsibility drives every decision, creating solutions that protect our planet for future generations.
-                  </p>
+            {/* Sustainability */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-green-600 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Leaf className="w-8 h-8 text-white" />
                 </div>
-              </div>
-
-              {/* Excellence Card */}
-              <div className="relative h-36 rounded-3xl overflow-hidden group cursor-pointer shadow-lg">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-600 via-pink-500 to-purple-700"></div>
-                <div className="relative p-6 text-white h-full flex flex-col justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-2 bg-white/20 rounded-lg">
-                      <Settings className="w-5 h-5" />
-                    </div>
-                    <h3 className="text-lg font-bold">⚙️ Excellence in Execution</h3>
-                  </div>
-                  <p className="text-sm leading-relaxed">
-                    Delivering world-class quality and precision in manufacturing, sourcing, and service across all operations.
-                  </p>
-                </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">🌱 Sustainability at the Core</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Environmental responsibility drives every decision, creating solutions that protect our planet for future generations.
+                </p>
               </div>
             </div>
-          </div>
 
-          {/* Bottom Row - Three Equal Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {/* Innovation Card */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+            {/* Excellence */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-purple-600 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Settings className="w-8 h-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">⚙️ Excellence in Execution</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Delivering world-class quality and precision in manufacturing, sourcing, and service across all operations.
+                </p>
+              </div>
+            </div>
+
+            {/* Innovation */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
               <div className="text-center">
                 <div className="w-16 h-16 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
                   <Lightbulb className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-adinos-navy mb-4">💡 Innovation That Matters</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Pioneering breakthrough technologies and processes that solve real-world challenges.
+                  Pioneering breakthrough technologies and processes that solve real-world challenges and drive industry progress.
                 </p>
               </div>
             </div>
 
-            {/* HSE Culture Card */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+            {/* HSE Culture */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
               <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-teal-500 to-cyan-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
                   <Shield className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-adinos-navy mb-4">🧯 Uncompromising HSE Culture</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Health, Safety, and Environment are non-negotiable priorities embedded in every aspect.
+                  Health, Safety, and Environment are non-negotiable priorities embedded in every aspect of our operations.
                 </p>
               </div>
             </div>
 
-            {/* World-Class Thinking Card */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+            {/* World-Class Thinking */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
               <div className="text-center">
                 <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
                   <Globe className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">🌍 World-Class Thinking, On-the-Ground Execution</h3>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">🌍 World-Class Thinking</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Global standards and expertise combined with local understanding and service delivery.
+                  Global standards and expertise combined with local understanding and seamless service delivery.
                 </p>
               </div>
             </div>
