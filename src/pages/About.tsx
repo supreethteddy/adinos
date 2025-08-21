@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Target, Eye, Award, Recycle, Shield, Cog, Lightbulb, Globe, Flame, CheckCircle, Factory, Beaker, Leaf, Users, ArrowRight } from 'lucide-react';
+import { Target, Eye, Award, Recycle, Shield, Cog, Settings, Lightbulb, Globe, Flame, CheckCircle, Factory, Beaker, Leaf, Users, ArrowRight } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
@@ -320,7 +320,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Core Values - Masonry Style Layout */}
+{/* Core Values - Masonry Style Layout */}
       <section 
         id="values"
         data-animate
@@ -332,76 +332,111 @@ const About = () => {
           <div className="text-center mb-16">
             <h2 className="text-5xl font-bold text-adinos-navy mb-4">🔷 Our Core Values</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              These principles guide how we think, act, and grow — across every molecule we move and every market we serve.
+              These six principles guide how we think, act, and grow — across every molecule we move and every market we serve.
             </p>
           </div>
 
-          {/* Masonry Layout for Values */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {/* Large Value Card */}
+          {/* Top Row Masonry Layout */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            {/* Large Integrity Card */}
             <div className="lg:col-span-2">
-              <div className="relative h-96 rounded-3xl overflow-hidden group cursor-pointer">
+              <div className="relative h-80 rounded-3xl overflow-hidden group cursor-pointer shadow-xl">
                 <img 
-                  src={coreValues[0].image}
-                  alt={coreValues[0].title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                  src="/lovable-uploads/ac6af625-618e-41d8-8bbd-87bd0733dc73.png"
+                  alt="Adinos Industrial Facility"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-blue-900/90 via-blue-900/50 to-transparent"></div>
-                <div className="absolute bottom-8 left-8 right-8 text-white">
-                  <div className="flex items-center gap-4 mb-4">
-                    <div className="p-3 bg-white/20 backdrop-blur-sm rounded-xl">
-                      <Shield className="w-8 h-8" />
+                <div className="absolute inset-0 bg-gradient-to-t from-blue-900/90 via-blue-900/40 to-transparent"></div>
+                <div className="absolute bottom-6 left-6 right-6 text-white">
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="p-2 bg-white/20 backdrop-blur-sm rounded-lg">
+                      <Shield className="w-6 h-6" />
                     </div>
-                    <h3 className="text-2xl font-bold">🛡️ {coreValues[0].title}</h3>
+                    <h3 className="text-2xl font-bold">🛡️ Integrity That Endures</h3>
                   </div>
-                  <p className="text-lg leading-relaxed">{coreValues[0].description}</p>
+                  <p className="text-lg leading-relaxed">
+                    Building trust through honest, transparent, and ethical practices in every partnership and transaction.
+                  </p>
                 </div>
               </div>
             </div>
 
-            {/* Stacked Value Cards */}
-            <div className="space-y-8">
-              {coreValues.slice(1).map((value, index) => (
-                <div key={index} className="relative h-44 rounded-3xl overflow-hidden group cursor-pointer">
-                  <img 
-                    src={value.image}
-                    alt={value.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
-                  <div className={`absolute inset-0 bg-gradient-to-t ${
-                    index === 0 ? 'from-green-900/90 to-green-900/30' : 'from-purple-900/90 to-purple-900/30'
-                  }`}></div>
-                  <div className="absolute bottom-4 left-4 right-4 text-white">
-                    <div className="flex items-center gap-2 mb-2">
-                      <value.icon className="w-6 h-6" />
-                      <h3 className="text-lg font-bold">
-                        {index === 0 ? '🌱' : '⚙️'} {value.title}
-                      </h3>
+            {/* Right Column Stacked Cards */}
+            <div className="space-y-6">
+              {/* Sustainability Card */}
+              <div className="relative h-36 rounded-3xl overflow-hidden group cursor-pointer shadow-lg">
+                <div className="absolute inset-0 bg-gradient-to-br from-adinos-green to-green-600"></div>
+                <div className="relative p-6 text-white h-full flex flex-col justify-between">
+                  <div className="flex items-center gap-3">
+                    <div className="p-2 bg-white/20 rounded-lg">
+                      <Leaf className="w-5 h-5" />
                     </div>
-                    <p className="text-sm leading-relaxed line-clamp-2">{value.description}</p>
+                    <h3 className="text-lg font-bold">🌱 Sustainability at the Core</h3>
                   </div>
+                  <p className="text-sm leading-relaxed">
+                    Environmental responsibility drives every decision, creating solutions that protect our planet for future generations.
+                  </p>
                 </div>
-              ))}
+              </div>
+
+              {/* Excellence Card */}
+              <div className="relative h-36 rounded-3xl overflow-hidden group cursor-pointer shadow-lg">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-600 via-pink-500 to-purple-700"></div>
+                <div className="relative p-6 text-white h-full flex flex-col justify-between">
+                  <div className="flex items-center gap-3">
+                    <div className="p-2 bg-white/20 rounded-lg">
+                      <Settings className="w-5 h-5" />
+                    </div>
+                    <h3 className="text-lg font-bold">⚙️ Excellence in Execution</h3>
+                  </div>
+                  <p className="text-sm leading-relaxed">
+                    Delivering world-class quality and precision in manufacturing, sourcing, and service across all operations.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
-          {/* Bottom Row Values */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
-            {[
-              { icon: Lightbulb, title: '💡 Innovation That Matters', desc: 'Pioneering breakthrough technologies and processes that solve real-world challenges.' },
-              { icon: Shield, title: '🧯 Uncompromising HSE Culture', desc: 'Health, Safety, and Environment are non-negotiable priorities embedded in every aspect.' },
-              { icon: Globe, title: '🌍 World-Class Thinking', desc: 'Global standards and expertise combined with local understanding and service delivery.' }
-            ].map((item, index) => (
-              <div key={index} className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                    <item.icon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-xl font-bold text-adinos-navy mb-4">{item.title}</h3>
-                  <p className="text-gray-600 leading-relaxed">{item.desc}</p>
+          {/* Bottom Row - Three Equal Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Innovation Card */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Lightbulb className="w-8 h-8 text-white" />
                 </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">💡 Innovation That Matters</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Pioneering breakthrough technologies and processes that solve real-world challenges.
+                </p>
               </div>
-            ))}
+            </div>
+
+            {/* HSE Culture Card */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-teal-500 to-cyan-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Shield className="w-8 h-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">🧯 Uncompromising HSE Culture</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Health, Safety, and Environment are non-negotiable priorities embedded in every aspect.
+                </p>
+              </div>
+            </div>
+
+            {/* World-Class Thinking Card */}
+            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                  <Globe className="w-8 h-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">🌍 World-Class Thinking, On-the-Ground Execution</h3>
+                <p className="text-gray-600 leading-relaxed">
+                  Global standards and expertise combined with local understanding and service delivery.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
