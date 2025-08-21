@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Users, Target, Sparkles, Clock, Globe, ArrowRight } from 'lucide-react';
-import GoogleMap from '@/components/GoogleMap';
+import LeafletMap from '@/components/LeafletMap';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -365,7 +365,7 @@ const Contact = () => {
           </div>
 
           <div className="max-w-6xl mx-auto">
-            <GoogleMap 
+            <LeafletMap 
               address="E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802"
               title="Adinos Newgen LLP"
               coordinates={{ lat: 18.6161, lng: 73.7286 }}
