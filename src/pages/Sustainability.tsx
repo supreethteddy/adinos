@@ -254,7 +254,7 @@ const Sustainability = () => {
                   <img 
                     src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
                     alt="ReLoop - Circular Innovation in Motion" 
-                    className="w-full max-w-md h-auto opacity-95 hover:opacity-100 transition-opacity duration-300"
+                    className="w-full max-w-xs h-auto opacity-95 hover:opacity-100 transition-opacity duration-300"
                   />
                 </div>
               </div>
