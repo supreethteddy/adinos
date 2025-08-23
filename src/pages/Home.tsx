@@ -383,8 +383,8 @@ const Home = () => {
               {/* Enhanced image frame */}
               <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
                 <img 
-                  src="/lovable-uploads/231ab981-06e0-4c14-bc3a-bdccacc5e372.png"
-                  alt="Adinos global operations and solutions"
+                  src="/lovable-uploads/4af942f6-5a91-46f4-8d9b-f0fc012c7012.png"
+                  alt="Adinos comprehensive solutions - from manufacturing to sustainability"
                   className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
                 />
                 {/* Corner decorations */}
