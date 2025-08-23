@@ -835,29 +835,36 @@ const Home = () => {
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center text-white">
-            {/* Header Section */}
-            <div className="mb-12">
-              <div className="relative inline-block mb-6">
-                <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-500 rounded-full blur-2xl opacity-30 animate-pulse"></div>
-                <Fuel className="relative w-16 h-16 mx-auto text-adinos-green animate-bounce" />
+            <div className="max-w-4xl mx-auto text-center text-white">
+              {/* Header Section */}
+              <div className="mb-12 relative">
+                {/* Semi-transparent background for better text readability */}
+                <div className="absolute inset-0 bg-black/30 backdrop-blur-sm rounded-3xl -m-8"></div>
+                <div className="relative z-10 p-8">
+                  <div className="relative inline-block mb-6">
+                    <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-500 rounded-full blur-2xl opacity-30 animate-pulse"></div>
+                    <Fuel className="relative w-16 h-16 mx-auto text-adinos-green animate-bounce" />
+                  </div>
+                  
+                  <h2 className="text-5xl md:text-7xl font-bold mb-8 leading-tight drop-shadow-2xl">
+                    <span className="bg-gradient-to-r from-white via-blue-200 to-adinos-green bg-clip-text text-transparent animate-gradient-x" 
+                          style={{textShadow: '0 0 40px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)'}}>
+                      Ready to Transform
+                    </span>
+                    <br />
+                    <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-gradient-x" 
+                          style={{ animationDelay: '0.5s', textShadow: '0 0 40px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
+                      Your Energy Future?
+                    </span>
+                  </h2>
+                  
+                  <p className="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed max-w-3xl mx-auto text-justify drop-shadow-lg"
+                     style={{textShadow: '0 2px 8px rgba(0,0,0,0.7)'}}>
+                    Join thousands of businesses worldwide who trust Adinos for their energy and chemical solutions. 
+                    Let's build a sustainable tomorrow, together.
+                  </p>
+                </div>
               </div>
-              
-              <h2 className="text-5xl md:text-7xl font-bold mb-8 leading-tight">
-                <span className="bg-gradient-to-r from-white via-blue-200 to-adinos-green bg-clip-text text-transparent animate-gradient-x">
-                  Ready to Transform
-                </span>
-                <br />
-                <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-gradient-x" style={{ animationDelay: '0.5s' }}>
-                  Your Energy Future?
-                </span>
-              </h2>
-              
-              <p className="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed max-w-3xl mx-auto text-justify">
-                Join thousands of businesses worldwide who trust Adinos for their energy and chemical solutions. 
-                Let's build a sustainable tomorrow, together.
-              </p>
-            </div>
 
             {/* CTA Buttons */}
             <div className="flex flex-col md:flex-row gap-6 justify-center items-center mb-16">
@@ -882,29 +889,35 @@ const Home = () => {
             </div>
 
             {/* Stats Section */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-              {[
-                { number: '500+', label: 'Global Clients' },
-                { number: '25+', label: 'Countries Served' },
-                { number: '99.9%', label: 'Reliability Rate' },
-                { number: '24/7', label: 'Support Available' }
-              ].map((stat, index) => (
-                <div 
-                  key={index}
-                  className={`group relative bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:border-white/30 transition-all duration-500 hover:bg-white/10 transform hover:scale-105 animate-[slide-in-up_0.8s_ease-out]`}
-                  style={{ animationDelay: `${index * 0.1}s` }}
-                >
-                  <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 to-blue-500/20 opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-500"></div>
-                  <div className="relative z-10">
-                    <div className="text-3xl md:text-4xl font-bold text-white mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-green group-hover:to-blue-400 group-hover:bg-clip-text transition-all duration-300">
-                      {stat.number}
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 relative">
+              {/* Semi-transparent background for stats */}
+              <div className="absolute inset-0 bg-black/20 backdrop-blur-sm rounded-2xl -m-4"></div>
+              <div className="relative z-10 col-span-2 md:col-span-4 grid grid-cols-2 md:grid-cols-4 gap-8 p-4">
+                {[
+                  { number: '500+', label: 'Global Clients' },
+                  { number: '25+', label: 'Countries Served' },
+                  { number: '99.9%', label: 'Reliability Rate' },
+                  { number: '24/7', label: 'Support Available' }
+                ].map((stat, index) => (
+                  <div 
+                    key={index}
+                    className={`group relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:border-white/40 transition-all duration-500 hover:bg-white/15 transform hover:scale-105 animate-[slide-in-up_0.8s_ease-out]`}
+                    style={{ animationDelay: `${index * 0.1}s` }}
+                  >
+                    <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 to-blue-500/20 opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-500"></div>
+                    <div className="relative z-10">
+                      <div className="text-3xl md:text-4xl font-bold text-white mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-green group-hover:to-blue-400 group-hover:bg-clip-text transition-all duration-300 drop-shadow-lg"
+                           style={{textShadow: '0 2px 8px rgba(0,0,0,0.8)'}}>
+                        {stat.number}
+                      </div>
+                      <p className="text-gray-200 group-hover:text-white transition-colors duration-300 font-medium drop-shadow-md"
+                         style={{textShadow: '0 1px 4px rgba(0,0,0,0.7)'}}>
+                        {stat.label}
+                      </p>
                     </div>
-                    <p className="text-gray-300 group-hover:text-white transition-colors duration-300">
-                      {stat.label}
-                    </p>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </div>
