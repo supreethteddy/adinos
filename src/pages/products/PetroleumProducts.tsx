@@ -127,7 +127,7 @@ const PetroleumProducts = () => {
             alt="Premium Petroleum Products - Global Industrial Network"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/95 via-blue-900/90 to-purple-900/95"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-blue-900/65 to-purple-900/70"></div>
         </div>
         
         {/* Floating Animation Elements */}
