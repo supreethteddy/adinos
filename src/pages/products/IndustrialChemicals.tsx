@@ -267,8 +267,8 @@ const IndustrialChemicals = () => {
             <div>
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/965a9861-34a3-443f-a661-8456f2254e6a.png"
-                  alt="Adinos Manufacturing Facility"
+                  src="/lovable-uploads/99004063-64a6-43bf-8a29-004881bc3e76.png"
+                  alt="Chemical manufacturing process with white powder production"
                   className="w-full h-auto rounded-3xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full opacity-30 blur-xl"></div>
