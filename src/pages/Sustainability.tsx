@@ -249,7 +249,7 @@ const Sustainability = () => {
               </div>
               
               {/* Right Half - ReLoop Image */}
-              <div className="flex justify-center lg:justify-end mt-20 lg:mt-12">
+              <div className="flex justify-center lg:justify-end mt-24 lg:mt-16">
                 <div className="bg-white/10 backdrop-blur-lg rounded-xl p-6 border border-white/10 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
                   <img 
                     src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
