@@ -64,7 +64,7 @@ const BannerCarousel = () => {
                 alt={slide.alt}
                 className="w-full h-full object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-br from-black/15 via-transparent to-black/25"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-black/30 via-black/10 to-black/40"></div>
             </div>
             
             {/* Content */}
@@ -72,17 +72,20 @@ const BannerCarousel = () => {
               <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                   {/* Text Content - Left Side */}
-                  <div className="text-white space-y-6 animate-[slide-in-up_1.5s_ease-out]">
-                    <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight">
+                  <div className="relative">
+                    {/* Text background for better contrast */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent rounded-2xl backdrop-blur-sm"></div>
+                    <div className="relative text-white space-y-6 animate-[slide-in-up_1.5s_ease-out] p-6 lg:p-8">
+                    <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight drop-shadow-lg">
                       {slide.title}
                     </h1>
                     {slide.subtitle && (
-                      <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl opacity-90 leading-relaxed">
+                      <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl opacity-90 leading-relaxed drop-shadow-md">
                         {slide.subtitle}
                       </p>
                     )}
                     {slide.description && (
-                      <p className="text-sm sm:text-base md:text-lg opacity-80 leading-relaxed">
+                      <p className="text-sm sm:text-base md:text-lg opacity-80 leading-relaxed drop-shadow-md">
                         {slide.description}
                       </p>
                     )}
@@ -96,6 +99,7 @@ const BannerCarousel = () => {
                         <span className="relative z-10">Discover Our Solutions</span>
                         <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
                       </Button>
+                    </div>
                     </div>
                   </div>
                   
