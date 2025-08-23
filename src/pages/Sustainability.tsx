@@ -232,7 +232,7 @@ const Sustainability = () => {
               {/* Left Half - Content */}
               <div className="space-y-8">
                 <div className="mb-8">
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold">
+                  <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight whitespace-nowrap">
                     ♻️ Adinos ReLoop — Circular Innovation in Motion
                   </h2>
                 </div>
@@ -249,7 +249,7 @@ const Sustainability = () => {
               </div>
               
               {/* Right Half - ReLoop Image */}
-              <div className="flex justify-center lg:justify-end">
+              <div className="flex justify-center lg:justify-end mt-16 lg:mt-0">
                 <div className="bg-white/10 backdrop-blur-lg rounded-xl p-6 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
                   <img 
                     src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
