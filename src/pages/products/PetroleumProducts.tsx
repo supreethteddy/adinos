@@ -127,7 +127,7 @@ const PetroleumProducts = () => {
             alt="Premium Petroleum Products - Global Industrial Network"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-blue-900/85 to-purple-900/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/95 via-blue-900/90 to-purple-900/95"></div>
         </div>
         
         {/* Floating Animation Elements */}
@@ -148,13 +148,13 @@ const PetroleumProducts = () => {
               Back to Products
             </Button>
             
-            <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent">
+            <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight drop-shadow-lg">
+              <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-lg">
                 Premium Petroleum Products
               </span>
             </h1>
             
-            <p className="text-sm md:text-lg lg:text-xl text-orange-100 leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2">
+            <p className="text-sm md:text-lg lg:text-xl text-orange-100 leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2 drop-shadow-md">
               High-quality petroleum components sourced globally, forming the backbone of superior fuels and lubricants. Ensuring reliability, performance, and consistency across all applications.
             </p>
 
