@@ -815,7 +815,7 @@ const Home = () => {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png"
+            src="/lovable-uploads/96adaed6-a4e7-4aed-b3a0-1a6835d3ada9.png"
             alt="Gas station at night"
             className="w-full h-full object-cover"
           />
