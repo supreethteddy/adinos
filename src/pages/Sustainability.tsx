@@ -227,35 +227,21 @@ const Sustainability = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20"></div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
-              <div className="text-center lg:text-left">
-                <div className="flex items-center justify-center lg:justify-start mb-6">
-                  <Recycle className="h-12 w-12 text-green-400 mr-4 animate-spin-slow" />
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold">
-                    ♻️ Adinos ReLoop
-                  </h2>
-                </div>
-                <h3 className="text-2xl md:text-3xl font-semibold text-green-200 mb-6">
-                  Circular Innovation in Motion
-                </h3>
-                <p className="text-xl text-green-200 mb-4">
-                  Sustainability is more than a promise; it's a guiding mindset.
-                </p>
-                <p className="text-green-100 text-lg">
-                  Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
-                  and build a smarter, cleaner industrial future.
-                </p>
-              </div>
-              
-              <div className="flex justify-center">
-                <div className="bg-white/10 backdrop-blur-lg rounded-xl p-6 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
-                  <img 
-                    src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
-                    alt="ReLoop - Circular Innovation in Motion" 
-                    className="w-full max-w-sm h-auto opacity-95 hover:opacity-100 transition-opacity duration-300"
-                  />
-                </div>
+          <div className="max-w-5xl mx-auto text-center">
+            <div className="flex items-center justify-center mb-8">
+              <Recycle className="h-16 w-16 text-green-400 mr-6 animate-spin-slow" />
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold">
+                ♻️ Adinos ReLoop — Circular Innovation in Motion
+              </h2>
+            </div>
+            
+            <div className="flex justify-center mb-8">
+              <div className="bg-white/10 backdrop-blur-lg rounded-xl p-4 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
+                <img 
+                  src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
+                  alt="ReLoop - Circular Innovation in Motion" 
+                  className="w-full max-w-md h-auto opacity-95 hover:opacity-100 transition-opacity duration-300"
+                />
               </div>
             </div>
             
