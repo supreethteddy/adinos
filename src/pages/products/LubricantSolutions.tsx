@@ -339,9 +339,9 @@ const LubricantSolutions = () => {
              </div>
              <div className="order-1 lg:order-2">
                <div className="relative">
-                 <img 
-                   src="/lovable-uploads/21250172-075e-466b-856c-003913a887a6.png"
-                   alt="Premium Lube Oil Maximum Performance"
+                  <img 
+                    src="/lovable-uploads/79a6a368-6421-4a06-83a1-7cf72ff6aa16.png"
+                    alt="Premium Lube Oil Maximum Performance"
                    className="w-full h-auto rounded-3xl shadow-2xl"
                  />
                  <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-20 blur-xl"></div>
