@@ -140,21 +140,14 @@ const About = () => {
             </div>
           </div>
           
-          {/* Right Image Side - Diagonal Cut */}
-          <div className="hidden lg:block w-1/2 relative">
-            {/* Diagonal overlay effect */}
-            <div className="absolute inset-0 z-10">
-              <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy via-transparent to-transparent transform -skew-x-6 origin-left scale-x-150 -translate-x-20"></div>
-            </div>
-            
-            {/* Full team image */}
-            <div className="absolute inset-0">
-              <img 
+          {/* Right Image Side - Full image without overlays */}
+          <div className="hidden lg:block w-1/2 relative z-10">
+            <div className="absolute inset-0 flex items-center justify-center">
+              <img
                 src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
                 alt="Adinos team members holding a globe representing our global reach"
-                className="w-full h-full object-cover object-center"
+                className="max-w-full max-h-full object-contain"
               />
-              <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-adinos-navy/30"></div>
             </div>
           </div>
         </div>
