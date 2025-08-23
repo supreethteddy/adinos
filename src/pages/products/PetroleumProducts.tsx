@@ -157,7 +157,7 @@ const PetroleumProducts = () => {
               </span>
             </h1>
             
-            <p className="text-sm md:text-lg lg:text-xl text-orange-100 leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2 drop-shadow-md">
+            <p className="text-sm md:text-lg lg:text-xl text-white font-medium leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2 drop-shadow-lg">
               At Adinos, we provide carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals. With rigorous quality control and global supply chain expertise, our petroleum products deliver the reliability and consistency required to drive your operations forward sustainably.
             </p>
 
@@ -165,23 +165,23 @@ const PetroleumProducts = () => {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 max-w-6xl mx-auto">
               <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
                 <Globe className="w-6 h-6 md:w-10 md:h-10 text-blue-300 mx-auto mb-1 md:mb-2" />
-                <div className="text-sm md:text-2xl font-bold text-yellow-300 mb-1">Global</div>
-                <div className="text-orange-100 text-xs md:text-sm">Supply Network</div>
+                <div className="text-sm md:text-2xl font-bold text-white mb-1">Global</div>
+                <div className="text-white text-xs md:text-sm font-medium">Supply Network</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
                 <Factory className="w-6 h-6 md:w-10 md:h-10 text-emerald-300 mx-auto mb-1 md:mb-2" />
-                <div className="text-sm md:text-2xl font-bold text-cyan-300 mb-1">Premium</div>
-                <div className="text-orange-100 text-xs md:text-sm">Quality Standards</div>
+                <div className="text-sm md:text-2xl font-bold text-white mb-1">Premium</div>
+                <div className="text-white text-xs md:text-sm font-medium">Quality Standards</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
                 <Truck className="w-6 h-6 md:w-10 md:h-10 text-purple-300 mx-auto mb-1 md:mb-2" />
-                <div className="text-sm md:text-2xl font-bold text-pink-300 mb-1">Reliable</div>
-                <div className="text-orange-100 text-xs md:text-sm">Logistics</div>
+                <div className="text-sm md:text-2xl font-bold text-white mb-1">Reliable</div>
+                <div className="text-white text-xs md:text-sm font-medium">Logistics</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl md:rounded-2xl p-3 md:p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
                 <div className="w-6 h-6 md:w-10 md:h-10 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full flex items-center justify-center text-white font-bold text-sm md:text-lg mx-auto mb-1 md:mb-2">✓</div>
-                <div className="text-sm md:text-2xl font-bold text-orange-300 mb-1">Certified</div>
-                <div className="text-orange-100 text-xs md:text-sm">Quality Assurance</div>
+                <div className="text-sm md:text-2xl font-bold text-white mb-1">Certified</div>
+                <div className="text-white text-xs md:text-sm font-medium">Quality Assurance</div>
               </div>
             </div>
           </div>
@@ -481,7 +481,7 @@ const PetroleumProducts = () => {
               Core Applications
             </h2>
             <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
-            <p className="text-sm md:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+            <p className="text-sm md:text-lg lg:text-xl text-gray-700 font-medium max-w-3xl mx-auto px-2">
               Our premium petroleum products serve as foundational components across multiple industries, providing the quality and reliability needed for successful operations.
             </p>
           </div>
@@ -494,7 +494,7 @@ const PetroleumProducts = () => {
                     <app.icon className="w-8 h-8 md:w-10 md:h-10 text-white" />
                   </div>
                   <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 md:mb-4">{app.title}</h3>
-                  <p className="text-sm md:text-base text-gray-600 leading-relaxed">{app.description}</p>
+                  <p className="text-sm md:text-base text-gray-700 font-medium leading-relaxed">{app.description}</p>
                 </CardContent>
               </Card>
             ))}
@@ -534,8 +534,8 @@ const PetroleumProducts = () => {
                       <td className="px-6 py-6">
                         <div className="font-semibold text-adinos-navy text-lg">{product.name}</div>
                       </td>
-                      <td className="px-6 py-6 text-gray-700 font-medium">{product.type}</td>
-                      <td className="px-6 py-6 text-gray-600 leading-relaxed">{product.benefits}</td>
+                      <td className="px-6 py-6 text-gray-800 font-semibold">{product.type}</td>
+                      <td className="px-6 py-6 text-gray-700 font-medium leading-relaxed">{product.benefits}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -553,7 +553,7 @@ const PetroleumProducts = () => {
               Our Commitment
             </h2>
             <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
-            <p className="text-sm md:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto px-2">
+            <p className="text-sm md:text-lg lg:text-xl text-gray-700 font-medium max-w-4xl mx-auto px-2">
               At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
             </p>
           </div>
@@ -566,7 +566,7 @@ const PetroleumProducts = () => {
                     <commitment.icon className="w-8 h-8 md:w-10 md:h-10 text-white" />
                   </div>
                   <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 md:mb-4">{commitment.title}</h3>
-                  <p className="text-sm md:text-base text-gray-600 leading-relaxed">{commitment.description}</p>
+                  <p className="text-sm md:text-base text-gray-700 font-medium leading-relaxed">{commitment.description}</p>
                 </CardContent>
               </Card>
             ))}
