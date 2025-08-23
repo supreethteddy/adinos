@@ -373,7 +373,7 @@ const Home = () => {
                 </div>
               </div>
             </div>
-            <div className="relative group">
+            <div className="relative group mt-8">
               {/* Enhanced floating decorative elements */}
               <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-full blur-xl animate-float"></div>
               <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-blue-600/15 to-purple-500/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
