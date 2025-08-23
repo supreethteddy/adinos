@@ -231,7 +231,7 @@ const Sustainability = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left Half - Content */}
               <div className="space-y-8">
-                <div className="mb-8">
+                <div className="mb-4">
                   <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight whitespace-nowrap">
                     ♻️ Adinos ReLoop — Circular Innovation in Motion
                   </h2>
