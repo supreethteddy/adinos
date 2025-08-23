@@ -351,8 +351,8 @@ const IndustrialChemicals = () => {
             <div className="order-1 lg:order-2">
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/41c647f1-4334-458d-9dcd-1d67a8c8e9f8.png"
-                  alt="Adinos Team Environmental Commitment"
+                  src="/lovable-uploads/5487c813-ca98-4c9d-97e9-4177f80ee76e.png"
+                  alt="Hands protecting Earth - Environmental Stewardship"
                   className="w-full h-auto rounded-3xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-green-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
