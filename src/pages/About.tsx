@@ -140,20 +140,13 @@ const About = () => {
             </div>
           </div>
           
-          {/* Right Image Side - Blended with background */}
-          <div className="hidden lg:block w-1/2 relative">
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="relative">
-                <img
-                  src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
-                  alt="Adinos team members holding a globe representing our global reach"
-                  className="max-w-full max-h-full object-contain opacity-90"
-                />
-                {/* Subtle gradient overlays for blending */}
-                <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-adinos-navy/20 pointer-events-none"></div>
-                <div className="absolute inset-0 bg-gradient-to-t from-adinos-navy/10 via-transparent to-transparent pointer-events-none"></div>
-              </div>
-            </div>
+          {/* Right Image Side - Enlarged to fill half template */}
+          <div className="hidden lg:block w-1/2 relative z-10">
+            <img
+              src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
+              alt="Adinos team members holding a globe representing our global reach"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </section>
