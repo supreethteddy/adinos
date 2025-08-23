@@ -3,6 +3,7 @@ import { Target, Eye, Award, Recycle, Shield, Cog, Settings, Lightbulb, Globe, F
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
+import teamHero2x from '@/assets/team-hero-2x.png';
 
 interface VisibilityState {
   story: boolean;
@@ -140,13 +141,16 @@ const About = () => {
             </div>
           </div>
           
-          {/* Right Image Side - Enlarged to fill half template */}
-          <div className="hidden lg:block w-1/2 relative z-10">
+          {/* Right Image Side - High-res with subtle blend */}
+          <div className="hidden lg:block w-1/2 relative z-10 overflow-hidden">
             <img
               src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
+              srcSet={`${teamHero2x} 2x, /lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png 1x`}
+              sizes="(min-width: 1024px) 50vw, 100vw"
               alt="Adinos team members holding a globe representing our global reach"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-center"
             />
+            <div className="pointer-events-none absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-adinos-navy/60 to-transparent"></div>
           </div>
         </div>
       </section>
