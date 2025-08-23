@@ -236,7 +236,7 @@ const LubricantSolutions = () => {
             {/* Stats Cards */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <div className="text-3xl font-bold text-adinos-green mb-2">50+</div>
+                <div className="text-3xl font-bold text-white mb-2 drop-shadow-lg">50+</div>
                 <div className="text-blue-100">Product Variants</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
