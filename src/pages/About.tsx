@@ -144,8 +144,8 @@ const About = () => {
           <div className="hidden lg:block w-1/2 relative">
             <div className="absolute inset-0 transform skew-x-12 origin-top-left overflow-hidden">
               <img 
-                src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
-                alt="Adinos facility"
+                src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
+                alt="Adinos team members holding a globe representing our global reach"
                 className="w-full h-full object-cover transform -skew-x-12 scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-l from-transparent to-adinos-navy/20"></div>
