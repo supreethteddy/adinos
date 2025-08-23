@@ -118,10 +118,17 @@ const PetroleumProducts = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Simplified Hero Section */}
+      {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
-        {/* Simple gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900"></div>
+        {/* Banner Image Background */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/8335ff78-ff60-47bf-b2c0-9fc80f573d3f.png"
+            alt="Premium Petroleum Products - Global Industrial Network"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-blue-900/85 to-purple-900/90"></div>
+        </div>
         
         {/* Floating Animation Elements */}
         <div className="absolute inset-0 overflow-hidden">
