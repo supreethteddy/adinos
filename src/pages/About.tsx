@@ -141,12 +141,12 @@ const About = () => {
           </div>
           
           {/* Right Image Side - Diagonal Cut */}
-          <div className="hidden lg:block w-1/2 relative">
-            <div className="absolute inset-0 transform skew-x-12 origin-top-left overflow-hidden">
+          <div className="hidden lg:block w-1/2 relative overflow-hidden">
+            <div className="absolute inset-0 transform skew-x-12 origin-top-left overflow-hidden scale-110">
               <img 
                 src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
                 alt="Adinos team members holding a globe representing our global reach"
-                className="w-full h-full object-cover transform -skew-x-12 scale-110"
+                className="w-full h-full object-cover transform -skew-x-12 scale-125 -translate-x-8"
               />
               <div className="absolute inset-0 bg-gradient-to-l from-transparent to-adinos-navy/20"></div>
             </div>
