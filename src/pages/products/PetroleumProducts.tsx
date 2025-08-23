@@ -437,28 +437,28 @@ const PetroleumProducts = () => {
                 <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Future Solutions</span>
               </h2>
               <p className="text-sm md:text-base lg:text-lg text-gray-600 mb-6 md:mb-8 leading-relaxed">
-                At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
+                Our commitment to environmental stewardship drives us to develop sustainable petroleum products that minimize environmental impact while maintaining superior performance standards.
               </p>
               <div className="space-y-3 md:space-y-4">
                 <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-blue-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Stringent Quality Assurance</h4>
-                    <p className="text-gray-600 text-xs md:text-sm">Every batch undergoes rigorous testing to meet global standards, ensuring consistent, reliable performance.</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
                   <div className="w-3 h-3 bg-green-500 rounded-full mt-2"></div>
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Sustainability Focus</h4>
-                    <p className="text-gray-600 text-xs md:text-sm">Offering re-refined base oils and eco-conscious products that align with global circular economy initiatives.</p>
+                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Renewable Energy Integration</h4>
+                    <p className="text-gray-600 text-xs md:text-sm">Supporting the transition to clean energy technologies</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-purple-500 rounded-full mt-2"></div>
+                  <div className="w-3 h-3 bg-emerald-500 rounded-full mt-2"></div>
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Global Supply Chain Excellence</h4>
-                    <p className="text-gray-600 text-xs md:text-sm">Leveraging our international network to provide timely deliveries that meet your specifications exactly.</p>
+                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Circular Economy Practices</h4>
+                    <p className="text-gray-600 text-xs md:text-sm">Promoting recycling and sustainable resource utilization</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
+                  <div className="w-3 h-3 bg-blue-500 rounded-full mt-2"></div>
+                  <div>
+                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Carbon Footprint Reduction</h4>
+                    <p className="text-gray-600 text-xs md:text-sm">Implementing strategies to minimize environmental impact</p>
                   </div>
                 </div>
               </div>
