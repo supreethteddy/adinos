@@ -140,15 +140,13 @@ const About = () => {
             </div>
           </div>
           
-          {/* Right Image Side - Full image without overlays */}
+          {/* Right Image Side - Enlarged to fill half template */}
           <div className="hidden lg:block w-1/2 relative z-10">
-            <div className="absolute inset-0 flex items-center justify-center">
-              <img
-                src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
-                alt="Adinos team members holding a globe representing our global reach"
-                className="max-w-full max-h-full object-contain"
-              />
-            </div>
+            <img
+              src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
+              alt="Adinos team members holding a globe representing our global reach"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </section>
