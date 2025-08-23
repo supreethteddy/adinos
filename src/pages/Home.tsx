@@ -426,7 +426,7 @@ const Home = () => {
               <div className="w-16 h-1 bg-gradient-to-l from-transparent to-adinos-green rounded-full animate-pulse"></div>
             </div>
             
-            <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-normal transform transition-all duration-1000 animate-gradient-x ${
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-[1.3] pb-3 overflow-visible transform transition-all duration-1000 animate-gradient-x ${
               isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
             }`}>
               ✅ Solutions Driving the Future
