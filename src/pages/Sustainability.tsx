@@ -127,8 +127,8 @@ const Sustainability = () => {
       {/* Hero Section */}
       <section className="relative py-32 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20" />
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-30" style={{ backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)' }}>
-          <div className="absolute inset-0 bg-gradient-to-br from-green-900/80 via-emerald-900/70 to-teal-900/80"></div>
+        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-60" style={{ backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)' }}>
+          <div className="absolute inset-0 bg-gradient-to-br from-green-900/60 via-emerald-900/50 to-teal-900/60"></div>
           <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-green-400/30 to-transparent animate-pulse"></div>
           <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
           <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-teal-400/25 to-transparent animate-pulse" style={{ animationDelay: '2s' }}></div>
