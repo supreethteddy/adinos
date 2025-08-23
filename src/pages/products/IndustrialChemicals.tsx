@@ -136,10 +136,17 @@ const IndustrialChemicals = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Simplified Hero Section */}
+      {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
-        {/* Simple gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900"></div>
+        {/* Banner Image Background */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/52b9cacc-7cd0-42de-96b1-7ee0cdd70c69.png"
+            alt="Industrial & Specialty Chemicals Banner"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-blue-900/85 to-purple-900/90"></div>
+        </div>
         
         {/* Floating Animation Elements */}
         <div className="absolute inset-0 overflow-hidden">
@@ -234,11 +241,6 @@ const IndustrialChemicals = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="relative">
-                <img 
-                  src="/lovable-uploads/52b9cacc-7cd0-42de-96b1-7ee0cdd70c69.png"
-                  alt="Adinos Research Laboratory - Chemical Innovation"
-                  className="w-full h-auto rounded-3xl shadow-2xl"
-                />
                 <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
                 <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
               </div>
