@@ -1,27 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { 
-  Recycle, 
-  Droplets, 
-  Heart, 
-  CheckCircle2, 
-  Gift, 
-  FileText, 
-  Truck, 
-  Sparkles,
-  Leaf,
-  Zap,
-  Globe,
-  Shield,
-  Target,
-  Trash,
-  ArrowRight,
-  Users,
-  TreePine,
-  Flower2
-} from 'lucide-react';
-
+import { Recycle, Droplets, Heart, CheckCircle2, Gift, FileText, Truck, Sparkles, Leaf, Zap, Globe, Shield, Target, Trash, ArrowRight, Users, TreePine, Flower2 } from 'lucide-react';
 const Sustainability = () => {
   const [isVisible, setIsVisible] = useState({
     mission: false,
@@ -30,108 +10,101 @@ const Sustainability = () => {
     baseOil: false,
     jeevanam: false
   });
-
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.target.id && entry.target.id in isVisible) {
-            setIsVisible(prev => ({
-              ...prev,
-              [entry.target.id]: entry.isIntersecting
-            }));
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -100px 0px' }
-    );
-
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.target.id && entry.target.id in isVisible) {
+          setIsVisible(prev => ({
+            ...prev,
+            [entry.target.id]: entry.isIntersecting
+          }));
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -100px 0px'
+    });
     setTimeout(() => {
       const sections = document.querySelectorAll('[data-animate]');
       sections.forEach(section => observer.observe(section));
     }, 100);
-
     return () => observer.disconnect();
   }, []);
-
-  const missionGoals = [
-    {
-      icon: Zap,
-      title: "Energy & Climate",
-      description: "Reduce energy consumption and greenhouse gas emissions through cleaner processes and renewable energy adoption.",
-      gradient: "from-yellow-500 to-orange-600"
-    },
-    {
-      icon: Recycle,
-      title: "Circular Packaging & Oil Recovery", 
-      description: "Reuse and recycle industrial drums, containers, and base oils to minimize waste and conserve resources.",
-      gradient: "from-green-500 to-emerald-600"
-    },
-    {
-      icon: Droplets,
-      title: "Water",
-      description: "Lower water consumption through recycling, reuse, and efficient process design.",
-      gradient: "from-blue-500 to-cyan-600"
-    },
-    {
-      icon: Trash,
-      title: "Waste",
-      description: "Minimize waste generation by maximizing recycling, reusing materials, and moving toward zero-waste operations.",
-      gradient: "from-purple-500 to-violet-600"
-    },
-    {
-      icon: Truck,
-      title: "Green Supply Chain",
-      description: "Implement eco-friendly sourcing, packaging, and transportation practices to reduce environmental impact.",
-      gradient: "from-teal-500 to-green-600"
-    }
-  ];
-
-  const reloopCircularFeatures = [
-    {
-      icon: Gift,
-      title: 'Earn While You Return',
-      description: 'Savings and credits for responsible reuse.',
-    },
-    {
-      icon: FileText,
-      title: 'Certified Circular Partner',
-      description: 'Recognition for your commitment to sustainability.',
-    },
-    {
-      icon: CheckCircle2,
-      title: 'Track Your Impact',
-      description: 'Transparent insights into your returned containers and carbon footprint reduction.',
-    },
-    {
-      icon: Truck,
-      title: 'Smart Reverse Logistics',
-      description: 'Streamlined pickups that reduce your effort and environmental impact.',
-    },
-    {
-      icon: Sparkles,
-      title: 'Cleaned. Checked. Ready for Reuse',
-      description: 'Safe, compliant packaging prepared for its next lifecycle.',
-    },
-  ];
-
-  return (
-    <div className="min-h-screen overflow-hidden">
+  const missionGoals = [{
+    icon: Zap,
+    title: "Energy & Climate",
+    description: "Reduce energy consumption and greenhouse gas emissions through cleaner processes and renewable energy adoption.",
+    gradient: "from-yellow-500 to-orange-600"
+  }, {
+    icon: Recycle,
+    title: "Circular Packaging & Oil Recovery",
+    description: "Reuse and recycle industrial drums, containers, and base oils to minimize waste and conserve resources.",
+    gradient: "from-green-500 to-emerald-600"
+  }, {
+    icon: Droplets,
+    title: "Water",
+    description: "Lower water consumption through recycling, reuse, and efficient process design.",
+    gradient: "from-blue-500 to-cyan-600"
+  }, {
+    icon: Trash,
+    title: "Waste",
+    description: "Minimize waste generation by maximizing recycling, reusing materials, and moving toward zero-waste operations.",
+    gradient: "from-purple-500 to-violet-600"
+  }, {
+    icon: Truck,
+    title: "Green Supply Chain",
+    description: "Implement eco-friendly sourcing, packaging, and transportation practices to reduce environmental impact.",
+    gradient: "from-teal-500 to-green-600"
+  }];
+  const reloopCircularFeatures = [{
+    icon: Gift,
+    title: 'Earn While You Return',
+    description: 'Savings and credits for responsible reuse.'
+  }, {
+    icon: FileText,
+    title: 'Certified Circular Partner',
+    description: 'Recognition for your commitment to sustainability.'
+  }, {
+    icon: CheckCircle2,
+    title: 'Track Your Impact',
+    description: 'Transparent insights into your returned containers and carbon footprint reduction.'
+  }, {
+    icon: Truck,
+    title: 'Smart Reverse Logistics',
+    description: 'Streamlined pickups that reduce your effort and environmental impact.'
+  }, {
+    icon: Sparkles,
+    title: 'Cleaned. Checked. Ready for Reuse',
+    description: 'Safe, compliant packaging prepared for its next lifecycle.'
+  }];
+  return <div className="min-h-screen overflow-hidden">
       {/* Animated Background Elements */}
       <div className="fixed inset-0 z-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-green-400/10 to-emerald-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '0s' }}></div>
-        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-blue-400/10 to-cyan-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
-        <div className="absolute bottom-32 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-400/10 to-teal-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '4s' }}></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-green-400/10 to-emerald-500/10 rounded-full blur-3xl animate-pulse" style={{
+        animationDelay: '0s'
+      }}></div>
+        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-blue-400/10 to-cyan-500/10 rounded-full blur-3xl animate-pulse" style={{
+        animationDelay: '2s'
+      }}></div>
+        <div className="absolute bottom-32 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-400/10 to-teal-500/10 rounded-full blur-3xl animate-pulse" style={{
+        animationDelay: '4s'
+      }}></div>
       </div>
 
       {/* Hero Section */}
       <section className="relative py-32 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20" />
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-85" style={{ backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)' }}>
+        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-85" style={{
+        backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)'
+      }}>
           <div className="absolute inset-0 bg-gradient-to-br from-green-900/80 via-emerald-900/75 to-teal-900/80"></div>
           <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-green-400/30 to-transparent animate-pulse"></div>
-          <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
-          <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-teal-400/25 to-transparent animate-pulse" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent animate-pulse" style={{
+          animationDelay: '1s'
+        }}></div>
+          <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-teal-400/25 to-transparent animate-pulse" style={{
+          animationDelay: '2s'
+        }}></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -139,9 +112,15 @@ const Sustainability = () => {
             <div className="flex items-center justify-center mb-8">
               <Leaf className="w-12 h-12 text-green-400 mr-4 animate-pulse" />
               <div className="w-16 h-1 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
-              <Globe className="w-10 h-10 text-emerald-400 mx-6 animate-pulse" style={{ animationDelay: '0.5s' }} />
-              <div className="w-16 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full animate-pulse" style={{ animationDelay: '1s' }}></div>
-              <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{ animationDelay: '1.5s' }} />
+              <Globe className="w-10 h-10 text-emerald-400 mx-6 animate-pulse" style={{
+              animationDelay: '0.5s'
+            }} />
+              <div className="w-16 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full animate-pulse" style={{
+              animationDelay: '1s'
+            }}></div>
+              <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{
+              animationDelay: '1.5s'
+            }} />
             </div>
             
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight animate-fade-in">
@@ -149,20 +128,23 @@ const Sustainability = () => {
                 Sustainability at the Core
               </span>
             </h1>
-            <h2 className="text-2xl md:text-3xl mb-8 text-white font-semibold animate-fade-in" style={{ animationDelay: '0.3s' }}>
+            <h2 className="text-2xl md:text-3xl mb-8 text-white font-semibold animate-fade-in" style={{
+            animationDelay: '0.3s'
+          }}>
               — Advancing Industry, Honoring Earth
             </h2>
-            <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white animate-fade-in" style={{ animationDelay: '0.6s' }}>
+            <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white animate-fade-in" style={{
+            animationDelay: '0.6s'
+          }}>
               At Adinos, we don't just deliver fuel and chemical solutions — we create lasting impact. 
               Sustainability shapes every innovation, partnership, and commitment we make toward circularity, 
               clean energy, and meaningful community engagement.
             </p>
             
-            <div className="flex justify-center animate-fade-in" style={{ animationDelay: '0.9s' }}>
-              <Button 
-                size="lg"
-                className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-emerald-600 hover:to-green-500 text-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-white/20"
-              >
+            <div className="flex justify-center animate-fade-in" style={{
+            animationDelay: '0.9s'
+          }}>
+              <Button size="lg" className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-emerald-600 hover:to-green-500 text-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-white/20">
                 <Leaf className="mr-2 w-5 h-5" />
                 Explore Our Impact
                 <ArrowRight className="ml-2 w-5 h-5" />
@@ -173,13 +155,7 @@ const Sustainability = () => {
       </section>
 
       {/* Mission 2030 Section */}
-      <section 
-        id="mission"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-slate-50 via-white to-green-50/30 relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.mission ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      <section id="mission" data-animate className={`py-24 bg-gradient-to-br from-slate-50 via-white to-green-50/30 relative overflow-hidden transition-all duration-1000 transform ${isVisible.mission ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
         <div className="absolute inset-0 bg-gradient-to-r from-green-500/5 via-transparent to-emerald-500/5"></div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -193,12 +169,9 @@ const Sustainability = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {missionGoals.map((goal, index) => (
-              <Card 
-                key={index}
-                className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in`}
-                style={{ animationDelay: `${index * 0.2}s` }}
-              >
+            {missionGoals.map((goal, index) => <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in`} style={{
+            animationDelay: `${index * 0.2}s`
+          }}>
                 <CardContent className="p-8 text-center h-full">
                   <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
                     <goal.icon className="w-8 h-8 text-white" />
@@ -210,20 +183,13 @@ const Sustainability = () => {
                     {goal.description}
                   </p>
                 </CardContent>
-              </Card>
-            ))}
+              </Card>)}
           </div>
         </div>
       </section>
 
       {/* ReLoop Introduction */}
-      <section 
-        id="reloop"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.reloop ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      <section id="reloop" data-animate className={`py-24 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white relative overflow-hidden transition-all duration-1000 transform ${isVisible.reloop ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20"></div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -251,11 +217,7 @@ const Sustainability = () => {
               {/* Right Half - ReLoop Image */}
               <div className="flex justify-center lg:justify-end mt-40 lg:mt-32">
                 <div className="bg-white/10 backdrop-blur-lg rounded-xl p-6 border border-white/10 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
-                  <img 
-                    src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
-                    alt="ReLoop - Circular Innovation in Motion" 
-                    className="w-full max-w-sm h-40 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300"
-                  />
+                  <img src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" alt="ReLoop - Circular Innovation in Motion" className="w-full max-w-sm h-40 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300" />
                 </div>
               </div>
             </div>
@@ -264,13 +226,7 @@ const Sustainability = () => {
       </section>
 
       {/* Circular Packaging */}
-      <section 
-        id="packaging"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-green-50 to-emerald-50 relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.packaging ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      <section id="packaging" data-animate className={`py-24 bg-gradient-to-br from-green-50 to-emerald-50 relative overflow-hidden transition-all duration-1000 transform ${isVisible.packaging ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
         <div className="absolute inset-0 bg-gradient-to-r from-green-400/5 via-transparent to-emerald-400/5"></div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -300,12 +256,9 @@ const Sustainability = () => {
                 How ReLoop Creates Value:
               </h3>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {reloopCircularFeatures.map((feature, index) => (
-                  <Card 
-                    key={index} 
-                    className={`group hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 bg-white border-0 shadow-lg overflow-hidden animate-fade-in`}
-                    style={{ animationDelay: `${index * 0.15}s` }}
-                  >
+                {reloopCircularFeatures.map((feature, index) => <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 bg-white border-0 shadow-lg overflow-hidden animate-fade-in`} style={{
+                animationDelay: `${index * 0.15}s`
+              }}>
                     <CardContent className="p-8 text-center h-full">
                       <div className="relative mb-6">
                         <div className="absolute inset-0 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-500 scale-150"></div>
@@ -320,8 +273,7 @@ const Sustainability = () => {
                         {feature.description}
                       </p>
                     </CardContent>
-                  </Card>
-                ))}
+                  </Card>)}
               </div>
             </div>
           </div>
@@ -329,17 +281,13 @@ const Sustainability = () => {
       </section>
 
       {/* Base Oil Recovery */}
-      <section 
-        id="baseOil"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 text-white relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.baseOil ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      <section id="baseOil" data-animate className={`py-24 bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 text-white relative overflow-hidden transition-all duration-1000 transform ${isVisible.baseOil ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
         <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 via-transparent to-indigo-600/20"></div>
         <div className="absolute inset-0">
           <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-400/30 to-transparent animate-pulse"></div>
-          <div className="absolute bottom-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-indigo-400/20 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
+          <div className="absolute bottom-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-indigo-400/20 to-transparent animate-pulse" style={{
+          animationDelay: '1s'
+        }}></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -440,13 +388,7 @@ const Sustainability = () => {
       </section>
 
       {/* Jeevanam Section */}
-      <section 
-        id="jeevanam"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.jeevanam ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      <section id="jeevanam" data-animate className={`py-24 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 relative overflow-hidden transition-all duration-1000 transform ${isVisible.jeevanam ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
         <div className="absolute inset-0 bg-gradient-to-r from-amber-400/5 via-transparent to-orange-400/5"></div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -455,8 +397,12 @@ const Sustainability = () => {
               <div className="flex items-center justify-center mb-8">
                 <div className="flex items-center gap-4">
                   <TreePine className="w-10 h-10 text-amber-600 animate-pulse" />
-                  <Heart className="h-16 w-16 text-yellow-600 animate-pulse" style={{ animationDelay: '0.5s' }} />
-                  <Flower2 className="w-10 h-10 text-orange-600 animate-pulse" style={{ animationDelay: '1s' }} />
+                  <Heart className="h-16 w-16 text-yellow-600 animate-pulse" style={{
+                  animationDelay: '0.5s'
+                }} />
+                  <Flower2 className="w-10 h-10 text-orange-600 animate-pulse" style={{
+                  animationDelay: '1s'
+                }} />
                 </div>
               </div>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-adinos-navy mb-6">
@@ -545,10 +491,8 @@ const Sustainability = () => {
                 <div className="relative group">
                   <div className="absolute -inset-4 bg-gradient-to-r from-amber-400/20 to-orange-500/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   <div className="relative p-6 rounded-xl bg-white/80 backdrop-blur-sm border border-amber-200 group-hover:bg-white/90 transition-all duration-300">
-                    <p className="text-lg text-gray-700 leading-relaxed">
-                      Jeevanam is more than an initiative; it's a way of being. A reminder that even in an industrial world, 
-                      compassion remains the most human and powerful force.
-                    </p>
+                    <p className="text-lg text-gray-700 leading-relaxed">Jeevanam is more than an initiative; it's a way of being.
+ A reminder that even in an industrial world, compassion remains the most human and powerful force.</p>
                   </div>
                 </div>
               </div>
@@ -562,22 +506,24 @@ const Sustainability = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20"></div>
         <div className="absolute inset-0">
           <div className="absolute top-1/3 left-0 w-full h-px bg-gradient-to-r from-transparent via-green-400/30 to-transparent animate-pulse"></div>
-          <div className="absolute bottom-1/3 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
+          <div className="absolute bottom-1/3 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent animate-pulse" style={{
+          animationDelay: '1s'
+        }}></div>
         </div>
         
         <div className="container mx-auto px-4 text-center relative z-10">
           <div className="flex items-center justify-center mb-8">
             <Leaf className="w-12 h-12 text-green-400 mr-4 animate-pulse" />
-            <Globe className="w-16 h-16 text-emerald-400 animate-pulse" style={{ animationDelay: '0.5s' }} />
-            <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{ animationDelay: '1s' }} />
+            <Globe className="w-16 h-16 text-emerald-400 animate-pulse" style={{
+            animationDelay: '0.5s'
+          }} />
+            <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{
+            animationDelay: '1s'
+          }} />
           </div>
           
           <div className="flex justify-center mb-8">
-            <img 
-              src="/lovable-uploads/bf2887f2-1927-49ea-ab0c-b9548d64efc7.png" 
-              alt="Hands holding Earth - building a sustainable future together" 
-              className="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full shadow-2xl hover:scale-105 transition-transform duration-300"
-            />
+            <img src="/lovable-uploads/bf2887f2-1927-49ea-ab0c-b9548d64efc7.png" alt="Hands holding Earth - building a sustainable future together" className="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full shadow-2xl hover:scale-105 transition-transform duration-300" />
           </div>
           
           <h2 className="text-3xl md:text-5xl font-bold mb-8 bg-gradient-to-r from-white via-green-200 to-emerald-300 bg-clip-text text-transparent">
@@ -589,26 +535,17 @@ const Sustainability = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <Button 
-              size="lg" 
-              className="bg-gradient-to-r from-white to-green-100 text-green-900 hover:from-green-100 hover:to-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-green-400/20"
-            >
+            <Button size="lg" className="bg-gradient-to-r from-white to-green-100 text-green-900 hover:from-green-100 hover:to-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-green-400/20">
               <Recycle className="mr-2 w-5 h-5" />
               Learn About ReLoop
             </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-2 border-white text-white hover:bg-white/10 px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl backdrop-blur-sm"
-            >
+            <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl backdrop-blur-sm">
               <Heart className="mr-2 w-5 h-5" />
               Partner With Us
             </Button>
           </div>
         </div>
       </section>
-    </div>
-  );
+    </div>;
 };
-
 export default Sustainability;
