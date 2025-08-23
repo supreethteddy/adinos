@@ -151,11 +151,15 @@ const PetroleumProducts = () => {
               Back to Products
             </Button>
             
-            <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight drop-shadow-lg">
+            <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6 leading-tight drop-shadow-lg">
               <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-lg">
-                The Foundation Behind Every High-Performance Fuel & Lubricant
+                Petroleum Products
               </span>
             </h1>
+            
+            <h2 className="text-lg md:text-2xl lg:text-3xl font-semibold mb-6 md:mb-8 text-white/90 drop-shadow-lg">
+              The Foundation Behind Every High-Performance Fuel & Lubricant
+            </h2>
             
             <p className="text-sm md:text-lg lg:text-xl text-white font-medium leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2 drop-shadow-lg">
               At Adinos, we provide carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals. With rigorous quality control and global supply chain expertise, our petroleum products deliver the reliability and consistency required to drive your operations forward sustainably.
