@@ -188,8 +188,8 @@ const FuelSolutions = () => {
               <div className="relative">
                 <div className="absolute -inset-4 bg-gradient-to-r from-adinos-green/20 to-emerald-400/20 rounded-3xl blur-2xl"></div>
                 <img 
-                  src="/lovable-uploads/92e8f1b4-bdde-4b75-bf05-d1526e4d0eb6.png"
-                  alt="Adinos sustainable fuel droplet in nature"
+                  src="/lovable-uploads/246d2051-d84d-4b5f-9463-92fae5fb1011.png"
+                  alt="Sustainable chemistry with plant growing in laboratory flask surrounded by environmental icons"
                   className="relative w-full h-auto rounded-3xl shadow-2xl hover:scale-105 transition-transform duration-500"
                 />
               </div>
