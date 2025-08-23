@@ -141,16 +141,16 @@ const About = () => {
             </div>
           </div>
           
-          {/* Right Image Side - High-res with subtle blend */}
-          <div className="hidden lg:block w-1/2 relative z-10 overflow-hidden">
+          {/* Right Image Side - Show full faces, no crop */}
+          <div className="hidden lg:flex w-1/2 relative z-10 items-center justify-center">
             <img
               src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
               srcSet={`${teamHero2x} 2x, /lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png 1x`}
               sizes="(min-width: 1024px) 50vw, 100vw"
               alt="Adinos team members holding a globe representing our global reach"
-              className="w-full h-full object-cover object-center"
+              className="max-w-full max-h-full h-[85vh] w-auto object-contain"
             />
-            <div className="pointer-events-none absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-adinos-navy/60 to-transparent"></div>
+            <div className="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-adinos-navy/50 to-transparent"></div>
           </div>
         </div>
       </section>
