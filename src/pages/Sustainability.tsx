@@ -249,12 +249,12 @@ const Sustainability = () => {
               </div>
               
               {/* Right Half - ReLoop Image */}
-              <div className="flex justify-center lg:justify-end mt-16 lg:mt-0">
+              <div className="flex justify-center lg:justify-end mt-20 lg:mt-12">
                 <div className="bg-white/10 backdrop-blur-lg rounded-xl p-6 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
                   <img 
                     src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
                     alt="ReLoop - Circular Innovation in Motion" 
-                    className="w-full max-w-xs h-32 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300"
+                    className="w-full max-w-sm h-40 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300"
                   />
                 </div>
               </div>
