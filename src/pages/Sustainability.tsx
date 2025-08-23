@@ -227,10 +227,10 @@ const Sustainability = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20"></div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="max-w-7xl mx-auto">
+            <div className="grid lg:grid-cols-3 gap-12 items-center">
               {/* Left Half - Content */}
-              <div className="space-y-8">
+              <div className="lg:col-span-2 space-y-8">
                 <div className="mb-4">
                   <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight whitespace-nowrap">
                     ♻️ Adinos ReLoop — Circular Innovation in Motion
