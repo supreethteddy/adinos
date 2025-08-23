@@ -106,7 +106,7 @@ const About = () => {
         {/* Diagonal Split Design */}
         <div className="relative h-screen flex">
           {/* Left Content Side */}
-          <div className="w-full lg:w-1/2 flex items-center justify-center p-8 lg:p-16 relative z-10">
+          <div className="w-full lg:w-1/2 flex items-center justify-center p-8 lg:pl-8 lg:pr-20 relative z-10">
             <div className="max-w-xl text-white">
               <div className="mb-8">
                 <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
