@@ -128,7 +128,7 @@ const Sustainability = () => {
       <section className="relative py-32 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20" />
         <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-85" style={{ backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)' }}>
-          <div className="absolute inset-0 bg-gradient-to-br from-green-900/70 via-emerald-900/60 to-teal-900/70"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-green-900/80 via-emerald-900/75 to-teal-900/80"></div>
           <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-green-400/30 to-transparent animate-pulse"></div>
           <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
           <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-teal-400/25 to-transparent animate-pulse" style={{ animationDelay: '2s' }}></div>
@@ -144,15 +144,15 @@ const Sustainability = () => {
               <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{ animationDelay: '1.5s' }} />
             </div>
             
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight animate-fade-in" style={{ textShadow: '0 0 20px rgba(0,0,0,0.8), 0 0 40px rgba(0,0,0,0.6), 2px 2px 4px rgba(0,0,0,0.9)' }}>
-              <span className="text-white drop-shadow-2xl">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight animate-fade-in">
+              <span className="text-white">
                 Sustainability at the Core
               </span>
             </h1>
-            <h2 className="text-2xl md:text-3xl mb-8 text-white font-semibold animate-fade-in" style={{ animationDelay: '0.3s', textShadow: '0 0 15px rgba(0,0,0,0.8), 2px 2px 4px rgba(0,0,0,0.9)' }}>
+            <h2 className="text-2xl md:text-3xl mb-8 text-white font-semibold animate-fade-in" style={{ animationDelay: '0.3s' }}>
               — Advancing Industry, Honoring Earth
             </h2>
-            <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white animate-fade-in" style={{ animationDelay: '0.6s', textShadow: '0 0 10px rgba(0,0,0,0.8), 1px 1px 3px rgba(0,0,0,0.9)' }}>
+            <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white animate-fade-in" style={{ animationDelay: '0.6s' }}>
               At Adinos, we don't just deliver fuel and chemical solutions — we create lasting impact. 
               Sustainability shapes every innovation, partnership, and commitment we make toward circularity, 
               clean energy, and meaningful community engagement.
