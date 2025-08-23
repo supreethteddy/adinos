@@ -202,7 +202,7 @@ const LubricantSolutions = () => {
             alt="Advanced Lubricant Solutions Banner"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/80 via-blue-900/70 to-purple-900/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-blue-900/85 to-purple-900/90"></div>
         </div>
         
         {/* Floating Animation Elements */}
@@ -223,13 +223,13 @@ const LubricantSolutions = () => {
               Back to Products
             </Button>
             
-            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
+            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight drop-shadow-lg">
+              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent drop-shadow-lg">
                 Advanced Lubricant Solutions
               </span>
             </h1>
             
-            <p className="text-xl text-blue-100 leading-relaxed max-w-4xl mx-auto mb-12">
+            <p className="text-xl text-blue-100 leading-relaxed max-w-4xl mx-auto mb-12 drop-shadow-md">
               Engineered for excellence. Our high-performance lubricants deliver superior protection, enhanced efficiency, and extended equipment life across automotive and industrial applications.
             </p>
 
