@@ -193,10 +193,17 @@ const LubricantSolutions = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Simplified Hero Section */}
+      {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
-        {/* Simple gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900"></div>
+        {/* Banner Image Background */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/c743360d-8dc6-4d88-a772-52f8b32f1aac.png"
+            alt="Advanced Lubricant Solutions Banner"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/80 via-blue-900/70 to-purple-900/80"></div>
+        </div>
         
         {/* Floating Animation Elements */}
         <div className="absolute inset-0 overflow-hidden">
@@ -264,13 +271,6 @@ const LubricantSolutions = () => {
              </p>
            </div>
            
-           <div className="mb-16">
-             <img 
-               src="/lovable-uploads/c743360d-8dc6-4d88-a772-52f8b32f1aac.png"
-               alt="Constant Protection for Heavy-Duty Engines"
-               className="w-full h-auto rounded-3xl shadow-2xl"
-             />
-           </div>
 
            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
              <div className="text-center p-6">
