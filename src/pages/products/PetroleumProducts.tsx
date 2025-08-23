@@ -60,18 +60,18 @@ const PetroleumProducts = () => {
     {
       icon: Factory,
       title: 'Base Stock Supply',
-      description: 'For lubricant blending operations',
+      description: 'For advanced lubricant formulations',
       gradient: 'from-orange-600 to-red-600'
     },
     {
       icon: Truck,
       title: 'Intermediate Feedstocks',
-      description: 'For specialty chemical production',
+      description: 'Critical for specialty chemical production',
       gradient: 'from-blue-600 to-indigo-600'
     },
     {
       icon: Globe,
-      title: 'Blending Components',
+      title: 'High-Grade Blending Components',
       description: 'For industrial and commercial fuels',
       gradient: 'from-green-600 to-emerald-600'
     }
@@ -81,7 +81,7 @@ const PetroleumProducts = () => {
     {
       name: 'Base Oils (Group I & II)',
       type: 'SN 150 / SN 500',
-      benefits: 'High purity, oxidative stability, ideal for a broad range of lubricants; available in re-refined options to support circular economy goals.',
+      benefits: 'High purity and oxidative stability; ideal for broad lubricant use; also available as sustainable re-refined options supporting circular economy goals.',
       category: 'Base Oils'
     },
     {
@@ -98,21 +98,24 @@ const PetroleumProducts = () => {
     }
   ];
 
-  const reasons = [
+  const commitments = [
     {
-      icon: '🏭',
-      title: 'Quality Sourcing',
-      description: 'Sourced from leading refineries with traceable quality'
+      icon: Shield,
+      title: 'Stringent Quality Assurance',
+      description: 'Every batch undergoes rigorous testing to meet global standards, ensuring consistent, reliable performance.',
+      gradient: 'from-blue-600 to-indigo-600'
     },
     {
-      icon: '🔧',
-      title: 'Technical Support',
-      description: 'Expert guidance for selection and application'
+      icon: Leaf,
+      title: 'Sustainability Focus',
+      description: 'Offering re-refined base oils and eco-conscious products that align with global circular economy initiatives.',
+      gradient: 'from-green-600 to-emerald-600'
     },
     {
-      icon: '🌍',
-      title: 'Global Logistics',
-      description: 'On-time, specification-compliant deliveries worldwide'
+      icon: Globe,
+      title: 'Global Supply Chain Excellence',
+      description: 'Leveraging our international network to provide timely deliveries that meet your specifications exactly.',
+      gradient: 'from-purple-600 to-pink-600'
     }
   ];
 
@@ -150,12 +153,12 @@ const PetroleumProducts = () => {
             
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight drop-shadow-lg">
               <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-lg">
-                Premium Petroleum Products
+                The Foundation Behind Every High-Performance Fuel & Lubricant
               </span>
             </h1>
             
             <p className="text-sm md:text-lg lg:text-xl text-orange-100 leading-relaxed max-w-4xl mx-auto mb-8 md:mb-12 px-2 drop-shadow-md">
-              High-quality petroleum components sourced globally, forming the backbone of superior fuels and lubricants. Ensuring reliability, performance, and consistency across all applications.
+              At Adinos, we provide carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals. With rigorous quality control and global supply chain expertise, our petroleum products deliver the reliability and consistency required to drive your operations forward sustainably.
             </p>
 
             {/* Global Network Stats */}
@@ -464,72 +467,109 @@ const PetroleumProducts = () => {
         </div>
       </section>
 
-      {/* Products & Applications Section */}
+      {/* Core Applications Section */}
+      <section 
+        id="applications"
+        data-animate
+        className={`py-20 bg-white transition-all duration-1000 transform ${
+          isVisible.applications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
+              Core Applications
+            </h2>
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
+            <p className="text-sm md:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
+              Our premium petroleum products serve as foundational components across multiple industries, providing the quality and reliability needed for successful operations.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+            {applications.map((app, index) => (
+              <Card key={index} className="bg-white border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <CardContent className="p-6 md:p-8 text-center">
+                  <div className={`w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                    <app.icon className="w-8 h-8 md:w-10 md:h-10 text-white" />
+                  </div>
+                  <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 md:mb-4">{app.title}</h3>
+                  <p className="text-sm md:text-base text-gray-600 leading-relaxed">{app.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Key Offerings Section */}
       <section 
         id="products"
         data-animate
-        className={`py-20 bg-gray-50 transition-all duration-1000 delay-200 transform ${
+        className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 delay-200 transform ${
           isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">Key Products & Applications</h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
+              Key Offerings
+            </h2>
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-blue-400 to-indigo-500 mx-auto mb-6 md:mb-8"></div>
           </div>
-
-          {/* Applications Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            {applications.map((app, index) => (
-              <div key={index} className="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
-                <div className={`w-16 h-16 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                  <app.icon className="w-8 h-8 text-white" />
-                </div>
-                <h3 className="text-2xl font-bold text-adinos-navy mb-4">{app.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{app.description}</p>
-              </div>
-            ))}
-          </div>
-
-          {/* Products Table */}
-          <div className="bg-white rounded-3xl overflow-hidden shadow-lg mb-16">
+          
+          <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-gradient-to-r from-orange-600 to-red-600 text-white">
-                  <tr>
-                    <th className="text-left p-6 font-semibold">Product</th>
-                    <th className="text-left p-6 font-semibold">Type</th>
-                    <th className="text-left p-6 font-semibold">Benefits</th>
+                <thead>
+                  <tr className="bg-gradient-to-r from-adinos-navy to-blue-800 text-white">
+                    <th className="px-6 py-4 text-left text-sm font-semibold uppercase tracking-wide">Product</th>
+                    <th className="px-6 py-4 text-left text-sm font-semibold uppercase tracking-wide">Type</th>
+                    <th className="px-6 py-4 text-left text-sm font-semibold uppercase tracking-wide">Key Benefits</th>
                   </tr>
                 </thead>
                 <tbody>
                   {products.map((product, index) => (
-                    <tr key={index} className={`border-b border-gray-100 hover:bg-orange-50 transition-colors duration-200 ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'}`}>
-                      <td className="p-6">
-                        <div className="font-semibold text-adinos-navy">{product.name}</div>
-                        <div className="text-sm text-gray-500">{product.category}</div>
+                    <tr key={index} className={`${index % 2 === 0 ? 'bg-gray-50' : 'bg-white'} hover:bg-blue-50 transition-colors duration-300`}>
+                      <td className="px-6 py-6">
+                        <div className="font-semibold text-adinos-navy text-lg">{product.name}</div>
                       </td>
-                      <td className="p-6 text-gray-700">{product.type}</td>
-                      <td className="p-6 text-gray-600 leading-relaxed">{product.benefits}</td>
+                      <td className="px-6 py-6 text-gray-700 font-medium">{product.type}</td>
+                      <td className="px-6 py-6 text-gray-600 leading-relaxed">{product.benefits}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Why Choose Section */}
-          <div className="bg-gradient-to-br from-orange-50 to-red-100 rounded-3xl p-8">
-            <h3 className="text-3xl font-bold text-adinos-navy mb-8 text-center">Why Adinos Petroleum Products</h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {reasons.map((reason, index) => (
-                <div key={index} className="text-center">
-                  <div className="text-4xl mb-4">{reason.icon}</div>
-                  <h4 className="text-xl font-bold text-adinos-navy mb-3">{reason.title}</h4>
-                  <p className="text-gray-700">{reason.description}</p>
-                </div>
-              ))}
-            </div>
+      {/* Our Commitment Section */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
+              Our Commitment
+            </h2>
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
+            <p className="text-sm md:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto px-2">
+              At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+            {commitments.map((commitment, index) => (
+              <Card key={index} className="bg-white border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <CardContent className="p-6 md:p-8 text-center">
+                  <div className={`w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r ${commitment.gradient} rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                    <commitment.icon className="w-8 h-8 md:w-10 md:h-10 text-white" />
+                  </div>
+                  <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 md:mb-4">{commitment.title}</h3>
+                  <p className="text-sm md:text-base text-gray-600 leading-relaxed">{commitment.description}</p>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
