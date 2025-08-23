@@ -381,7 +381,7 @@ const Home = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               
               {/* Enhanced image frame with fixed aspect ratio */}
-              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl max-w-lg mx-auto">
+              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl max-w-lg ml-0 lg:ml-8">
                 <div className="relative w-full aspect-square overflow-hidden rounded-2xl shadow-2xl">
                   <img 
                     src="/lovable-uploads/8adb8b8c-c349-402f-8569-6decce8d577e.png"
