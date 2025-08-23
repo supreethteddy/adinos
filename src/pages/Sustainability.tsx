@@ -228,11 +228,21 @@ const Sustainability = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto text-center">
-            <div className="flex items-center justify-center mb-8">
-              <Recycle className="h-16 w-16 text-green-400 mr-6 animate-spin-slow" />
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold">
-                ♻️ Adinos ReLoop — Circular Innovation in Motion
-              </h2>
+            <div className="flex flex-col items-center justify-center mb-8">
+              <div className="flex items-center justify-center mb-6">
+                <Recycle className="h-16 w-16 text-green-400 mr-6 animate-spin-slow" />
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold">
+                  ♻️ Adinos ReLoop — Circular Innovation in Motion
+                </h2>
+              </div>
+              
+              <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300">
+                <img 
+                  src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
+                  alt="ReLoop - Circular Innovation in Motion" 
+                  className="w-full max-w-2xl mx-auto h-auto opacity-95 hover:opacity-100 transition-opacity duration-300"
+                />
+              </div>
             </div>
             
             <div className="space-y-8 text-lg leading-relaxed">
