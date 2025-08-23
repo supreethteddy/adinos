@@ -241,6 +241,11 @@ const IndustrialChemicals = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="relative">
+                <img 
+                  src="/lovable-uploads/d986bf28-5397-4cb4-8a16-2142d19589cf.png"
+                  alt="Research scientist working in laboratory"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
                 <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
                 <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
               </div>
