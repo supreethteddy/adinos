@@ -204,13 +204,6 @@ const PetroleumProducts = () => {
             </p>
           </div>
           
-          <div className="mb-16">
-            <img 
-              src="/lovable-uploads/7c55ce65-69ba-4756-bfb0-b8188c6c57c5.png"
-              alt="Power That Wins The Fight - Adinos GEARON XP320"
-              className="w-3/4 mx-auto h-auto rounded-3xl shadow-2xl"
-            />
-          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             <div className="text-center p-4 md:p-6">
