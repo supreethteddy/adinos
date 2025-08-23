@@ -292,76 +292,17 @@ const FuelSolutions = () => {
             </p>
           </div>
 
-          {/* Flagship Products Showcase */}
-          <div className="mb-24">
-            <div className="text-center mb-16">
-              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-adinos-navy mb-4">
-                <span className="bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text text-transparent">
-                  Flagship Products
-                </span>
-              </h3>
-              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Industry-leading solutions designed for extreme performance and reliability
-              </p>
-            </div>
-            
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto">
-              {/* TRIBOOST Product */}
-              <div className="group relative">
-                <div className="absolute -inset-2 bg-gradient-to-r from-blue-600/30 to-indigo-600/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
-                <div className="relative bg-gradient-to-br from-white via-blue-50/50 to-indigo-50/30 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-white/60">
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <img 
-                      src="/lovable-uploads/fdddf96c-dc50-4b98-9163-b5e90f82a6dc.png"
-                      alt="ADINOS TRIBOOST - Advanced Lubricity Additive"
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                    />
-                  </div>
-                  <div className="p-8 bg-gradient-to-br from-white/95 to-blue-50/95 backdrop-blur-sm">
-                    <div className="flex items-center gap-3 mb-4">
-                      <div className="w-3 h-3 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full"></div>
-                      <span className="text-sm font-semibold text-blue-600 uppercase tracking-wider">Lubricity Enhancement</span>
-                    </div>
-                    <h4 className="text-2xl font-bold text-adinos-navy mb-4">TRIBOOST</h4>
-                    <p className="text-gray-700 leading-relaxed mb-6">
-                      Premium lubricity additive engineered to protect fuel system components and enhance performance in ultra-low sulfur diesel environments. Trusted by industry leaders worldwide.
-                    </p>
-                    <div className="flex items-center gap-2 text-blue-600 font-medium">
-                      <Shield className="w-5 h-5" />
-                      <span>System Protection Technology</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* ZYFROST Product */}
-              <div className="group relative">
-                <div className="absolute -inset-2 bg-gradient-to-r from-cyan-600/30 to-blue-600/30 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
-                <div className="relative bg-gradient-to-br from-white via-cyan-50/50 to-blue-50/30 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 border border-white/60">
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <img 
-                      src="/lovable-uploads/8fc6a379-b95a-43b0-bcc0-8a057e5e7b56.png"
-                      alt="ADINOS ZYFROST - Built to Flow Through Ice"
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                    />
-                  </div>
-                  <div className="p-8 bg-gradient-to-br from-white/95 to-cyan-50/95 backdrop-blur-sm">
-                    <div className="flex items-center gap-3 mb-4">
-                      <div className="w-3 h-3 bg-gradient-to-r from-cyan-600 to-blue-600 rounded-full"></div>
-                      <span className="text-sm font-semibold text-cyan-600 uppercase tracking-wider">Cold Flow Solutions</span>
-                    </div>
-                    <h4 className="text-2xl font-bold text-adinos-navy mb-4">ZYFROST</h4>
-                    <p className="text-gray-700 leading-relaxed mb-6">
-                      Revolutionary CFPP improver designed to prevent fuel gelling at extreme temperatures. Built to flow through ice, ensuring reliable cold-start performance when it matters most.
-                    </p>
-                    <div className="flex items-center gap-2 text-cyan-600 font-medium">
-                      <Snowflake className="w-5 h-5" />
-                      <span>Extreme Cold Performance</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-20 max-w-5xl mx-auto">
+            <img 
+              src="/lovable-uploads/fdddf96c-dc50-4b98-9163-b5e90f82a6dc.png"
+              alt="ADINOS TRIBOOST"
+              className="w-full rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300"
+            />
+            <img 
+              src="/lovable-uploads/8fc6a379-b95a-43b0-bcc0-8a057e5e7b56.png"
+              alt="ADINOS ZYFROST"
+              className="w-full rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300"
+            />
           </div>
 
           <div className="space-y-20">
