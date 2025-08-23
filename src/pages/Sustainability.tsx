@@ -144,15 +144,15 @@ const Sustainability = () => {
               <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{ animationDelay: '1.5s' }} />
             </div>
             
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight animate-fade-in drop-shadow-2xl">
-              <span className="bg-gradient-to-r from-white via-green-100 to-emerald-200 bg-clip-text text-transparent drop-shadow-lg">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight animate-fade-in" style={{ textShadow: '0 0 20px rgba(0,0,0,0.8), 0 0 40px rgba(0,0,0,0.6), 2px 2px 4px rgba(0,0,0,0.9)' }}>
+              <span className="text-white drop-shadow-2xl">
                 Sustainability at the Core
               </span>
             </h1>
-            <h2 className="text-2xl md:text-3xl mb-8 text-green-100 font-semibold animate-fade-in drop-shadow-xl" style={{ animationDelay: '0.3s' }}>
+            <h2 className="text-2xl md:text-3xl mb-8 text-white font-semibold animate-fade-in" style={{ animationDelay: '0.3s', textShadow: '0 0 15px rgba(0,0,0,0.8), 2px 2px 4px rgba(0,0,0,0.9)' }}>
               — Advancing Industry, Honoring Earth
             </h2>
-            <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white/95 animate-fade-in drop-shadow-lg" style={{ animationDelay: '0.6s' }}>
+            <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white animate-fade-in" style={{ animationDelay: '0.6s', textShadow: '0 0 10px rgba(0,0,0,0.8), 1px 1px 3px rgba(0,0,0,0.9)' }}>
               At Adinos, we don't just deliver fuel and chemical solutions — we create lasting impact. 
               Sustainability shapes every innovation, partnership, and commitment we make toward circularity, 
               clean energy, and meaningful community engagement.
