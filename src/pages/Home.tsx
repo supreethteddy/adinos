@@ -382,11 +382,11 @@ const Home = () => {
               
               {/* Enhanced image frame with fixed aspect ratio */}
               <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl max-w-lg mx-auto">
-                <div className="relative w-full aspect-[4/3] overflow-hidden rounded-2xl shadow-2xl">
+                <div className="relative w-full aspect-square overflow-hidden rounded-2xl shadow-2xl">
                   <img 
                     src="/lovable-uploads/8adb8b8c-c349-402f-8569-6decce8d577e.png"
                     alt="Adinos comprehensive solutions - from manufacturing to sustainability"
-                    className="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
+                    className="absolute inset-0 w-full h-full object-contain object-center transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
                   />
                 </div>
                 {/* Corner decorations */}
