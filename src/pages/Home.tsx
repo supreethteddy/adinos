@@ -380,13 +380,15 @@ const Home = () => {
               
               <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               
-              {/* Enhanced image frame */}
-              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl">
-                <img 
-                  src="/lovable-uploads/4af942f6-5a91-46f4-8d9b-f0fc012c7012.png"
-                  alt="Adinos comprehensive solutions - from manufacturing to sustainability"
-                  className="relative rounded-2xl shadow-2xl w-full h-[28rem] object-cover transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
-                />
+              {/* Enhanced image frame with fixed aspect ratio */}
+              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl max-w-lg mx-auto">
+                <div className="relative w-full aspect-[4/3] overflow-hidden rounded-2xl shadow-2xl">
+                  <img 
+                    src="/lovable-uploads/4af942f6-5a91-46f4-8d9b-f0fc012c7012.png"
+                    alt="Adinos comprehensive solutions - from manufacturing to sustainability"
+                    className="absolute inset-0 w-full h-full object-cover object-center transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
+                  />
+                </div>
                 {/* Corner decorations */}
                 <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-green rounded-tl-lg"></div>
                 <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-blue-600 rounded-tr-lg"></div>
