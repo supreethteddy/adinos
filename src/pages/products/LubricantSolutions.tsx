@@ -366,7 +366,7 @@ const LubricantSolutions = () => {
                       <img 
                         src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
                         alt="Transmission & Axle Oils application - heavy-duty locomotive"
-                        className="w-full h-full object-cover object-right md:object-center transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
+                        className="w-full h-full object-cover object-left-top transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
                         loading="lazy"
                       />
                       <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/40 via-transparent to-transparent lg:bg-gradient-to-l lg:from-background/40 lg:via-transparent lg:to-transparent"></div>
