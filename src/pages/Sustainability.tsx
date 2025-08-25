@@ -154,6 +154,7 @@ const Sustainability = () => {
             </div>
           </div>
         </div>
+      </div>
       </section>
 
       {/* Mission 2030 Section */}
