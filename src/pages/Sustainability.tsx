@@ -150,7 +150,7 @@ const Sustainability = () => {
             <div className="flex items-center justify-center mb-8">
               <Target className="w-10 h-10 text-green-600 mr-4 animate-pulse" />
               <h2 className="text-4xl md:text-5xl font-bold text-adinos-navy">
-                🌍 Mission 2030 – Sustainability Goals
+                Mission 2030 – Sustainability Goals
               </h2>
             </div>
           </div>
