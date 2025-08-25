@@ -62,7 +62,7 @@ const BannerCarousel = () => {
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-gradient-to-br from-black/30 via-black/10 to-black/40"></div>
             </div>
