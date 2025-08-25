@@ -398,19 +398,19 @@ const FuelAdditives = () => {
                   color: 'from-orange-500 to-red-500'
                 }
               ].map((application, index) => (
-                <div key={index} className="group relative">
+                <div key={index} className="group relative h-full">
                   <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl blur opacity-30 group-hover:opacity-100 transition duration-300"></div>
-                  <div className="relative bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/50 hover:shadow-2xl transition-all duration-300">
+                  <div className="relative bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/50 hover:shadow-2xl transition-all duration-300 h-full flex flex-col">
                     <div className="flex items-center gap-4 mb-6">
-                      <div className={`w-16 h-16 rounded-xl bg-gradient-to-r ${application.color} flex items-center justify-center`}>
+                      <div className={`w-16 h-16 rounded-xl bg-gradient-to-r ${application.color} flex items-center justify-center flex-shrink-0`}>
                         <application.icon className="w-8 h-8 text-white" />
                       </div>
-                      <div>
+                      <div className="flex-grow">
                         <CheckCircle className="w-6 h-6 text-adinos-green mb-2" />
                         <h4 className="font-bold text-adinos-navy text-xl">{application.title}</h4>
                       </div>
                     </div>
-                    <p className="text-gray-700 leading-relaxed">{application.description}</p>
+                    <p className="text-gray-700 leading-relaxed flex-grow">{application.description}</p>
                   </div>
                 </div>
               ))}
