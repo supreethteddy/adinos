@@ -66,7 +66,7 @@ const LubricantSolutions = () => {
             alt="Adinos constant protection for heavy-duty engines"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-orange-900/85 to-amber-900/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-orange-900/65 to-amber-900/70"></div>
         </div>
         
         {/* Back to Products Button - Top Left of Banner */}

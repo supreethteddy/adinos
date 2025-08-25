@@ -186,7 +186,7 @@ const IndustrialChemicals = () => {
             alt="Industrial & Specialty Chemicals Banner"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-blue-900/85 to-purple-900/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-blue-900/65 to-purple-900/70"></div>
         </div>
         
         {/* Floating Animation Elements */}

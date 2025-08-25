@@ -66,7 +66,7 @@ const FuelAdditives = () => {
             alt="Adinos Zyfrost cold flow improver - Built to flow through ice"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-purple-900/85 to-blue-900/90"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-purple-900/65 to-blue-900/70"></div>
         </div>
         
         {/* Back to Products Button - Top Left of Banner */}
