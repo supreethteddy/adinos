@@ -345,68 +345,72 @@ const Sustainability = () => {
 
             {/* Section 2: Base Oil Recovery & Regeneration */}
             <div className="mb-12">
-              <div className="text-center mb-12">
-                <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                  🔁 Base Oil Recovery & Regeneration — Closing the Loop
-                </h3>
-                <div className="max-w-4xl mx-auto">
-                  <p className="text-lg text-blue-100 leading-relaxed mb-6">
-                    Used base oils become valuable again through our advanced recovery and re-refining technologies. 
-                    The outcome? Premium-quality base oils that reduce carbon emissions, conserve natural resources, 
-                    and extend the life cycle of vital hydrocarbon materials.
-                  </p>
-                  <p className="text-lg text-blue-200 font-medium leading-relaxed">
-                    Our closed-loop process transforms waste into opportunity — reducing reliance on virgin oil 
-                    and making sustainability a strategic operational advantage.
-                  </p>
-                </div>
-              </div>
+              <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 overflow-hidden">
+                <CardContent className="p-8 lg:p-12">
+                  <div className="text-center mb-12">
+                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
+                      🔁 Base Oil Recovery & Regeneration — Closing the Loop
+                    </h3>
+                    <div className="max-w-4xl mx-auto">
+                      <p className="text-lg text-blue-100 leading-relaxed mb-6">
+                        Used base oils become valuable again through our advanced recovery and re-refining technologies. 
+                        The outcome? Premium-quality base oils that reduce carbon emissions, conserve natural resources, 
+                        and extend the life cycle of vital hydrocarbon materials.
+                      </p>
+                      <p className="text-lg text-blue-200 font-medium leading-relaxed">
+                        Our closed-loop process transforms waste into opportunity — reducing reliance on virgin oil 
+                        and making sustainability a strategic operational advantage.
+                      </p>
+                    </div>
+                  </div>
 
-              {/* Sustainability Impact Cards */}
-              <div className="mb-8">
-                <h4 className="text-2xl font-bold text-white text-center mb-8">Sustainability Impact</h4>
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-red-400 to-pink-500 flex items-center justify-center">
-                        <Recycle className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">♻️ Waste Reduction</h5>
-                      <p className="text-blue-200">Transforming waste into valuable resources</p>
-                    </CardContent>
-                  </Card>
+                  {/* Sustainability Impact Cards */}
+                  <div className="mb-8">
+                    <h4 className="text-2xl font-bold text-white text-center mb-8">Sustainability Impact</h4>
+                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-red-400 to-pink-500 flex items-center justify-center">
+                            <Recycle className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">♻️ Waste Reduction</h5>
+                          <p className="text-blue-200">Transforming waste into valuable resources</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center">
-                        <Leaf className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">🌱 Carbon Reduction</h5>
-                      <p className="text-blue-200">Minimizing environmental footprint</p>
-                    </CardContent>
-                  </Card>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center">
+                            <Leaf className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">🌱 Carbon Reduction</h5>
+                          <p className="text-blue-200">Minimizing environmental footprint</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-cyan-500 flex items-center justify-center">
-                        <Droplets className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">🔄 Resource Recovery</h5>
-                      <p className="text-blue-200">Maximizing material lifecycle value</p>
-                    </CardContent>
-                  </Card>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-cyan-500 flex items-center justify-center">
+                            <Droplets className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">🔄 Resource Recovery</h5>
+                          <p className="text-blue-200">Maximizing material lifecycle value</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
-                        <Zap className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">⚡ Operational Advantage</h5>
-                      <p className="text-blue-200">Strategic sustainability benefits</p>
-                    </CardContent>
-                  </Card>
-                </div>
-              </div>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
+                            <Zap className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">⚡ Operational Advantage</h5>
+                          <p className="text-blue-200">Strategic sustainability benefits</p>
+                        </CardContent>
+                      </Card>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </div>
