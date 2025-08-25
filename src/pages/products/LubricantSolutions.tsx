@@ -176,48 +176,60 @@ const LubricantSolutions = () => {
                 </div>
                 
                 <div className="p-8">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    {/* Applications & Benefits */}
-                    <div className="space-y-6">
-                      <div>
-                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
-                          <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                          Applications
-                        </h4>
-                        <div className="space-y-3">
-                          <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
-                            <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
-                            <span className="text-gray-700 text-sm">On/off road diesel engines, heavy trucks, construction equipment, agricultural machinery, and gensets</span>
-                          </div>
-                          <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
-                            <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
-                            <span className="text-gray-700 text-sm">Fleets operating under high loads, long drain intervals, and varying climates</span>
-                          </div>
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                  {/* Applications & Benefits - Left Column */}
+                  <div className="lg:col-span-1 space-y-6">
+                    <div>
+                      <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
+                        Applications
+                      </h4>
+                      <div className="space-y-3">
+                        <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                          <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">On/off road diesel engines, heavy trucks, construction equipment, agricultural machinery, and gensets</span>
                         </div>
-                      </div>
-                      
-                      <div>
-                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
-                          <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                          Key Benefits
-                        </h4>
-                        <div className="grid grid-cols-1 gap-2">
-                          {[
-                            'Superior wear protection for extended engine life',
-                            'High thermal and oxidation stability',
-                            'Maintains engine cleanliness',
-                            'Reduces emissions & improves fuel economy'
-                          ].map((benefit, index) => (
-                            <div key={index} className="flex items-center gap-3 p-2 hover:bg-orange-50 rounded-lg transition-colors">
-                              <CheckCircle className="w-4 h-4 text-orange-600 flex-shrink-0" />
-                              <span className="text-gray-700 text-sm">{benefit}</span>
-                            </div>
-                          ))}
+                        <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                          <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Fleets operating under high loads, long drain intervals, and varying climates</span>
                         </div>
                       </div>
                     </div>
                     
-                    {/* Grades Available */}
+                    <div>
+                      <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
+                        Key Benefits
+                      </h4>
+                      <div className="grid grid-cols-1 gap-2">
+                        {[
+                          'Superior wear protection for extended engine life',
+                          'High thermal and oxidation stability',
+                          'Maintains engine cleanliness',
+                          'Reduces emissions & improves fuel economy'
+                        ].map((benefit, index) => (
+                          <div key={index} className="flex items-center gap-3 p-2 hover:bg-orange-50 rounded-lg transition-colors">
+                            <CheckCircle className="w-4 h-4 text-orange-600 flex-shrink-0" />
+                            <span className="text-gray-700 text-sm">{benefit}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                  
+                  {/* Engine Protection Visual - Center Column */}
+                  <div className="lg:col-span-1 flex items-center justify-center">
+                    <div className="relative">
+                      <img 
+                        src="/lovable-uploads/8e46f01e-634c-4490-be90-9c313a1e92d1.png"
+                        alt="Engine components protection with Adinos lubricants - piston and gears"
+                        className="w-full max-w-sm h-auto rounded-2xl shadow-xl hover:scale-105 transition-transform duration-300"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-orange-500/20 to-transparent rounded-2xl pointer-events-none"></div>
+                    </div>
+                  </div>
+                  
+                  {/* Grades Available - Right Column */}
                     <div>
                       <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
                         <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
