@@ -277,7 +277,8 @@ const Sustainability = () => {
                   {/* Value Cards */}
                   <div className="mb-8">
                     <h4 className="text-2xl font-bold text-white text-center mb-8">How ReLoop Creates Value:</h4>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {/* Top row - 3 cards */}
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
                       <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
                         <CardContent className="p-6 text-center">
                           <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center">
@@ -307,26 +308,31 @@ const Sustainability = () => {
                           <p className="text-green-200">Transparent insights into your returned containers and carbon footprint reduction.</p>
                         </CardContent>
                       </Card>
+                    </div>
 
-                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                        <CardContent className="p-6 text-center">
-                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-cyan-500 flex items-center justify-center">
-                            <Truck className="w-8 h-8 text-white" />
-                          </div>
-                          <h5 className="text-xl font-bold text-white mb-3">🚛 Smart Reverse Logistics</h5>
-                          <p className="text-green-200">Streamlined pickups that reduce your effort and environmental impact.</p>
-                        </CardContent>
-                      </Card>
+                    {/* Bottom row - 2 cards centered */}
+                    <div className="flex justify-center">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl">
+                        <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                          <CardContent className="p-6 text-center">
+                            <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-cyan-500 flex items-center justify-center">
+                              <Truck className="w-8 h-8 text-white" />
+                            </div>
+                            <h5 className="text-xl font-bold text-white mb-3">🚛 Smart Reverse Logistics</h5>
+                            <p className="text-green-200">Streamlined pickups that reduce your effort and environmental impact.</p>
+                          </CardContent>
+                        </Card>
 
-                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 md:col-span-2 lg:col-span-1">
-                        <CardContent className="p-6 text-center">
-                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
-                            <Sparkles className="w-8 h-8 text-white" />
-                          </div>
-                          <h5 className="text-xl font-bold text-white mb-3">✨ Cleaned. Checked. Ready for Reuse</h5>
-                          <p className="text-green-200">Safe, compliant packaging prepared for its next lifecycle.</p>
-                        </CardContent>
-                      </Card>
+                        <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                          <CardContent className="p-6 text-center">
+                            <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
+                              <Sparkles className="w-8 h-8 text-white" />
+                            </div>
+                            <h5 className="text-xl font-bold text-white mb-3">✨ Cleaned. Checked. Ready for Reuse</h5>
+                            <p className="text-green-200">Safe, compliant packaging prepared for its next lifecycle.</p>
+                          </CardContent>
+                        </Card>
+                      </div>
                     </div>
                   </div>
                 </CardContent>
