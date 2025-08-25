@@ -210,20 +210,15 @@ const PetroleumProducts = () => {
               </div>
             </div>
             
-            {/* Redesigned Application Cards in Creative Layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+            {/* Redesigned Application Cards in Aligned Layout */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {applications.map((app, index) => {
                 const Icon = app.icon;
-                const positions = [
-                  'md:transform md:-translate-y-8', // First card elevated
-                  '', // Second card normal
-                  'md:transform md:-translate-y-4' // Third card slightly elevated
-                ];
                 
                 return (
                   <div 
                     key={index}
-                    className={`group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-6 border border-gray-100 overflow-hidden ${positions[index]}`}
+                    className="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-6 border border-gray-100 overflow-hidden"
                     style={{ animationDelay: `${index * 200}ms` }}
                   >
                     {/* Enhanced Background Effects */}
