@@ -272,8 +272,8 @@ const LubricantSolutions = () => {
             {/* Transmission & Axle Oils */}
             <div className="relative overflow-hidden">
               {/* Header Card */}
-              <div className="bg-white rounded-2xl shadow-2xl border border-blue-200/50 mb-6 overflow-hidden">
-                <div className="bg-gradient-to-r from-blue-600 to-indigo-600 p-6">
+              <div className="bg-white rounded-2xl shadow-2xl border border-blue-200/50 mb-6">
+                <div className="bg-gradient-to-r from-blue-600 to-indigo-600 p-6 rounded-t-2xl">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-4">
                       <div className="bg-white/20 backdrop-blur-sm rounded-xl p-3">
@@ -292,85 +292,88 @@ const LubricantSolutions = () => {
                   </div>
                 </div>
                 
-                {/* Hero Image Section */}
-                <div className="relative h-64 lg:h-80 overflow-hidden">
-                  <img 
-                    src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
-                    alt="Heavy-duty locomotive showcasing transmission and axle oil applications"
-                    className="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
-                  <div className="absolute bottom-4 left-6 right-6">
-                    <div className="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
-                      <p className="text-white text-sm font-medium">
-                        <span className="inline-block w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
-                        Engineered for heavy-duty applications including locomotives, commercial vehicles, and industrial machinery
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                
-                <div className="p-8">
-                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                    {/* Applications & Benefits */}
-                    <div className="space-y-6">
-                      <div>
-                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
-                          <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                          Applications
-                        </h4>
-                        <div className="space-y-3">
-                          <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                            <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                            <span className="text-gray-700 text-sm">Manual transmissions, axles, and differentials in commercial vehicles, buses, and construction machinery</span>
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+                  {/* Content Section */}
+                  <div className="lg:col-span-2 p-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      {/* Applications & Benefits */}
+                      <div className="space-y-6">
+                        <div>
+                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                            <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
+                            Applications
+                          </h4>
+                          <div className="space-y-3">
+                            <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                              <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Manual transmissions, axles, and differentials in commercial vehicles, buses, and construction machinery</span>
+                            </div>
+                            <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                              <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Designed for high pressure, heavy load environments</span>
+                            </div>
                           </div>
-                          <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                            <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                            <span className="text-gray-700 text-sm">Designed for high pressure, heavy load environments</span>
+                        </div>
+                        
+                        <div>
+                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                            <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
+                            Key Benefits
+                          </h4>
+                          <div className="grid grid-cols-1 gap-2">
+                            {[
+                              'Smooth gear shifting and reduced friction',
+                              'Outstanding protection against scuffing and wear',
+                              'Extended component life and reliable performance'
+                            ].map((benefit, index) => (
+                              <div key={index} className="flex items-center gap-3 p-2 hover:bg-blue-50 rounded-lg transition-colors">
+                                <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
+                                <span className="text-gray-700 text-sm">{benefit}</span>
+                              </div>
+                            ))}
                           </div>
                         </div>
                       </div>
                       
+                      {/* Grades Available */}
                       <div>
                         <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
                           <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                          Key Benefits
+                          Grades Available
                         </h4>
-                        <div className="grid grid-cols-1 gap-2">
-                          {[
-                            'Smooth gear shifting and reduced friction',
-                            'Outstanding protection against scuffing and wear',
-                            'Extended component life and reliable performance'
-                          ].map((benefit, index) => (
-                            <div key={index} className="flex items-center gap-3 p-2 hover:bg-blue-50 rounded-lg transition-colors">
-                              <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
-                              <span className="text-gray-700 text-sm">{benefit}</span>
-                            </div>
-                          ))}
+                        <div className="bg-gradient-to-br from-gray-50 to-blue-50 rounded-xl p-6 border border-blue-100">
+                          <div className="space-y-3">
+                            {[
+                              'GL 4, SAE 90',
+                              'GL 4, SAE 140', 
+                              'GL 4, 80W 90',
+                              'GL 5, 85W 140',
+                              'GL 5, 85W 90'
+                            ].map((grade, index) => (
+                              <div key={index} className="bg-white rounded-lg p-3 shadow-sm border border-blue-100">
+                                <span className="font-semibold text-adinos-navy">{grade}</span>
+                              </div>
+                            ))}
+                          </div>
                         </div>
                       </div>
                     </div>
-                    
-                    {/* Grades Available */}
-                    <div>
-                      <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
-                        <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                        Grades Available
-                      </h4>
-                      <div className="bg-gradient-to-br from-gray-50 to-blue-50 rounded-xl p-6 border border-blue-100">
-                        <div className="space-y-3">
-                          {[
-                            'GL 4, SAE 90',
-                            'GL 4, SAE 140', 
-                            'GL 4, 80W 90',
-                            'GL 5, 85W 140',
-                            'GL 5, 85W 90'
-                          ].map((grade, index) => (
-                            <div key={index} className="bg-white rounded-lg p-3 shadow-sm border border-blue-100">
-                              <span className="font-semibold text-adinos-navy">{grade}</span>
-                            </div>
-                          ))}
-                        </div>
+                  </div>
+                  
+                  {/* Image Section - Full Visibility */}
+                  <div className="lg:col-span-1 relative min-h-[400px] lg:min-h-full">
+                    <div className="absolute inset-0 lg:rounded-r-2xl overflow-hidden">
+                      <img 
+                        src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
+                        alt="Heavy duty transportation locomotive"
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent lg:bg-gradient-to-l lg:from-black/20 lg:via-transparent lg:to-transparent"></div>
+                    </div>
+                    <div className="absolute bottom-4 left-4 right-4 lg:bottom-8 lg:left-8 lg:right-8">
+                      <div className="bg-white/90 backdrop-blur-sm rounded-xl p-4 shadow-lg">
+                        <h5 className="font-bold text-adinos-navy text-sm mb-1">Heavy Duty Performance</h5>
+                        <p className="text-xs text-gray-600">Engineered for demanding transportation applications</p>
                       </div>
                     </div>
                   </div>
