@@ -172,10 +172,18 @@ const FuelSolutions = () => {
                 
                     <div>
                       <h4 className="text-2xl font-bold text-adinos-navy mb-6">Typical Applications:</h4>
-                      <div className="bg-white/80 rounded-xl p-6">
-                        <p className="text-gray-700 leading-relaxed">
-                          Fleets, heavy equipment, stationary engines, gensets in warmer climates
-                        </p>
+                      <div className="space-y-4">
+                        {[
+                          'Fleet vehicles and transportation',
+                          'Heavy equipment and machinery',
+                          'Stationary engines and power systems',
+                          'Gensets in warmer climates'
+                        ].map((application, index) => (
+                          <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
+                            <CheckCircle className="w-6 h-6 text-adinos-green flex-shrink-0" />
+                            <span className="text-gray-700">{application}</span>
+                          </div>
+                        ))}
                       </div>
                     </div>
                   </div>
