@@ -164,8 +164,8 @@ const About = () => {
             <div className="order-2 lg:order-1">
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/0e9a83b4-0434-4e25-97aa-3831fef61001.png"
-                  alt="World class standards"
+                  src="/lovable-uploads/5e4bf6e5-e3f6-4ef4-a561-baa0951b1f13.png"
+                  alt="Happy worker celebrating with Adinos premium lube oil and industrial machinery"
                   className="rounded-3xl shadow-2xl w-full h-96 object-cover"
                 />
                 <div className="absolute -bottom-6 -right-6 bg-adinos-green text-white p-6 rounded-2xl shadow-xl">
@@ -208,8 +208,8 @@ const About = () => {
             <div>
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/96d5f7d7-7248-4059-9273-6c986e077ed6.png"
-                  alt="Sustainable practices"
+                  src="/lovable-uploads/f5037e2f-bbe4-4630-900d-95099a68ca3c.png"
+                  alt="Laboratory flask with plant symbolizing sustainable chemical innovation and green technology"
                   className="rounded-3xl shadow-2xl w-full h-96 object-cover"
                 />
                 <div className="absolute -bottom-6 -left-6 bg-green-600 text-white p-6 rounded-2xl shadow-xl">
@@ -225,8 +225,8 @@ const About = () => {
             <div className="order-2 lg:order-1">
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png"
-                  alt="Make in India facility"
+                  src="/lovable-uploads/b5810de5-fcb4-42a1-b128-92f7eb366f2b.png"
+                  alt="Laboratory research with test tubes representing advanced R&D and manufacturing capabilities"
                   className="rounded-3xl shadow-2xl w-full h-96 object-cover"
                 />
                 <div className="absolute -bottom-6 -right-6 bg-orange-600 text-white p-6 rounded-2xl shadow-xl">
