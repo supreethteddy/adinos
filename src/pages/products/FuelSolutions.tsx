@@ -188,13 +188,12 @@ const FuelSolutions = () => {
                     </div>
                   </div>
                 </div>
-                <div className="relative flex items-center justify-center">
+                <div className="relative">
                   <img 
                     src="/lovable-uploads/4a08d18a-5b37-42d4-a094-d999cb0d66fb.png"
                     alt="Bio fuel storage barrels and sustainable materials"
-                    className="block w-full h-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
+                    className="block w-full h-auto"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-green-500/20 to-transparent rounded-xl pointer-events-none"></div>
                 </div>
               </div>
             </div>
