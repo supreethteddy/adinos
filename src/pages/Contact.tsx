@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Target, Sparkles, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Target, Sparkles, ArrowRight, Star } from 'lucide-react';
 import LeafletMap from '@/components/LeafletMap';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -9,6 +9,71 @@ import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
 import { useIsMobile } from '@/hooks/use-mobile';
+
+// Enhanced Floating Particles Component
+const FloatingParticles = () => {
+  const particles = Array.from({ length: 8 }, (_, i) => ({
+    id: i,
+    size: Math.random() * 4 + 2,
+    initialX: Math.random() * 100,
+    initialY: Math.random() * 100,
+    duration: Math.random() * 35 + 25,
+    delay: Math.random() * 6,
+    opacity: Math.random() * 0.2 + 0.1,
+  }));
+
+  return (
+    <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+      {particles.map((particle) => (
+        <div
+          key={particle.id}
+          className="absolute rounded-full bg-gradient-to-r from-green-500/10 to-blue-500/10 backdrop-blur-sm"
+          style={{
+            width: `${particle.size}px`,
+            height: `${particle.size}px`,
+            left: `${particle.initialX}%`,
+            top: `${particle.initialY}%`,
+            opacity: particle.opacity,
+            animation: `float-particles ${particle.duration}s ease-in-out infinite`,
+            animationDelay: `${particle.delay}s`,
+          }}
+        />
+      ))}
+    </div>
+  );
+};
+
+// Enhanced Interactive Background Effects
+const InteractiveBackground = () => {
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+  useEffect(() => {
+    const handleMouseMove = (e: MouseEvent) => {
+      setMousePosition({
+        x: (e.clientX / window.innerWidth) * 100,
+        y: (e.clientY / window.innerHeight) * 100,
+      });
+    };
+
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
+  }, []);
+
+  return (
+    <div className="fixed inset-0 pointer-events-none z-0">
+      <div 
+        className="absolute w-72 h-72 bg-gradient-to-r from-green-500/5 to-blue-500/5 rounded-full blur-3xl transition-all duration-1000 ease-out"
+        style={{
+          left: `${mousePosition.x - 8}%`,
+          top: `${mousePosition.y - 8}%`,
+          transform: 'translate(-50%, -50%)',
+        }}
+      />
+      <div className="absolute top-0 right-0 w-[350px] h-[350px] bg-gradient-to-bl from-purple-500/3 to-indigo-500/3 blur-2xl animate-[morph_16s_ease-in-out_infinite]" />
+      <div className="absolute bottom-0 left-0 w-[450px] h-[450px] bg-gradient-to-tr from-emerald-500/3 to-teal-500/3 blur-2xl animate-[morph_20s_ease-in-out_infinite]" style={{ animationDelay: '3s' }} />
+    </div>
+  );
+};
 
 interface VisibilityState {
   form: boolean;
@@ -84,7 +149,17 @@ const Contact = () => {
 
 
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden relative">
+      {/* Enhanced Background Systems */}
+      <FloatingParticles />
+      <InteractiveBackground />
+      
+      {/* Enhanced Animated Backgrounds */}
+      <div className="fixed inset-0 z-0">
+        <div className="absolute top-20 left-10 w-60 h-60 bg-gradient-to-r from-green-500/8 to-emerald-500/8 rounded-full blur-3xl animate-[float-large_19s_ease-in-out_infinite]" style={{ animationDelay: '0s' }}></div>
+        <div className="absolute top-96 right-20 w-72 h-72 bg-gradient-to-r from-blue-500/8 to-indigo-500/8 rounded-full blur-3xl animate-[float-large_23s_ease-in-out_infinite]" style={{ animationDelay: '1s' }}></div>
+        <div className="absolute bottom-20 left-1/3 w-48 h-48 bg-gradient-to-r from-purple-500/8 to-pink-500/8 rounded-full blur-3xl animate-[float-large_21s_ease-in-out_infinite]" style={{ animationDelay: '3s' }}></div>
+      </div>
       {/* Hero Section - Diagonal Split Design matching About/Career pages */}
       <section className="relative min-h-screen">
         <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-800"></div>

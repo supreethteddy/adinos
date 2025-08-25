@@ -6,12 +6,87 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { 
   Fuel, Cog, Beaker, Building, Leaf, Zap, CheckCircle2, ArrowRight, 
   Droplet, Snowflake, Shield, Thermometer, Factory, Globe, Wrench,
-  FlaskConical, Battery, Truck, Settings
+  FlaskConical, Battery, Truck, Settings, Sparkles, Star
 } from 'lucide-react';
+
+// Enhanced Floating Particles Component
+const FloatingParticles = () => {
+  const particles = Array.from({ length: 10 }, (_, i) => ({
+    id: i,
+    size: Math.random() * 5 + 2,
+    initialX: Math.random() * 100,
+    initialY: Math.random() * 100,
+    duration: Math.random() * 30 + 25,
+    delay: Math.random() * 6,
+    opacity: Math.random() * 0.2 + 0.1,
+  }));
+
+  return (
+    <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+      {particles.map((particle) => (
+        <div
+          key={particle.id}
+          className="absolute rounded-full bg-gradient-to-r from-blue-500/10 to-green-500/10 backdrop-blur-sm"
+          style={{
+            width: `${particle.size}px`,
+            height: `${particle.size}px`,
+            left: `${particle.initialX}%`,
+            top: `${particle.initialY}%`,
+            opacity: particle.opacity,
+            animation: `float-particles ${particle.duration}s ease-in-out infinite`,
+            animationDelay: `${particle.delay}s`,
+          }}
+        />
+      ))}
+    </div>
+  );
+};
+
+// Enhanced Interactive Background Effects
+const InteractiveBackground = () => {
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+  React.useEffect(() => {
+    const handleMouseMove = (e: MouseEvent) => {
+      setMousePosition({
+        x: (e.clientX / window.innerWidth) * 100,
+        y: (e.clientY / window.innerHeight) * 100,
+      });
+    };
+
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
+  }, []);
+
+  return (
+    <div className="fixed inset-0 pointer-events-none z-0">
+      <div 
+        className="absolute w-76 h-76 bg-gradient-to-r from-blue-500/6 to-green-500/6 rounded-full blur-3xl transition-all duration-1000 ease-out"
+        style={{
+          left: `${mousePosition.x - 9}%`,
+          top: `${mousePosition.y - 9}%`,
+          transform: 'translate(-50%, -50%)',
+        }}
+      />
+      <div className="absolute top-0 right-0 w-[440px] h-[440px] bg-gradient-to-bl from-purple-500/4 to-indigo-500/4 blur-2xl animate-[morph_22s_ease-in-out_infinite]" />
+      <div className="absolute bottom-0 left-0 w-[520px] h-[520px] bg-gradient-to-tr from-green-500/4 to-emerald-500/4 blur-2xl animate-[morph_26s_ease-in-out_infinite]" style={{ animationDelay: '5s' }} />
+    </div>
+  );
+};
 
 const OurSolutions = () => {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen relative">
+      {/* Enhanced Background Systems */}
+      <FloatingParticles />
+      <InteractiveBackground />
+      
+      {/* Enhanced Animated Backgrounds */}
+      <div className="fixed inset-0 z-0">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-500/10 to-indigo-500/10 rounded-full blur-3xl animate-[float-large_23s_ease-in-out_infinite]" style={{ animationDelay: '0s' }}></div>
+        <div className="absolute top-96 right-20 w-84 h-84 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-full blur-3xl animate-[float-large_29s_ease-in-out_infinite]" style={{ animationDelay: '3s' }}></div>
+        <div className="absolute bottom-20 left-1/3 w-60 h-60 bg-gradient-to-r from-purple-500/10 to-violet-500/10 rounded-full blur-3xl animate-[float-large_26s_ease-in-out_infinite]" style={{ animationDelay: '6s' }}></div>
+      </div>
       {/* Hero Section */}
       <section className="relative py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white">
         <div className="container mx-auto px-4">

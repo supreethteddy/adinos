@@ -1,9 +1,74 @@
 import React, { useEffect, useState } from 'react';
-import { Fuel, Wrench, Beaker, Droplets, ArrowRight, Eye } from 'lucide-react';
+import { Fuel, Wrench, Beaker, Droplets, ArrowRight, Eye, Sparkles, Star } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
 import { useIsMobile } from '@/hooks/use-mobile';
+
+// Enhanced Floating Particles Component
+const FloatingParticles = () => {
+  const particles = Array.from({ length: 10 }, (_, i) => ({
+    id: i,
+    size: Math.random() * 5 + 2,
+    initialX: Math.random() * 100,
+    initialY: Math.random() * 100,
+    duration: Math.random() * 30 + 20,
+    delay: Math.random() * 5,
+    opacity: Math.random() * 0.3 + 0.1,
+  }));
+
+  return (
+    <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+      {particles.map((particle) => (
+        <div
+          key={particle.id}
+          className="absolute rounded-full bg-gradient-to-r from-green-500/15 to-blue-500/15 backdrop-blur-sm"
+          style={{
+            width: `${particle.size}px`,
+            height: `${particle.size}px`,
+            left: `${particle.initialX}%`,
+            top: `${particle.initialY}%`,
+            opacity: particle.opacity,
+            animation: `float-particles ${particle.duration}s ease-in-out infinite`,
+            animationDelay: `${particle.delay}s`,
+          }}
+        />
+      ))}
+    </div>
+  );
+};
+
+// Enhanced Interactive Background Effects
+const InteractiveBackground = () => {
+  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+  useEffect(() => {
+    const handleMouseMove = (e: MouseEvent) => {
+      setMousePosition({
+        x: (e.clientX / window.innerWidth) * 100,
+        y: (e.clientY / window.innerHeight) * 100,
+      });
+    };
+
+    window.addEventListener('mousemove', handleMouseMove);
+    return () => window.removeEventListener('mousemove', handleMouseMove);
+  }, []);
+
+  return (
+    <div className="fixed inset-0 pointer-events-none z-0">
+      <div 
+        className="absolute w-80 h-80 bg-gradient-to-r from-green-500/6 to-blue-500/6 rounded-full blur-3xl transition-all duration-1000 ease-out"
+        style={{
+          left: `${mousePosition.x - 10}%`,
+          top: `${mousePosition.y - 10}%`,
+          transform: 'translate(-50%, -50%)',
+        }}
+      />
+      <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-gradient-to-bl from-purple-500/4 to-pink-500/4 blur-2xl animate-[morph_18s_ease-in-out_infinite]" />
+      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gradient-to-tr from-green-500/4 to-cyan-500/4 blur-2xl animate-[morph_22s_ease-in-out_infinite]" style={{ animationDelay: '4s' }} />
+    </div>
+  );
+};
 
 interface VisibilityState {
   solutions: boolean;
@@ -82,7 +147,17 @@ const Products = () => {
   ];
 
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden relative">
+      {/* Enhanced Background Systems */}
+      <FloatingParticles />
+      <InteractiveBackground />
+      
+      {/* Enhanced Animated Backgrounds */}
+      <div className="fixed inset-0 z-0">
+        <div className="absolute top-20 left-10 w-64 h-64 bg-gradient-to-r from-green-500/12 to-emerald-500/12 rounded-full blur-3xl animate-[float-large_20s_ease-in-out_infinite]" style={{ animationDelay: '0s' }}></div>
+        <div className="absolute top-96 right-20 w-80 h-80 bg-gradient-to-r from-blue-500/12 to-purple-500/12 rounded-full blur-3xl animate-[float-large_26s_ease-in-out_infinite]" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute bottom-20 left-1/3 w-56 h-56 bg-gradient-to-r from-orange-500/12 to-red-500/12 rounded-full blur-3xl animate-[float-large_24s_ease-in-out_infinite]" style={{ animationDelay: '4s' }}></div>
+      </div>
       {/* Hero Section with Background Image */}
       <section className="relative min-h-screen">
         {/* Background Image */}
