@@ -8,10 +8,7 @@ import { useIsMobile } from '@/hooks/use-mobile';
 interface VisibilityState {
   applications: boolean;
   products: boolean;
-  research: boolean;
-  manufacturing: boolean;
   sustainability: boolean;
-  recycling: boolean;
 }
 
 const IndustrialChemicals = () => {
@@ -21,10 +18,7 @@ const IndustrialChemicals = () => {
   const [isVisible, setIsVisible] = useState<VisibilityState>({
     applications: false,
     products: false,
-    research: false,
-    manufacturing: false,
     sustainability: false,
-    recycling: false,
   });
 
   useEffect(() => {
@@ -239,122 +233,6 @@ const IndustrialChemicals = () => {
                 <Zap className="w-12 h-12 text-yellow-300 mx-auto mb-3" />
                 <div className="text-lg font-semibold text-white mb-2">Performance</div>
                 <div className="text-purple-100 text-sm">Enhanced efficiency solutions</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Research & Development Section */}
-      <section 
-        id="research"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 transform ${
-          isVisible.research ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="order-2 lg:order-1">
-              <div className="flex items-center gap-3 mb-6">
-                <TestTube className="w-8 h-8 text-blue-500" />
-                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Research & Development</span>
-              </div>
-              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
-                Cutting-Edge 
-                <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent"> Chemical Innovation</span>
-              </h2>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Our state-of-the-art research laboratory is equipped with advanced analytical instruments and staffed by experienced chemists dedicated to developing next-generation specialty chemicals and additives.
-              </p>
-              <div className="grid grid-cols-2 gap-6">
-                <div className="flex items-center gap-3">
-                  <Award className="w-6 h-6 text-adinos-green" />
-                  <span className="font-semibold text-adinos-navy">ISO Certified</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Star className="w-6 h-6 text-adinos-green" />
-                  <span className="font-semibold text-adinos-navy">Premium Quality</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <TestTube className="w-6 h-6 text-adinos-green" />
-                  <span className="font-semibold text-adinos-navy">Advanced Testing</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Shield className="w-6 h-6 text-adinos-green" />
-                  <span className="font-semibold text-adinos-navy">Global Standards</span>
-                </div>
-              </div>
-            </div>
-            <div className="order-1 lg:order-2">
-              <div className="relative">
-                <img 
-                  src="/lovable-uploads/d986bf28-5397-4cb4-8a16-2142d19589cf.png"
-                  alt="Research scientist working in laboratory"
-                  className="w-full h-auto rounded-3xl shadow-2xl"
-                />
-                <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
-                <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Manufacturing Excellence Section */}
-      <section 
-        id="manufacturing"
-        data-animate
-        className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 delay-300 transform ${
-          isVisible.manufacturing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <div className="relative">
-                <img 
-                  src="/lovable-uploads/99004063-64a6-43bf-8a29-004881bc3e76.png"
-                  alt="Chemical manufacturing process with white powder production"
-                  className="w-full h-auto rounded-3xl shadow-2xl"
-                />
-                <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full opacity-30 blur-xl"></div>
-              </div>
-            </div>
-            <div>
-              <div className="flex items-center gap-3 mb-6">
-                <Factory className="w-8 h-8 text-indigo-500" />
-                <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Manufacturing Excellence</span>
-              </div>
-              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
-                World-Class 
-                <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent"> Production Facilities</span>
-              </h2>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Our modern manufacturing facility combines advanced technology with stringent quality control to produce specialty chemicals that meet the highest international standards.
-              </p>
-              <div className="space-y-4">
-                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-indigo-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1">Advanced Processing</h4>
-                    <p className="text-gray-600">State-of-the-art equipment for precise chemical formulation</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-purple-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1">Quality Assurance</h4>
-                    <p className="text-gray-600">Rigorous testing protocols ensuring consistent excellence</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-blue-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1">Global Standards</h4>
-                    <p className="text-gray-600">ISO certified processes and environmental compliance</p>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
