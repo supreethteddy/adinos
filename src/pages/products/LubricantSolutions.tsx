@@ -362,7 +362,7 @@ const LubricantSolutions = () => {
                   
                   {/* Image Section - Full Visibility */}
                   <div className="lg:col-span-1 relative min-h-[420px] lg:min-h-full group">
-                    <div className="absolute inset-0 lg:rounded-r-2xl overflow-hidden ring-1 ring-border/50 shadow-2xl">
+                    <div className="absolute inset-0 overflow-hidden lg:rounded-br-2xl">
                       <img 
                         src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
                         alt="Transmission & Axle Oils application - heavy-duty locomotive"
