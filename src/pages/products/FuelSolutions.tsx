@@ -179,7 +179,6 @@ const FuelSolutions = () => {
             {/* NeuDiesel - Distilled Premium Biodiesel */}
             <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
               <div className="flex items-center gap-4 mb-8">
-                <div className="text-6xl">❄️</div>
                 <h3 className="text-4xl font-bold text-adinos-navy">2. NeuDiesel — Distilled Premium Biodiesel</h3>
               </div>
               <p className="text-xl text-gray-700 mb-8 leading-relaxed">
