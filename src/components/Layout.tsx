@@ -262,7 +262,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             {/* Company Info Section */}
             <div className="space-y-6">
               {/* Creative Logo Section */}
-              <div className="relative group max-w-xs">
+              <div className="relative group max-w-44">
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
                 <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
                   <img 
