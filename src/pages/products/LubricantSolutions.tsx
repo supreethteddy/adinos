@@ -133,18 +133,21 @@ const LubricantSolutions = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
               <div>
                 <img 
-                  src="/lovable-uploads/c342f22f-2849-45b1-8f80-a0d70b2907d5.png"
-                  alt="Engine protection with Adinos lubricants"
-                  className="w-full h-auto rounded-3xl shadow-xl"
+                  src="/lovable-uploads/3e90c834-95ab-4571-823f-f17b776692b0.png"
+                  alt="Constant protection for heavy-duty engines with Adinos lubricants"
+                  className="w-full h-auto rounded-3xl shadow-xl hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <div>
                 <h2 className="text-4xl font-bold text-adinos-navy mb-6">
                   <Truck className="inline-block w-12 h-12 mr-4 text-orange-600" />
-                  Automotive Lubricants
+                  Constant Protection
                 </h2>
+                <h3 className="text-2xl font-semibold text-gray-800 mb-4">
+                  For Heavy-Duty Engines
+                </h3>
                 <p className="text-xl text-gray-700 leading-relaxed">
-                  Engineered for maximum protection and performance across all automotive applications, from heavy-duty diesel engines to precision transmission systems.
+                  Engineered for maximum protection and performance across all automotive applications, from heavy-duty diesel engines to precision transmission systems. Our lubricants deliver reliable protection that keeps your fleet moving.
                 </p>
               </div>
             </div>
