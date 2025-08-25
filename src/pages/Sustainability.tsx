@@ -115,14 +115,14 @@ const Sustainability = () => {
               <Leaf className="w-12 h-12 text-green-400 mr-4 animate-pulse" />
               <div className="w-16 h-1 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
               <Globe className="w-10 h-10 text-emerald-400 mx-6 animate-pulse" style={{
-              animationDelay: '0.5s'
-            }} />
+                animationDelay: '0.5s'
+              }} />
               <div className="w-16 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full animate-pulse" style={{
-              animationDelay: '1s'
-            }}></div>
+                animationDelay: '1s'
+              }}></div>
               <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{
-              animationDelay: '1.5s'
-            }} />
+                animationDelay: '1.5s'
+              }} />
             </div>
             
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-8 leading-tight animate-fade-in">
@@ -131,21 +131,21 @@ const Sustainability = () => {
               </span>
             </h1>
             <h2 className="text-2xl md:text-3xl mb-8 text-white font-semibold animate-fade-in" style={{
-            animationDelay: '0.3s'
-          }}>
+              animationDelay: '0.3s'
+            }}>
               — Advancing Industry, Honoring Earth
             </h2>
             <p className="text-lg md:text-xl mb-8 max-w-4xl mx-auto leading-relaxed text-white animate-fade-in" style={{
-            animationDelay: '0.6s'
-          }}>
+              animationDelay: '0.6s'
+            }}>
               At Adinos, we don't just deliver fuel and chemical solutions — we create lasting impact. 
               Sustainability shapes every innovation, partnership, and commitment we make toward circularity, 
               clean energy, and meaningful community engagement.
             </p>
             
             <div className="flex justify-center animate-fade-in" style={{
-            animationDelay: '0.9s'
-          }}>
+              animationDelay: '0.9s'
+            }}>
               <Button size="lg" className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-emerald-600 hover:to-green-500 text-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-white/20">
                 <Leaf className="mr-2 w-5 h-5" />
                 Explore Our Impact
@@ -174,10 +174,9 @@ const Sustainability = () => {
           <div className="max-w-6xl mx-auto">
             {/* Top row - 3 cards */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-              {missionGoals.slice(0, 3).map((goal, index) => (
-                <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105`} style={{
-                  animationDelay: `${index * 0.2}s`
-                }}>
+              {missionGoals.slice(0, 3).map((goal, index) => <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105`} style={{
+              animationDelay: `${index * 0.2}s`
+            }}>
                   <CardContent className="p-8 text-center h-full">
                     <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
                       <goal.icon className="w-8 h-8 text-white" />
@@ -189,17 +188,15 @@ const Sustainability = () => {
                       {goal.description}
                     </p>
                   </CardContent>
-                </Card>
-              ))}
+                </Card>)}
             </div>
             
             {/* Bottom row - 2 cards centered */}
             <div className="flex justify-center">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
-                {missionGoals.slice(3, 5).map((goal, index) => (
-                  <Card key={index + 3} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105`} style={{
-                    animationDelay: `${(index + 3) * 0.2}s`
-                  }}>
+                {missionGoals.slice(3, 5).map((goal, index) => <Card key={index + 3} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105`} style={{
+                animationDelay: `${(index + 3) * 0.2}s`
+              }}>
                     <CardContent className="p-8 text-center h-full">
                       <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
                         <goal.icon className="w-8 h-8 text-white" />
@@ -211,8 +208,7 @@ const Sustainability = () => {
                         {goal.description}
                       </p>
                     </CardContent>
-                  </Card>
-                ))}
+                  </Card>)}
               </div>
             </div>
           </div>
@@ -245,11 +241,7 @@ const Sustainability = () => {
                 {/* ReLoop Logo */}
                 <div className="flex-shrink-0">
                   <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
-                    <img 
-                      src="/lovable-uploads/4fb5fe05-b8c1-447a-9af9-aac60bb32665.png" 
-                      alt="ReLoop Platform Logo" 
-                      className="w-64 h-40 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300" 
-                    />
+                    <img src="/lovable-uploads/4fb5fe05-b8c1-447a-9af9-aac60bb32665.png" alt="ReLoop Platform Logo" className="w-64 h-40 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300" />
                   </div>
                 </div>
               </div>
@@ -269,9 +261,7 @@ const Sustainability = () => {
               <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 overflow-hidden">
                 <CardContent className="p-8 lg:p-12">
                   <div className="text-center mb-12">
-                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                      🛢️ Circular Packaging — Redefining Reuse
-                    </h3>
+                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">  Circular Packaging — Redefining Reuse</h3>
                     <div className="max-w-4xl mx-auto">
                       <p className="text-lg text-green-100 leading-relaxed mb-6">
                         We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
@@ -348,9 +338,7 @@ const Sustainability = () => {
               <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 overflow-hidden">
                 <CardContent className="p-8 lg:p-12">
                   <div className="text-center mb-12">
-                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                      🔁 Base Oil Recovery & Regeneration — Closing the Loop
-                    </h3>
+                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">  Base Oil Recovery & Regeneration — Closing the Loop</h3>
                     <div className="max-w-4xl mx-auto">
                       <p className="text-lg text-blue-100 leading-relaxed mb-6">
                         Used base oils become valuable again through our advanced recovery and re-refining technologies. 
