@@ -239,30 +239,59 @@ const IndustrialChemicals = () => {
         </div>
       </section>
 
-      {/* Elevating Performance Through Advanced Chemistry Section */}
-      <section 
-        id="sustainability"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 delay-500 transform ${
-          isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      {/* Image Section 1 */}
+      <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <Star className="w-8 h-8 text-blue-500" />
-              <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Advanced Chemistry</span>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="order-2 lg:order-1">
+              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+                <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">🌟 Elevating Performance</span>
+                <br />Through Advanced Chemistry
+              </h2>
+              <p className="text-lg text-gray-600 leading-relaxed mb-8">
+                At Adinos, we engineer and supply high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids. Our solutions are developed to meet and exceed international standards — ensuring enhanced efficiency, protection, and sustainability for your systems and formulations.
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                Whether you're blending engine oils, stabilizing fuels, or optimizing process fluids, Adinos delivers cutting-edge chemistry you can trust.
+              </p>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">🌟 Elevating Performance</span>
-              <br />Through Advanced Chemistry
-            </h2>
-            <p className="text-lg text-gray-600 leading-relaxed mb-8">
-              At Adinos, we engineer and supply high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids. Our solutions are developed to meet and exceed international standards — ensuring enhanced efficiency, protection, and sustainability for your systems and formulations.
-            </p>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              Whether you're blending engine oils, stabilizing fuels, or optimizing process fluids, Adinos delivers cutting-edge chemistry you can trust.
-            </p>
+            <div className="order-1 lg:order-2">
+              <div className="relative">
+                <img 
+                  src="/lovable-uploads/d986bf28-5397-4cb4-8a16-2142d19589cf.png"
+                  alt="Research scientist working in laboratory"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
+                <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Image Section 2 */}
+      <section className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <div className="relative">
+                <img 
+                  src="/lovable-uploads/99004063-64a6-43bf-8a29-004881bc3e76.png"
+                  alt="Chemical manufacturing process with white powder production"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full opacity-30 blur-xl"></div>
+              </div>
+            </div>
+            <div>
+              <h3 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6 leading-tight">
+                World-Class Production & Quality
+              </h3>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                Our modern facilities combine advanced technology with stringent quality control to produce specialty chemicals that meet the highest international standards for performance and reliability.
+              </p>
+            </div>
           </div>
         </div>
       </section>
