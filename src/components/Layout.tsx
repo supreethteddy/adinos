@@ -186,71 +186,30 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {children}
       </main>
 
-      {/* Footer */}
+      {/* Footer Contact Snippet */}
       <footer className="bg-adinos-navy text-white">
-        <div className="container mx-auto px-4 py-12">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            {/* Company Info */}
-            <div className="col-span-1 md:col-span-2">
-              <div className="flex items-center mb-4">
-                <img 
-                  src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
-                  alt="Adinos Logo" 
-                  className="h-12 w-auto mr-3"
-                />
+        <div className="container mx-auto px-4 py-6">
+          <div className="text-center">
+            <h3 className="text-lg font-semibold mb-3 text-adinos-green">Adinos Newgen LLP</h3>
+            <div className="flex flex-col md:flex-row justify-center items-center gap-4 text-sm text-gray-300">
+              <div className="flex items-center">
+                <MapPin className="w-4 h-4 mr-2 text-adinos-green" />
+                <span>E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802</span>
               </div>
-              <p className="text-gray-300 mb-4">
-                Adinos Newgen LLP - Molecules in Momentum. Powering industry with purpose through sustainable fuels, advanced lubricants, and specialty chemicals.
+              <div className="flex items-center">
+                <Mail className="w-4 h-4 mr-2 text-adinos-green" />
+                <a href="mailto:connect@adinosnewgen.com" className="hover:text-adinos-green transition-colors">connect@adinosnewgen.com</a>
+              </div>
+              <div className="flex items-center">
+                <Phone className="w-4 h-4 mr-2 text-adinos-green" />
+                <a href="tel:+919820386287" className="hover:text-adinos-green transition-colors">+91 98203 86287</a>
+              </div>
+            </div>
+            <div className="border-t border-gray-700 mt-4 pt-4">
+              <p className="text-xs text-gray-400">
+                © 2025 Adinos Newgen LLP. All rights reserved.
               </p>
-              <div className="flex space-x-4">
-                <Facebook className="w-5 h-5 hover:text-adinos-green cursor-pointer transition-colors" />
-                <Twitter className="w-5 h-5 hover:text-adinos-green cursor-pointer transition-colors" />
-                <Linkedin className="w-5 h-5 hover:text-adinos-green cursor-pointer transition-colors" />
-                <Instagram className="w-5 h-5 hover:text-adinos-green cursor-pointer transition-colors" />
-              </div>
             </div>
-
-            {/* Quick Links */}
-            <div>
-              <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
-              <ul className="space-y-2">
-                {navigation.map((item) => (
-                  <li key={item.name}>
-                    <Link 
-                      to={item.href}
-                      className="text-gray-300 hover:text-adinos-green transition-colors"
-                    >
-                      {item.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* Contact Info */}
-            <div>
-              <h4 className="text-lg font-semibold mb-4">Contact</h4>
-              <div className="space-y-2 text-gray-300">
-                <div className="flex items-start">
-                  <MapPin className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
-                  <span className="text-sm">E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802</span>
-                </div>
-                <div className="flex items-center">
-                  <Phone className="w-4 h-4 mr-2" />
-                  <a href="tel:+919820386287" className="text-sm hover:text-adinas-green transition-colors">+91 98203 86287</a>
-                </div>
-                <div className="flex items-center">
-                  <Mail className="w-4 h-4 mr-2" />
-                  <a href="mailto:connect@adinosnewgen.com" className="text-sm hover:text-adinas-green transition-colors">connect@adinosnewgen.com</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-gray-700 mt-8 pt-8 text-center">
-            <p className="text-gray-300">
-              © 2025 Adinos Newgen LLP. All rights reserved.
-            </p>
           </div>
         </div>
       </footer>
