@@ -11,6 +11,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
   const location = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isProductsOpen, setIsProductsOpen] = useState(false);
+  const [isFuelSolutionsOpen, setIsFuelSolutionsOpen] = useState(false);
 
   const navigation = [
     { name: 'Home', href: '/' },
@@ -19,12 +20,11 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       name: 'Products', 
       href: '/products',
       hasDropdown: true,
-      subItems: [
-        { name: 'Renewable Fuels', href: '/products/renewable-fuels' },
-        { name: 'Fuel Additives', href: '/products/fuel-additives' },
+      mainItems: [
+        { name: 'Fuel Solutions', href: '/products/fuel-solutions', hasSubMenu: true },
         { name: 'Lubricant Solutions', href: '/products/lubricant-solutions' },
         { name: 'Industrial & Specialty Chemicals', href: '/products/industrial-chemicals' },
-        { name: 'Petroleum Products', href: '/products/petroleum-products' },
+        { name: 'Petroleum Products', href: '/products/petroleum-products' }
       ]
     },
     { name: 'Sustainable Initiatives', href: '/sustainability' },
@@ -78,20 +78,73 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                         <ChevronDown className={`ml-1 w-4 h-4 transition-transform duration-200 ${isProductsOpen ? 'rotate-180' : ''}`} />
                       </Link>
                       
-                      {/* Dropdown Menu */}
+                      {/* Main Dropdown Menu */}
                       <div className={`absolute top-full left-0 mt-2 w-72 bg-white rounded-lg shadow-lg border border-gray-200 py-3 transition-all duration-200 z-50 ${
                         isProductsOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
                       }`}>
-                        <div className="px-4 pb-2 text-xs font-semibold text-gray-500">Fuel Solutions</div>
-                        <Link to="/products/fuel-solutions" className={`block px-4 py-2 text-sm transition-colors duration-200 ${isActive('/products/fuel-solutions') ? 'text-adinos-green bg-green-50' : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'}`}>Overview</Link>
-                        <Link to="/products/renewable-fuels" className={`block px-4 py-2 text-sm transition-colors duration-200 ${isActive('/products/renewable-fuels') ? 'text-adinos-green bg-green-50' : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'}`}>Renewable Fuels</Link>
-                        <Link to="/products/fuel-additives" className={`block px-4 py-2 text-sm transition-colors duration-200 ${isActive('/products/fuel-additives') ? 'text-adinos-green bg-green-50' : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'}`}>Fuel Additives</Link>
-                        <div className="my-2 h-px bg-gray-100" />
-                        <div className="px-4 pb-2 text-xs font-semibold text-gray-500">Lubricant Solutions</div>
-                        <Link to="/products/lubricant-solutions" className={`block px-4 py-2 text-sm transition-colors duration-200 ${isActive('/products/lubricant-solutions') ? 'text-adinos-green bg-green-50' : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'}`}>Lubricants</Link>
-                        <div className="my-2 h-px bg-gray-100" />
-                        <Link to="/products/industrial-chemicals" className={`block px-4 py-2 text-sm transition-colors duration-200 ${isActive('/products/industrial-chemicals') ? 'text-adinos-green bg-green-50' : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'}`}>Industrial & Specialty Chemicals</Link>
-                        <Link to="/products/petroleum-products" className={`block px-4 py-2 text-sm transition-colors duration-200 ${isActive('/products/petroleum-products') ? 'text-adinos-green bg-green-50' : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'}`}>Petroleum Products</Link>
+                        {item.mainItems?.map((mainItem, index) => (
+                          <div key={mainItem.name} className="relative">
+                            {mainItem.hasSubMenu ? (
+                              <div
+                                onMouseEnter={() => setIsFuelSolutionsOpen(true)}
+                                onMouseLeave={() => setIsFuelSolutionsOpen(false)}
+                                className="relative"
+                              >
+                                <Link
+                                  to={mainItem.href}
+                                  className={`flex items-center justify-between px-4 py-2 text-sm transition-colors duration-200 ${
+                                    isActive(mainItem.href) || location.pathname.startsWith('/products/fuel-') || location.pathname === '/products/renewable-fuels'
+                                      ? 'text-adinos-green bg-green-50'
+                                      : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                  }`}
+                                >
+                                  {mainItem.name}
+                                  <ChevronDown className="w-4 h-4 ml-2 -rotate-90" />
+                                </Link>
+                                
+                                {/* Sub-menu for Fuel Solutions */}
+                                <div className={`absolute left-full top-0 ml-1 w-48 bg-white rounded-lg shadow-lg border border-gray-200 py-2 transition-all duration-200 z-60 ${
+                                  isFuelSolutionsOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
+                                }`}>
+                                  <Link
+                                    to="/products/renewable-fuels"
+                                    className={`block px-4 py-2 text-sm transition-colors duration-200 ${
+                                      isActive('/products/renewable-fuels')
+                                        ? 'text-adinos-green bg-green-50'
+                                        : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                    }`}
+                                  >
+                                    Renewable Fuels
+                                  </Link>
+                                  <Link
+                                    to="/products/fuel-additives"
+                                    className={`block px-4 py-2 text-sm transition-colors duration-200 ${
+                                      isActive('/products/fuel-additives')
+                                        ? 'text-adinos-green bg-green-50'
+                                        : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                    }`}
+                                  >
+                                    Fuel Additives
+                                  </Link>
+                                </div>
+                              </div>
+                            ) : (
+                              <Link
+                                to={mainItem.href}
+                                className={`block px-4 py-2 text-sm transition-colors duration-200 ${
+                                  isActive(mainItem.href)
+                                    ? 'text-adinos-green bg-green-50'
+                                    : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                }`}
+                              >
+                                {mainItem.name}
+                              </Link>
+                            )}
+                            {index < (item.mainItems?.length || 0) - 1 && !mainItem.hasSubMenu && (
+                              <div className="my-1 h-px bg-gray-100 mx-4" />
+                            )}
+                          </div>
+                        ))}
                       </div>
                     </div>
                   ) : (
@@ -147,20 +200,18 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 >
                   {item.name}
                 </Link>
-                  {item.hasDropdown && (
+                {item.hasDropdown && (
+                  <div className="pl-4">
+                    <Link to="/products/fuel-solutions" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/fuel-solutions') || location.pathname.startsWith('/products/fuel-') || location.pathname === '/products/renewable-fuels' ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Fuel Solutions</Link>
                     <div className="pl-4">
-                      <div className="py-2 text-xs font-semibold text-muted-foreground">Fuel Solutions</div>
-                      <Link to="/products/fuel-solutions" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/fuel-solutions') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Overview</Link>
-                      <Link to="/products/renewable-fuels" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/renewable-fuels') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Renewable Fuels</Link>
-                      <Link to="/products/fuel-additives" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/fuel-additives') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Fuel Additives</Link>
-                      <div className="border-b border-border/30" />
-                      <div className="py-2 text-xs font-semibold text-muted-foreground">Lubricant Solutions</div>
-                      <Link to="/products/lubricant-solutions" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/lubricant-solutions') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Lubricants</Link>
-                      <div className="border-b border-border/30" />
-                      <Link to="/products/industrial-chemicals" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/industrial-chemicals') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Industrial & Specialty Chemicals</Link>
-                      <Link to="/products/petroleum-products" className={`block py-2 px-2 text-sm transition-colors duration-200 ${isActive('/products/petroleum-products') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Petroleum Products</Link>
+                      <Link to="/products/renewable-fuels" className={`block py-2 px-2 text-xs transition-colors duration-200 border-b border-border/30 ${isActive('/products/renewable-fuels') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>• Renewable Fuels</Link>
+                      <Link to="/products/fuel-additives" className={`block py-2 px-2 text-xs transition-colors duration-200 border-b border-border/30 ${isActive('/products/fuel-additives') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>• Fuel Additives</Link>
                     </div>
-                  )}
+                    <Link to="/products/lubricant-solutions" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/lubricant-solutions') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Lubricant Solutions</Link>
+                    <Link to="/products/industrial-chemicals" className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${isActive('/products/industrial-chemicals') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Industrial & Specialty Chemicals</Link>
+                    <Link to="/products/petroleum-products" className={`block py-2 px-2 text-sm transition-colors duration-200 ${isActive('/products/petroleum-products') ? 'text-adinos-green bg-accent' : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'}`} onClick={closeMobileMenu}>Petroleum Products</Link>
+                  </div>
+                )}
               </div>
             ))}
           </nav>
