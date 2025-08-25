@@ -81,11 +81,11 @@ const Career = () => {
                   </span>
                 </h1>
                 
-                <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-white leading-relaxed font-semibold drop-shadow-lg">
+                <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-white opacity-90 leading-relaxed">
                   Where Purpose Meets Progress, and Your Career Shapes the Future
                 </p>
                 
-                <p className="text-lg mb-10 text-white leading-relaxed max-w-xl font-semibold drop-shadow-lg">
+                <p className="text-lg mb-10 text-white opacity-80 leading-relaxed max-w-xl">
                   At Adinos, we're not just building a company — we're building a sustainable future. 
                   Join our team of innovators, problem-solvers, and change-makers.
                 </p>
