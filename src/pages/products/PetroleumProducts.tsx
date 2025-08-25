@@ -189,60 +189,72 @@ const PetroleumProducts = () => {
             </p>
           </div>
           
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            {/* Applications Cards */}
-            <div className="space-y-8">
+          {/* Redesigned Layout with Central Image */}
+          <div className="relative max-w-7xl mx-auto">
+            {/* Central Image */}
+            <div className="flex justify-center mb-16">
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-orange-400/30 to-blue-600/30 rounded-3xl transform rotate-1 group-hover:-rotate-1 transition-transform duration-700"></div>
+                <img 
+                  src="/lovable-uploads/6d6f600a-74ca-4527-9a99-be1522f91a5a.png"
+                  alt="Industrial Processing Facility - Petroleum Products Applications"
+                  className="relative w-full max-w-2xl h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                />
+                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-30 blur-2xl group-hover:opacity-40 transition-opacity duration-700"></div>
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-20 blur-xl group-hover:opacity-30 transition-opacity duration-700"></div>
+                
+                {/* Floating Badge */}
+                <div className="absolute top-6 left-6 bg-white/95 backdrop-blur-sm rounded-full px-6 py-3 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-sm font-bold text-adinos-navy">Industrial Excellence</span>
+                </div>
+              </div>
+            </div>
+            
+            {/* Redesigned Application Cards in Creative Layout */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
               {applications.map((app, index) => {
                 const Icon = app.icon;
+                const positions = [
+                  'md:transform md:-translate-y-8', // First card elevated
+                  '', // Second card normal
+                  'md:transform md:-translate-y-4' // Third card slightly elevated
+                ];
+                
                 return (
                   <div 
                     key={index}
-                    className="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-3 border border-gray-100 overflow-hidden"
+                    className={`group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-6 border border-gray-100 overflow-hidden ${positions[index]}`}
                     style={{ animationDelay: `${index * 200}ms` }}
                   >
-                    {/* Enhanced Background Gradient Effect */}
-                    <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-15 rounded-3xl transition-all duration-700`}></div>
-                    <div className="absolute inset-0 bg-gradient-to-t from-white/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                    {/* Enhanced Background Effects */}
+                    <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-20 rounded-3xl transition-all duration-700`}></div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-white/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
                     
-                    {/* Floating Icon */}
-                    <div className={`w-16 h-16 bg-gradient-to-br ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-125 group-hover:rotate-3 transition-all duration-500 shadow-lg group-hover:shadow-xl`}>
-                      <Icon className="w-8 h-8 text-white" />
+                    {/* Number Badge */}
+                    <div className="absolute top-6 right-6 w-8 h-8 bg-gradient-to-r from-gray-200 to-gray-300 rounded-full flex items-center justify-center group-hover:scale-125 transition-transform duration-300">
+                      <span className="text-sm font-bold text-gray-600">{index + 1}</span>
+                    </div>
+                    
+                    {/* Large Floating Icon */}
+                    <div className={`w-20 h-20 bg-gradient-to-br ${app.gradient} rounded-3xl flex items-center justify-center mb-8 group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-xl group-hover:shadow-2xl mx-auto`}>
+                      <Icon className="w-10 h-10 text-white" />
                     </div>
                     
                     {/* Enhanced Content */}
-                    <h3 className="text-xl font-bold text-adinos-navy mb-3 group-hover:text-opacity-90 transition-all duration-300">
-                      {app.title}
-                    </h3>
-                    <p className="text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300 font-medium">
-                      {app.description}
-                    </p>
+                    <div className="text-center">
+                      <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-opacity-90 transition-all duration-300">
+                        {app.title}
+                      </h3>
+                      <p className="text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300 font-medium">
+                        {app.description}
+                      </p>
+                    </div>
                     
-                    {/* Multiple Decorative Elements */}
-                    <div className="absolute top-6 right-6 w-3 h-3 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-60 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500"></div>
-                    <div className="absolute bottom-6 right-6 w-2 h-2 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-40 group-hover:opacity-80 transition-all duration-500"></div>
-                    
-                    {/* Enhanced Bottom Border */}
-                    <div className="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-r from-transparent via-orange-400 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    {/* Bottom Accent */}
+                    <div className={`absolute bottom-0 left-0 w-full h-3 bg-gradient-to-r ${app.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-b-3xl`}></div>
                   </div>
                 );
               })}
-            </div>
-            
-            {/* Enhanced Industrial Facility Image */}
-            <div className="relative group">
-              <div className="absolute inset-0 bg-gradient-to-br from-orange-400/20 to-blue-600/20 rounded-3xl transform rotate-3 group-hover:rotate-1 transition-transform duration-700"></div>
-              <img 
-                src="/lovable-uploads/6d6f600a-74ca-4527-9a99-be1522f91a5a.png"
-                alt="Industrial Processing Facility - Petroleum Products Applications"
-                className="relative w-full h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
-              />
-              <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-20 blur-2xl group-hover:opacity-30 transition-opacity duration-700"></div>
-              <div className="absolute -top-8 -left-8 w-32 h-32 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-15 blur-xl group-hover:opacity-25 transition-opacity duration-700"></div>
-              
-              {/* Floating Badge */}
-              <div className="absolute top-6 left-6 bg-white/90 backdrop-blur-sm rounded-full px-4 py-2 shadow-lg transform group-hover:scale-110 transition-transform duration-300">
-                <span className="text-sm font-semibold text-adinos-navy">Industrial Excellence</span>
-              </div>
             </div>
           </div>
         </div>
@@ -272,56 +284,21 @@ const PetroleumProducts = () => {
             </p>
           </div>
           
-          <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              {/* Enhanced Content */}
-              <div className="space-y-8">
-                {products.map((product, index) => (
-                  <div 
-                    key={index}
-                    className="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-3 border border-gray-100 overflow-hidden"
-                    style={{ animationDelay: `${index * 150}ms` }}
-                  >
-                    {/* Enhanced Background Pattern */}
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-100/60 to-indigo-100/60 rounded-full -translate-y-16 translate-x-16 group-hover:scale-125 group-hover:rotate-12 transition-all duration-700"></div>
-                    <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-br from-orange-100/40 to-red-100/40 rounded-full translate-y-12 -translate-x-12 group-hover:scale-110 transition-all duration-700"></div>
-                    
-                    {/* Enhanced Category Badge */}
-                    <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-bold bg-gradient-to-r from-blue-500 to-indigo-500 text-white mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
-                      {product.category}
-                    </div>
-                    
-                    {/* Enhanced Product Name */}
-                    <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-blue-600 transition-colors duration-300">
-                      {product.name}
-                    </h3>
-                    
-                    {/* Enhanced Type */}
-                    <div className="flex items-center gap-3 mb-6">
-                      <div className="w-3 h-3 bg-gradient-to-r from-orange-400 to-red-500 rounded-full group-hover:scale-125 transition-transform duration-300"></div>
-                      <span className="text-sm font-bold text-gray-700 uppercase tracking-wider">
-                        {product.type}
-                      </span>
-                    </div>
-                    
-                    {/* Enhanced Benefits */}
-                    <p className="text-gray-600 leading-relaxed font-medium group-hover:text-gray-700 transition-colors duration-300">
-                      {product.benefits}
-                    </p>
-                    
-                    {/* Multiple Decorative Elements */}
-                    <div className="absolute top-6 right-6 w-4 h-4 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-60 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500"></div>
-                    <div className="absolute bottom-6 right-8 w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-50 group-hover:opacity-90 transition-all duration-500"></div>
-                    
-                    {/* Enhanced Bottom Element */}
-                    <div className="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-r from-transparent via-blue-400 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  </div>
-                ))}
-              </div>
-              
-              {/* Enhanced Image */}
-              <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-indigo-600/20 rounded-3xl transform -rotate-2 group-hover:rotate-1 transition-transform duration-700"></div>
+          <div className="max-w-7xl mx-auto relative">
+            {/* Background Image Positioned Creatively */}
+            <div className="absolute right-0 top-1/2 transform -translate-y-1/2 w-96 h-96 opacity-10 hidden lg:block">
+              <img 
+                src="/lovable-uploads/74d00101-01a4-4084-996b-6647ddfd8792.png"
+                alt="Background"
+                className="w-full h-full object-cover rounded-full blur-sm"
+              />
+            </div>
+            
+            {/* Redesigned Product Cards in Offset Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              {/* Left Column - Image */}
+              <div className="order-2 lg:order-1 relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-indigo-600/20 rounded-3xl transform rotate-2 group-hover:-rotate-1 transition-transform duration-700"></div>
                 <img 
                   src="/lovable-uploads/74d00101-01a4-4084-996b-6647ddfd8792.png"
                   alt="Adinos Premium Petroleum Products - Industrial Barrels"
@@ -330,10 +307,60 @@ const PetroleumProducts = () => {
                 <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
                 <div className="absolute -top-8 -left-8 w-32 h-32 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-15 blur-xl group-hover:opacity-25 transition-opacity duration-700"></div>
                 
-                {/* Quality Badge */}
-                <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                {/* Multiple Floating Badges */}
+                <div className="absolute top-6 left-6 bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
                   <span className="text-sm font-bold text-adinos-navy">Premium Quality</span>
                 </div>
+                <div className="absolute bottom-6 right-6 bg-blue-500/90 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-sm font-bold text-white">Certified</span>
+                </div>
+              </div>
+              
+              {/* Right Column - Stacked Product Cards */}
+              <div className="order-1 lg:order-2 space-y-6">
+                {products.map((product, index) => (
+                  <div 
+                    key={index}
+                    className="group relative bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-3 border border-gray-100 overflow-hidden"
+                    style={{ animationDelay: `${index * 100}ms` }}
+                  >
+                    {/* Simplified Background Effects */}
+                    <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-10 translate-x-10 group-hover:scale-125 transition-all duration-500"></div>
+                    
+                    {/* Category Badge */}
+                    <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-blue-500 to-indigo-500 text-white mb-4 shadow-md">
+                      {product.category}
+                    </div>
+                    
+                    {/* Product Info in Row Layout */}
+                    <div className="flex items-start justify-between gap-4">
+                      <div className="flex-1">
+                        <h3 className="text-lg font-bold text-adinos-navy mb-2 group-hover:text-blue-600 transition-colors duration-300">
+                          {product.name}
+                        </h3>
+                        
+                        <div className="flex items-center gap-2 mb-3">
+                          <div className="w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
+                          <span className="text-xs font-semibold text-gray-700 uppercase">
+                            {product.type}
+                          </span>
+                        </div>
+                        
+                        <p className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
+                          {product.benefits}
+                        </p>
+                      </div>
+                      
+                      {/* Product Number */}
+                      <div className="flex-shrink-0 w-10 h-10 bg-gradient-to-r from-gray-100 to-gray-200 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <span className="text-sm font-bold text-gray-600">{index + 1}</span>
+                      </div>
+                    </div>
+                    
+                    {/* Bottom Accent Line */}
+                    <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
