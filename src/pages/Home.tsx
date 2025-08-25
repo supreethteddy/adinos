@@ -63,7 +63,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                 src={slide.image}
                 alt={slide.alt}
                 className={`w-full h-full object-cover ${
-                  index === 1 ? 'object-[center_20%]' : 'object-center'
+                  index === 1 ? 'object-[center_25%]' : 'object-center'
                 } brightness-110 contrast-105`}
               />
               {/* Darker overlays for better text visibility */}
