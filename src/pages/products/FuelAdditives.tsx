@@ -192,15 +192,34 @@ const FuelAdditives = () => {
               </div>
               
               <div className="space-y-8">
-                {/* Zyfrost */}
-                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200">
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
-                    <CheckCircle className="w-6 h-6 text-blue-600" />
-                    Zyfrost – CFPP Improver
-                  </h4>
-                  <p className="text-gray-700 leading-relaxed">
-                    Prevents gelling in diesel and biodiesel at low temperatures, ensuring smooth flow and reliable cold starts.
-                  </p>
+                {/* Zyfrost - Featured Product */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200 relative overflow-hidden">
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <CheckCircle className="w-6 h-6 text-blue-600" />
+                        Zyfrost – CFPP Improver
+                      </h4>
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        Prevents gelling in diesel and biodiesel at low temperatures, ensuring smooth flow and reliable cold starts.
+                      </p>
+                      <div className="bg-blue-50 rounded-xl p-4">
+                        <p className="text-sm font-semibold text-blue-800 mb-2">Key Features:</p>
+                        <ul className="text-sm text-blue-700 space-y-1">
+                          <li>• Built to flow through ice</li>
+                          <li>• Optimal cold weather performance</li>
+                          <li>• Prevents fuel system blockages</li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div className="relative">
+                      <img 
+                        src="/lovable-uploads/7636fd68-3d48-40d2-93f0-3ef1dd56568f.png"
+                        alt="Adinos Zyfrost - Built to flow through ice"
+                        className="w-full max-w-md mx-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                  </div>
                 </div>
 
                 {/* Oxiguard Series */}
@@ -239,17 +258,37 @@ const FuelAdditives = () => {
                 <h3 className="text-4xl font-bold text-adinos-navy">Protection & System Integrity</h3>
               </div>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {/* Triboost */}
-                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
-                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
-                    <CheckCircle className="w-5 h-5 text-emerald-600" />
-                    Triboost – Lubricity Additive
-                  </h4>
-                  <p className="text-gray-700 text-sm leading-relaxed">
-                    Enhances fuel lubricity to protect injectors and fuel system components, especially in ULSD environments.
-                  </p>
+              {/* Featured Triboost Product */}
+              <div className="bg-white/80 rounded-2xl p-8 border border-green-200 mb-8 relative overflow-hidden">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                  <div>
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                      <CheckCircle className="w-6 h-6 text-emerald-600" />
+                      Triboost – Lubricity Additive
+                    </h4>
+                    <p className="text-gray-700 leading-relaxed mb-4">
+                      Enhances fuel lubricity to protect injectors and fuel system components, especially in ULSD environments.
+                    </p>
+                    <div className="bg-green-50 rounded-xl p-4">
+                      <p className="text-sm font-semibold text-green-800 mb-2">Available in Bulk Storage:</p>
+                      <ul className="text-sm text-green-700 space-y-1">
+                        <li>• Industrial-grade containers</li>
+                        <li>• Easy handling and transfer</li>
+                        <li>• Cost-effective bulk solutions</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/38c60cd4-fe67-4dc0-ab4f-a3ef20bffb71.png"
+                      alt="Adinos Triboost bulk storage containers"
+                      className="w-full max-w-md mx-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
                 </div>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
                 {/* CorroShield */}
                 <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
