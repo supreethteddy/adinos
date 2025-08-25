@@ -121,18 +121,6 @@ const PetroleumProducts = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Back to Products Button - Top Left */}
-      <div className="absolute top-6 left-6 z-50">
-        <Button 
-          onClick={() => navigate('/products')}
-          variant="outline"
-          className="border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
-        >
-          <ArrowLeft className="mr-2 w-4 h-4" />
-          Back to Products
-        </Button>
-      </div>
-      
       {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
         {/* Banner Image Background */}
@@ -143,6 +131,18 @@ const PetroleumProducts = () => {
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-blue-900/65 to-purple-900/70"></div>
+        </div>
+        
+        {/* Back to Products Button - Top Left of Banner */}
+        <div className="absolute top-6 left-6 z-20">
+          <Button 
+            onClick={() => navigate('/products')}
+            variant="outline"
+            className="border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
+          >
+            <ArrowLeft className="mr-2 w-4 h-4" />
+            Back to Products
+          </Button>
         </div>
         
         {/* Floating Animation Elements */}
