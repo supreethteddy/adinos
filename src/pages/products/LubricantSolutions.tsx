@@ -292,64 +292,20 @@ const LubricantSolutions = () => {
                   </div>
                 </div>
                 
-                {/* Hero Image Section - Enhanced */}
-                <div className="relative h-80 lg:h-96 overflow-hidden group">
-                  <div className="absolute inset-0">
-                    <img 
-                      src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
-                      alt="Heavy-duty locomotive showcasing transmission and axle oil applications"
-                      className="w-full h-full object-cover object-center transform group-hover:scale-110 transition-transform duration-700 ease-out"
-                    />
-                  </div>
-                  
-                  {/* Gradient Overlays for Better Text Visibility */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
-                  <div className="absolute inset-0 bg-gradient-to-r from-blue-900/30 via-transparent to-indigo-900/30"></div>
-                  
-                  {/* Floating Info Cards */}
-                  <div className="absolute top-6 left-6">
-                    <div className="bg-white/90 backdrop-blur-md rounded-xl p-3 shadow-lg animate-fade-in">
-                      <div className="flex items-center gap-2">
-                        <div className="w-3 h-3 bg-blue-500 rounded-full animate-pulse"></div>
-                        <span className="text-adinos-navy font-semibold text-sm">Heavy Duty Grade</span>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  <div className="absolute top-6 right-6">
-                    <div className="bg-blue-600/90 backdrop-blur-md rounded-xl p-3 shadow-lg animate-fade-in">
-                      <span className="text-white font-medium text-sm">GL 4/5 Series</span>
-                    </div>
-                  </div>
-                  
-                  {/* Main Description Card */}
-                  <div className="absolute bottom-6 left-6 right-6">
-                    <div className="bg-white/95 backdrop-blur-md rounded-xl p-6 shadow-xl border border-white/50 hover-scale">
-                      <div className="flex items-start gap-4">
-                        <div className="flex-shrink-0">
-                          <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center">
-                            <Cog className="w-6 h-6 text-white" />
-                          </div>
-                        </div>
-                        <div className="flex-1">
-                          <h5 className="font-bold text-adinos-navy text-lg mb-2">
-                            Precision Engineering for Maximum Performance
-                          </h5>
-                          <p className="text-gray-700 text-sm leading-relaxed">
-                            Engineered for locomotives, commercial vehicles, and heavy machinery operating under extreme conditions
-                          </p>
-                          <div className="flex items-center gap-4 mt-3">
-                            <div className="flex items-center gap-1">
-                              <Shield className="w-4 h-4 text-blue-600" />
-                              <span className="text-xs text-gray-600 font-medium">Superior Protection</span>
-                            </div>
-                            <div className="flex items-center gap-1">
-                              <Settings className="w-4 h-4 text-indigo-600" />
-                              <span className="text-xs text-gray-600 font-medium">Extended Life</span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                {/* Hero Image Section */}
+                <div className="relative h-64 lg:h-80 overflow-hidden">
+                  <img 
+                    src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
+                    alt="Heavy-duty locomotive showcasing transmission and axle oil applications"
+                    className="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+                  <div className="absolute bottom-4 left-6 right-6">
+                    <div className="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                      <p className="text-white text-sm font-medium">
+                        <span className="inline-block w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
+                        Engineered for heavy-duty applications including locomotives, commercial vehicles, and industrial machinery
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -364,11 +320,11 @@ const LubricantSolutions = () => {
                           Applications
                         </h4>
                         <div className="space-y-3">
-                          <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500 hover-scale">
+                          <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
                             <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
                             <span className="text-gray-700 text-sm">Manual transmissions, axles, and differentials in commercial vehicles, buses, and construction machinery</span>
                           </div>
-                          <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500 hover-scale">
+                          <div className="flex items-start gap-3 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
                             <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
                             <span className="text-gray-700 text-sm">Designed for high pressure, heavy load environments</span>
                           </div>
@@ -386,7 +342,7 @@ const LubricantSolutions = () => {
                             'Outstanding protection against scuffing and wear',
                             'Extended component life and reliable performance'
                           ].map((benefit, index) => (
-                            <div key={index} className="flex items-center gap-3 p-2 hover:bg-blue-50 rounded-lg transition-colors hover-scale">
+                            <div key={index} className="flex items-center gap-3 p-2 hover:bg-blue-50 rounded-lg transition-colors">
                               <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
                               <span className="text-gray-700 text-sm">{benefit}</span>
                             </div>
@@ -410,7 +366,7 @@ const LubricantSolutions = () => {
                             'GL 5, 85W 140',
                             'GL 5, 85W 90'
                           ].map((grade, index) => (
-                            <div key={index} className="bg-white rounded-lg p-3 shadow-sm border border-blue-100 hover-scale">
+                            <div key={index} className="bg-white rounded-lg p-3 shadow-sm border border-blue-100">
                               <span className="font-semibold text-adinos-navy">{grade}</span>
                             </div>
                           ))}
