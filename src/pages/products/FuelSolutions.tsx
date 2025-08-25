@@ -188,11 +188,11 @@ const FuelSolutions = () => {
                     </div>
                   </div>
                 </div>
-                <div className="relative">
+                <div className="bg-white rounded-xl shadow-lg p-6 border border-green-100">
                   <img 
                     src="/lovable-uploads/4a08d18a-5b37-42d4-a094-d999cb0d66fb.png"
                     alt="Bio fuel storage barrels and sustainable materials"
-                    className="block w-full h-auto"
+                    className="block w-full h-auto rounded-lg hover:scale-105 transition-transform duration-300"
                   />
                 </div>
               </div>
