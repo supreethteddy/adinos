@@ -175,9 +175,9 @@ const LubricantSolutions = () => {
                   </div>
                 </div>
                 
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+                <div className="grid grid-cols-1 lg:grid-cols-5 gap-0">
                   {/* Content Section */}
-                  <div className="lg:col-span-2 p-8">
+                  <div className="lg:col-span-3 p-8">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                       {/* Applications & Benefits */}
                       <div className="space-y-6">
@@ -275,13 +275,13 @@ const LubricantSolutions = () => {
                     </div>
                   </div>
                   
-                  {/* Image Section - Full Visibility */}
-                  <div className="lg:col-span-1 relative min-h-[420px] lg:min-h-full group">
+                  {/* Image Section - Expanded */}
+                  <div className="lg:col-span-2 relative min-h-[500px] lg:min-h-full group">
                     <div className="absolute inset-0 lg:rounded-r-2xl overflow-hidden ring-1 ring-border/50 shadow-2xl">
                       <img 
-                        src="/lovable-uploads/c4d0c382-8cd8-4d62-9102-e7a9278406c0.png"
-                        alt="Constant protection for heavy-duty engines - HDDO application"
-                        className="w-full h-full object-cover object-right md:object-center transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
+                        src="/lovable-uploads/ea1efcd6-ff25-4f84-affa-2d226c965d60.png"
+                        alt="Engine components with Adinos lubricant protection - pistons and gears"
+                        className="w-full h-full object-cover object-center transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
                         loading="lazy"
                       />
                       <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/40 via-transparent to-transparent lg:bg-gradient-to-l lg:from-background/40 lg:via-transparent lg:to-transparent"></div>
@@ -289,8 +289,8 @@ const LubricantSolutions = () => {
                     </div>
                     <div className="absolute bottom-4 left-4 right-4 lg:bottom-8 lg:left-8 lg:right-8">
                       <div className="bg-background/80 backdrop-blur-md rounded-xl p-4 border border-border/60 shadow-lg">
-                        <h5 className="font-bold text-adinos-navy text-sm mb-1">Constant Protection</h5>
-                        <p className="text-xs text-muted-foreground">For heavy-duty engines and demanding operations</p>
+                        <h5 className="font-bold text-adinos-navy text-sm mb-1">Engine Component Protection</h5>
+                        <p className="text-xs text-muted-foreground">Advanced lubrication for pistons, gears, and critical engine parts</p>
                       </div>
                     </div>
                   </div>
