@@ -8,7 +8,6 @@ import { useIsMobile } from '@/hooks/use-mobile';
 interface VisibilityState {
   applications: boolean;
   products: boolean;
-  performance: boolean;
   infrastructure: boolean;
   engineering: boolean;
   environmental: boolean;
@@ -21,7 +20,6 @@ const PetroleumProducts = () => {
   const [isVisible, setIsVisible] = useState<VisibilityState>({
     applications: false,
     products: false,
-    performance: false,
     infrastructure: false,
     engineering: false,
     environmental: false,
@@ -241,54 +239,6 @@ const PetroleumProducts = () => {
                 </div>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* Power Performance Section */}
-      <section 
-        id="performance"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 transform ${
-          isVisible.performance ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
-              Power That Wins The Fight
-            </h2>
-            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
-            <p className="text-sm md:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto px-2">
-              Engineering excellence that delivers unmatched performance in the most demanding applications.
-            </p>
-          </div>
-          
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            <div className="text-center p-4 md:p-6">
-              <div className="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-3 md:mb-4">
-                <Zap className="w-6 h-6 md:w-8 md:h-8 text-white" />
-              </div>
-              <h3 className="text-lg md:text-xl font-bold text-adinos-navy mb-2 md:mb-3">Superior Performance</h3>
-              <p className="text-sm md:text-base text-gray-600">Engineered for maximum efficiency and reliability in extreme conditions</p>
-            </div>
-            
-            <div className="text-center p-4 md:p-6">
-              <div className="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-3 md:mb-4">
-                <Shield className="w-6 h-6 md:w-8 md:h-8 text-white" />
-              </div>
-              <h3 className="text-lg md:text-xl font-bold text-adinos-navy mb-2 md:mb-3">Proven Protection</h3>
-              <p className="text-sm md:text-base text-gray-600">Advanced formulations that protect equipment and extend service life</p>
-            </div>
-            
-            <div className="text-center p-4 md:p-6">
-              <div className="w-12 h-12 md:w-16 md:h-16 bg-gradient-to-r from-red-500 to-pink-500 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-3 md:mb-4">
-                <Award className="w-6 h-6 md:w-8 md:h-8 text-white" />
-              </div>
-              <h3 className="text-lg md:text-xl font-bold text-adinos-navy mb-2 md:mb-3">Industry Leading</h3>
-              <p className="text-sm md:text-base text-gray-600">Setting new standards for quality and performance in the industry</p>
-            </div>
           </div>
         </div>
       </section>
@@ -520,41 +470,6 @@ const PetroleumProducts = () => {
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Core Applications Section */}
-      <section 
-        id="applications"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 transform ${
-          isVisible.applications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
-              Core Applications
-            </h2>
-            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
-            <p className="text-sm md:text-lg lg:text-xl text-gray-700 font-medium max-w-3xl mx-auto px-2">
-              Our premium petroleum products serve as foundational components across multiple industries, providing the quality and reliability needed for successful operations.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            {applications.map((app, index) => (
-              <Card key={index} className="bg-white border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
-                <CardContent className="p-6 md:p-8 text-center">
-                  <div className={`w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                    <app.icon className="w-8 h-8 md:w-10 md:h-10 text-white" />
-                  </div>
-                  <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 md:mb-4">{app.title}</h3>
-                  <p className="text-sm md:text-base text-gray-700 font-medium leading-relaxed">{app.description}</p>
-                </CardContent>
-              </Card>
-            ))}
           </div>
         </div>
       </section>
