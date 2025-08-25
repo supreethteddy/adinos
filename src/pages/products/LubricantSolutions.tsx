@@ -1,16 +1,17 @@
 import React, { useEffect, useState } from 'react';
-import { Wrench, ArrowLeft, Truck, Cog, Droplets, Tractor, ChevronRight, Zap, Shield, Award, Star } from 'lucide-react';
+import { ArrowLeft, CheckCircle, Truck, Cog, Droplets, Settings, Zap, Shield, Factory, Wrench, ArrowRight, FlaskConical } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 interface VisibilityState {
+  intro: boolean;
   automotive: boolean;
   industrial: boolean;
-  performance: boolean;
-  products: boolean;
-  benefits: boolean;
+  metalworking: boolean;
+  emission: boolean;
+  rrbo: boolean;
 }
 
 const LubricantSolutions = () => {
@@ -18,11 +19,12 @@ const LubricantSolutions = () => {
   const [scrollY, setScrollY] = useState(0);
   const isMobile = useIsMobile();
   const [isVisible, setIsVisible] = useState<VisibilityState>({
+    intro: false,
     automotive: false,
     industrial: false,
-    performance: false,
-    products: false,
-    benefits: false,
+    metalworking: false,
+    emission: false,
+    rrbo: false,
   });
 
   useEffect(() => {
@@ -54,162 +56,17 @@ const LubricantSolutions = () => {
     };
   }, []);
 
-  const lubricantCategories = [
-    {
-      icon: Truck,
-      title: 'HDDO – Heavy Duty Diesel Engine Oils',
-      description: 'Designed for on road and off road diesel engines, heavy trucks, construction equipment, agricultural machinery, and gensets.',
-      benefits: [
-        'Superior wear protection for extended engine life',
-        'High thermal and oxidation stability for longer oil life',
-        'Maintains engine cleanliness and reduces deposits',
-        'Helps reduce emissions and improves fuel economy'
-      ],
-      grades: [
-        'Engenova CKX / Powerdrive – CK 4, 10W 40',
-        'Engenova CKX – CK 4, 15W 40',
-        'Engenova CIX – CI 4+, 10W 40',
-        'Engenova CIX – CI 4+, 15W 40'
-      ]
-    },
-    {
-      icon: Cog,
-      title: 'Transmission & Axle Oils (Transcore Series)',
-      description: 'Manual transmissions, axles, and differentials in commercial vehicles, buses, and construction machinery.',
-      benefits: [
-        'Smooth gear shifting and reduced friction',
-        'Outstanding protection against scuffing and wear',
-        'Extended component life and reliable performance'
-      ],
-      grades: [
-        'GL 4, SAE 90',
-        'GL 4, SAE 140',
-        'GL 4, 80W 90',
-        'GL 5, 85W 140',
-        'GL 5, 85W 90'
-      ]
-    },
-    {
-      icon: Droplets,
-      title: 'Hydraulic Oils (Torquon)',
-      description: 'Hydraulic systems in construction, mining, and industrial equipment designed for high load and high temperature environments.',
-      benefits: [
-        'Excellent anti wear protection for pumps and components',
-        'High oxidation stability to extend service intervals',
-        'Maintains viscosity and performance across temperature ranges'
-      ],
-      grades: ['TO 4, 10W']
-    },
-    {
-      icon: Tractor,
-      title: 'UTTO – Universal Tractor Transmission Oils (Trionex)',
-      description: 'Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.',
-      benefits: [
-        'Versatile multi purpose performance',
-        'Reduces brake chatter and noise',
-        'Protects components from wear and rust'
-      ],
-      grades: ['GL 4, 10W 30 / 80W']
-    }
-  ];
-
-  const industrialProducts = [
-    {
-      category: 'Automatic Transmission Fluids (Tranzion Series)',
-      description: 'Automatic transmissions in commercial vehicles, passenger cars, and equipment.',
-      benefits: [
-        'Smooth shifting with excellent oxidation resistance',
-        'Protects seals and components for longer service life'
-      ],
-      products: ['DEX III – Tranzion DX III', 'DEX IV – Tranzion DX IV']
-    },
-    {
-      category: 'Diesel Exhaust Fluid',
-      description: 'Selective Catalytic Reduction (SCR) systems in diesel vehicles to reduce NOx emissions.',
-      benefits: [
-        'High purity formulation meeting ISO 22241 standards',
-        'Optimizes emission control and compliance'
-      ],
-      products: ['Adinex Blue – DEF (AdBlue)']
-    },
-    {
-      category: 'Hydraulic Oils (Hydrranex Series)',
-      description: 'Hydraulic systems in factories, presses, injection molding, and construction equipment.',
-      benefits: [
-        'Excellent wear protection and thermal stability',
-        'Maintains performance under heavy loads and high temperatures'
-      ],
-      products: ['Hydrranex EPZ – HLP 46/68', 'Hydrranex HVZ – HVLP 46/68']
-    },
-    {
-      category: 'Gear Oils (Gearon XP Series)',
-      description: 'Industrial gearboxes, enclosed gears, and circulating systems.',
-      benefits: [
-        'High load carrying capacity and anti scuff protection',
-        'Resists oxidation and sludge formation for extended drain intervals'
-      ],
-      products: ['Gearon XP – CLP 320', 'Gearon XP – CLP 150']
-    }
-  ];
-
-  const specialtyProducts = [
-    {
-      name: 'Machinex ZM – Semi Synthetic Coolant',
-      application: 'CNC machining, lathe work, milling, and grinding operations',
-      benefits: [
-        'Optimal balance of cooling and lubrication for precision work',
-        'Low foam formulation for uninterrupted operations',
-        'Biostable, clean, and operator friendly for long sump life'
-      ]
-    },
-    {
-      name: 'Cutnex SS – Straight Cutting Oil',
-      application: 'Tapping, drilling, broaching, gear cutting, and high speed machining',
-      benefits: [
-        'Neat oil with high pressure additives for tough operations',
-        'Reduces tool wear and heat generation under heavy loads',
-        'Enhanced surface finish and longer tool life'
-      ]
-    },
-    {
-      name: 'BASEtrAX – Group I (SN 150 / SN 500)',
-      application: 'General purpose lubricants and process oils',
-      benefits: [
-        'Excellent oxidative stability for extended service life',
-        'Reliable performance across wide applications',
-        'Lower environmental impact compared to virgin base oils'
-      ]
-    },
-    {
-      name: 'Rovonix – Group II (SN 500)',
-      application: 'Premium lubricant blending for automotive and industrial use',
-      benefits: [
-        'Enhanced purity and color stability for consistent quality',
-        'Lower sulphur content ensuring improved performance',
-        'Sustainable choice supporting circular economy initiatives'
-      ]
-    }
-  ];
-
   return (
     <div className="overflow-hidden">
       {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
-        {/* Banner Image Background */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/c743360d-8dc6-4d88-a772-52f8b32f1aac.png"
-            alt="Advanced Lubricant Solutions Banner"
+            src="/lovable-uploads/18769558-de4a-4a42-9598-605fec4ef234.png"
+            alt="Adinos constant protection for heavy-duty engines"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-blue-900/85 to-purple-900/90"></div>
-        </div>
-        
-        {/* Floating Animation Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/3 w-20 h-20 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-transparent"></div>
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
@@ -217,353 +74,174 @@ const LubricantSolutions = () => {
             <Button 
               onClick={() => navigate('/products')}
               variant="outline"
-              className="mb-8 border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
+              className="mb-8 border-white/30 text-blue-400 hover:bg-white hover:text-adinos-navy backdrop-blur-sm bg-white/10 transition-all duration-300"
             >
               <ArrowLeft className="mr-2 w-4 h-4" />
               Back to Products
             </Button>
             
-            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight drop-shadow-lg">
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent drop-shadow-lg">
-                Advanced Lubricant Solutions
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-8xl font-bold mb-12 leading-tight">
+              <span className="bg-gradient-to-r from-orange-400 via-yellow-400 to-amber-400 bg-clip-text text-transparent animate-fade-in">
+                Lubricant Solutions
+              </span>
+              <br />
+              <span className="text-white/90 text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl">
+                Maximum Protection & Performance
               </span>
             </h1>
-            
-            <p className="text-xl text-blue-100 leading-relaxed max-w-4xl mx-auto mb-12 drop-shadow-md">
-              Engineered for excellence. Our high-performance lubricants deliver superior protection, enhanced efficiency, and extended equipment life across automotive and industrial applications.
-            </p>
-
-            {/* Stats Cards */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <div className="text-3xl font-bold text-purple-300 mb-2 drop-shadow-lg">50+</div>
-                <div className="text-blue-100">Product Variants</div>
-              </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <div className="text-3xl font-bold text-emerald-300 mb-2">99.9%</div>
-                <div className="text-blue-100">Purity Standards</div>
-              </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <div className="text-3xl font-bold text-purple-300 mb-2">24/7</div>
-                <div className="text-blue-100">Technical Support</div>
-              </div>
-            </div>
           </div>
-         </div>
-       </section>
+        </div>
+      </section>
 
-       {/* Heavy-Duty Protection Section */}
-       <section 
-         id="performance"
-         data-animate
-         className={`py-20 bg-white transition-all duration-1000 transform ${
-           isVisible.performance ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-         }`}
-       >
-         <div className="container mx-auto px-4">
-           <div className="text-center mb-16">
-             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
-               Constant Protection for Heavy-Duty Engines
-             </h2>
-             <div className="w-24 h-1 bg-adinos-green mx-auto mb-8"></div>
-             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-               Delivering uncompromising protection and performance for the most demanding applications.
-             </p>
-           </div>
-           
-
-           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-             <div className="text-center p-6">
-               <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                 <Truck className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">Heavy-Duty Engines</h3>
-               <p className="text-gray-600">Superior protection for trucks, construction equipment, and industrial machinery</p>
-             </div>
-             
-             <div className="text-center p-6">
-               <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                 <Shield className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">Constant Protection</h3>
-               <p className="text-gray-600">24/7 lubrication performance under extreme operating conditions</p>
-             </div>
-             
-             <div className="text-center p-6">
-               <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-green-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                 <Award className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">Proven Performance</h3>
-               <p className="text-gray-600">Industry-tested formulations meeting the highest standards</p>
-             </div>
-           </div>
-         </div>
-       </section>
-
-       {/* Performance Excellence Section */}
-       <section 
-         className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 transform`}
-       >
-         <div className="container mx-auto px-4">
-           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-             <div className="order-2 lg:order-1">
-               <div className="flex items-center gap-3 mb-6">
-                 <Zap className="w-8 h-8 text-yellow-500" />
-                 <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Performance Excellence</span>
-               </div>
-               <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
-                 Premium Lube Oil for 
-                 <span className="bg-gradient-to-r from-yellow-500 to-orange-500 bg-clip-text text-transparent"> Maximum Performance</span>
-               </h2>
-               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                 Our advanced lubricant formulations provide unmatched protection for your equipment. From automotive engines to heavy-duty industrial machinery, ADINOS lubricants ensure optimal performance and longevity.
-               </p>
-               <div className="grid grid-cols-2 gap-6">
-                 <div className="flex items-center gap-3">
-                   <Shield className="w-6 h-6 text-adinos-green" />
-                   <span className="font-semibold text-adinos-navy">Superior Protection</span>
-                 </div>
-                 <div className="flex items-center gap-3">
-                   <Award className="w-6 h-6 text-adinos-green" />
-                   <span className="font-semibold text-adinos-navy">Industry Standards</span>
-                 </div>
-                 <div className="flex items-center gap-3">
-                   <Star className="w-6 h-6 text-adinos-green" />
-                   <span className="font-semibold text-adinos-navy">Premium Quality</span>
-                 </div>
-                 <div className="flex items-center gap-3">
-                   <Cog className="w-6 h-6 text-adinos-green" />
-                   <span className="font-semibold text-adinos-navy">Engineered Performance</span>
-                 </div>
-               </div>
-             </div>
-             <div className="order-1 lg:order-2">
-               <div className="relative">
-                  <img 
-                    src="/lovable-uploads/79a6a368-6421-4a06-83a1-7cf72ff6aa16.png"
-                    alt="Premium Lube Oil Maximum Performance"
-                   className="w-full h-auto rounded-3xl shadow-2xl"
-                 />
-                 <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-20 blur-xl"></div>
-                 <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
-               </div>
-             </div>
-           </div>
-         </div>
-       </section>
-
-       {/* Engineered to Perform Section */}
-       <section 
-         id="benefits"
-         data-animate
-         className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 delay-300 transform ${
-           isVisible.benefits ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-         }`}
-       >
-         <div className="container mx-auto px-4">
-           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-             <div>
-               <div className="relative">
-                 <img 
-                   src="/lovable-uploads/747811fe-9d16-4bf3-8da5-c553a0ac8bb9.png"
-                   alt="Engineered to Perform"
-                   className="w-full h-auto rounded-3xl shadow-2xl"
-                 />
-                 <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-30 blur-xl"></div>
-               </div>
-             </div>
-             <div>
-               <div className="flex items-center gap-3 mb-6">
-                 <Cog className="w-8 h-8 text-yellow-500" />
-                 <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Industrial Solutions</span>
-               </div>
-               <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
-                 ENGINEERED TO 
-                 <span className="bg-gradient-to-r from-yellow-500 to-orange-500 bg-clip-text text-transparent"> PERFORM</span>
-               </h2>
-               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                 From construction sites to manufacturing facilities, our lubricants are engineered to withstand the toughest conditions. Experience unmatched reliability and performance with ADINOS industrial solutions.
-               </p>
-               <div className="space-y-4">
-                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
-                   <div className="w-3 h-3 bg-yellow-500 rounded-full mt-2"></div>
-                   <div>
-                     <h4 className="font-semibold text-adinos-navy mb-1">Heavy-Duty Applications</h4>
-                     <p className="text-gray-600">Optimal performance for construction and mining equipment</p>
-                   </div>
-                 </div>
-                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
-                   <div className="w-3 h-3 bg-orange-500 rounded-full mt-2"></div>
-                   <div>
-                     <h4 className="font-semibold text-adinos-navy mb-1">Extreme Conditions</h4>
-                     <p className="text-gray-600">Reliable protection in high-temperature environments</p>
-                   </div>
-                 </div>
-                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">
-                   <div className="w-3 h-3 bg-red-500 rounded-full mt-2"></div>
-                   <div>
-                     <h4 className="font-semibold text-adinos-navy mb-1">Extended Equipment Life</h4>
-                     <p className="text-gray-600">Reduced maintenance costs and downtime</p>
-                   </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-       </section>
-
-       {/* Product Showcase Section */}
-       <section 
-         id="products"
-         data-animate
-         className={`py-20 bg-white transition-all duration-1000 delay-500 transform ${
-           isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-         }`}
-       >
-         <div className="container mx-auto px-4">
-           <div className="text-center mb-16">
-             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
-               PURE GRIT. PURE PERFORMANCE.
-             </h2>
-             <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-8"></div>
-             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-               Our comprehensive range of lubricant products delivers uncompromising quality and performance across all applications.
-             </p>
-           </div>
-           
-           <div className="mb-16">
-             <img 
-               src="/lovable-uploads/a6fd951f-2c01-491c-8e15-8d4874b82983.png"
-               alt="Pure Grit Pure Performance - Adinos Lubricant Products"
-               className="w-full h-auto rounded-3xl shadow-2xl"
-             />
-           </div>
-
-           {/* Product Categories Grid */}
-           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-             <div className="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-3xl hover:shadow-xl transition-all duration-300">
-               <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6">
-                 <Truck className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">HYDRANEX EPZ46</h3>
-               <p className="text-gray-600 mb-4">Premium hydraulic fluid for industrial applications</p>
-               <div className="text-sm text-blue-600 font-semibold">High Performance Formula</div>
-             </div>
-             
-             <div className="bg-gradient-to-br from-orange-50 to-yellow-100 p-8 rounded-3xl hover:shadow-xl transition-all duration-300">
-               <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-yellow-500 rounded-2xl flex items-center justify-center mb-6">
-                 <Cog className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">GEARON XP320</h3>
-               <p className="text-gray-600 mb-4">Advanced gear oil for heavy-duty transmissions</p>
-               <div className="text-sm text-orange-600 font-semibold">Extended Life Formula</div>
-             </div>
-             
-             <div className="bg-gradient-to-br from-red-50 to-pink-100 p-8 rounded-3xl hover:shadow-xl transition-all duration-300">
-               <div className="w-16 h-16 bg-gradient-to-r from-red-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6">
-                 <Droplets className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">TRANSCORE 80W30</h3>
-               <p className="text-gray-600 mb-4">Superior transmission fluid for automotive applications</p>
-               <div className="text-sm text-red-600 font-semibold">Maximum Protection</div>
-             </div>
-             
-             <div className="bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-3xl hover:shadow-xl transition-all duration-300">
-               <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mb-6">
-                 <Tractor className="w-8 h-8 text-white" />
-               </div>
-               <h3 className="text-xl font-bold text-adinos-navy mb-3">HYDRANEX EPZ46</h3>
-               <p className="text-gray-600 mb-4">Multi-purpose lubricant for agricultural equipment</p>
-               <div className="text-sm text-green-600 font-semibold">Versatile Performance</div>
-             </div>
-           </div>
-         </div>
-       </section>
-
-       {/* Technical Excellence Section */}
-       <section className="py-20 bg-gradient-to-br from-gray-900 via-blue-900 to-indigo-900 relative overflow-hidden">
-         <div className="absolute inset-0">
-           <img 
-             src="/lovable-uploads/44c89154-a754-4f51-a157-44f1b812b40c.png"
-             alt="Oil drop with precision gears"
-             className="w-full h-full object-cover opacity-20"
-           />
-           <div className="absolute inset-0 bg-gradient-to-br from-gray-900/80 via-blue-900/90 to-indigo-900/80"></div>
-         </div>
-         
-         <div className="container mx-auto px-4 relative z-10">
-           <div className="text-center mb-16">
-             <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-               Precision Engineering
-             </h2>
-             <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-8"></div>
-             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-               Every drop of ADINOS lubricant is formulated with precision to deliver exceptional performance and protection for your valuable equipment.
-             </p>
-           </div>
-           
-           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-             <div className="text-center">
-               <div className="w-20 h-20 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                 <Droplets className="w-10 h-10 text-white" />
-               </div>
-               <h3 className="text-2xl font-bold text-white mb-4">Advanced Formulation</h3>
-               <p className="text-gray-300">State-of-the-art additive technology for superior lubrication performance</p>
-             </div>
-             
-             <div className="text-center">
-               <div className="w-20 h-20 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                 <Shield className="w-10 h-10 text-white" />
-               </div>
-               <h3 className="text-2xl font-bold text-white mb-4">Ultimate Protection</h3>
-               <p className="text-gray-300">Comprehensive protection against wear, corrosion, and thermal breakdown</p>
-             </div>
-             
-             <div className="text-center">
-               <div className="w-20 h-20 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                 <Award className="w-10 h-10 text-white" />
-               </div>
-               <h3 className="text-2xl font-bold text-white mb-4">Quality Assurance</h3>
-               <p className="text-gray-300">Rigorous testing and quality control to ensure consistent excellence</p>
-             </div>
-           </div>
-         </div>
-       </section>
+      {/* Introduction */}
+      <section 
+        id="intro"
+        data-animate
+        className={`py-24 bg-gradient-to-br from-orange-50 via-yellow-50 to-amber-50 relative overflow-hidden transition-all duration-1000 transform ${
+          isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-5xl mx-auto text-center">
+            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+              <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">
+                Lubricant Solutions
+              </span>
+            </h2>
+            <p className="text-xl text-gray-700 leading-relaxed">
+              Adinos offers a full spectrum of lubricant solutions designed to maximize equipment life, improve operational efficiency, and support sustainability across industries. Our products meet rigorous standards for performance and reliability.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* Automotive Lubricants */}
       <section 
         id="automotive"
         data-animate
-        className={`py-20 bg-white transition-all duration-1000 transform ${
+        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.automotive ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-6">Automotive & Heavy Duty Solutions</h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
-          </div>
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto space-y-20">
+            
+            {/* Engine Protection Visual */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+              <div>
+                <img 
+                  src="/lovable-uploads/c342f22f-2849-45b1-8f80-a0d70b2907d5.png"
+                  alt="Engine protection with Adinos lubricants"
+                  className="w-full h-auto rounded-3xl shadow-xl"
+                />
+              </div>
+              <div>
+                <h2 className="text-4xl font-bold text-adinos-navy mb-6">
+                  <Truck className="inline-block w-12 h-12 mr-4 text-orange-600" />
+                  Automotive Lubricants
+                </h2>
+                <p className="text-xl text-gray-700 leading-relaxed">
+                  Engineered for maximum protection and performance across all automotive applications, from heavy-duty diesel engines to precision transmission systems.
+                </p>
+              </div>
+            </div>
 
-          <div className="space-y-12">
-            {lubricantCategories.map((category, index) => (
-              <div key={index} className="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-3xl p-8">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center">
-                    <category.icon className="w-8 h-8 text-white" />
+            {/* HDDO - Heavy Duty Diesel Engine Oils */}
+            <div className="bg-gradient-to-br from-orange-50 via-red-50 to-white rounded-3xl p-12 shadow-xl border border-orange-100">
+              <div className="flex items-center gap-4 mb-8">
+                <Truck className="w-12 h-12 text-orange-600" />
+                <h3 className="text-4xl font-bold text-adinos-navy">HDDO – Heavy Duty Diesel Engine Oils</h3>
+              </div>
+              
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
+                  <div className="space-y-4 mb-8">
+                    <div className="flex items-start gap-4 bg-white/80 rounded-xl p-4">
+                      <CheckCircle className="w-6 h-6 text-orange-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Designed for on road and off road diesel engines, heavy trucks, construction equipment, agricultural machinery, and gensets.</span>
+                    </div>
+                    <div className="flex items-start gap-4 bg-white/80 rounded-xl p-4">
+                      <CheckCircle className="w-6 h-6 text-orange-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Suitable for fleets operating under high loads, long drain intervals, and varying climates.</span>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="text-2xl font-bold text-adinos-navy">{category.title}</h3>
-                    <p className="text-gray-600">{category.description}</p>
+                  
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
+                  <div className="space-y-4">
+                    {[
+                      'Superior wear protection for extended engine life',
+                      'High thermal and oxidation stability for longer oil life',
+                      'Maintains engine cleanliness and reduces deposits',
+                      'Helps reduce emissions and improves fuel economy'
+                    ].map((benefit, index) => (
+                      <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
+                        <CheckCircle className="w-6 h-6 text-orange-600 flex-shrink-0" />
+                        <span className="text-gray-700">{benefit}</span>
+                      </div>
+                    ))}
                   </div>
                 </div>
                 
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Grades Available:</h4>
+                  <div className="bg-white/80 rounded-xl p-6 space-y-3">
+                    <div className="border-b border-gray-200 pb-2">
+                      <strong className="text-adinos-navy">Engenova CKX / Powerdrive</strong> – CK 4, 10W 40
+                    </div>
+                    <div className="border-b border-gray-200 pb-2">
+                      <strong className="text-adinos-navy">Engenova CKX</strong> – CK 4, 15W 40
+                    </div>
+                    <div className="border-b border-gray-200 pb-2">
+                      <strong className="text-adinos-navy">Engenova CIX</strong> – CI 4+, 10W 40
+                    </div>
+                    <div>
+                      <strong className="text-adinos-navy">Engenova CIX</strong> – CI 4+, 15W 40
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Transportation Image Section */}
+            <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100 relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-1/3 h-full opacity-20">
+                <img 
+                  src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
+                  alt="Heavy duty transportation locomotive"
+                  className="w-full h-full object-cover rounded-r-3xl"
+                />
+              </div>
+              
+              <div className="relative z-10">
+                <div className="flex items-center gap-4 mb-8">
+                  <Cog className="w-12 h-12 text-blue-600" />
+                  <h3 className="text-4xl font-bold text-adinos-navy">Transmission & Axle Oils (Transcore Series)</h3>
+                </div>
+                
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-4">Key Benefits:</h4>
-                    <div className="space-y-2">
-                      {category.benefits.map((benefit, benefitIndex) => (
-                        <div key={benefitIndex} className="flex items-start gap-3">
-                          <div className="w-2 h-2 bg-adinos-green rounded-full mt-2"></div>
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
+                    <div className="space-y-4 mb-8">
+                      <div className="flex items-start gap-4 bg-white/90 rounded-xl p-4">
+                        <CheckCircle className="w-6 h-6 text-blue-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">Manual transmissions, axles, and differentials in commercial vehicles, buses, and construction machinery.</span>
+                      </div>
+                      <div className="flex items-start gap-4 bg-white/90 rounded-xl p-4">
+                        <CheckCircle className="w-6 h-6 text-blue-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">Designed for high pressure, heavy load environments.</span>
+                      </div>
+                    </div>
+                    
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
+                    <div className="space-y-4">
+                      {[
+                        'Smooth gear shifting and reduced friction',
+                        'Outstanding protection against scuffing and wear',
+                        'Extended component life and reliable performance'
+                      ].map((benefit, index) => (
+                        <div key={index} className="flex items-center gap-4 bg-white/90 rounded-xl p-4">
+                          <CheckCircle className="w-6 h-6 text-blue-600 flex-shrink-0" />
                           <span className="text-gray-700">{benefit}</span>
                         </div>
                       ))}
@@ -571,18 +249,75 @@ const LubricantSolutions = () => {
                   </div>
                   
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-4">Available Grades:</h4>
-                    <div className="space-y-2">
-                      {category.grades.map((grade, gradeIndex) => (
-                        <div key={gradeIndex} className="bg-white/70 rounded-lg p-3">
-                          <span className="text-gray-700 font-medium">{grade}</span>
-                        </div>
-                      ))}
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-6">Grades Available:</h4>
+                    <div className="bg-white/90 rounded-xl p-6 space-y-3">
+                      <div className="border-b border-gray-200 pb-2">GL 4, SAE 90</div>
+                      <div className="border-b border-gray-200 pb-2">GL 4, SAE 140</div>
+                      <div className="border-b border-gray-200 pb-2">GL 4, 80W 90</div>
+                      <div className="border-b border-gray-200 pb-2">GL 5, 85W 140</div>
+                      <div>GL 5, 85W 90</div>
                     </div>
                   </div>
                 </div>
               </div>
-            ))}
+            </div>
+
+            {/* Additional Automotive Products */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Hydraulic Oils */}
+              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-3xl p-8 shadow-xl border border-cyan-100">
+                <div className="flex items-center gap-3 mb-6">
+                  <Droplets className="w-10 h-10 text-cyan-600" />
+                  <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Torquon)</h4>
+                </div>
+                <div className="space-y-4">
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
+                    <p className="text-sm text-gray-700">Hydraulic systems in construction, mining, and industrial equipment. Designed for high load and high temperature environments.</p>
+                  </div>
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
+                    <p className="text-sm text-gray-700">TO 4, 10W</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* UTTO */}
+              <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
+                <div className="flex items-center gap-3 mb-6">
+                  <Settings className="w-10 h-10 text-green-600" />
+                  <h4 className="text-2xl font-bold text-adinos-navy">UTTO (Trionex)</h4>
+                </div>
+                <div className="space-y-4">
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
+                    <p className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</p>
+                  </div>
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
+                    <p className="text-sm text-gray-700">GL 4, 10W 30 / 80W</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* ATF */}
+              <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8 shadow-xl border border-purple-100">
+                <div className="flex items-center gap-3 mb-6">
+                  <Zap className="w-10 h-10 text-purple-600" />
+                  <h4 className="text-2xl font-bold text-adinos-navy">ATF (Tranzion Series)</h4>
+                </div>
+                <div className="space-y-4">
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
+                    <p className="text-sm text-gray-700">Automatic transmissions in commercial vehicles, passenger cars, and equipment.</p>
+                  </div>
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Grades:</p>
+                    <p className="text-sm text-gray-700">DEX III – Tranzion DX III<br />DEX IV – Tranzion DX IV</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -591,71 +326,375 @@ const LubricantSolutions = () => {
       <section 
         id="industrial"
         data-animate
-        className={`py-20 bg-gray-50 transition-all duration-1000 delay-200 transform ${
+        className={`py-24 bg-gradient-to-br from-gray-50 via-slate-50 to-blue-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.industrial ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-6">Industrial Lubricants & Specialties</h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
-            {industrialProducts.map((product, index) => (
-              <Card key={index} className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardContent className="p-8">
-                  <h3 className="text-xl font-bold text-adinos-navy mb-3">{product.category}</h3>
-                  <p className="text-gray-600 mb-4">{product.description}</p>
-                  
-                  <div className="mb-4">
-                    <h4 className="font-semibold text-adinos-navy mb-2">Benefits:</h4>
-                    <div className="space-y-1">
-                      {product.benefits.map((benefit, benefitIndex) => (
-                        <div key={benefitIndex} className="flex items-start gap-2">
-                          <div className="w-1.5 h-1.5 bg-adinos-green rounded-full mt-2"></div>
-                          <span className="text-sm text-gray-700">{benefit}</span>
-                        </div>
-                      ))}
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+                <Factory className="inline-block w-16 h-16 mr-4 text-slate-600" />
+                Industrial Lubricants
+              </h2>
+            </div>
+            
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+              {/* Hydraulic Oils */}
+              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
+                <div className="flex items-center gap-4 mb-6">
+                  <Droplets className="w-10 h-10 text-blue-600" />
+                  <h3 className="text-3xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h3>
+                </div>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="flex items-start gap-3 bg-blue-50 rounded-xl p-4">
+                      <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Hydraulic systems in factories, presses, injection molding, and construction equipment.</span>
                     </div>
                   </div>
-                  
                   <div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Products:</h4>
-                    {product.products.map((prod, prodIndex) => (
-                      <div key={prodIndex} className="bg-blue-50 rounded-lg p-2 mb-1">
-                        <span className="text-sm text-gray-700">{prod}</span>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3 bg-blue-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">Excellent wear protection and thermal stability</span>
                       </div>
-                    ))}
+                      <div className="flex items-center gap-3 bg-blue-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">Maintains performance under heavy loads and high temperatures</span>
+                      </div>
+                    </div>
                   </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-
-          {/* Specialty Products */}
-          <div className="bg-white rounded-3xl p-8 shadow-lg">
-            <h3 className="text-3xl font-bold text-adinos-navy mb-8 text-center">Metalworking Fluids & Re-Refined Base Oils</h3>
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              {specialtyProducts.map((product, index) => (
-                <div key={index} className="border-l-4 border-adinos-green pl-6">
-                  <h4 className="text-lg font-bold text-adinos-navy mb-2">{product.name}</h4>
-                  <p className="text-gray-600 mb-3 italic">{product.application}</p>
-                  <div className="space-y-1">
-                    {product.benefits.map((benefit, benefitIndex) => (
-                      <div key={benefitIndex} className="flex items-start gap-2">
-                        <div className="w-1.5 h-1.5 bg-adinos-green rounded-full mt-2"></div>
-                        <span className="text-sm text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
+                    <div className="bg-blue-50 rounded-xl p-4 space-y-2">
+                      <div className="text-sm">Hydrranex EPZ – HLP 46/68</div>
+                      <div className="text-sm">Hydrranex HVZ – HVLP 46/68</div>
+                    </div>
                   </div>
                 </div>
-              ))}
+              </div>
+
+              {/* Gear Oils */}
+              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
+                <div className="flex items-center gap-4 mb-6">
+                  <Cog className="w-10 h-10 text-slate-600" />
+                  <h3 className="text-3xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
+                </div>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="flex items-start gap-3 bg-slate-50 rounded-xl p-4">
+                      <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">High load carrying capacity and anti scuff protection</span>
+                      </div>
+                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">Resists oxidation and sludge formation for extended drain intervals</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
+                    <div className="bg-slate-50 rounded-xl p-4 space-y-2">
+                      <div className="text-sm">Gearon XP – CLP 320</div>
+                      <div className="text-sm">Gearon XP – CLP 150</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
+      {/* Metalworking Fluids */}
+      <section 
+        id="metalworking"
+        data-animate
+        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
+          isVisible.metalworking ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+                <Wrench className="inline-block w-16 h-16 mr-4 text-gray-600" />
+                Metalworking Fluids
+              </h2>
+            </div>
+            
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+              {/* Machinex ZM */}
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl p-8 shadow-xl border border-emerald-100">
+                <h3 className="text-3xl font-bold text-adinos-navy mb-6">Machinex ZM – Semi Synthetic Coolant</h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
+                      <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">CNC machining, lathe work, milling, and grinding operations.</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      {[
+                        'Delivers an optimal balance of cooling and lubrication for precision work',
+                        'Low foam formulation for uninterrupted operations and superior surface finish',
+                        'Biostable, clean, and operator friendly for long sump life'
+                      ].map((benefit, index) => (
+                        <div key={index} className="flex items-start gap-3 bg-white/80 rounded-xl p-3">
+                          <CheckCircle className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-sm">{benefit}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Cutnex SS */}
+              <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-8 shadow-xl border border-amber-100">
+                <h3 className="text-3xl font-bold text-adinos-navy mb-6">Cutnex SS – Straight Cutting Oil</h3>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
+                      <CheckCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Tapping, drilling, broaching, gear cutting, and high speed machining.</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      {[
+                        'Neat oil with high pressure additives for tough operations',
+                        'Reduces tool wear and heat generation under heavy loads',
+                        'Ensures enhanced surface finish and longer tool life'
+                      ].map((benefit, index) => (
+                        <div key={index} className="flex items-start gap-3 bg-white/80 rounded-xl p-3">
+                          <CheckCircle className="w-4 h-4 text-amber-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-sm">{benefit}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Emission Control Fluid */}
+      <section 
+        id="emission"
+        data-animate
+        className={`py-24 bg-gradient-to-br from-sky-50 via-blue-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+          isVisible.emission ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+                <Shield className="inline-block w-16 h-16 mr-4 text-sky-600" />
+                Emission Control Fluid
+              </h2>
+            </div>
+            
+            <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
+              <h3 className="text-3xl font-bold text-adinos-navy mb-8">Adinex Blue – AUS 32 / AdBlue (Diesel Exhaust Fluid)</h3>
+              
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
+                  <div className="flex items-start gap-4 bg-sky-50 rounded-xl p-4 mb-8">
+                    <CheckCircle className="w-6 h-6 text-sky-600 flex-shrink-0 mt-1" />
+                    <span className="text-gray-700">Selective Catalytic Reduction (SCR) systems in diesel vehicles and equipment.</span>
+                  </div>
+                  
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
+                  <div className="space-y-4">
+                    {[
+                      'Significantly reduces NOx emissions to meet stringent emission standards',
+                      'ISO 22241 compliant formulation ensures system compatibility',
+                      'Maintains long term reliability of SCR and emission control systems'
+                    ].map((benefit, index) => (
+                      <div key={index} className="flex items-start gap-4 bg-sky-50 rounded-xl p-4">
+                        <CheckCircle className="w-6 h-6 text-sky-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">{benefit}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                
+                <div className="flex items-center justify-center">
+                  <div className="bg-sky-100 rounded-3xl p-8 text-center">
+                    <Shield className="w-24 h-24 text-sky-600 mx-auto mb-4" />
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-4">ISO 22241 Compliant</h4>
+                    <p className="text-gray-700">Meeting international standards for emission control systems</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Re-Refined Base Oils (RRBO) */}
+      <section 
+        id="rrbo"
+        data-animate
+        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
+          isVisible.rrbo ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+                <FlaskConical className="inline-block w-16 h-16 mr-4 text-green-600" />
+                Re-Refined Base Oils (RRBO)
+              </h2>
+              <p className="text-xl text-gray-700 leading-relaxed max-w-4xl mx-auto">
+                Sourced through advanced re-refining processes, these high purity base oils offer cost effective, sustainable alternatives for modern lubricants.
+              </p>
+            </div>
+
+            {/* RRBO Comparison Image */}
+            <div className="mb-16">
+              <img 
+                src="/lovable-uploads/6cc9a5df-9184-4073-ac75-2157afffcf51.png"
+                alt="Comparison between used oil and RRBO"
+                className="w-full max-w-4xl mx-auto rounded-3xl shadow-xl"
+              />
+            </div>
+            
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+              {/* BASEtrAX - Group I */}
+              <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="w-4 h-4 bg-green-500 rounded-full"></div>
+                  <h3 className="text-3xl font-bold text-adinos-navy">BASEtrAX – Group I (SN 150 / SN 500)</h3>
+                </div>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="space-y-3">
+                      <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
+                        <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">General purpose lubricants and process oils.</span>
+                      </div>
+                      <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
+                        <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">Suitable for automotive, industrial, and metalworking formulations.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      {[
+                        'Excellent oxidative stability for extended service life',
+                        'Reliable performance across wide applications',
+                        'Significantly lower environmental impact compared to virgin base oils'
+                      ].map((benefit, index) => (
+                        <div key={index} className="flex items-start gap-3 bg-white/80 rounded-xl p-3">
+                          <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-sm">{benefit}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Rovonix - Group II */}
+              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl p-8 shadow-xl border border-emerald-100">
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="w-4 h-4 bg-emerald-500 rounded-full"></div>
+                  <h3 className="text-3xl font-bold text-adinos-navy">Rovonix – Group II (SN 500)</h3>
+                </div>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="space-y-3">
+                      <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
+                        <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">Premium lubricant blending for automotive and industrial use.</span>
+                      </div>
+                      <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
+                        <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">Ideal for high performance formulations demanding purity and stability.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      {[
+                        'Enhanced purity and color stability for consistent quality',
+                        'Lower sulphur content ensuring improved performance',
+                        'Sustainable choice supporting circular economy initiatives'
+                      ].map((benefit, index) => (
+                        <div key={index} className="flex items-start gap-3 bg-white/80 rounded-xl p-3">
+                          <CheckCircle className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-sm">{benefit}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-32 bg-gradient-to-br from-adinos-navy via-blue-900 to-orange-900 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2EpIi8+PC9zdmc+')] opacity-30"></div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl mx-auto text-center text-white">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
+              <span className="bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent">
+                Maximize Equipment Life
+              </span>
+              <br />
+              <span className="text-white">
+                with Adinos Lubricants
+              </span>
+            </h2>
+            
+            <p className="text-xl text-gray-300 leading-relaxed mb-12">
+              Partner with Adinos for comprehensive lubricant solutions that deliver superior protection, enhanced performance, and sustainable operations. Contact our experts to find the right products for your applications.
+            </p>
+            
+            <Button 
+              size="lg" 
+              onClick={() => navigate('/contact')}
+              className="bg-gradient-to-r from-orange-600 to-amber-600 hover:from-amber-600 hover:to-orange-600 text-white px-12 py-4 rounded-full text-lg font-semibold transform hover:scale-105 transition-all duration-300 shadow-xl"
+            >
+              Get Expert Consultation
+              <ArrowRight className="ml-3 w-6 h-6" />
+            </Button>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
