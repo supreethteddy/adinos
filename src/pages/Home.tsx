@@ -544,7 +544,7 @@ const Home = () => {
           <div className="text-center mt-20">
             <Button 
               size="lg" 
-              onClick={() => navigate('/our-solutions')}
+              onClick={() => navigate('/products')}
               className="relative group bg-gradient-to-r from-blue-600 via-green-600 to-purple-600 hover:from-blue-700 hover:via-green-700 hover:to-purple-700 text-white px-12 py-6 text-lg font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:-translate-y-1 overflow-hidden border-0 shadow-lg"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
