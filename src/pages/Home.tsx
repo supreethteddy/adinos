@@ -57,77 +57,128 @@ const BannerCarousel = () => {
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
           <div key={index} className="embla__slide flex-none w-full h-full relative">
-            {/* Background Image with Lighter Overlay for Brighter Images */}
+            {/* Background Image with Modern Overlay */}
             <div className="absolute inset-0">
               <img 
                 src={slide.image}
                 alt={slide.alt}
                 className={`w-full h-full object-cover ${
                   index === 1 ? 'object-[center_20%]' : 'object-center'
-                } brightness-110 contrast-105`}
+                } brightness-105`}
               />
-              {/* Lighter overlays to keep images bright */}
-              <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/25 to-black/15"></div>
-              <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/35"></div>
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-900/15 via-transparent to-purple-900/10"></div>
+              {/* Modern gradient overlay */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/20 to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/30"></div>
             </div>
             
-            {/* Content with Enhanced Background */}
+            {/* Modern Content Layout */}
             <div className="relative z-10 h-full flex items-center">
               <div className="container mx-auto px-4">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                  {/* Text Content - Left Side with Enhanced Background Panel */}
-                  <div className="relative">
-                    {/* Enhanced Floating Background Panel for Better Contrast */}
-                    <div className="absolute inset-0 bg-black/60 backdrop-blur-md rounded-3xl border border-white/30 shadow-2xl transform rotate-1"></div>
-                    <div className="absolute inset-0 bg-gradient-to-br from-white/15 via-white/8 to-transparent rounded-3xl"></div>
-                    
-                    {/* Main Content */}
-                    <div className="relative text-white space-y-6 animate-[slide-in-up_1.5s_ease-out] p-8 lg:p-12">
-                      {/* Title with Enhanced Styling */}
-                      <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight text-shadow-[0_4px_12px_rgba(0,0,0,0.9)] bg-gradient-to-r from-white via-blue-100 to-cyan-100 bg-clip-text text-transparent">
-                        {slide.title}
-                      </h1>
-                      
-                      {slide.subtitle && (
-                        <div className="relative">
-                          <div className="absolute inset-0 bg-black/30 backdrop-blur-sm rounded-2xl"></div>
-                          <p className="relative text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-gray-100 leading-relaxed p-4 text-shadow-[0_3px_6px_rgba(0,0,0,0.8)]">
+                <div className="max-w-6xl mx-auto">
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    {/* Content Section */}
+                    <div className="lg:col-span-6 xl:col-span-7">
+                      <div className="space-y-8 animate-[fade-in_1.2s_ease-out]">
+                        
+                        {/* Category Badge */}
+                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">
+                          <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                          <span className="text-white/90 text-sm font-medium tracking-wide">
+                            {index === 0 ? 'Manufacturing' : index === 1 ? 'Sustainability' : 'Performance'}
+                          </span>
+                        </div>
+
+                        {/* Main Title */}
+                        <div className="space-y-4">
+                          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-[0.9] tracking-tight">
+                            {slide.title.split(' ').map((word, i) => (
+                              <span key={i} className={`block ${i === 0 || i === slide.title.split(' ').length - 1 ? 'text-transparent bg-gradient-to-r from-white to-gray-300 bg-clip-text' : ''}`}>
+                                {word}
+                              </span>
+                            ))}
+                          </h1>
+                        </div>
+
+                        {/* Subtitle */}
+                        {slide.subtitle && (
+                          <p className="text-xl lg:text-2xl text-white/80 font-light leading-relaxed max-w-2xl">
                             {slide.subtitle}
                           </p>
-                        </div>
-                      )}
-                      
-                      {slide.description && (
-                        <div className="relative">
-                          <div className="absolute inset-0 bg-black/25 backdrop-blur-sm rounded-xl"></div>
-                          <p className="relative text-sm sm:text-base md:text-lg text-gray-200 leading-relaxed p-3 text-shadow-[0_2px_6px_rgba(0,0,0,0.7)]">
+                        )}
+
+                        {/* Description */}
+                        {slide.description && (
+                          <p className="text-lg text-white/70 leading-relaxed max-w-xl">
                             {slide.description}
                           </p>
+                        )}
+
+                        {/* CTA Section */}
+                        <div className="flex flex-col sm:flex-row gap-4 pt-6">
+                          <Button 
+                            size="lg" 
+                            className="group bg-adinos-green hover:bg-adinos-green/90 text-white px-8 py-4 text-lg font-semibold rounded-2xl transition-all duration-300 hover:scale-105 shadow-xl hover:shadow-2xl border-0"
+                          >
+                            <span className="mr-2">Explore Solutions</span>
+                            <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                          </Button>
+                          
+                          <Button 
+                            variant="outline" 
+                            size="lg"
+                            className="border-2 border-white/30 text-white hover:bg-white/10 hover:border-white/50 px-8 py-4 text-lg font-medium rounded-2xl backdrop-blur-sm transition-all duration-300"
+                          >
+                            Learn More
+                          </Button>
                         </div>
-                      )}
-                      
-                      <div className="pt-4">
-                        {/* Enhanced Button with Stronger Glow Effect */}
-                        <Button 
-                          size="lg" 
-                          className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-6 sm:px-8 py-3 sm:py-4 text-sm sm:text-base font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/40 shadow-[0_0_25px_rgba(34,197,94,0.5)] hover:shadow-[0_0_35px_rgba(34,197,94,0.7)]"
-                        >
-                          <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
-                          <span className="relative z-10 font-bold text-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">Discover Our Solutions</span>
-                          <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
-                        </Button>
+
+                        {/* Stats Row */}
+                        <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">
+                          <div>
+                            <div className="text-2xl font-bold text-white">25+</div>
+                            <div className="text-sm text-white/70">Years Experience</div>
+                          </div>
+                          <div>
+                            <div className="text-2xl font-bold text-white">500+</div>
+                            <div className="text-sm text-white/70">Global Clients</div>
+                          </div>
+                          <div>
+                            <div className="text-2xl font-bold text-white">100%</div>
+                            <div className="text-sm text-white/70">Quality Assured</div>
+                          </div>
+                        </div>
                       </div>
                     </div>
                     
-                    {/* Decorative Elements */}
-                    <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-cyan-400/30 to-blue-500/30 rounded-full blur-xl animate-pulse"></div>
-                    <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-gradient-to-br from-green-400/30 to-emerald-500/30 rounded-full blur-xl animate-pulse" style={{ animationDelay: '1s' }}></div>
-                  </div>
-                  
-                  {/* Right side for additional visual balance */}
-                  <div className="relative lg:block hidden">
-                    <div className="absolute inset-0 bg-gradient-to-l from-transparent via-black/20 to-black/40"></div>
+                    {/* Visual Element Section */}
+                    <div className="lg:col-span-6 xl:col-span-5 relative">
+                      <div className="relative">
+                        {/* Floating Card */}
+                        <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/20 shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500">
+                          <div className="space-y-4">
+                            <div className="w-16 h-16 bg-gradient-to-br from-adinos-green to-emerald-600 rounded-2xl flex items-center justify-center">
+                              {index === 0 ? <Wrench className="w-8 h-8 text-white" /> : 
+                               index === 1 ? <Leaf className="w-8 h-8 text-white" /> : 
+                               <Zap className="w-8 h-8 text-white" />}
+                            </div>
+                            <h3 className="text-2xl font-bold text-white">
+                              {index === 0 ? 'Premium Quality' : 
+                               index === 1 ? 'Eco-Friendly' : 
+                               'High Performance'}
+                            </h3>
+                            <p className="text-white/80 leading-relaxed">
+                              {index === 0 ? 'State-of-the-art manufacturing with rigorous quality control' : 
+                               index === 1 ? 'Sustainable solutions for a greener tomorrow' : 
+                               'Advanced formulations for superior results'}
+                            </p>
+                          </div>
+                        </div>
+                        
+                        {/* Background decoration */}
+                        <div className="absolute -top-8 -right-8 w-32 h-32 bg-gradient-to-br from-adinos-green/20 to-emerald-500/20 rounded-full blur-2xl"></div>
+                        <div className="absolute -bottom-8 -left-8 w-24 h-24 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-full blur-xl"></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -136,17 +187,33 @@ const BannerCarousel = () => {
         ))}
       </div>
       
-      {/* Carousel indicators */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex gap-3 z-20">
+      {/* Modern Carousel Indicators */}
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex gap-2 z-20">
         {bannerSlides.map((_, index) => (
-          <div 
+          <button 
             key={index}
-            className={`w-3 h-3 rounded-full border border-white/40 transition-all duration-300 ${
-              currentSlide === index ? 'bg-white' : 'bg-white/40'
+            className={`h-1 rounded-full transition-all duration-300 ${
+              currentSlide === index ? 'bg-white w-8' : 'bg-white/40 w-4'
             }`}
+            onClick={() => emblaApi?.scrollTo(index)}
           />
         ))}
       </div>
+      
+      {/* Navigation Arrows */}
+      <button 
+        className="absolute left-8 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white/10 backdrop-blur-md rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-all duration-300 z-20"
+        onClick={() => emblaApi?.scrollPrev()}
+      >
+        <ChevronRight className="w-6 h-6 rotate-180" />
+      </button>
+      
+      <button 
+        className="absolute right-8 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white/10 backdrop-blur-md rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-all duration-300 z-20"
+        onClick={() => emblaApi?.scrollNext()}
+      >
+        <ChevronRight className="w-6 h-6" />
+      </button>
     </div>
   );
 };
