@@ -5,7 +5,6 @@ import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 interface VisibilityState {
-  culture: boolean;
   opportunities: boolean;
   journey: boolean;
   contact: boolean;
@@ -15,7 +14,6 @@ const Career = () => {
   const [scrollY, setScrollY] = useState(0);
   const isMobile = useIsMobile();
   const [isVisible, setIsVisible] = useState<VisibilityState>({
-    culture: false,
     opportunities: false,
     journey: false,
     contact: false
@@ -128,97 +126,6 @@ const Career = () => {
                 >
                   Join Our Team <ArrowRight className="ml-3 w-6 h-6" />
                 </Button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Culture Section - Zigzag Layout */}
-      <section 
-        id="culture"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 transform ${
-          isVisible.culture ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-adinos-navy mb-4">Our Culture</h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto mb-6"></div>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              At Adinos, we believe that the best work happens when people feel valued, challenged, and inspired.
-            </p>
-          </div>
-
-          {/* Zigzag Culture Elements */}
-          <div className="space-y-20">
-            {/* First Row - Left Emphasis */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
-              <div className="lg:col-span-2">
-                <div className="bg-gradient-to-br from-blue-50 to-indigo-100 p-10 rounded-3xl">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center">
-                      <Lightbulb className="w-8 h-8 text-white" />
-                    </div>
-                    <h3 className="text-3xl font-bold text-adinos-navy">Innovation First</h3>
-                  </div>
-                  <p className="text-lg text-gray-700 leading-relaxed">
-                    We encourage creative thinking and provide the resources and support needed to turn great ideas into reality. 
-                    Your innovative solutions can shape the future of sustainable industry.
-                  </p>
-                </div>
-              </div>
-              <div className="flex justify-center">
-                <div className="w-48 h-48 bg-gradient-to-br from-blue-100 to-indigo-200 rounded-full flex items-center justify-center">
-                  <Lightbulb className="w-24 h-24 text-blue-600" />
-                </div>
-              </div>
-            </div>
-
-            {/* Second Row - Right Emphasis */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
-              <div className="flex justify-center lg:order-1">
-                <div className="w-48 h-48 bg-gradient-to-br from-green-100 to-emerald-200 rounded-full flex items-center justify-center">
-                  <Target className="w-24 h-24 text-green-600" />
-                </div>
-              </div>
-              <div className="lg:col-span-2 lg:order-2">
-                <div className="bg-gradient-to-br from-green-50 to-emerald-100 p-10 rounded-3xl">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-16 h-16 bg-gradient-to-r from-green-600 to-emerald-600 rounded-2xl flex items-center justify-center">
-                      <Target className="w-8 h-8 text-white" />
-                    </div>
-                    <h3 className="text-3xl font-bold text-adinos-navy">Sustainability Mindset</h3>
-                  </div>
-                  <p className="text-lg text-gray-700 leading-relaxed">
-                    Every decision we make considers its impact on the environment and future generations. 
-                    Join us in creating solutions that power industries while respecting our planet.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Third Row - Left Emphasis */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
-              <div className="lg:col-span-2">
-                <div className="bg-gradient-to-br from-purple-50 to-violet-100 p-10 rounded-3xl">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-16 h-16 bg-gradient-to-r from-purple-600 to-violet-600 rounded-2xl flex items-center justify-center">
-                      <Users className="w-8 h-8 text-white" />
-                    </div>
-                    <h3 className="text-3xl font-bold text-adinos-navy">Continuous Learning</h3>
-                  </div>
-                  <p className="text-lg text-gray-700 leading-relaxed">
-                    We invest in our people's growth through training, mentorship, and opportunities to expand their skills. 
-                    Your career development is our priority.
-                  </p>
-                </div>
-              </div>
-              <div className="flex justify-center">
-                <div className="w-48 h-48 bg-gradient-to-br from-purple-100 to-violet-200 rounded-full flex items-center justify-center">
-                  <Users className="w-24 h-24 text-purple-600" />
-                </div>
               </div>
             </div>
           </div>
