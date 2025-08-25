@@ -55,7 +55,7 @@ const Products = () => {
       route: '/products/fuel-solutions',
       gradient: 'from-green-600 to-emerald-600',
       subcategories: [
-        { name: 'Renewable Fuels', route: '/products/fuel-solutions' },
+        { name: 'Renewable Fuels', route: '/products/renewable-fuels' },
         { name: 'Fuel Additives', route: '/products/fuel-additives' }
       ]
     },
