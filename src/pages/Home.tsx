@@ -57,7 +57,7 @@ const BannerCarousel = () => {
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
           <div key={index} className="embla__slide flex-none w-full h-full relative">
-            {/* Background Image */}
+            {/* Background Image with Enhanced Overlay */}
             <div className="absolute inset-0">
               <img 
                 src={slide.image}
@@ -66,45 +66,68 @@ const BannerCarousel = () => {
                   index === 1 ? 'object-[center_20%]' : 'object-center'
                 }`}
               />
+              {/* Multi-layered overlay for better text contrast */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
+              <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-900/30 via-transparent to-purple-900/20"></div>
             </div>
             
-            {/* Content */}
+            {/* Content with Enhanced Background */}
             <div className="relative z-10 h-full flex items-center">
               <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                  {/* Text Content - Left Side */}
+                  {/* Text Content - Left Side with Background Panel */}
                   <div className="relative">
-                    <div className="relative text-white space-y-6 animate-[slide-in-up_1.5s_ease-out] p-6 lg:p-8">
-                    <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight drop-shadow-lg">
-                      {slide.title}
-                    </h1>
-                    {slide.subtitle && (
-                      <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl opacity-90 leading-relaxed drop-shadow-md">
-                        {slide.subtitle}
-                      </p>
-                    )}
-                    {slide.description && (
-                      <p className="text-sm sm:text-base md:text-lg opacity-80 leading-relaxed drop-shadow-md">
-                        {slide.description}
-                      </p>
-                    )}
+                    {/* Floating Background Panel */}
+                    <div className="absolute inset-0 bg-black/40 backdrop-blur-sm rounded-3xl border border-white/20 shadow-2xl transform rotate-1"></div>
+                    <div className="absolute inset-0 bg-gradient-to-br from-white/10 via-white/5 to-transparent rounded-3xl"></div>
                     
-                    <div className="pt-4">
-                      <Button 
-                        size="lg" 
-                        className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-6 sm:px-8 py-3 sm:py-4 text-sm sm:text-base font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/20"
-                      >
-                        <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
-                        <span className="relative z-10">Discover Our Solutions</span>
-                        <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
-                      </Button>
+                    {/* Main Content */}
+                    <div className="relative text-white space-y-6 animate-[slide-in-up_1.5s_ease-out] p-8 lg:p-12">
+                      {/* Title with Enhanced Styling */}
+                      <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight text-shadow-[0_4px_8px_rgba(0,0,0,0.8)] bg-gradient-to-r from-white via-blue-100 to-cyan-100 bg-clip-text text-transparent">
+                        {slide.title}
+                      </h1>
+                      
+                      {slide.subtitle && (
+                        <div className="relative">
+                          <div className="absolute inset-0 bg-black/20 backdrop-blur-sm rounded-2xl"></div>
+                          <p className="relative text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-gray-100 leading-relaxed p-4 text-shadow-[0_2px_4px_rgba(0,0,0,0.6)]">
+                            {slide.subtitle}
+                          </p>
+                        </div>
+                      )}
+                      
+                      {slide.description && (
+                        <div className="relative">
+                          <div className="absolute inset-0 bg-black/15 backdrop-blur-sm rounded-xl"></div>
+                          <p className="relative text-sm sm:text-base md:text-lg text-gray-200 leading-relaxed p-3 text-shadow-[0_2px_4px_rgba(0,0,0,0.5)]">
+                            {slide.description}
+                          </p>
+                        </div>
+                      )}
+                      
+                      <div className="pt-4">
+                        {/* Enhanced Button with Glow Effect */}
+                        <Button 
+                          size="lg" 
+                          className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-6 sm:px-8 py-3 sm:py-4 text-sm sm:text-base font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/30 shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)]"
+                        >
+                          <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
+                          <span className="relative z-10 font-bold text-shadow-[0_1px_2px_rgba(0,0,0,0.3)]">Discover Our Solutions</span>
+                          <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
+                        </Button>
+                      </div>
                     </div>
-                    </div>
+                    
+                    {/* Decorative Elements */}
+                    <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-cyan-400/20 to-blue-500/20 rounded-full blur-xl animate-pulse"></div>
+                    <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-gradient-to-br from-green-400/20 to-emerald-500/20 rounded-full blur-xl animate-pulse" style={{ animationDelay: '1s' }}></div>
                   </div>
                   
-                  {/* Right side for image overlay effect */}
+                  {/* Right side for additional visual balance */}
                   <div className="relative lg:block hidden">
-                    <div className="absolute inset-0 bg-gradient-to-l from-transparent to-black/60"></div>
+                    <div className="absolute inset-0 bg-gradient-to-l from-transparent via-black/20 to-black/40"></div>
                   </div>
                 </div>
               </div>
