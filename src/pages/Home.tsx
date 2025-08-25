@@ -437,7 +437,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Enhanced Solutions Section */}
+      {/* Enhanced Solutions Section - Completely Redesigned Cards */}
       <section 
         id="solutions"
         data-animate
@@ -445,113 +445,119 @@ const Home = () => {
           isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Multi-layered Gradient Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-adinos-navy to-slate-800"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/15 via-purple-600/10 to-blue-600/15"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-purple-900/10"></div>
+        {/* Modern Background */}
+        <div className="absolute inset-0 bg-gradient-to-b from-gray-50 via-white to-blue-50/30"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(59,130,246,0.1),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(34,197,94,0.1),transparent_50%)]"></div>
         
         <div className="container mx-auto px-4 relative z-10">
-          {/* Enhanced Header */}
+          {/* Modern Header */}
           <div className="text-center mb-20 relative">
-            <div className="flex items-center justify-center gap-4 mb-8">
-              <div className="w-16 h-1 bg-gradient-to-r from-transparent to-blue-400 rounded-full animate-pulse"></div>
-              <div className="flex gap-2">
-                <div className="w-3 h-3 bg-blue-400 rounded-full animate-pulse"></div>
-                <div className="w-3 h-3 bg-purple-400 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
-                <div className="w-3 h-3 bg-adinos-green rounded-full animate-pulse" style={{ animationDelay: '1s' }}></div>
-              </div>
-              <div className="w-16 h-1 bg-gradient-to-l from-transparent to-adinos-green rounded-full animate-pulse"></div>
+            <div className="inline-flex items-center gap-3 px-6 py-3 bg-white/80 backdrop-blur-sm rounded-full border border-gray-200 shadow-lg mb-8">
+              <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></div>
+              <span className="text-gray-700 font-semibold text-sm uppercase tracking-wider">Our Solutions</span>
+              <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
             </div>
             
-            <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-[1.3] pb-3 overflow-visible transform transition-all duration-1000 animate-gradient-x ${
-              isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
-            }`}>
-              ✅ Solutions Driving the Future
+            <h2 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+              Powering Industries with{' '}
+              <span className="text-transparent bg-gradient-to-r from-blue-600 via-green-600 to-purple-600 bg-clip-text">
+                Innovation
+              </span>
             </h2>
             
-            <div className="relative">
-              <p className={`text-sm sm:text-base md:text-lg lg:text-xl text-transparent bg-gradient-to-r from-gray-300 via-blue-200 to-gray-300 bg-clip-text max-w-3xl mx-auto leading-relaxed transform transition-all duration-1000 delay-300 ${
-                isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-5 opacity-0'
-              }`}>
-                At Adinos, innovation meets global reach. We deliver advanced products and expertise that power industries forward — with purpose, precision, and sustainability.
-              </p>
-              <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-blue-400 via-purple-400 to-adinos-green animate-pulse" style={{ animationDelay: '1s' }}></div>
-            </div>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              Advanced solutions that drive progress while protecting our planet for future generations.
+            </p>
           </div>
 
-          {/* Enhanced Solutions Grid - 2x2 Layout with Icons and Clickable Links */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
-            {solutions.map((solution, index) => (
-              <div
-                key={index}
-                onClick={() => navigate(solution.link)}
-                className={`group relative transform transition-all duration-1000 cursor-pointer ${
-                  isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-20 opacity-0 scale-95'
-                }`}
-                style={{ transitionDelay: `${0.1 + index * 0.15}s` }}
-              >
-                {/* Enhanced floating background */}
-                <div 
-                  className={`absolute -inset-4 bg-gradient-to-r ${solution.gradient} opacity-20 rounded-3xl blur-xl group-hover:opacity-50 transition-all duration-700 animate-pulse`}
+          {/* Premium Solutions Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+            {solutions.map((solution, index) => {
+              const Icon = solution.icon;
+              return (
+                <div
+                  key={index}
+                  onClick={() => navigate(solution.link)}
+                  className={`group relative transform transition-all duration-700 cursor-pointer animate-fade-in hover:scale-[1.02] hover:-translate-y-2`}
                   style={{ animationDelay: solution.delay }}
-                ></div>
-                
-                {/* Enhanced card with improved hover effects */}
-                <Card className={`relative overflow-hidden bg-gradient-to-br ${solution.cardGradient} backdrop-blur-xl border border-white/10 group-hover:border-white/30 shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105 group-hover:-translate-y-4 group-hover:rotate-1 h-full`}>
-                  {/* Enhanced gradient border */}
-                  <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} opacity-0 group-hover:opacity-30 transition-opacity duration-500 rounded-lg`}></div>
-                  
-                  {/* Enhanced shine effect */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-lg"></div>
-                  
-                  <CardContent className="p-6 relative z-10 h-full flex flex-col justify-between">
-                     {/* Icon Section - Using pictograms instead of large images */}
-                     <div className="text-center mb-6">
-                       <div className="relative mb-6">
-                         <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-full blur-2xl opacity-30 group-hover:opacity-60 transition-opacity duration-500 scale-150`}></div>
-                         <div className="relative p-6 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20 group-hover:bg-white/20 group-hover:border-white/40 transition-all duration-500 mx-auto w-fit">
-                           <solution.icon className="w-16 h-16 text-gray-800 mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
-                         </div>
-                       </div>
-                       
-                        <h3 className="text-lg sm:text-xl md:text-2xl font-semibold text-gray-900 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-700 group-hover:bg-clip-text transition-all duration-300 mb-4">
+                >
+                  {/* Premium Card Design */}
+                  <div className="relative overflow-hidden rounded-3xl bg-white shadow-xl hover:shadow-2xl transition-all duration-700 border border-gray-100 hover:border-gray-200 h-full">
+                    {/* Gradient Top Strip */}
+                    <div className={`h-2 bg-gradient-to-r ${solution.gradient}`}></div>
+                    
+                    {/* Card Content */}
+                    <div className="p-8 h-full flex flex-col">
+                      {/* Icon Section with Modern Design */}
+                      <div className="relative mb-8">
+                        {/* Background Glow */}
+                        <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-2xl blur-2xl opacity-20 group-hover:opacity-40 transition-all duration-500 scale-150`}></div>
+                        
+                        {/* Icon Container */}
+                        <div className="relative">
+                          <div className={`w-20 h-20 bg-gradient-to-r ${solution.gradient} rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}>
+                            <Icon className="w-10 h-10 text-white group-hover:scale-110 transition-transform duration-300" />
+                          </div>
+                          
+                          {/* Floating Indicator */}
+                          <div className="absolute -top-2 -right-2 w-6 h-6 bg-white rounded-full shadow-lg border-2 border-gray-100 opacity-0 group-hover:opacity-100 transition-all duration-500 transform scale-75 group-hover:scale-100">
+                            <div className="w-full h-full bg-gradient-to-br from-green-400 to-blue-500 rounded-full animate-pulse"></div>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Content Section */}
+                      <div className="flex flex-col flex-grow">
+                        {/* Title */}
+                        <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-gray-800 transition-colors duration-300 leading-tight">
                           {solution.title}
                         </h3>
-                        <p className="text-sm sm:text-base text-gray-700 group-hover:text-gray-900 transition-colors duration-300 leading-relaxed text-justify">
-                         {solution.description}
-                       </p>
-                     </div>
-                    
-                    {/* Enhanced button */}
-                    <div className="mt-auto">
-                       <Button 
-                         variant="outline"
-                         size="sm"
-                         onClick={(e) => {
-                           e.stopPropagation();
-                           navigate(solution.link);
-                         }}
-                         className="group/btn relative bg-adinos-green hover:bg-emerald-600 border-adinos-green hover:border-emerald-600 text-white hover:text-white transition-all duration-300 hover:scale-105 overflow-hidden w-full"
-                       >
-                         <span className="absolute inset-0 bg-gradient-to-r from-white/10 to-transparent opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></span>
-                         <span className="relative z-10 text-white">Explore Products</span>
-                         <ChevronRight className="ml-2 w-4 h-4 group-hover/btn:translate-x-1 transition-transform duration-300 text-white" />
-                       </Button>
+                        
+                        {/* Description */}
+                        <p className="text-gray-600 leading-relaxed flex-grow text-base group-hover:text-gray-700 transition-colors duration-300 mb-8">
+                          {solution.description}
+                        </p>
+                        
+                        {/* Enhanced CTA */}
+                        <div className="flex items-center justify-between pt-4 border-t border-gray-100">
+                          <div className="flex items-center gap-3 text-gray-800 font-semibold group-hover:gap-4 transition-all duration-300">
+                            <span className="group-hover:text-blue-600 transition-colors duration-300">Explore Products</span>
+                            <div className={`w-10 h-10 bg-gradient-to-r ${solution.gradient} rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-110`}>
+                              <ChevronRight className="w-5 h-5 text-white group-hover:translate-x-0.5 transition-transform duration-300" />
+                            </div>
+                          </div>
+                          
+                          {/* Progress Indicator */}
+                          <div className="w-16 h-1 bg-gray-200 rounded-full overflow-hidden">
+                            <div className={`w-0 group-hover:w-full h-full bg-gradient-to-r ${solution.gradient} transition-all duration-700 rounded-full`}></div>
+                          </div>
+                        </div>
+                      </div>
                     </div>
-                  </CardContent>
-                </Card>
-              </div>
-            ))}
+                    
+                    {/* Decorative Elements */}
+                    <div className={`absolute -top-8 -right-8 w-32 h-32 bg-gradient-to-br ${solution.gradient} rounded-full blur-3xl opacity-10 group-hover:opacity-20 transition-opacity duration-700`}></div>
+                    <div className="absolute bottom-6 left-6 w-20 h-20 bg-white/30 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    
+                    {/* Shine Effect */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-3xl"></div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
           
-          <div className="text-center mt-16">
+          {/* Enhanced CTA Button */}
+          <div className="text-center mt-20">
             <Button 
               size="lg" 
-              className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-6 sm:px-8 md:px-12 py-3 sm:py-4 md:py-6 text-sm sm:text-base md:text-lg lg:text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/20"
+              onClick={() => navigate('/our-solutions')}
+              className="relative group bg-gradient-to-r from-blue-600 via-green-600 to-purple-600 hover:from-blue-700 hover:via-green-700 hover:to-purple-700 text-white px-12 py-6 text-lg font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:-translate-y-1 overflow-hidden border-0 shadow-lg"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
               <span className="relative z-10">Explore All Solutions</span>
-              <ChevronRight className="ml-2 sm:ml-3 w-4 sm:w-5 h-4 sm:h-5 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
+              <ChevronRight className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
             </Button>
           </div>
         </div>
