@@ -128,7 +128,7 @@ const About = () => {
                   Powering Industry with Purpose
                 </h2>
                 
-                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300">
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 text-justify">
                   Adinos was born from a simple belief: industry can grow without compromising the planet.
                   What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
                 </p>
