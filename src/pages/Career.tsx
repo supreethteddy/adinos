@@ -1,11 +1,10 @@
 import React, { useEffect, useState } from 'react';
-import { Mail, Users, Lightbulb, Globe, Heart, Briefcase, Target, Award, Send, ArrowRight, Building, Rocket } from 'lucide-react';
+import { Mail, Briefcase, Target, Award, Send, ArrowRight } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 interface VisibilityState {
-  opportunities: boolean;
   journey: boolean;
   contact: boolean;
 }
@@ -14,7 +13,6 @@ const Career = () => {
   const [scrollY, setScrollY] = useState(0);
   const isMobile = useIsMobile();
   const [isVisible, setIsVisible] = useState<VisibilityState>({
-    opportunities: false,
     journey: false,
     contact: false
   });
@@ -47,33 +45,6 @@ const Career = () => {
       observer.disconnect();
     };
   }, []);
-
-  const whyJoinUs = [
-    {
-      icon: Lightbulb,
-      title: 'Innovation & Growth',
-      description: 'Contribute to cutting-edge solutions that shape the future of energy and sustainable chemicals.',
-      gradient: 'from-blue-600 to-indigo-600'
-    },
-    {
-      icon: Users,
-      title: 'Collaborative Excellence',
-      description: 'Work with passionate professionals who share a commitment to innovation and sustainability.',
-      gradient: 'from-green-600 to-emerald-600'
-    },
-    {
-      icon: Globe,
-      title: 'Global Impact',
-      description: 'Make a difference on a worldwide scale through sustainable industrial solutions.',
-      gradient: 'from-purple-600 to-violet-600'
-    },
-    {
-      icon: Heart,
-      title: 'Purpose-Driven Work',
-      description: 'Be part of something meaningful that balances progress with environmental responsibility.',
-      gradient: 'from-red-600 to-pink-600'
-    }
-  ];
 
   return (
     <div className="overflow-hidden">
@@ -128,60 +99,6 @@ const Career = () => {
                 </Button>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Why Join Us - Full Width Background */}
-      <section 
-        id="opportunities"
-        data-animate
-        className={`py-20 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
-          isVisible.opportunities ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        {/* Background */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/3a979b47-58b8-42a4-9f10-7c0fc64c5ad3.png"
-            alt="Adinos team working"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/95 via-purple-900/85 to-blue-900/95"></div>
-        </div>
-
-        <div className="relative z-10 container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">Why Choose Adinos?</h2>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              Be part of a team that's redefining what it means to be a responsible industry leader.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {whyJoinUs.map((item, index) => (
-              <div 
-                key={index}
-                className="group relative bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:border-white/40 transition-all duration-700 transform hover:scale-105"
-              >
-                <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-20 rounded-3xl transition-opacity duration-500`}></div>
-                
-                <div className="relative z-10 text-center text-white">
-                  <div className="relative mb-6">
-                    <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-full blur-xl opacity-30 group-hover:opacity-60 transition-opacity duration-500`}></div>
-                    <div className="relative w-20 h-20 bg-white/10 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-500">
-                      <item.icon className="w-10 h-10 text-white" />
-                    </div>
-                  </div>
-                  <h3 className="text-xl font-semibold mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-gray-300 group-hover:bg-clip-text transition-all duration-300">
-                    {item.title}
-                  </h3>
-                  <p className="text-gray-300 group-hover:text-white transition-colors duration-300 leading-relaxed text-sm">
-                    {item.description}
-                  </p>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
