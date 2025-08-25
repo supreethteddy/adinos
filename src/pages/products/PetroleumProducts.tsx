@@ -243,6 +243,64 @@ const PetroleumProducts = () => {
         </div>
       </section>
 
+      {/* Key Offerings Section */}
+      <section 
+        id="products"
+        data-animate
+        className={`py-20 bg-white transition-all duration-1000 delay-200 transform ${
+          isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-6">
+              Key Offerings
+            </h2>
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-blue-400 to-indigo-500 mx-auto mb-8"></div>
+          </div>
+          
+          <div className="max-w-7xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              {products.map((product, index) => (
+                <div 
+                  key={index}
+                  className="group relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100 overflow-hidden"
+                >
+                  {/* Background Pattern */}
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-16 translate-x-16 group-hover:scale-110 transition-transform duration-500"></div>
+                  
+                  {/* Category Badge */}
+                  <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gradient-to-r from-blue-500 to-indigo-500 text-white mb-6">
+                    {product.category}
+                  </div>
+                  
+                  {/* Product Name */}
+                  <h3 className="text-xl font-bold text-adinos-navy mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                    {product.name}
+                  </h3>
+                  
+                  {/* Type */}
+                  <div className="flex items-center gap-2 mb-4">
+                    <div className="w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
+                    <span className="text-sm font-semibold text-gray-700 uppercase tracking-wide">
+                      {product.type}
+                    </span>
+                  </div>
+                  
+                  {/* Benefits */}
+                  <p className="text-gray-600 leading-relaxed text-sm group-hover:text-gray-700 transition-colors duration-300">
+                    {product.benefits}
+                  </p>
+                  
+                  {/* Decorative Bottom Element */}
+                  <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Infrastructure Excellence Section */}
       <section 
         id="infrastructure"
@@ -469,49 +527,6 @@ const PetroleumProducts = () => {
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Key Offerings Section */}
-      <section 
-        id="products"
-        data-animate
-        className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 delay-200 transform ${
-          isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
-              Key Offerings
-            </h2>
-            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-blue-400 to-indigo-500 mx-auto mb-6 md:mb-8"></div>
-          </div>
-          
-          <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
-            <div className="overflow-x-auto">
-              <table className="w-full">
-                <thead>
-                  <tr className="bg-gradient-to-r from-adinos-navy to-blue-800 text-white">
-                    <th className="px-6 py-4 text-left text-sm font-semibold uppercase tracking-wide">Product</th>
-                    <th className="px-6 py-4 text-left text-sm font-semibold uppercase tracking-wide">Type</th>
-                    <th className="px-6 py-4 text-left text-sm font-semibold uppercase tracking-wide">Key Benefits</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {products.map((product, index) => (
-                    <tr key={index} className={`${index % 2 === 0 ? 'bg-gray-50' : 'bg-white'} hover:bg-blue-50 transition-colors duration-300`}>
-                      <td className="px-6 py-6">
-                        <div className="font-semibold text-adinos-navy text-lg">{product.name}</div>
-                      </td>
-                      <td className="px-6 py-6 text-gray-800 font-semibold">{product.type}</td>
-                      <td className="px-6 py-6 text-gray-700 font-medium leading-relaxed">{product.benefits}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
             </div>
           </div>
         </div>
