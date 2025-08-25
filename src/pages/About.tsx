@@ -1,73 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { Target, Eye, Award, Recycle, Shield, Cog, Settings, Lightbulb, Globe, Flame, CheckCircle, Factory, Beaker, Leaf, Users, ArrowRight, Sparkles, Star } from 'lucide-react';
+import { Target, Eye, Award, Recycle, Shield, Cog, Settings, Lightbulb, Globe, Flame, CheckCircle, Factory, Beaker, Leaf, Users, ArrowRight } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
-
-// Enhanced Floating Particles Component
-const FloatingParticles = () => {
-  const particles = Array.from({ length: 12 }, (_, i) => ({
-    id: i,
-    size: Math.random() * 6 + 3,
-    initialX: Math.random() * 100,
-    initialY: Math.random() * 100,
-    duration: Math.random() * 25 + 20,
-    delay: Math.random() * 5,
-    opacity: Math.random() * 0.4 + 0.1,
-  }));
-
-  return (
-    <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-      {particles.map((particle) => (
-        <div
-          key={particle.id}
-          className="absolute rounded-full bg-gradient-to-r from-blue-500/20 to-green-500/20 backdrop-blur-sm"
-          style={{
-            width: `${particle.size}px`,
-            height: `${particle.size}px`,
-            left: `${particle.initialX}%`,
-            top: `${particle.initialY}%`,
-            opacity: particle.opacity,
-            animation: `float-particles ${particle.duration}s ease-in-out infinite`,
-            animationDelay: `${particle.delay}s`,
-          }}
-        />
-      ))}
-    </div>
-  );
-};
-
-// Enhanced Interactive Background Effects
-const InteractiveBackground = () => {
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-
-  useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
-      setMousePosition({
-        x: (e.clientX / window.innerWidth) * 100,
-        y: (e.clientY / window.innerHeight) * 100,
-      });
-    };
-
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => window.removeEventListener('mousemove', handleMouseMove);
-  }, []);
-
-  return (
-    <div className="fixed inset-0 pointer-events-none z-0">
-      <div 
-        className="absolute w-96 h-96 bg-gradient-to-r from-blue-500/8 to-green-500/8 rounded-full blur-3xl transition-all duration-1000 ease-out"
-        style={{
-          left: `${mousePosition.x - 12}%`,
-          top: `${mousePosition.y - 12}%`,
-          transform: 'translate(-50%, -50%)',
-        }}
-      />
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-blue-500/5 to-purple-500/5 blur-2xl animate-[morph_20s_ease-in-out_infinite]" />
-      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gradient-to-tr from-green-500/5 to-emerald-500/5 blur-2xl animate-[morph_25s_ease-in-out_infinite]" style={{ animationDelay: '5s' }} />
-    </div>
-  );
-};
 
 interface VisibilityState {
   story: boolean;
@@ -163,17 +98,7 @@ const About = () => {
   ];
 
   return (
-    <div className="overflow-hidden relative">
-      {/* Enhanced Background Systems */}
-      <FloatingParticles />
-      <InteractiveBackground />
-      
-      {/* Enhanced Animated Background Elements */}
-      <div className="fixed inset-0 z-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-500/10 to-indigo-500/10 rounded-full blur-3xl animate-[float-large_22s_ease-in-out_infinite]" style={{ animationDelay: '0s' }}></div>
-        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-green-500/10 to-emerald-500/10 rounded-full blur-3xl animate-[float-large_28s_ease-in-out_infinite]" style={{ animationDelay: '3s' }}></div>
-        <div className="absolute bottom-20 left-1/3 w-64 h-64 bg-gradient-to-r from-purple-500/10 to-violet-500/10 rounded-full blur-3xl animate-[float-large_25s_ease-in-out_infinite]" style={{ animationDelay: '6s' }}></div>
-      </div>
+    <div className="overflow-hidden">
       {/* Hero Section - Diagonal Split Layout */}
       <section className="relative min-h-screen">
         <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-800"></div>

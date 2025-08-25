@@ -255,7 +255,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       </main>
 
       {/* Footer */}
-      <footer className="bg-primary text-primary-foreground">
+      <footer className="bg-blue-900 text-white">
         <div className="container mx-auto px-4 py-12">
           {/* Main Footer Content */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
@@ -268,21 +268,21 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   className="h-12 w-auto mb-4"
                 />
               </div>
-              <p className="text-primary-foreground/70 leading-relaxed">
+              <p className="text-gray-300 leading-relaxed">
                 Adinos Newgen LLP - Molecules in Momentum. Powering industry with purpose through 
                 sustainable fuels, advanced lubricants, and specialty chemicals.
               </p>
               <div className="flex space-x-4 mt-4">
-                <a href="#" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
                   <Facebook className="w-5 h-5" />
                 </a>
-                <a href="#" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
                   <Twitter className="w-5 h-5" />
                 </a>
-                <a href="#" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
                   <Linkedin className="w-5 h-5" />
                 </a>
-                <a href="#" className="text-primary-foreground/60 hover:text-primary-foreground transition-colors">
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
                   <Instagram className="w-5 h-5" />
                 </a>
               </div>
@@ -293,32 +293,32 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <h3 className="text-xl font-semibold mb-6">Quick Links</h3>
               <ul className="space-y-3">
                 <li>
-                  <Link to="/" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Link to="/" className="text-gray-300 hover:text-white transition-colors">
                     Home
                   </Link>
                 </li>
                 <li>
-                  <Link to="/about" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Link to="/about" className="text-gray-300 hover:text-white transition-colors">
                     About Us
                   </Link>
                 </li>
                 <li>
-                  <Link to="/products" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Link to="/products" className="text-gray-300 hover:text-white transition-colors">
                     Products
                   </Link>
                 </li>
                 <li>
-                  <Link to="/sustainability" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Link to="/sustainability" className="text-gray-300 hover:text-white transition-colors">
                     Sustainable Initiatives
                   </Link>
                 </li>
                 <li>
-                  <Link to="/career" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Link to="/career" className="text-gray-300 hover:text-white transition-colors">
                     Career
                   </Link>
                 </li>
                 <li>
-                  <Link to="/contact" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Link to="/contact" className="text-gray-300 hover:text-white transition-colors">
                     Contact Us
                   </Link>
                 </li>
@@ -330,20 +330,20 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <h3 className="text-xl font-semibold mb-6">Contact</h3>
               <div className="space-y-4">
                 <div className="flex items-start">
-                  <MapPin className="w-5 h-5 mr-3 mt-0.5 text-accent flex-shrink-0" />
-                  <span className="text-primary-foreground/70">
+                  <MapPin className="w-5 h-5 mr-3 mt-0.5 text-blue-400 flex-shrink-0" />
+                  <span className="text-gray-300">
                     E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
                   </span>
                 </div>
                 <div className="flex items-center">
-                  <Phone className="w-5 h-5 mr-3 text-accent" />
-                  <a href="tel:+919820386287" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Phone className="w-5 h-5 mr-3 text-blue-400" />
+                  <a href="tel:+919820386287" className="text-gray-300 hover:text-white transition-colors">
                     +91 98203 86287
                   </a>
                 </div>
                 <div className="flex items-center">
-                  <Mail className="w-5 h-5 mr-3 text-accent" />
-                  <a href="mailto:connect@adinosnewgen.com" className="text-primary-foreground/70 hover:text-primary-foreground transition-colors">
+                  <Mail className="w-5 h-5 mr-3 text-blue-400" />
+                  <a href="mailto:connect@adinosnewgen.com" className="text-gray-300 hover:text-white transition-colors">
                     connect@adinosnewgen.com
                   </a>
                 </div>
@@ -352,9 +352,9 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           </div>
 
           {/* Copyright Section */}
-          <div className="border-t border-primary-foreground/20 pt-6">
+          <div className="border-t border-blue-800 pt-6">
             <div className="text-center">
-              <p className="text-primary-foreground/60">
+              <p className="text-gray-400">
                 © 2025 Adinos Newgen LLP. All rights reserved.
               </p>
             </div>
