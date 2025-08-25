@@ -66,10 +66,10 @@ const BannerCarousel = () => {
                   index === 1 ? 'object-[center_20%]' : 'object-center'
                 } brightness-110 contrast-105`}
               />
-              {/* Lighter overlays to keep images bright */}
-              <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/25 to-black/15"></div>
-              <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/35"></div>
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-900/15 via-transparent to-purple-900/10"></div>
+              {/* Darker overlays for better text visibility */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/45 to-black/30"></div>
+              <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/50"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-900/25 via-transparent to-purple-900/20"></div>
             </div>
             
             {/* Content with Clean Typography */}
