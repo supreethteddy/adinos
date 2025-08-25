@@ -268,7 +268,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   <img 
                     src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
                     alt="Adinos Logo" 
-                    className="h-14 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
+                    className="h-20 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-600/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
