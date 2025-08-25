@@ -579,20 +579,13 @@ const Sustainability = () => {
             <img src="/lovable-uploads/bf2887f2-1927-49ea-ab0c-b9548d64efc7.png" alt="Hands holding Earth - building a sustainable future together" className="w-48 h-48 md:w-64 md:h-64 object-cover rounded-full shadow-2xl hover:scale-105 transition-transform duration-300" />
           </div>
           
-          <h2 className="text-3xl md:text-5xl font-bold mb-8 bg-gradient-to-r from-white via-green-200 to-emerald-300 bg-clip-text text-transparent">
+          <h2 className="text-3xl md:text-5xl font-bold mb-8 bg-gradient-to-r from-white via-green-200 to-emerald-300 bg-clip-text text-transparent leading-tight">
             Join Us in Building a Sustainable Future
           </h2>
           <p className="text-xl mb-12 max-w-4xl mx-auto text-green-100 leading-relaxed">
             Together, we can create a world where industry thrives in harmony with nature, 
             and where every action contributes to a cleaner, more compassionate tomorrow.
           </p>
-          
-          <div className="flex justify-center">
-            <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl backdrop-blur-sm">
-              <Heart className="mr-2 w-5 h-5" />
-              Partner With Us
-            </Button>
-          </div>
         </div>
       </section>
     </div>;
