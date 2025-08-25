@@ -266,77 +266,81 @@ const Sustainability = () => {
 
             {/* Section 1: Circular Packaging */}
             <div className="mb-20">
-              <div className="text-center mb-12">
-                <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                  🛢️ Circular Packaging — Redefining Reuse
-                </h3>
-                <div className="max-w-4xl mx-auto">
-                  <p className="text-lg text-green-100 leading-relaxed mb-6">
-                    We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
-                    to the highest safety and compliance standards.
-                  </p>
-                  <p className="text-lg text-green-200 font-medium leading-relaxed">
-                    This simple yet powerful act diverts waste from landfills, reduces demand for virgin materials, 
-                    and rewards customers who join us on this sustainable journey.
-                  </p>
-                </div>
-              </div>
+              <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 overflow-hidden">
+                <CardContent className="p-8 lg:p-12">
+                  <div className="text-center mb-12">
+                    <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">
+                      🛢️ Circular Packaging — Redefining Reuse
+                    </h3>
+                    <div className="max-w-4xl mx-auto">
+                      <p className="text-lg text-green-100 leading-relaxed mb-6">
+                        We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
+                        to the highest safety and compliance standards.
+                      </p>
+                      <p className="text-lg text-green-200 font-medium leading-relaxed">
+                        This simple yet powerful act diverts waste from landfills, reduces demand for virgin materials, 
+                        and rewards customers who join us on this sustainable journey.
+                      </p>
+                    </div>
+                  </div>
 
-              {/* Value Cards */}
-              <div className="mb-8">
-                <h4 className="text-2xl font-bold text-white text-center mb-8">How ReLoop Creates Value:</h4>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center">
-                        <Gift className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">🔁 Earn While You Return</h5>
-                      <p className="text-green-200">Savings and credits for responsible reuse.</p>
-                    </CardContent>
-                  </Card>
+                  {/* Value Cards */}
+                  <div className="mb-8">
+                    <h4 className="text-2xl font-bold text-white text-center mb-8">How ReLoop Creates Value:</h4>
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center">
+                            <Gift className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">🔁 Earn While You Return</h5>
+                          <p className="text-green-200">Savings and credits for responsible reuse.</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-purple-400 to-pink-500 flex items-center justify-center">
-                        <FileText className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">📜 Certified Circular Partner</h5>
-                      <p className="text-green-200">Recognition for your commitment to sustainability.</p>
-                    </CardContent>
-                  </Card>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-purple-400 to-pink-500 flex items-center justify-center">
+                            <FileText className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">📜 Certified Circular Partner</h5>
+                          <p className="text-green-200">Recognition for your commitment to sustainability.</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-emerald-400 to-teal-500 flex items-center justify-center">
-                        <Leaf className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">🌱 Track Your Impact</h5>
-                      <p className="text-green-200">Transparent insights into your returned containers and carbon footprint reduction.</p>
-                    </CardContent>
-                  </Card>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-emerald-400 to-teal-500 flex items-center justify-center">
+                            <Leaf className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">🌱 Track Your Impact</h5>
+                          <p className="text-green-200">Transparent insights into your returned containers and carbon footprint reduction.</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-cyan-500 flex items-center justify-center">
-                        <Truck className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">🚛 Smart Reverse Logistics</h5>
-                      <p className="text-green-200">Streamlined pickups that reduce your effort and environmental impact.</p>
-                    </CardContent>
-                  </Card>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-cyan-500 flex items-center justify-center">
+                            <Truck className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">🚛 Smart Reverse Logistics</h5>
+                          <p className="text-green-200">Streamlined pickups that reduce your effort and environmental impact.</p>
+                        </CardContent>
+                      </Card>
 
-                  <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 md:col-span-2 lg:col-span-1">
-                    <CardContent className="p-6 text-center">
-                      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
-                        <Sparkles className="w-8 h-8 text-white" />
-                      </div>
-                      <h5 className="text-xl font-bold text-white mb-3">✨ Cleaned. Checked. Ready for Reuse</h5>
-                      <p className="text-green-200">Safe, compliant packaging prepared for its next lifecycle.</p>
-                    </CardContent>
-                  </Card>
-                </div>
-              </div>
+                      <Card className="bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 md:col-span-2 lg:col-span-1">
+                        <CardContent className="p-6 text-center">
+                          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center">
+                            <Sparkles className="w-8 h-8 text-white" />
+                          </div>
+                          <h5 className="text-xl font-bold text-white mb-3">✨ Cleaned. Checked. Ready for Reuse</h5>
+                          <p className="text-green-200">Safe, compliant packaging prepared for its next lifecycle.</p>
+                        </CardContent>
+                      </Card>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
 
             {/* Section 2: Base Oil Recovery & Regeneration */}
