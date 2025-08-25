@@ -20,7 +20,8 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       href: '/products',
       hasDropdown: true,
       subItems: [
-        { name: 'Fuel Solutions', href: '/products/fuel-solutions' },
+        { name: 'Renewable Fuels', href: '/products/fuel-solutions' },
+        { name: 'Fuel Additives', href: '/products/fuel-additives' },
         { name: 'Lubricant Solutions', href: '/products/lubricant-solutions' },
         { name: 'Industrial & Specialty Chemicals', href: '/products/industrial-chemicals' },
         { name: 'Petroleum Products', href: '/products/petroleum-products' },

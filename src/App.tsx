@@ -14,6 +14,7 @@ import Career from "./pages/Career";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import FuelSolutions from "./pages/products/FuelSolutions";
+import FuelAdditives from "./pages/products/FuelAdditives";
 import LubricantSolutions from "./pages/products/LubricantSolutions";
 import IndustrialChemicals from "./pages/products/IndustrialChemicals";
 import PetroleumProducts from "./pages/products/PetroleumProducts";
@@ -32,6 +33,7 @@ const App = () => (
             <Route path="/about" element={<About />} />
             <Route path="/products" element={<Products />} />
             <Route path="/products/fuel-solutions" element={<FuelSolutions />} />
+            <Route path="/products/fuel-additives" element={<FuelAdditives />} />
             <Route path="/products/lubricant-solutions" element={<LubricantSolutions />} />
             <Route path="/products/industrial-chemicals" element={<IndustrialChemicals />} />
             <Route path="/products/petroleum-products" element={<PetroleumProducts />} />
