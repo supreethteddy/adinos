@@ -300,7 +300,7 @@ const PetroleumProducts = () => {
                 <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Excellence</span>
               </h2>
               
-              <div className="space-y-4 mb-8">
+              <div className="space-y-4">
                 {commitments.map((commitment, index) => (
                   <div key={index} className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300">
                     <div className={`w-12 h-12 bg-gradient-to-r ${commitment.gradient} rounded-xl flex items-center justify-center flex-shrink-0`}>
@@ -313,10 +313,6 @@ const PetroleumProducts = () => {
                   </div>
                 ))}
               </div>
-              
-              <p className="text-sm md:text-base lg:text-lg text-gray-700 font-medium leading-relaxed bg-white p-6 rounded-xl shadow-sm">
-                At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
-              </p>
             </div>
             
             <div className="relative">
@@ -327,6 +323,37 @@ const PetroleumProducts = () => {
               />
               <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-30 blur-xl"></div>
               <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-20 blur-xl"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Closing Statement Section */}
+      <section className="py-20 bg-gradient-to-br from-adinos-navy to-blue-900 relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0">
+          <div className="absolute top-10 left-10 w-40 h-40 bg-gradient-to-r from-orange-400/10 to-red-400/10 rounded-full blur-2xl"></div>
+          <div className="absolute bottom-10 right-10 w-56 h-56 bg-gradient-to-r from-yellow-400/10 to-orange-400/10 rounded-full blur-2xl"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-gradient-to-r from-blue-400/10 to-indigo-400/10 rounded-full blur-xl"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-4xl mx-auto text-center">
+            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 md:p-12 border border-white/20 shadow-2xl">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-8 leading-tight">
+                At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
+              </h2>
+              
+              {/* Decorative Elements */}
+              <div className="flex justify-center items-center gap-4 mb-6">
+                <div className="w-8 h-1 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
+                <div className="w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full"></div>
+                <div className="w-8 h-1 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full"></div>
+              </div>
+              
+              <div className="text-white/80 text-lg font-medium">
+                Excellence • Quality • Sustainability
+              </div>
             </div>
           </div>
         </div>
