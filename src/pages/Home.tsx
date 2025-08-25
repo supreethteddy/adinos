@@ -29,7 +29,7 @@ const BannerCarousel = () => {
       alt: "Adinos industrial facility - Manufacturing excellence"
     },
     {
-      image: "/lovable-uploads/052a37aa-75fc-40f5-8ffb-4c25ae1bb162.png",
+      image: "/lovable-uploads/8fc6a379-b95a-43b0-bcc0-8a057e5e7b56.png",
       title: "Sustainability at Our Core",
       subtitle: "Protecting our planet through innovative green solutions and responsible manufacturing practices.",
       description: "Every drop counts towards a sustainable future - where environmental stewardship meets industrial progress.",
