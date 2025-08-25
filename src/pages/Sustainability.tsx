@@ -406,7 +406,7 @@ const Sustainability = () => {
             <div className="flex items-center justify-center mb-8">
               <Globe className="w-12 h-12 text-emerald-600 mr-4 animate-pulse" />
               <h2 className="text-3xl md:text-4xl font-bold text-adinos-navy">
-                🧭 Why It Matters
+                Why It Matters
               </h2>
             </div>
             
@@ -519,7 +519,7 @@ const Sustainability = () => {
               
               <div className="space-y-6">
                 <h3 className="text-2xl font-bold text-amber-700">
-                  🧭 Why It Matters
+                  Why It Matters
                 </h3>
                 <div className="relative group">
                   <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-amber-500/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
