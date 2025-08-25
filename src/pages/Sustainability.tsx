@@ -587,11 +587,7 @@ const Sustainability = () => {
             and where every action contributes to a cleaner, more compassionate tomorrow.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <Button size="lg" className="bg-gradient-to-r from-white to-green-100 text-green-900 hover:from-green-100 hover:to-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-green-400/20">
-              <Recycle className="mr-2 w-5 h-5" />
-              Learn About ReLoop
-            </Button>
+          <div className="flex justify-center">
             <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl backdrop-blur-sm">
               <Heart className="mr-2 w-5 h-5" />
               Partner With Us
