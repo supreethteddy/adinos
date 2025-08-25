@@ -113,7 +113,7 @@ const FuelSolutions = () => {
             <div className="text-center mb-16">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
                 <span className="bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text text-transparent">
-                  🌱 Renewable Fuels
+                  Renewable Fuels
                 </span>
               </h2>
               <p className="text-xl text-gray-700 leading-relaxed">
