@@ -92,7 +92,8 @@ const Sustainability = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="relative py-32 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white overflow-hidden">
+      <section className="relative min-h-screen">
+        <div className="absolute inset-0 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20" />
         <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-85" style={{
         backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)'
@@ -107,8 +108,9 @@ const Sustainability = () => {
         }}></div>
         </div>
         
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto text-center">
+        <div className="relative h-screen flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto text-center text-white">
             <div className="flex items-center justify-center mb-8">
               <Leaf className="w-12 h-12 text-green-400 mr-4 animate-pulse" />
               <div className="w-16 h-1 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
