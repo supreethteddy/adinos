@@ -90,7 +90,7 @@ const Products = () => {
           <img 
             src="/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png"
             alt="Adinos solutions overview"
-            className="w-full h-full object-cover object-top"
+            className="w-full h-full object-cover object-[center_20%] scale-95"
           />
           {/* Dark overlay for text readability */}
           <div className="absolute inset-0 bg-black/60"></div>
