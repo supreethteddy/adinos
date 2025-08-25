@@ -23,24 +23,24 @@ const BannerCarousel = () => {
   const bannerSlides = [
     {
       image: "/lovable-uploads/4a2a4bd3-524d-45c0-a5af-77f8070ec894.png",
-      title: "Manufacturing Excellence",
-      subtitle: "State-of-the-art facilities delivering premium petroleum products and industrial solutions with uncompromising quality standards.",
-      description: "Our advanced manufacturing infrastructure ensures consistent, reliable production that meets global industry demands.",
-      alt: "Adinos industrial facility - Manufacturing excellence"
+      title: "Progress Meets Purpose",
+      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength.",
+      description: "With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
+      alt: "Adinos industrial facility - Progress meets purpose"
     },
     {
       image: "/lovable-uploads/052a37aa-75fc-40f5-8ffb-4c25ae1bb162.png",
-      title: "Sustainability at Our Core",
-      subtitle: "Protecting our planet through innovative green solutions and responsible manufacturing practices.",
-      description: "Every drop counts towards a sustainable future - where environmental stewardship meets industrial progress.",
-      alt: "Sustainability banner - Environmental protection and green solutions"
+      title: "Now is the time to take action — together.",
+      subtitle: "From farm to fuel, our renewable biodiesel cuts emissions, reduces dependency on fossil fuels, and powers a cleaner tomorrow.",
+      description: "",
+      alt: "Renewable fuel solutions - Taking action together"
     },
     {
       image: "/lovable-uploads/f087fd28-2879-43f9-8290-510c17808d5b.png",
-      title: "Power That Wins The Fight",
-      subtitle: "Premium lubricants and performance solutions engineered to deliver superior protection and efficiency.",
-      description: "Experience the difference with ADINOS GEARON - where advanced technology meets unmatched performance.",
-      alt: "Adinos premium lubricants - Power that wins the fight"
+      title: "Performance that protects — for today and tomorrow.",
+      subtitle: "",
+      description: "",
+      alt: "Performance lubricants - Protection for today and tomorrow"
     }
   ];
 
@@ -364,7 +364,7 @@ const Home = () => {
                 
                 <div className="relative group">
                   <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-adinos-green/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed font-medium text-adinos-green">
+                  <p className="relative transform group-hover:scale-[1.02] transition-all duration-300 p-6 rounded-lg bg-white/80 backdrop-blur-sm border border-gray-100 shadow-sm group-hover:shadow-lg text-justify leading-relaxed">
                     Because progress matters most when it respects the planet.
                   </p>
                 </div>
@@ -426,7 +426,7 @@ const Home = () => {
             <h2 className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-transparent bg-gradient-to-r from-white via-blue-200 via-purple-200 to-adinos-green bg-clip-text mb-8 leading-[1.3] pb-3 overflow-visible transform transition-all duration-1000 animate-gradient-x ${
               isVisible.solutions ? 'translate-y-0 opacity-100 scale-100' : 'translate-y-10 opacity-0 scale-95'
             }`}>
-              ✅ Solutions Driving the Future
+              Solutions Driving the Future
             </h2>
             
             <div className="relative">
@@ -751,6 +751,12 @@ const Home = () => {
                 <div className="absolute -inset-3 bg-gradient-to-r from-red-400/20 to-yellow-400/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <p className="relative text-center p-6 rounded-xl backdrop-blur-sm border border-yellow-200/30 group-hover:bg-red-50/30 transition-all duration-300 font-medium italic">
                   It is not an initiative we run; it is a part of who we are.
+                </p>
+              </div>
+              <div className="relative group">
+                <div className="absolute -inset-3 bg-gradient-to-r from-orange-400/20 to-red-400/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <p className="relative text-justify p-6 rounded-xl backdrop-blur-sm border border-orange-200/30 group-hover:bg-orange-50/30 transition-all duration-300 leading-relaxed">
+                  Each act, however small, carries with it a belief that kindness can restore dignity and that compassion can heal wounds that are unseen.
                 </p>
               </div>
               <div className="relative group">
