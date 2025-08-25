@@ -66,7 +66,7 @@ const FuelSolutions = () => {
             alt="Adinos eco-friendly fuel station"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/90 via-emerald-900/85 to-teal-900/90"></div>
         </div>
         
         {/* Back to Products Button - Top Left of Banner */}
