@@ -58,6 +58,18 @@ const LubricantSolutions = () => {
 
   return (
     <div className="overflow-hidden">
+      {/* Back to Products Button - Top Left */}
+      <div className="absolute top-6 left-6 z-50">
+        <Button 
+          onClick={() => navigate('/products')}
+          variant="outline"
+          className="border-white/30 text-blue-400 hover:bg-white hover:text-adinos-navy backdrop-blur-sm bg-white/10 transition-all duration-300"
+        >
+          <ArrowLeft className="mr-2 w-4 h-4" />
+          Back to Products
+        </Button>
+      </div>
+      
       {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
         <div className="absolute inset-0">
@@ -71,15 +83,6 @@ const LubricantSolutions = () => {
         
         <div className="relative h-screen flex items-center justify-center z-10">
           <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <Button 
-              onClick={() => navigate('/products')}
-              variant="outline"
-              className="mb-8 border-white/30 text-blue-400 hover:bg-white hover:text-adinos-navy backdrop-blur-sm bg-white/10 transition-all duration-300"
-            >
-              <ArrowLeft className="mr-2 w-4 h-4" />
-              Back to Products
-            </Button>
-            
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-8xl font-bold mb-12 leading-tight">
               <span className="bg-gradient-to-r from-orange-400 via-yellow-400 to-amber-400 bg-clip-text text-transparent animate-fade-in">
                 Lubricant Solutions

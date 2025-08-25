@@ -121,6 +121,18 @@ const PetroleumProducts = () => {
 
   return (
     <div className="overflow-hidden">
+      {/* Back to Products Button - Top Left */}
+      <div className="absolute top-6 left-6 z-50">
+        <Button 
+          onClick={() => navigate('/products')}
+          variant="outline"
+          className="border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
+        >
+          <ArrowLeft className="mr-2 w-4 h-4" />
+          Back to Products
+        </Button>
+      </div>
+      
       {/* Hero Section with Banner Image */}
       <section className="relative min-h-screen">
         {/* Banner Image Background */}
@@ -142,14 +154,6 @@ const PetroleumProducts = () => {
         
         <div className="relative h-screen flex items-center justify-center z-10">
           <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <Button 
-              onClick={() => navigate('/products')}
-              variant="outline"
-              className="mb-8 border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
-            >
-              <ArrowLeft className="mr-2 w-4 h-4" />
-              Back to Products
-            </Button>
             
             <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6 leading-tight drop-shadow-lg">
               <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-lg">
