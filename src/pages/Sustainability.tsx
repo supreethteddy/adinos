@@ -79,7 +79,7 @@ const Sustainability = () => {
   }];
   return <div className="min-h-screen overflow-hidden">
       {/* Animated Background Elements */}
-      <div className="fixed inset-0 z-0">
+      <div className="fixed inset-0 z-0 pointer-events-none">
         <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-green-400/10 to-emerald-500/10 rounded-full blur-3xl animate-pulse" style={{
         animationDelay: '0s'
       }}></div>
