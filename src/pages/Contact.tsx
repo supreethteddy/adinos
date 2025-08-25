@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Users, Target, Sparkles, Clock, Globe, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Mail, MessageSquare, Send, Building2, Target, Sparkles, ArrowRight } from 'lucide-react';
 import LeafletMap from '@/components/LeafletMap';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -13,7 +13,6 @@ import { useIsMobile } from '@/hooks/use-mobile';
 interface VisibilityState {
   form: boolean;
   map: boolean;
-  info: boolean;
 }
 
 const Contact = () => {
@@ -21,8 +20,7 @@ const Contact = () => {
   const isMobile = useIsMobile();
   const [isVisible, setIsVisible] = useState<VisibilityState>({
     form: false,
-    map: false,
-    info: false
+    map: false
   });
 
   const [formData, setFormData] = useState({
@@ -84,32 +82,6 @@ const Contact = () => {
     // Handle form submission logic here
   };
 
-  const contactInfo = [
-    {
-      icon: MapPin,
-      title: 'Our Location',
-      description: 'E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802',
-      gradient: 'from-blue-600 to-indigo-600'
-    },
-    {
-      icon: Mail,
-      title: 'Email Us',
-      description: 'connect@adinosnewgen.com',
-      gradient: 'from-green-600 to-emerald-600'
-    },
-    {
-      icon: Clock,
-      title: 'Response Time',
-      description: 'We respond within 24 hours',
-      gradient: 'from-purple-600 to-violet-600'
-    },
-    {
-      icon: Globe,
-      title: 'Global Reach',
-      description: 'Serving clients worldwide',
-      gradient: 'from-orange-600 to-red-600'
-    }
-  ];
 
   return (
     <div className="overflow-hidden">
@@ -176,37 +148,6 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Contact Info Section - Card Grid like About page */}
-      <section 
-        id="info"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 transform ${
-          isVisible.info ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">Get in Touch</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Think you'd be a great fit? We're here to help with any questions, partnerships, or opportunities.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
-            {contactInfo.map((info, index) => (
-              <Card key={index} className="group hover:shadow-2xl transition-all duration-500 border-0 bg-gradient-to-br from-white to-gray-50 hover:scale-105">
-                <CardContent className="p-8 text-center">
-                  <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${info.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                    <info.icon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-xl font-bold text-adinos-navy mb-3">{info.title}</h3>
-                  <p className="text-gray-600 leading-relaxed">{info.description}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Contact Form Section - Alternating layout like About page */}
       <section 
