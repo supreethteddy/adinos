@@ -369,7 +369,7 @@ const FuelSolutions = () => {
             <div className="text-center mb-16">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
                 <Factory className="inline-block w-16 h-16 mr-4 text-blue-600" />
-                🏭 Use Cases by Industry
+                Use Cases by Industry
               </h2>
             </div>
             
