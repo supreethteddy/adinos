@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowLeft, CheckCircle, Zap, Shield, Cog, Fuel, Wrench, ArrowRight, FlaskConical, Award, Factory } from 'lucide-react';
+import { ArrowLeft, CheckCircle, Zap, Shield, Cog, Fuel, Wrench, ArrowRight, FlaskConical, Award, Factory, Snowflake } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
@@ -62,8 +62,8 @@ const FuelAdditives = () => {
       <section className="relative min-h-screen">
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
-            alt="Adinos fuel additives laboratory"
+            src="/lovable-uploads/c909ce75-46ef-42aa-a86b-84bbfdc3022c.png"
+            alt="Adinos Triboost fuel additives storage facility"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-transparent"></div>
@@ -120,7 +120,7 @@ const FuelAdditives = () => {
                 At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
               </p>
               <p className="text-lg text-gray-600 mt-6">
-                From antioxidants that prevent fuel degradation to performance enhancers that maximize power output, our additives ensure your fuel performs at its peak.
+                From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
               </p>
             </div>
           </div>
@@ -138,116 +138,180 @@ const FuelAdditives = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-6xl mx-auto space-y-20">
             
-            {/* Performance Enhancers */}
-            <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
+            {/* Performance & Efficiency Enhancers */}
+            <div className="bg-gradient-to-br from-orange-50 via-yellow-50 to-white rounded-3xl p-12 shadow-xl border border-orange-100">
               <div className="flex items-center gap-4 mb-8">
-                <h3 className="text-4xl font-bold text-adinos-navy">Performance Enhancers</h3>
+                <Zap className="w-12 h-12 text-orange-600" />
+                <h3 className="text-4xl font-bold text-adinos-navy">Performance & Efficiency Enhancers</h3>
               </div>
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                Additives designed to maximize engine performance, improve fuel economy, and enhance combustion efficiency.
-              </p>
               
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
-                  <div className="space-y-4">
-                    {[
-                      'Increased power output and torque',
-                      'Improved fuel economy',
-                      'Enhanced combustion efficiency',
-                      'Reduced engine knock and pre-ignition'
-                    ].map((benefit, index) => (
-                      <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
-                        <CheckCircle className="w-6 h-6 text-blue-600 flex-shrink-0" />
-                        <span className="text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
-                  </div>
+              <div className="space-y-8">
+                {/* Boostane-X */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-orange-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-orange-600" />
+                    Boostane-X – Cetane Improver (Diesel)
+                  </h4>
+                  <p className="text-gray-700 leading-relaxed">
+                    Enhances ignition quality and combustion efficiency, helping reduce emissions and improve fuel economy.
+                  </p>
+                </div>
+
+                {/* BOOSTRON */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-orange-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-orange-600" />
+                    BOOSTRON – Octane Booster (Gasoline)
+                  </h4>
+                  <p className="text-gray-700 leading-relaxed">
+                    Increases octane number to prevent knocking and improve power output in high-performance engines.
+                  </p>
+                </div>
+
+                {/* Dynafuel M */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-orange-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-orange-600" />
+                    Dynafuel M – Multi-functional Biodegradable Additive
+                  </h4>
+                  <p className="text-gray-700 leading-relaxed">
+                    A green, all-in-one additive that boosts lubricity, improves combustion, and extends storage life.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Cold Flow & Stability Solutions */}
+            <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100 relative overflow-hidden">
+              {/* Background Image for Cold Flow Section */}
+              <div className="absolute top-0 right-0 w-1/3 h-full opacity-10">
+                <img 
+                  src="/lovable-uploads/245685c5-7d60-4547-ae65-fc7388ffc381.png"
+                  alt="Zyfrost cold flow improver"
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              
+              <div className="relative z-10">
+                <div className="flex items-center gap-4 mb-8">
+                  <Snowflake className="w-12 h-12 text-blue-600" />
+                  <h3 className="text-4xl font-bold text-adinos-navy">Cold Flow & Stability Solutions</h3>
                 </div>
                 
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
-                  <div className="bg-white/80 rounded-xl p-6">
+                <div className="space-y-8">
+                  {/* Zyfrost */}
+                  <div className="bg-white/90 rounded-2xl p-8 border border-blue-200 backdrop-blur-sm">
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                      <CheckCircle className="w-6 h-6 text-blue-600" />
+                      Zyfrost – CFPP Improver
+                    </h4>
                     <p className="text-gray-700 leading-relaxed">
-                      High-performance vehicles, racing applications, heavy-duty engines, marine engines
+                      Prevents gelling in diesel and biodiesel at low temperatures, ensuring smooth flow and reliable cold starts.
+                    </p>
+                  </div>
+
+                  {/* Oxiguard Series */}
+                  <div className="bg-white/90 rounded-2xl p-8 border border-blue-200 backdrop-blur-sm">
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                      <CheckCircle className="w-6 h-6 text-blue-600" />
+                      Oxiguard Series – Antioxidants for Fuel Stability
+                    </h4>
+                    <p className="text-gray-700 leading-relaxed mb-4">
+                      Protects diesel, biodiesel, and gasoline from oxidation, sludge formation, and degradation during storage.
+                    </p>
+                    <div className="bg-blue-50 rounded-xl p-4">
+                      <p className="text-sm text-gray-600">
+                        <strong>Variants:</strong> Oxiguard D (Diesel), Oxiguard B (Biodiesel), Oxiguard G (Gasoline)
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* PourPoint-X */}
+                  <div className="bg-white/90 rounded-2xl p-8 border border-blue-200 backdrop-blur-sm">
+                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                      <CheckCircle className="w-6 h-6 text-blue-600" />
+                      PourPoint-X – Pour Point Depressant (PPD)
+                    </h4>
+                    <p className="text-gray-700 leading-relaxed">
+                      Lowers the pour point of fuels to prevent wax crystallization and solidification, ensuring fluidity and operability in extremely cold climates.
                     </p>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Fuel Stabilizers & Antioxidants */}
+            {/* Protection & System Integrity */}
             <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-white rounded-3xl p-12 shadow-xl border border-green-100">
               <div className="flex items-center gap-4 mb-8">
-                <h3 className="text-4xl font-bold text-adinos-navy">Fuel Stabilizers & Antioxidants</h3>
+                <Shield className="w-12 h-12 text-emerald-600" />
+                <h3 className="text-4xl font-bold text-adinos-navy">Protection & System Integrity</h3>
               </div>
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                Protective additives that prevent fuel degradation, extend storage life, and maintain fuel quality over time.
-              </p>
               
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
-                  <div className="space-y-4">
-                    {[
-                      'Prevents fuel oxidation and gum formation',
-                      'Extends fuel storage life',
-                      'Maintains fuel quality during transport',
-                      'Protects against metal catalyzed oxidation'
-                    ].map((benefit, index) => (
-                      <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
-                        <CheckCircle className="w-6 h-6 text-adinos-green flex-shrink-0" />
-                        <span className="text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
-                  </div>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                {/* Triboost */}
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    Triboost – Lubricity Additive
+                  </h4>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    Enhances fuel lubricity to protect injectors and fuel system components, especially in ULSD environments.
+                  </p>
                 </div>
-                
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
-                  <div className="bg-white/80 rounded-xl p-6">
-                    <p className="text-gray-700 leading-relaxed">
-                      Long-term fuel storage, aviation fuel, marine fuel, backup generator systems
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            {/* Engine Protection */}
-            <div className="bg-gradient-to-br from-purple-50 via-indigo-50 to-white rounded-3xl p-12 shadow-xl border border-purple-100">
-              <div className="flex items-center gap-4 mb-8">
-                <h3 className="text-4xl font-bold text-adinos-navy">Engine Protection Additives</h3>
-              </div>
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                Specialized additives that protect engine components, reduce wear, and extend engine life.
-              </p>
-              
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
-                  <div className="space-y-4">
-                    {[
-                      'Reduces engine wear and friction',
-                      'Protects fuel system components',
-                      'Prevents corrosion and deposits',
-                      'Extends engine service life'
-                    ].map((benefit, index) => (
-                      <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
-                        <CheckCircle className="w-6 h-6 text-purple-600 flex-shrink-0" />
-                        <span className="text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
-                  </div>
+                {/* CorroShield */}
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    CorroShield – Corrosion Inhibitor
+                  </h4>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    Prevents rust and corrosion in storage tanks and pipelines, ensuring long-term system integrity (Gasoline & Diesel compatible).
+                  </p>
                 </div>
-                
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
-                  <div className="bg-white/80 rounded-xl p-6">
-                    <p className="text-gray-700 leading-relaxed">
-                      Commercial fleets, industrial equipment, marine engines, stationary power systems
-                    </p>
-                  </div>
+
+                {/* Demulsol */}
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    Demulsol – Demulsifier
+                  </h4>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    Quickly separates water from fuel to prevent microbial growth and corrosion — critical for fuel purity in humid conditions.
+                  </p>
+                </div>
+
+                {/* Condistat */}
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    Condistat – Conductivity Improver
+                  </h4>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    Restores electrical conductivity in ultra-low sulfur fuels to prevent static discharge during fuel transfer and storage.
+                  </p>
+                </div>
+
+                {/* Bioguard */}
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    Bioguard – Fuel Microbicide
+                  </h4>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    Effectively controls microbial contamination in fuel tanks and pipelines, preventing fouling, corrosion, and filter blockages for reliable system operation.
+                  </p>
+                </div>
+
+                {/* CleanFuel */}
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                  <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    CleanFuel – Deposit Control Additive
+                  </h4>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    Keeps injectors and combustion chambers clean by minimizing deposit buildup, ensuring optimal combustion, improved fuel efficiency, and reduced emissions.
+                  </p>
                 </div>
               </div>
             </div>
@@ -384,25 +448,25 @@ const FuelAdditives = () => {
             </div>
             
             <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-2xl p-8 text-center">
-                  <div className="text-5xl mb-4">⚡</div>
+                  <Zap className="w-12 h-12 text-emerald-600 mx-auto mb-4" />
                   <h4 className="font-bold text-adinos-navy text-xl mb-4">Enhanced Performance</h4>
                   <p className="text-gray-700">Improved power, efficiency, and reliability</p>
                 </div>
                 
                 <div className="bg-gradient-to-br from-blue-100 to-cyan-100 rounded-2xl p-8 text-center">
-                  <div className="text-5xl mb-4">🛡️</div>
+                  <Shield className="w-12 h-12 text-blue-600 mx-auto mb-4" />
                   <h4 className="font-bold text-adinos-navy text-xl mb-4">Equipment Protection</h4>
                   <p className="text-gray-700">Extended engine life and reduced maintenance</p>
                 </div>
                 
                 <div className="bg-gradient-to-br from-purple-100 to-indigo-100 rounded-2xl p-8 text-center">
-                  <div className="text-5xl mb-4">💰</div>
+                  <Cog className="w-12 h-12 text-purple-600 mx-auto mb-4" />
                   <h4 className="font-bold text-adinos-navy text-xl mb-4">Cost Savings</h4>
                   <p className="text-gray-700">Lower fuel consumption and maintenance costs</p>
                 </div>
-              </div>
+               </div>
             </div>
           </div>
         </div>
