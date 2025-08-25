@@ -189,6 +189,18 @@ const IndustrialChemicals = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-blue-900/65 to-purple-900/70"></div>
         </div>
         
+        {/* Back to Products Button - Top Left of Banner */}
+        <div className="absolute top-6 left-6 z-20">
+          <Button 
+            onClick={() => navigate('/products')}
+            variant="outline"
+            className="border-white text-white hover:bg-white hover:text-black backdrop-blur-md bg-black/50 transition-all duration-300 font-semibold shadow-lg"
+          >
+            <ArrowLeft className="mr-2 w-4 h-4" />
+            Back to Products
+          </Button>
+        </div>
+        
         {/* Floating Animation Elements */}
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-1/4 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-xl animate-float"></div>
@@ -198,15 +210,6 @@ const IndustrialChemicals = () => {
         
         <div className="relative h-screen flex items-center justify-center z-10">
           <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <Button 
-              onClick={() => navigate('/products')}
-              variant="outline"
-              className="mb-8 border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
-            >
-              <ArrowLeft className="mr-2 w-4 h-4" />
-              Back to Products
-            </Button>
-            
             <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
               <span className="bg-gradient-to-r from-purple-300 via-pink-300 to-cyan-300 bg-clip-text text-transparent">
                 Advanced Additives for Performance & Reliability
