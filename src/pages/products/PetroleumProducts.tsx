@@ -196,6 +196,55 @@ const PetroleumProducts = () => {
         </div>
       </section>
 
+      {/* Core Applications Section */}
+      <section 
+        id="applications"
+        data-animate
+        className={`py-20 bg-gradient-to-br from-slate-50 to-gray-100 transition-all duration-1000 transform ${
+          isVisible.applications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
+        }`}
+      >
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-6">
+              Core Applications
+            </h2>
+            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-orange-400 to-red-500 mx-auto mb-8"></div>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {applications.map((app, index) => {
+              const Icon = app.icon;
+              return (
+                <div 
+                  key={index}
+                  className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100"
+                >
+                  {/* Background Gradient Effect */}
+                  <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-500`}></div>
+                  
+                  {/* Icon */}
+                  <div className={`w-16 h-16 bg-gradient-to-br ${app.gradient} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                    <Icon className="w-8 h-8 text-white" />
+                  </div>
+                  
+                  {/* Content */}
+                  <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-opacity-90 transition-colors duration-300">
+                    {app.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
+                    {app.description}
+                  </p>
+                  
+                  {/* Decorative Element */}
+                  <div className="absolute top-4 right-4 w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-50 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* Power Performance Section */}
       <section 
         id="performance"
