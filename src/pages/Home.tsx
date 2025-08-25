@@ -331,13 +331,6 @@ const Home = () => {
         {/* Banner Carousel with integrated content */}
         <BannerCarousel />
 
-        {/* Animated Overlay Patterns */}
-        <div className="absolute inset-0 bg-black/20 pointer-events-none">
-          <div className="absolute top-1/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-adinos-green/30 to-transparent animate-pulse"></div>
-          <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-400/20 to-transparent animate-pulse" style={{ animationDelay: '1s' }}></div>
-          <div className="absolute top-3/4 left-0 w-full h-px bg-gradient-to-r from-transparent via-adinos-green/25 to-transparent animate-pulse" style={{ animationDelay: '2s' }}></div>
-        </div>
-
         {/* Floating Scroll Indicator */}
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce z-30">
           <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
