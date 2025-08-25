@@ -236,7 +236,7 @@ const FuelAdditives = () => {
                 <h3 className="text-4xl font-bold text-adinos-navy">Protection & System Integrity</h3>
               </div>
               
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {/* Triboost */}
                 <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
                   <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
