@@ -254,7 +254,9 @@ const Sustainability = () => {
               
               <p className="text-lg text-green-100 leading-relaxed max-w-5xl mx-auto mb-12">
                 Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
-                and build a smarter, cleaner industrial future. This vision unfolds through two transformative pillars:
+                and build a smarter, cleaner industrial future.
+                <br />
+                <span className="font-bold">This vision unfolds through two transformative pillars:</span>
               </p>
             </div>
 
