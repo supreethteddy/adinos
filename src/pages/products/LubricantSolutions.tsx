@@ -366,11 +366,11 @@ const LubricantSolutions = () => {
                       <img 
                         src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
                         alt="Transmission & Axle Oils application - heavy-duty locomotive"
-                        className="w-full h-full object-cover object-center transition-transform duration-700 ease-out will-change-transform group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
+                        className="w-full h-full object-cover object-right md:object-center transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
                         loading="lazy"
                       />
-                      <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/20 via-transparent to-transparent lg:bg-gradient-to-l lg:from-background/30 lg:via-transparent lg:to-transparent"></div>
-                      <div className="absolute top-0 right-0 h-full w-16 bg-gradient-to-l from-primary/20 to-transparent"></div>
+                      <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/40 via-transparent to-transparent lg:bg-gradient-to-l lg:from-background/40 lg:via-transparent lg:to-transparent"></div>
+                      <div className="absolute top-0 right-0 h-full w-24 bg-gradient-to-l from-primary/30 to-transparent"></div>
                     </div>
                     <div className="absolute bottom-4 left-4 right-4 lg:bottom-8 lg:left-8 lg:right-8">
                       <div className="bg-background/80 backdrop-blur-md rounded-xl p-4 border border-border/60 shadow-lg">
