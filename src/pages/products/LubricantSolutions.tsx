@@ -361,19 +361,21 @@ const LubricantSolutions = () => {
                   </div>
                   
                   {/* Image Section - Full Visibility */}
-                  <div className="lg:col-span-1 relative min-h-[400px] lg:min-h-full">
-                    <div className="absolute inset-0 lg:rounded-r-2xl overflow-hidden">
+                  <div className="lg:col-span-1 relative min-h-[420px] lg:min-h-full group">
+                    <div className="absolute inset-0 lg:rounded-r-2xl overflow-hidden ring-1 ring-border/50 shadow-2xl">
                       <img 
                         src="/lovable-uploads/86792002-7473-49f5-ba1e-66ef79670cfa.png"
-                        alt="Heavy duty transportation locomotive"
-                        className="w-full h-full object-cover"
+                        alt="Transmission & Axle Oils application - heavy-duty locomotive"
+                        className="w-full h-full object-cover object-center transition-transform duration-700 ease-out will-change-transform group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
+                        loading="lazy"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent lg:bg-gradient-to-l lg:from-black/20 lg:via-transparent lg:to-transparent"></div>
+                      <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/20 via-transparent to-transparent lg:bg-gradient-to-l lg:from-background/30 lg:via-transparent lg:to-transparent"></div>
+                      <div className="absolute top-0 right-0 h-full w-16 bg-gradient-to-l from-primary/20 to-transparent"></div>
                     </div>
                     <div className="absolute bottom-4 left-4 right-4 lg:bottom-8 lg:left-8 lg:right-8">
-                      <div className="bg-white/90 backdrop-blur-sm rounded-xl p-4 shadow-lg">
+                      <div className="bg-background/80 backdrop-blur-md rounded-xl p-4 border border-border/60 shadow-lg">
                         <h5 className="font-bold text-adinos-navy text-sm mb-1">Heavy Duty Performance</h5>
-                        <p className="text-xs text-gray-600">Engineered for demanding transportation applications</p>
+                        <p className="text-xs text-muted-foreground">Engineered for demanding transportation applications</p>
                       </div>
                     </div>
                   </div>
