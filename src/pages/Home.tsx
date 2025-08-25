@@ -16,7 +16,7 @@ interface VisibilityState {
 }
 
 // Banner Carousel Component
-const BannerCarousel = () => {
+const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, slidesToScroll: 1 }, [Autoplay({ delay: 5000 })]);
   const [currentSlide, setCurrentSlide] = useState(0);
   
@@ -110,6 +110,7 @@ const BannerCarousel = () => {
                       <Button 
                         size="lg" 
                         className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
+                        onClick={() => navigate('/products')}
                       >
                         Discover Our Solutions
                         <ChevronRight className="ml-2 w-5 h-5" />
@@ -321,7 +322,7 @@ const Home = () => {
       {/* Hero Section with Banner Carousel */}
       <section className="relative h-screen overflow-hidden">
         {/* Banner Carousel with integrated content */}
-        <BannerCarousel />
+        <BannerCarousel navigate={navigate} />
 
         {/* Floating Scroll Indicator */}
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce z-30">
