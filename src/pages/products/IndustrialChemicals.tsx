@@ -240,30 +240,76 @@ const IndustrialChemicals = () => {
       </section>
 
       {/* Image Section 1 */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
+      <section className="py-20 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30 relative overflow-hidden">
+        {/* Background Pattern */}
+        <div className="absolute inset-0 opacity-5">
+          <div className="absolute top-20 left-10 w-64 h-64 border border-blue-300 rounded-full"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 border border-purple-300 rounded-full"></div>
+          <div className="absolute top-1/2 left-1/2 w-32 h-32 border border-cyan-300 rounded-full transform -translate-x-1/2 -translate-y-1/2"></div>
+        </div>
+        
+        {/* Floating Elements */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute top-1/4 left-20 w-20 h-20 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-xl animate-float"></div>
+          <div className="absolute bottom-1/3 right-20 w-32 h-32 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/3 right-1/4 w-16 h-16 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1">
-              <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
-                <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">🌟 Elevating Performance</span>
-                <br />Through Advanced Chemistry
-              </h2>
-              <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                At Adinos, we engineer and supply high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids. Our solutions are developed to meet and exceed international standards — ensuring enhanced efficiency, protection, and sustainability for your systems and formulations.
-              </p>
-              <p className="text-lg text-gray-600 leading-relaxed">
-                Whether you're blending engine oils, stabilizing fuels, or optimizing process fluids, Adinos delivers cutting-edge chemistry you can trust.
-              </p>
+              <div className="bg-white/60 backdrop-blur-sm rounded-3xl p-8 border border-white/40 shadow-2xl">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl flex items-center justify-center">
+                    <Star className="w-6 h-6 text-white" />
+                  </div>
+                  <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Advanced Chemistry</span>
+                </div>
+                <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-8 leading-tight">
+                  <span className="bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">🌟 Elevating Performance</span>
+                  <br />Through Advanced Chemistry
+                </h2>
+                <p className="text-lg text-gray-600 leading-relaxed mb-6">
+                  At Adinos, we engineer and supply high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids.
+                </p>
+                <p className="text-lg text-gray-600 leading-relaxed mb-8">
+                  Whether you're blending engine oils, stabilizing fuels, or optimizing process fluids, Adinos delivers cutting-edge chemistry you can trust.
+                </p>
+                
+                {/* Feature Pills */}
+                <div className="flex flex-wrap gap-3">
+                  <div className="bg-gradient-to-r from-blue-100 to-cyan-100 text-blue-700 px-4 py-2 rounded-full text-sm font-medium">
+                    International Standards
+                  </div>
+                  <div className="bg-gradient-to-r from-purple-100 to-pink-100 text-purple-700 px-4 py-2 rounded-full text-sm font-medium">
+                    Enhanced Efficiency
+                  </div>
+                  <div className="bg-gradient-to-r from-emerald-100 to-green-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium">
+                    Sustainability
+                  </div>
+                </div>
+              </div>
             </div>
             <div className="order-1 lg:order-2">
-              <div className="relative">
+              <div className="relative group">
                 <img 
                   src="/lovable-uploads/d986bf28-5397-4cb4-8a16-2142d19589cf.png"
                   alt="Research scientist working in laboratory"
-                  className="w-full h-auto rounded-3xl shadow-2xl"
+                  className="w-full h-auto rounded-3xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 blur-xl"></div>
-                <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 blur-xl"></div>
+                <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-30 blur-xl group-hover:opacity-50 transition-opacity duration-500"></div>
+                <div className="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-30 blur-xl group-hover:opacity-50 transition-opacity duration-500"></div>
+                
+                {/* Floating Stats */}
+                <div className="absolute top-8 -left-4 bg-white/90 backdrop-blur-sm rounded-2xl p-4 shadow-lg border border-white/50 animate-float">
+                  <div className="text-2xl font-bold text-blue-600">99.9%</div>
+                  <div className="text-sm text-gray-600">Purity</div>
+                </div>
+                
+                <div className="absolute bottom-8 -right-4 bg-white/90 backdrop-blur-sm rounded-2xl p-4 shadow-lg border border-white/50 animate-float" style={{ animationDelay: '1s' }}>
+                  <div className="text-2xl font-bold text-purple-600">ISO</div>
+                  <div className="text-sm text-gray-600">Certified</div>
+                </div>
               </div>
             </div>
           </div>
@@ -271,26 +317,78 @@ const IndustrialChemicals = () => {
       </section>
 
       {/* Image Section 2 */}
-      <section className="py-20 bg-gradient-to-br from-gray-50 to-blue-50">
-        <div className="container mx-auto px-4">
+      <section className="py-20 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50 relative overflow-hidden">
+        {/* Animated Background Shapes */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-0 left-0 w-full h-full">
+            <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400 rounded-full animate-ping" style={{ animationDelay: '0s' }}></div>
+            <div className="absolute top-1/3 right-1/3 w-1 h-1 bg-purple-400 rounded-full animate-ping" style={{ animationDelay: '1s' }}></div>
+            <div className="absolute bottom-1/4 left-1/3 w-3 h-3 bg-cyan-400 rounded-full animate-ping" style={{ animationDelay: '2s' }}></div>
+            <div className="absolute bottom-1/3 right-1/4 w-1.5 h-1.5 bg-indigo-400 rounded-full animate-ping" style={{ animationDelay: '0.5s' }}></div>
+          </div>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <div className="relative">
-                <img 
-                  src="/lovable-uploads/99004063-64a6-43bf-8a29-004881bc3e76.png"
-                  alt="Chemical manufacturing process with white powder production"
-                  className="w-full h-auto rounded-3xl shadow-2xl"
-                />
-                <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full opacity-30 blur-xl"></div>
+            <div className="relative group">
+              <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-purple-500/20 rounded-3xl blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+              <img 
+                src="/lovable-uploads/99004063-64a6-43bf-8a29-004881bc3e76.png"
+                alt="Chemical manufacturing process with white powder production"
+                className="relative w-full h-auto rounded-3xl shadow-2xl group-hover:scale-105 transition-transform duration-500"
+              />
+              
+              {/* Production Stats Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                <div className="p-8 text-white">
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="text-center">
+                      <div className="text-2xl font-bold">24/7</div>
+                      <div className="text-sm opacity-90">Production</div>
+                    </div>
+                    <div className="text-center">
+                      <div className="text-2xl font-bold">100+</div>
+                      <div className="text-sm opacity-90">Products</div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+            
             <div>
-              <h3 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6 leading-tight">
-                World-Class Production & Quality
-              </h3>
-              <p className="text-lg text-gray-600 leading-relaxed">
-                Our modern facilities combine advanced technology with stringent quality control to produce specialty chemicals that meet the highest international standards for performance and reliability.
-              </p>
+              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 border border-white/50 shadow-xl">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center">
+                    <Factory className="w-6 h-6 text-white" />
+                  </div>
+                  <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Production Excellence</span>
+                </div>
+                <h3 className="text-3xl lg:text-4xl font-bold text-adinos-navy mb-6 leading-tight">
+                  <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">World-Class</span>
+                  <br />Production & Quality
+                </h3>
+                <p className="text-lg text-gray-600 leading-relaxed mb-6">
+                  Our modern facilities combine advanced technology with stringent quality control to produce specialty chemicals that meet the highest international standards.
+                </p>
+                
+                {/* Quality Metrics */}
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-indigo-50 rounded-2xl p-4 border border-indigo-100">
+                    <div className="flex items-center gap-2 mb-2">
+                      <Award className="w-5 h-5 text-indigo-600" />
+                      <span className="text-indigo-900 font-semibold">Quality</span>
+                    </div>
+                    <div className="text-sm text-indigo-700">ISO 9001:2015</div>
+                  </div>
+                  <div className="bg-purple-50 rounded-2xl p-4 border border-purple-100">
+                    <div className="flex items-center gap-2 mb-2">
+                      <Shield className="w-5 h-5 text-purple-600" />
+                      <span className="text-purple-900 font-semibold">Safety</span>
+                    </div>
+                    <div className="text-sm text-purple-700">Zero Incidents</div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -300,30 +398,57 @@ const IndustrialChemicals = () => {
       <section 
         id="applications"
         data-animate
-        className={`py-20 bg-gradient-to-br from-gray-50 to-blue-50 transition-all duration-1000 delay-300 transform ${
+        className={`py-20 bg-gradient-to-br from-white via-purple-50/30 to-blue-50/30 relative overflow-hidden transition-all duration-1000 delay-300 transform ${
           isVisible.applications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="container mx-auto px-4">
+        {/* Animated Background Grid */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute inset-0" style={{
+            backgroundImage: `radial-gradient(circle at 2px 2px, rgba(99, 102, 241, 0.3) 1px, transparent 0)`,
+            backgroundSize: '40px 40px'
+          }}></div>
+        </div>
+
+        {/* Floating Molecular Structures */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute top-20 left-20 w-4 h-4 bg-blue-400/30 rounded-full animate-bounce" style={{ animationDelay: '0s' }}></div>
+          <div className="absolute top-40 right-32 w-3 h-3 bg-purple-400/30 rounded-full animate-bounce" style={{ animationDelay: '0.5s' }}></div>
+          <div className="absolute bottom-32 left-40 w-5 h-5 bg-cyan-400/30 rounded-full animate-bounce" style={{ animationDelay: '1s' }}></div>
+          <div className="absolute bottom-20 right-20 w-2 h-2 bg-indigo-400/30 rounded-full animate-bounce" style={{ animationDelay: '1.5s' }}></div>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-3 mb-6">
-              <Beaker className="w-8 h-8 text-purple-500" />
+              <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-indigo-500 rounded-xl flex items-center justify-center animate-pulse">
+                <Beaker className="w-6 h-6 text-white" />
+              </div>
               <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Applications</span>
             </div>
             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
               <span className="bg-gradient-to-r from-purple-500 to-indigo-500 bg-clip-text text-transparent">🔬 Applications</span>
             </h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-indigo-500 mx-auto animate-pulse"></div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {applications.map((app, index) => (
-              <div key={index} className="group bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100">
-                <div className={`w-16 h-16 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
+              <div key={index} className="group bg-white/70 backdrop-blur-sm rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-white/40 hover:border-white/60 hover:-translate-y-2 relative overflow-hidden">
+                {/* Background Gradient Animation */}
+                <div className={`absolute inset-0 bg-gradient-to-r ${app.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-3xl`}></div>
+                
+                <div className={`w-16 h-16 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 relative z-10`}>
                   <app.icon className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">{app.title}</h3>
-                <p className="text-gray-600 leading-relaxed text-sm">{app.description}</p>
+                
+                <h3 className="text-xl font-bold text-adinos-navy mb-4 relative z-10 group-hover:text-purple-700 transition-colors duration-300">{app.title}</h3>
+                <p className="text-gray-600 leading-relaxed text-sm relative z-10 group-hover:text-gray-700 transition-colors duration-300">{app.description}</p>
+                
+                {/* Hover Effect Arrow */}
+                <div className="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-2 group-hover:translate-x-0">
+                  <ChevronRight className="w-5 h-5 text-purple-500" />
+                </div>
               </div>
             ))}
           </div>
@@ -334,42 +459,82 @@ const IndustrialChemicals = () => {
       <section 
         id="products"
         data-animate
-        className={`py-20 bg-gray-50 transition-all duration-1000 delay-200 transform ${
+        className={`py-20 bg-gradient-to-br from-gray-50 via-white to-indigo-50/30 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
           isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="container mx-auto px-4">
+        {/* Background Elements */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-l from-indigo-100/50 to-transparent rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
+          <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-r from-purple-100/50 to-transparent rounded-full transform -translate-x-1/2 translate-y-1/2"></div>
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-3 mb-6">
-              <Beaker className="w-8 h-8 text-indigo-500" />
+              <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center">
+                <Beaker className="w-6 h-6 text-white" />
+              </div>
               <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Product Portfolio</span>
             </div>
             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
               <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">🧪 Key Product Portfolio</span>
             </h2>
-            <div className="w-24 h-1 bg-adinos-green mx-auto"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto"></div>
           </div>
 
-          {/* Products Table */}
-          <div className="bg-white rounded-3xl overflow-hidden shadow-lg mb-16">
+          {/* Enhanced Products Table */}
+          <div className="bg-white/80 backdrop-blur-sm rounded-3xl overflow-hidden shadow-2xl mb-16 border border-white/50">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-gradient-to-r from-adinos-navy to-blue-800 text-white">
+                <thead className="bg-gradient-to-r from-adinos-navy via-blue-800 to-indigo-800 text-white relative">
                   <tr>
-                    <th className="text-left p-6 font-semibold">Product</th>
-                    <th className="text-left p-6 font-semibold">Type</th>
-                    <th className="text-left p-6 font-semibold">Key Benefits</th>
+                    <th className="text-left p-6 font-semibold text-lg relative">
+                      <div className="flex items-center gap-2">
+                        <TestTube className="w-5 h-5" />
+                        Product
+                      </div>
+                    </th>
+                    <th className="text-left p-6 font-semibold text-lg relative">
+                      <div className="flex items-center gap-2">
+                        <Droplets className="w-5 h-5" />
+                        Type
+                      </div>
+                    </th>
+                    <th className="text-left p-6 font-semibold text-lg relative">
+                      <div className="flex items-center gap-2">
+                        <Zap className="w-5 h-5" />
+                        Key Benefits
+                      </div>
+                    </th>
                   </tr>
+                  {/* Animated Border */}
+                  <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 animate-pulse"></div>
                 </thead>
                 <tbody>
                   {products.map((product, index) => (
-                    <tr key={index} className={`border-b border-gray-100 hover:bg-blue-50 transition-colors duration-200 ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'}`}>
+                    <tr key={index} className={`border-b border-gray-100 hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300 group ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50/50'}`}>
                       <td className="p-6">
-                        <div className="font-semibold text-adinos-navy">{product.name}</div>
-                        <div className="text-sm text-gray-500">{product.category}</div>
+                        <div className="flex items-center gap-3">
+                          <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span className="text-white font-bold text-sm">{product.name.charAt(0)}</span>
+                          </div>
+                          <div>
+                            <div className="font-semibold text-adinos-navy text-lg group-hover:text-blue-700 transition-colors duration-300">{product.name}</div>
+                            <div className="text-sm text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mt-1">{product.category}</div>
+                          </div>
+                        </div>
                       </td>
-                      <td className="p-6 text-gray-700">{product.type}</td>
-                      <td className="p-6 text-gray-600 leading-relaxed">{product.benefits}</td>
+                      <td className="p-6">
+                        <div className="bg-indigo-50 border border-indigo-100 rounded-2xl px-4 py-2 inline-block">
+                          <span className="text-indigo-700 font-medium">{product.type}</span>
+                        </div>
+                      </td>
+                      <td className="p-6">
+                        <div className="text-gray-600 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
+                          {product.benefits}
+                        </div>
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -381,31 +546,73 @@ const IndustrialChemicals = () => {
 
       {/* Why Choose Adinos Specialty Additives Section */}
       <section className="py-20 bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 relative overflow-hidden">
+        {/* Animated Background */}
         <div className="absolute inset-0">
           <div className="absolute inset-0 bg-gradient-to-br from-blue-900/95 via-indigo-900/95 to-purple-900/95"></div>
+          {/* Floating Orbs */}
+          <div className="absolute top-20 left-20 w-32 h-32 bg-blue-400/20 rounded-full blur-xl animate-float"></div>
+          <div className="absolute bottom-20 right-20 w-48 h-48 bg-purple-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/2 left-1/2 w-24 h-24 bg-cyan-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '1s' }}></div>
+          
+          {/* Grid Pattern */}
+          <div className="absolute inset-0 opacity-5">
+            <div className="h-full w-full" style={{
+              backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
+              backgroundSize: '50px 50px'
+            }}></div>
+          </div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-3 mb-6">
-              <Award className="w-8 h-8 text-yellow-400" />
+              <div className="w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl flex items-center justify-center animate-pulse">
+                <Award className="w-6 h-6 text-white" />
+              </div>
               <span className="text-lg font-semibold text-cyan-300 uppercase tracking-wide">Why Choose Adinos</span>
             </div>
             <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
               <span className="bg-gradient-to-r from-yellow-300 to-orange-300 bg-clip-text text-transparent">✅ Why Choose Adinos</span>
               <br />Specialty Additives
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto animate-pulse"></div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {reasons.map((reason, index) => (
-              <div key={index} className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 transition-all duration-300 text-center">
-                <div className="text-4xl mb-4 text-green-400">{reason.icon}</div>
-                <h4 className="text-xl font-bold text-white mb-3">{reason.title}</h4>
-                <p className="text-gray-300 leading-relaxed">{reason.description}</p>
+              <div key={index} className="group bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 text-center hover:-translate-y-2 relative overflow-hidden">
+                {/* Glow Effect */}
+                <div className="absolute inset-0 bg-gradient-to-r from-yellow-400/0 via-orange-400/0 to-purple-400/0 group-hover:from-yellow-400/10 group-hover:via-orange-400/10 group-hover:to-purple-400/10 transition-all duration-500 rounded-3xl"></div>
+                
+                <div className="relative z-10">
+                  <div className="text-6xl mb-6 text-green-400 group-hover:scale-110 transition-transform duration-300">{reason.icon}</div>
+                  <h4 className="text-xl font-bold text-white mb-4 group-hover:text-yellow-200 transition-colors duration-300">{reason.title}</h4>
+                  <p className="text-gray-300 leading-relaxed group-hover:text-gray-200 transition-colors duration-300">{reason.description}</p>
+                </div>
+                
+                {/* Corner Accent */}
+                <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-yellow-400/20 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               </div>
             ))}
+          </div>
+          
+          {/* Bottom CTA */}
+          <div className="text-center mt-16">
+            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 inline-block">
+              <h3 className="text-2xl font-bold text-white mb-4">Ready to Experience Excellence?</h3>
+              <p className="text-gray-300 mb-6">Join industry leaders who trust Adinos for their specialty additive needs</p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <div className="bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-6 py-2 rounded-full font-semibold">
+                  Global Standards
+                </div>
+                <div className="bg-gradient-to-r from-green-400 to-emerald-500 text-white px-6 py-2 rounded-full font-semibold">
+                  Proven Results
+                </div>
+                <div className="bg-gradient-to-r from-blue-400 to-cyan-500 text-white px-6 py-2 rounded-full font-semibold">
+                  Expert Support
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
