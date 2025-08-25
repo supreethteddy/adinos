@@ -36,11 +36,11 @@ const BannerCarousel = () => {
       alt: "Sustainability banner - Environmental protection and green solutions"
     },
     {
-      image: "/lovable-uploads/a98ade84-56db-42f9-a2ea-dc43b72a7c4b.png",
+      image: "/lovable-uploads/8b8aaaad-1a26-4e42-bd8e-11f247d101f7.png",
       title: "Power That Wins The Fight",
       subtitle: "Advanced lubricants engineered for superior performance and protection in the most demanding conditions.",
       description: "",
-      alt: "Adinos Power That Wins The Fight - Premium lubricants with Gearon technology"
+      alt: "Adinos Power That Wins The Fight - Premium lubricants with golden vs metallic arm wrestling concept"
     }
   ];
 
