@@ -141,7 +141,6 @@ const FuelSolutions = () => {
             {/* NeoFuel - B100 Biodiesel */}
             <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-white rounded-3xl p-12 shadow-xl border border-green-100">
               <div className="flex items-center gap-4 mb-8">
-                <div className="text-6xl">✅</div>
                 <h3 className="text-4xl font-bold text-adinos-navy">1. NeoFuel — B100 Biodiesel</h3>
               </div>
               <p className="text-xl text-gray-700 mb-8 leading-relaxed">
