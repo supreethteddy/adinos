@@ -173,35 +173,49 @@ const PetroleumProducts = () => {
             <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-orange-400 to-red-500 mx-auto mb-8"></div>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {applications.map((app, index) => {
-              const Icon = app.icon;
-              return (
-                <div 
-                  key={index}
-                  className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100"
-                >
-                  {/* Background Gradient Effect */}
-                  <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-500`}></div>
-                  
-                  {/* Icon */}
-                  <div className={`w-16 h-16 bg-gradient-to-br ${app.gradient} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                    <Icon className="w-8 h-8 text-white" />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+            {/* Applications Cards */}
+            <div className="grid grid-cols-1 gap-6">
+              {applications.map((app, index) => {
+                const Icon = app.icon;
+                return (
+                  <div 
+                    key={index}
+                    className="group relative bg-white rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100"
+                  >
+                    {/* Background Gradient Effect */}
+                    <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-500`}></div>
+                    
+                    {/* Icon */}
+                    <div className={`w-12 h-12 bg-gradient-to-br ${app.gradient} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                      <Icon className="w-6 h-6 text-white" />
+                    </div>
+                    
+                    {/* Content */}
+                    <h3 className="text-lg font-bold text-adinos-navy mb-2 group-hover:text-opacity-90 transition-colors duration-300">
+                      {app.title}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed text-sm group-hover:text-gray-700 transition-colors duration-300">
+                      {app.description}
+                    </p>
+                    
+                    {/* Decorative Element */}
+                    <div className="absolute top-4 right-4 w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-50 group-hover:opacity-100 transition-opacity duration-300"></div>
                   </div>
-                  
-                  {/* Content */}
-                  <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-opacity-90 transition-colors duration-300">
-                    {app.title}
-                  </h3>
-                  <p className="text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
-                    {app.description}
-                  </p>
-                  
-                  {/* Decorative Element */}
-                  <div className="absolute top-4 right-4 w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-50 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
+            
+            {/* Industrial Facility Image */}
+            <div className="relative">
+              <img 
+                src="/lovable-uploads/6d6f600a-74ca-4527-9a99-be1522f91a5a.png"
+                alt="Industrial Processing Facility - Petroleum Products Applications"
+                className="w-full h-auto rounded-3xl shadow-2xl"
+              />
+              <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-30 blur-xl"></div>
+              <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-20 blur-xl"></div>
+            </div>
           </div>
         </div>
       </section>
