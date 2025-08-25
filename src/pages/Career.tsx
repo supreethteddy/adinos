@@ -98,11 +98,6 @@ const Career = () => {
           <div className="w-full lg:w-2/3 flex items-center justify-start p-8 lg:p-16 relative z-10">
             <div className="max-w-2xl text-white">
               <div className="mb-8">
-                <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 mb-8">
-                  <Briefcase className="w-6 h-6 text-adinos-green" />
-                  <span className="text-lg font-medium">Careers at Adinos</span>
-                </div>
-                
                 <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
                   <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
                     Join the
