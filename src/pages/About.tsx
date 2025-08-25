@@ -129,8 +129,8 @@ const About = () => {
                 </h2>
                 
                 <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300">
-                  Adinos was born from a simple belief: industry can grow without compromising the planet. 
-                  What began as a trusted name in global trading has transformed into a new age manufacturer.
+                  Adinos was born from a simple belief: industry can grow without compromising the planet.
+                  What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
                 </p>
                 
                 <Button className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full">
