@@ -136,15 +136,6 @@ const Sustainability = () => {
               clean energy, and meaningful community engagement.
             </p>
             
-            <div className="flex justify-center animate-fade-in" style={{
-              animationDelay: '0.9s'
-            }}>
-              <Button size="lg" className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-emerald-600 hover:to-green-500 text-white px-8 py-4 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl border-2 border-white/20">
-                <Leaf className="mr-2 w-5 h-5" />
-                Explore Our Impact
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-            </div>
           </div>
         </div>
       </div>

@@ -141,9 +141,6 @@ const About = () => {
                   What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
                 </p>
                 
-                <Button className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full">
-                  Our Story <ArrowRight className="ml-2 w-5 h-5" />
-                </Button>
               </div>
             </div>
           </div>
