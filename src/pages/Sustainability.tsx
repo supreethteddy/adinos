@@ -246,7 +246,7 @@ const Sustainability = () => {
                 <div className="flex-shrink-0">
                   <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105">
                     <img 
-                      src="/lovable-uploads/2b6d4d95-4df8-4102-a162-7634d0d767af.png" 
+                      src="/lovable-uploads/c283e5cd-5606-4c21-9f2e-83fb7121719b.png" 
                       alt="ReLoop Platform Logo" 
                       className="w-64 h-40 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300" 
                     />
