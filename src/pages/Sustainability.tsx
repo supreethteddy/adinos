@@ -219,74 +219,135 @@ const Sustainability = () => {
         </div>
       </section>
 
-      {/* ReLoop Introduction */}
+      {/* ReLoop Section */}
       <section id="reloop" data-animate className={`py-24 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white relative overflow-hidden transition-all duration-1000 transform ${isVisible.reloop ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20"></div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto text-center">
+          <div className="max-w-7xl mx-auto">
             {/* Header Section */}
-            <div className="mb-16">
+            <div className="text-center mb-20">
               <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20 mb-8">
-                <Recycle className="w-6 h-6 text-green-400" />
+                <Recycle className="w-6 h-6 text-green-400 animate-spin-slow" />
                 <span className="text-lg font-medium text-green-300">Circular Innovation</span>
               </div>
               
-              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-8">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-8 animate-fade-in">
                 <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent">
-                  Adinos ReLoop
-                </span>
-                <br />
-                <span className="text-green-300 text-2xl sm:text-3xl md:text-4xl font-medium">
-                  Circular Innovation in Motion
+                  ♻️ Adinos ReLoop — Circular Innovation in Motion
                 </span>
               </h2>
               
-              <p className="text-xl md:text-2xl text-green-200 mb-8 max-w-4xl mx-auto font-medium">
+              <p className="text-xl md:text-2xl text-green-200 mb-8 max-w-4xl mx-auto font-medium animate-fade-in" style={{animationDelay: '0.2s'}}>
                 Sustainability is more than a promise; it's a guiding mindset.
+              </p>
+              
+              <p className="text-lg text-green-100 leading-relaxed max-w-5xl mx-auto animate-fade-in" style={{animationDelay: '0.4s'}}>
+                Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
+                and build a smarter, cleaner industrial future. This vision unfolds through two transformative pillars:
               </p>
             </div>
 
-            {/* Content Section */}
-            <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
-              {/* Left - Description */}
-              <div className="text-left space-y-6">
-                <p className="text-lg text-green-100 leading-relaxed">
-                  Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
-                  and build a smarter, cleaner industrial future.
-                </p>
-                <p className="text-lg text-green-100 leading-relaxed">
-                  This vision unfolds through two transformative pillars that revolutionize how we approach 
-                  industrial sustainability and resource management.
-                </p>
-                
-                <div className="flex flex-wrap gap-4 pt-6">
-                  <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
-                    <span className="text-green-300 font-medium">♻️ Waste Minimization</span>
-                  </div>
-                  <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
-                    <span className="text-green-300 font-medium">🔄 Resource Regeneration</span>
-                  </div>
-                  <div className="bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
-                    <span className="text-green-300 font-medium">🌱 Cleaner Future</span>
-                  </div>
-                </div>
-              </div>
+            {/* Two Pillars */}
+            <div className="space-y-24">
               
-              {/* Right - ReLoop Visual */}
-              <div className="flex justify-center">
-                <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105 max-w-md">
-                  <img 
-                    src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
-                    alt="ReLoop - Circular Innovation in Motion" 
-                    className="w-full h-48 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300" 
-                  />
-                  <div className="mt-6 text-center">
-                    <h3 className="text-xl font-bold text-white mb-2">ReLoop Platform</h3>
-                    <p className="text-green-200 text-sm">Transforming Industrial Sustainability</p>
+              {/* Pillar 1: Circular Packaging */}
+              <div className="bg-white/5 backdrop-blur-lg rounded-3xl p-8 md:p-12 border border-white/10 animate-fade-in" style={{animationDelay: '0.6s'}}>
+                <div className="mb-12">
+                  <h3 className="text-3xl md:text-4xl font-bold mb-6 text-center">
+                    <span className="bg-gradient-to-r from-green-300 to-emerald-300 bg-clip-text text-transparent">
+                      🛢️ Circular Packaging — Redefining Reuse
+                    </span>
+                  </h3>
+                  
+                  <div className="max-w-4xl mx-auto text-center space-y-6">
+                    <p className="text-lg text-green-100 leading-relaxed">
+                      We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
+                      to the highest safety and compliance standards.
+                    </p>
+                    <p className="text-xl font-medium text-green-200">
+                      This simple yet powerful act diverts waste from landfills, reduces demand for virgin materials, 
+                      and rewards customers who join us on this sustainable journey.
+                    </p>
+                  </div>
+                </div>
+
+                {/* How ReLoop Creates Value */}
+                <div className="mb-8">
+                  <h4 className="text-2xl font-bold text-white text-center mb-12">
+                    How ReLoop Creates Value:
+                  </h4>
+                  
+                  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {[
+                      { icon: Gift, title: 'Earn While You Return', desc: 'Savings and credits for responsible reuse.' },
+                      { icon: FileText, title: 'Certified Circular Partner', desc: 'Recognition for your commitment to sustainability.' },
+                      { icon: CheckCircle2, title: 'Track Your Impact', desc: 'Transparent insights into your returned containers and carbon footprint reduction.' },
+                      { icon: Truck, title: 'Smart Reverse Logistics', desc: 'Streamlined pickups that reduce your effort and environmental impact.' },
+                      { icon: Sparkles, title: 'Cleaned. Checked. Ready for Reuse', desc: 'Safe, compliant packaging prepared for its next lifecycle.' }
+                    ].map((item, index) => (
+                      <div key={index} className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/15 transition-all duration-300 hover:scale-105">
+                        <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center mb-4 mx-auto">
+                          <item.icon className="w-6 h-6 text-white" />
+                        </div>
+                        <h5 className="text-lg font-semibold text-green-300 mb-3 text-center">
+                          🔁 {item.title}
+                        </h5>
+                        <p className="text-green-100 text-sm text-center leading-relaxed">
+                          {item.desc}
+                        </p>
+                      </div>
+                    ))}
                   </div>
                 </div>
               </div>
+
+              {/* Pillar 2: Base Oil Recovery */}
+              <div className="bg-white/5 backdrop-blur-lg rounded-3xl p-8 md:p-12 border border-white/10 animate-fade-in" style={{animationDelay: '0.8s'}}>
+                <div className="text-center">
+                  <h3 className="text-3xl md:text-4xl font-bold mb-8">
+                    <span className="bg-gradient-to-r from-blue-300 to-cyan-300 bg-clip-text text-transparent">
+                      🔁 Base Oil Recovery & Regeneration — Closing the Loop
+                    </span>
+                  </h3>
+                  
+                  <div className="max-w-5xl mx-auto space-y-8">
+                    <p className="text-lg text-green-100 leading-relaxed">
+                      Used base oils become valuable again through our advanced recovery and re-refining technologies. 
+                      The outcome? Premium-quality base oils that reduce carbon emissions, conserve natural resources, 
+                      and extend the life cycle of vital hydrocarbon materials.
+                    </p>
+                    
+                    <div className="bg-gradient-to-r from-blue-500/20 to-cyan-500/20 rounded-2xl p-8 border border-blue-400/30">
+                      <p className="text-xl font-medium text-blue-200 mb-4">
+                        Our closed-loop process transforms waste into opportunity
+                      </p>
+                      <p className="text-lg text-blue-100">
+                        Reducing reliance on virgin oil and making sustainability a strategic operational advantage.
+                      </p>
+                    </div>
+                    
+                    <div className="grid md:grid-cols-3 gap-6 mt-12">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                        <Droplets className="w-8 h-8 text-blue-400 mx-auto mb-4" />
+                        <h5 className="text-lg font-semibold text-blue-300 mb-3 text-center">Advanced Recovery</h5>
+                        <p className="text-blue-100 text-sm text-center">State-of-the-art re-refining technologies</p>
+                      </div>
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                        <Leaf className="w-8 h-8 text-green-400 mx-auto mb-4" />
+                        <h5 className="text-lg font-semibold text-green-300 mb-3 text-center">Carbon Reduction</h5>
+                        <p className="text-green-100 text-sm text-center">Significant emissions savings</p>
+                      </div>
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                        <Shield className="w-8 h-8 text-purple-400 mx-auto mb-4" />
+                        <h5 className="text-lg font-semibold text-purple-300 mb-3 text-center">Premium Quality</h5>
+                        <p className="text-purple-100 text-sm text-center">Meets highest industry standards</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
             </div>
           </div>
         </div>
