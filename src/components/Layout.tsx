@@ -11,6 +11,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
   const location = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isProductsOpen, setIsProductsOpen] = useState(false);
+  const [isFuelSolutionsOpen, setIsFuelSolutionsOpen] = useState(false);
 
   const navigation = [
     { name: 'Home', href: '/' },
@@ -20,8 +21,15 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       href: '/products',
       hasDropdown: true,
       subItems: [
-        { name: 'Renewable Fuels', href: '/products/fuel-solutions' },
-        { name: 'Fuel Additives', href: '/products/fuel-additives' },
+        { 
+          name: 'Fuel Solutions', 
+          href: '/products/fuel-solutions',
+          hasNestedDropdown: true,
+          nestedItems: [
+            { name: 'Renewable Fuels', href: '/products/fuel-solutions' },
+            { name: 'Fuel Additives', href: '/products/fuel-additives' },
+          ]
+        },
         { name: 'Lubricant Solutions', href: '/products/lubricant-solutions' },
         { name: 'Industrial & Specialty Chemicals', href: '/products/industrial-chemicals' },
         { name: 'Petroleum Products', href: '/products/petroleum-products' },
@@ -79,21 +87,61 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                       </Link>
                       
                       {/* Dropdown Menu */}
-                      <div className={`absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-gray-200 py-2 transition-all duration-200 ${
+                      <div className={`absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-gray-200 py-2 transition-all duration-200 z-[100] ${
                         isProductsOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
                       }`}>
                         {item.subItems?.map((subItem) => (
-                          <Link
-                            key={subItem.name}
-                            to={subItem.href}
-                            className={`block px-4 py-2 text-sm transition-colors duration-200 ${
-                              isActive(subItem.href)
-                                ? 'text-adinos-green bg-green-50'
-                                : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
-                            }`}
-                          >
-                            {subItem.name}
-                          </Link>
+                          <div key={subItem.name} className="relative">
+                            {subItem.hasNestedDropdown ? (
+                              <div
+                                className="relative"
+                                onMouseEnter={() => setIsFuelSolutionsOpen(true)}
+                                onMouseLeave={() => setIsFuelSolutionsOpen(false)}
+                              >
+                                <Link
+                                  to={subItem.href}
+                                  className={`block px-4 py-2 text-sm transition-colors duration-200 flex items-center justify-between ${
+                                    isActive(subItem.href) || location.pathname.startsWith('/products/fuel-')
+                                      ? 'text-adinos-green bg-green-50'
+                                      : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                  }`}
+                                >
+                                  {subItem.name}
+                                  <ChevronDown className="w-3 h-3 -rotate-90" />
+                                </Link>
+                                
+                                {/* Nested Dropdown */}
+                                <div className={`absolute left-full top-0 ml-2 w-48 bg-white rounded-lg shadow-lg border border-gray-200 py-2 transition-all duration-200 z-[110] ${
+                                  isFuelSolutionsOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
+                                }`}>
+                                  {subItem.nestedItems?.map((nestedItem) => (
+                                    <Link
+                                      key={nestedItem.name}
+                                      to={nestedItem.href}
+                                      className={`block px-4 py-2 text-sm transition-colors duration-200 ${
+                                        isActive(nestedItem.href)
+                                          ? 'text-adinos-green bg-green-50'
+                                          : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                      }`}
+                                    >
+                                      {nestedItem.name}
+                                    </Link>
+                                  ))}
+                                </div>
+                              </div>
+                            ) : (
+                              <Link
+                                to={subItem.href}
+                                className={`block px-4 py-2 text-sm transition-colors duration-200 ${
+                                  isActive(subItem.href)
+                                    ? 'text-adinos-green bg-green-50'
+                                    : 'text-adinos-navy hover:text-adinos-green hover:bg-gray-50'
+                                }`}
+                              >
+                                {subItem.name}
+                              </Link>
+                            )}
+                          </div>
                         ))}
                       </div>
                     </div>
@@ -153,18 +201,37 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 {item.hasDropdown && item.subItems && (
                   <div className="pl-4">
                     {item.subItems.map((subItem) => (
-                      <Link
-                        key={subItem.name}
-                        to={subItem.href}
-                        className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 last:border-b-0 ${
-                          isActive(subItem.href)
-                            ? 'text-adinos-green bg-accent'
-                            : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'
-                        }`}
-                        onClick={closeMobileMenu}
-                      >
-                        {subItem.name}
-                      </Link>
+                      <div key={subItem.name}>
+                        <Link
+                          to={subItem.href}
+                          className={`block py-2 px-2 text-sm transition-colors duration-200 border-b border-border/30 ${
+                            isActive(subItem.href) || (subItem.hasNestedDropdown && location.pathname.startsWith('/products/fuel-'))
+                              ? 'text-adinos-green bg-accent'
+                              : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'
+                          }`}
+                          onClick={closeMobileMenu}
+                        >
+                          {subItem.name}
+                        </Link>
+                        {subItem.hasNestedDropdown && subItem.nestedItems && (
+                          <div className="pl-4">
+                            {subItem.nestedItems.map((nestedItem) => (
+                              <Link
+                                key={nestedItem.name}
+                                to={nestedItem.href}
+                                className={`block py-2 px-2 text-xs transition-colors duration-200 border-b border-border/20 last:border-b-0 ${
+                                  isActive(nestedItem.href)
+                                    ? 'text-adinos-green bg-accent'
+                                    : 'text-muted-foreground hover:text-adinos-green hover:bg-accent/50'
+                                }`}
+                                onClick={closeMobileMenu}
+                              >
+                                {nestedItem.name}
+                              </Link>
+                            ))}
+                          </div>
+                        )}
+                      </div>
                     ))}
                   </div>
                 )}
