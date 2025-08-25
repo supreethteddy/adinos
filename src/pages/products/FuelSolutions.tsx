@@ -188,7 +188,7 @@ const FuelSolutions = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-white rounded-xl shadow-lg p-6 border border-green-100">
+                <div className="bg-white rounded-xl shadow-lg p-6 border border-green-100 flex items-center justify-center">
                   <img 
                     src="/lovable-uploads/4a08d18a-5b37-42d4-a094-d999cb0d66fb.png"
                     alt="Bio fuel storage barrels and sustainable materials"
