@@ -260,42 +260,90 @@ const PetroleumProducts = () => {
           </div>
           
           <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-              {products.map((product, index) => (
-                <div 
-                  key={index}
-                  className="group relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100 overflow-hidden"
-                >
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+              {/* Content */}
+              <div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {products.slice(0, 2).map((product, index) => (
+                    <div 
+                      key={index}
+                      className="group relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100 overflow-hidden"
+                    >
+                      {/* Background Pattern */}
+                      <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-12 translate-x-12 group-hover:scale-110 transition-transform duration-500"></div>
+                      
+                      {/* Category Badge */}
+                      <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gradient-to-r from-blue-500 to-indigo-500 text-white mb-4">
+                        {product.category}
+                      </div>
+                      
+                      {/* Product Name */}
+                      <h3 className="text-lg font-bold text-adinos-navy mb-2 group-hover:text-blue-600 transition-colors duration-300">
+                        {product.name}
+                      </h3>
+                      
+                      {/* Type */}
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
+                        <span className="text-xs font-semibold text-gray-700 uppercase tracking-wide">
+                          {product.type}
+                        </span>
+                      </div>
+                      
+                      {/* Benefits */}
+                      <p className="text-gray-600 leading-relaxed text-sm group-hover:text-gray-700 transition-colors duration-300">
+                        {product.benefits.substring(0, 120)}...
+                      </p>
+                      
+                      {/* Decorative Bottom Element */}
+                      <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                  ))}
+                </div>
+                
+                {/* Third Product - Full Width */}
+                <div className="mt-6 group relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100 overflow-hidden">
                   {/* Background Pattern */}
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-16 translate-x-16 group-hover:scale-110 transition-transform duration-500"></div>
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-purple-100/50 to-pink-100/50 rounded-full -translate-y-16 translate-x-16 group-hover:scale-110 transition-transform duration-500"></div>
                   
                   {/* Category Badge */}
-                  <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gradient-to-r from-blue-500 to-indigo-500 text-white mb-6">
-                    {product.category}
+                  <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gradient-to-r from-purple-500 to-pink-500 text-white mb-4">
+                    {products[2].category}
                   </div>
                   
                   {/* Product Name */}
-                  <h3 className="text-xl font-bold text-adinos-navy mb-3 group-hover:text-blue-600 transition-colors duration-300">
-                    {product.name}
+                  <h3 className="text-xl font-bold text-adinos-navy mb-3 group-hover:text-purple-600 transition-colors duration-300">
+                    {products[2].name}
                   </h3>
                   
                   {/* Type */}
                   <div className="flex items-center gap-2 mb-4">
                     <div className="w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
                     <span className="text-sm font-semibold text-gray-700 uppercase tracking-wide">
-                      {product.type}
+                      {products[2].type}
                     </span>
                   </div>
                   
                   {/* Benefits */}
-                  <p className="text-gray-600 leading-relaxed text-sm group-hover:text-gray-700 transition-colors duration-300">
-                    {product.benefits}
+                  <p className="text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
+                    {products[2].benefits}
                   </p>
                   
                   {/* Decorative Bottom Element */}
-                  <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-purple-400 to-pink-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
-              ))}
+              </div>
+              
+              {/* Image */}
+              <div className="relative">
+                <img 
+                  src="/lovable-uploads/74d00101-01a4-4084-996b-6647ddfd8792.png"
+                  alt="Adinos Premium Petroleum Products - Industrial Barrels"
+                  className="w-full h-auto rounded-3xl shadow-2xl"
+                />
+                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-30 blur-xl"></div>
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-20 blur-xl"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -405,8 +453,8 @@ const PetroleumProducts = () => {
             <div className="order-1 lg:order-2">
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/7c9ded3c-d1e7-461f-aadb-1bde49d314a2.png"
-                  alt="Engineered to Perform - Adinos Excellence"
+                  src="/lovable-uploads/78949ffe-04e2-4835-9237-049de89d39ff.png"
+                  alt="Industrial Processing Facility - Engineering Excellence"
                   className="w-full h-auto rounded-3xl shadow-2xl"
                 />
                 <div className="absolute -bottom-6 -left-6 w-24 h-24 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-20 blur-xl"></div>
@@ -472,7 +520,7 @@ const PetroleumProducts = () => {
         </div>
       </section>
 
-      {/* Environmental Commitment Section */}
+      {/* Our Commitment Section */}
       <section 
         id="environmental"
         data-animate
@@ -483,83 +531,46 @@ const PetroleumProducts = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 items-center">
             <div>
-              <div className="relative">
-                <img 
-                  src="/lovable-uploads/a121f99b-e08e-44c4-9ad7-3f0da87661aa.png"
-                  alt="Environmental Commitment - Sustainable Future"
-                  className="w-full h-auto rounded-3xl shadow-2xl"
-                />
-                <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-30 blur-xl"></div>
-              </div>
-            </div>
-            <div>
               <div className="flex items-center gap-2 md:gap-3 mb-4 md:mb-6">
-                <Leaf className="w-6 h-6 md:w-8 md:h-8 text-green-500" />
-                <span className="text-sm md:text-lg font-semibold text-adinos-green uppercase tracking-wide">Environmental Commitment</span>
+                <Shield className="w-6 h-6 md:w-8 md:h-8 text-blue-500" />
+                <span className="text-sm md:text-lg font-semibold text-adinos-green uppercase tracking-wide">Our Commitment</span>
               </div>
               <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-6 md:mb-8 leading-tight">
-                Sustainable 
-                <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Future Solutions</span>
+                Delivering 
+                <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Excellence</span>
               </h2>
               <p className="text-sm md:text-base lg:text-lg text-gray-600 mb-6 md:mb-8 leading-relaxed">
-                Our commitment to environmental stewardship drives us to develop sustainable petroleum products that minimize environmental impact while maintaining superior performance standards.
+                At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
               </p>
-              <div className="space-y-3 md:space-y-4">
-                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-green-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Renewable Energy Integration</h4>
-                    <p className="text-gray-600 text-xs md:text-sm">Supporting the transition to clean energy technologies</p>
+              
+              <div className="space-y-4">
+                {commitments.map((commitment, index) => (
+                  <div key={index} className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300">
+                    <div className={`w-12 h-12 bg-gradient-to-r ${commitment.gradient} rounded-xl flex items-center justify-center flex-shrink-0`}>
+                      <commitment.icon className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">{commitment.title}</h4>
+                      <p className="text-gray-600 text-sm leading-relaxed">{commitment.description}</p>
+                    </div>
                   </div>
-                </div>
-                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-emerald-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Circular Economy Practices</h4>
-                    <p className="text-gray-600 text-xs md:text-sm">Promoting recycling and sustainable resource utilization</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3 md:gap-4 p-3 md:p-4 bg-white rounded-xl shadow-sm">
-                  <div className="w-3 h-3 bg-blue-500 rounded-full mt-2"></div>
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-1 text-sm md:text-base">Carbon Footprint Reduction</h4>
-                    <p className="text-gray-600 text-xs md:text-sm">Implementing strategies to minimize environmental impact</p>
-                  </div>
-                </div>
+                ))}
               </div>
+            </div>
+            
+            <div className="relative">
+              <img 
+                src="/lovable-uploads/5d4bf951-a97a-4dbc-8e41-3c7d5158501e.png"
+                alt="Sustainability and Environmental Commitment"
+                className="w-full h-auto rounded-3xl shadow-2xl"
+              />
+              <div className="absolute -bottom-6 -right-6 w-28 h-28 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-30 blur-xl"></div>
+              <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-20 blur-xl"></div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Our Commitment Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-adinos-navy mb-4 md:mb-6">
-              Our Commitment
-            </h2>
-            <div className="w-16 md:w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto mb-6 md:mb-8"></div>
-            <p className="text-sm md:text-lg lg:text-xl text-gray-700 font-medium max-w-4xl mx-auto px-2">
-              At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            {commitments.map((commitment, index) => (
-              <Card key={index} className="bg-white border-none shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
-                <CardContent className="p-6 md:p-8 text-center">
-                  <div className={`w-16 h-16 md:w-20 md:h-20 bg-gradient-to-r ${commitment.gradient} rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                    <commitment.icon className="w-8 h-8 md:w-10 md:h-10 text-white" />
-                  </div>
-                  <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 md:mb-4">{commitment.title}</h3>
-                  <p className="text-sm md:text-base text-gray-700 font-medium leading-relaxed">{commitment.description}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
     </div>
   );
 };
