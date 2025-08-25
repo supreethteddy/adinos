@@ -1,95 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { ChevronRight, Fuel, Wrench, Beaker, Droplet, Recycle, Globe, Zap, Lightbulb, Heart, Users, Leaf, Play, Sparkles, Star } from 'lucide-react';
+import { ChevronRight, Fuel, Wrench, Beaker, Droplet, Recycle, Globe, Zap, Lightbulb, Heart, Users, Leaf, Play } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { useIsMobile } from '@/hooks/use-mobile';
 import { useNavigate } from 'react-router-dom';
 import useEmblaCarousel from 'embla-carousel-react';
 import Autoplay from 'embla-carousel-autoplay';
-
-// Enhanced Floating Particles Component
-const FloatingParticles = () => {
-  const particles = Array.from({ length: 15 }, (_, i) => ({
-    id: i,
-    size: Math.random() * 8 + 4,
-    initialX: Math.random() * 100,
-    initialY: Math.random() * 100,
-    duration: Math.random() * 20 + 15,
-    delay: Math.random() * 5,
-    opacity: Math.random() * 0.6 + 0.2,
-  }));
-
-  return (
-    <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-      {particles.map((particle) => (
-        <div
-          key={particle.id}
-          className="absolute rounded-full bg-gradient-to-r from-adinos-green/30 to-blue-500/30 backdrop-blur-sm"
-          style={{
-            width: `${particle.size}px`,
-            height: `${particle.size}px`,
-            left: `${particle.initialX}%`,
-            top: `${particle.initialY}%`,
-            opacity: particle.opacity,
-            animation: `float-particles ${particle.duration}s ease-in-out infinite`,
-            animationDelay: `${particle.delay}s`,
-          }}
-        />
-      ))}
-      
-      {/* Large floating orbs */}
-      {Array.from({ length: 4 }, (_, i) => (
-        <div
-          key={`orb-${i}`}
-          className="absolute rounded-full bg-gradient-to-br from-adinos-green/20 to-purple-500/20 blur-xl"
-          style={{
-            width: `${100 + i * 50}px`,
-            height: `${100 + i * 50}px`,
-            left: `${20 + i * 25}%`,
-            top: `${10 + i * 20}%`,
-            animation: `float-large ${25 + i * 5}s ease-in-out infinite`,
-            animationDelay: `${i * 3}s`,
-          }}
-        />
-      ))}
-    </div>
-  );
-};
-
-// Enhanced Interactive Background Effects
-const InteractiveBackground = () => {
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-
-  useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
-      setMousePosition({
-        x: (e.clientX / window.innerWidth) * 100,
-        y: (e.clientY / window.innerHeight) * 100,
-      });
-    };
-
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => window.removeEventListener('mousemove', handleMouseMove);
-  }, []);
-
-  return (
-    <div className="fixed inset-0 pointer-events-none z-0">
-      {/* Interactive gradient that follows mouse */}
-      <div 
-        className="absolute w-96 h-96 bg-gradient-to-r from-adinos-green/10 to-blue-500/10 rounded-full blur-3xl transition-all duration-1000 ease-out"
-        style={{
-          left: `${mousePosition.x - 12}%`,
-          top: `${mousePosition.y - 12}%`,
-          transform: 'translate(-50%, -50%)',
-        }}
-      />
-      
-      {/* Morphing background shapes */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-purple-500/5 to-pink-500/5 blur-2xl animate-[morph_20s_ease-in-out_infinite]" />
-      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gradient-to-tr from-cyan-500/5 to-emerald-500/5 blur-2xl animate-[morph_25s_ease-in-out_infinite]" style={{ animationDelay: '5s' }} />
-    </div>
-  );
-};
 
 interface VisibilityState {
   intro: boolean;
@@ -395,18 +311,11 @@ const Home = () => {
 
   return (
     <div className="overflow-hidden relative">
-      {/* Enhanced Background Systems */}
-      <FloatingParticles />
-      <InteractiveBackground />
-      
-      {/* Animated Background Elements with Enhanced Effects */}
+      {/* Animated Background Elements */}
       <div className="fixed inset-0 z-0">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-adinos-green/15 to-blue-500/15 rounded-full blur-3xl animate-[float-large_20s_ease-in-out_infinite]" style={{ animationDelay: '0s' }}></div>
-        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-adinos-navy/15 to-purple-500/15 rounded-full blur-3xl animate-[float-large_25s_ease-in-out_infinite]" style={{ animationDelay: '2s' }}></div>
-        <div className="absolute bottom-20 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-500/15 to-cyan-500/15 rounded-full blur-3xl animate-[float-large_18s_ease-in-out_infinite]" style={{ animationDelay: '4s' }}></div>
-        
-        {/* Enhanced Gradient Meshes */}
-        <div className="absolute inset-0 bg-gradient-to-br from-transparent via-blue-50/20 to-green-50/20 animate-[gradient-shift_15s_ease-in-out_infinite]" style={{ backgroundSize: '400% 400%' }}></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-adinos-green/10 to-blue-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '0s' }}></div>
+        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-adinos-navy/10 to-purple-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute bottom-20 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 rounded-full blur-3xl animate-float" style={{ animationDelay: '4s' }}></div>
       </div>
 
       {/* Hero Section with Banner Carousel */}
@@ -551,123 +460,78 @@ const Home = () => {
             </p>
           </div>
 
-          {/* Enhanced Premium Solutions Grid with 3D Effects */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto perspective-1000">
+          {/* Premium Solutions Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
             {solutions.map((solution, index) => {
               const Icon = solution.icon;
               return (
                 <div
                   key={index}
                   onClick={() => navigate(solution.link)}
-                  className={`group relative transform transition-all duration-700 cursor-pointer animate-fade-in hover:scale-[1.02] hover:-translate-y-4`}
-                  style={{ 
-                    animationDelay: solution.delay,
-                    transformStyle: 'preserve-3d',
-                  }}
+                  className={`group relative transform transition-all duration-700 cursor-pointer animate-fade-in hover:scale-[1.02] hover:-translate-y-2`}
+                  style={{ animationDelay: solution.delay }}
                 >
-                  {/* Enhanced Card with 3D Effects */}
-                  <div className="relative overflow-hidden rounded-3xl bg-white/90 backdrop-blur-md shadow-xl hover:shadow-2xl transition-all duration-700 border border-gray-100/50 hover:border-gray-200/80 h-full group-hover:animate-[card-hover-3d_0.3s_ease-out_forwards]">
-                    {/* Gradient Top Strip with Animation */}
-                    <div className={`h-2 bg-gradient-to-r ${solution.gradient} animate-[gradient-shift_8s_ease-in-out_infinite]`} style={{ backgroundSize: '200% 200%' }}></div>
-                    
-                    {/* Glassmorphism Overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-white/40 via-white/20 to-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl"></div>
+                  {/* Premium Card Design */}
+                  <div className="relative overflow-hidden rounded-3xl bg-white shadow-xl hover:shadow-2xl transition-all duration-700 border border-gray-100 hover:border-gray-200 h-full">
+                    {/* Gradient Top Strip */}
+                    <div className={`h-2 bg-gradient-to-r ${solution.gradient}`}></div>
                     
                     {/* Card Content */}
-                    <div className="p-8 h-full flex flex-col relative z-10">
-                      {/* Enhanced Icon Section */}
+                    <div className="p-8 h-full flex flex-col">
+                      {/* Icon Section with Modern Design */}
                       <div className="relative mb-8">
-                        {/* Floating Particles on Hover */}
-                        <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                          {Array.from({ length: 6 }, (_, i) => (
-                            <div
-                              key={i}
-                              className={`absolute w-1 h-1 bg-gradient-to-r ${solution.gradient} rounded-full animate-[float-particles_3s_ease-in-out_infinite]`}
-                              style={{
-                                left: `${20 + i * 15}%`,
-                                top: `${10 + i * 10}%`,
-                                animationDelay: `${i * 0.2}s`,
-                              }}
-                            />
-                          ))}
-                        </div>
+                        {/* Background Glow */}
+                        <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-2xl blur-2xl opacity-20 group-hover:opacity-40 transition-all duration-500 scale-150`}></div>
                         
-                        {/* Enhanced Background Glow */}
-                        <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-2xl blur-2xl opacity-20 group-hover:opacity-60 transition-all duration-500 scale-150 animate-[pulse-glow_4s_ease-in-out_infinite]`}></div>
-                        
-                        {/* Icon Container with 3D Effect */}
+                        {/* Icon Container */}
                         <div className="relative">
-                          <div className={`w-20 h-20 bg-gradient-to-r ${solution.gradient} rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-2xl transition-all duration-500 group-hover:rotate-12 group-hover:scale-110 transform-gpu`}>
-                            <Icon className="w-10 h-10 text-white group-hover:scale-125 transition-transform duration-300 drop-shadow-lg" />
+                          <div className={`w-20 h-20 bg-gradient-to-r ${solution.gradient} rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}>
+                            <Icon className="w-10 h-10 text-white group-hover:scale-110 transition-transform duration-300" />
                           </div>
                           
-                          {/* Enhanced Floating Indicator */}
-                          <div className="absolute -top-2 -right-2 w-6 h-6 bg-white/80 backdrop-blur-sm rounded-full shadow-lg border-2 border-gray-100 opacity-0 group-hover:opacity-100 transition-all duration-500 transform scale-75 group-hover:scale-100">
-                            <div className="w-full h-full bg-gradient-to-br from-green-400 to-blue-500 rounded-full animate-pulse">
-                              <Sparkles className="w-3 h-3 text-white absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" />
-                            </div>
-                          </div>
-                          
-                          {/* Orbiting Elements */}
-                          <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                            <Star className="absolute w-3 h-3 text-yellow-400 animate-[float-large_3s_ease-in-out_infinite] -top-2 left-4" style={{ animationDelay: '0s' }} />
-                            <Star className="absolute w-2 h-2 text-blue-400 animate-[float-large_4s_ease-in-out_infinite] -bottom-1 right-2" style={{ animationDelay: '1s' }} />
+                          {/* Floating Indicator */}
+                          <div className="absolute -top-2 -right-2 w-6 h-6 bg-white rounded-full shadow-lg border-2 border-gray-100 opacity-0 group-hover:opacity-100 transition-all duration-500 transform scale-75 group-hover:scale-100">
+                            <div className="w-full h-full bg-gradient-to-br from-green-400 to-blue-500 rounded-full animate-pulse"></div>
                           </div>
                         </div>
                       </div>
                       
-                      {/* Enhanced Content Section */}
+                      {/* Content Section */}
                       <div className="flex flex-col flex-grow">
-                        {/* Title with Text Reveal Animation */}
-                        <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-blue-600 group-hover:bg-clip-text transition-all duration-300 leading-tight overflow-hidden">
-                          <span className="inline-block animate-[text-reveal_0.8s_ease-out_forwards] group-hover:animate-none">
-                            {solution.title}
-                          </span>
+                        {/* Title */}
+                        <h3 className="text-2xl font-bold text-gray-900 mb-4 group-hover:text-gray-800 transition-colors duration-300 leading-tight">
+                          {solution.title}
                         </h3>
                         
-                        {/* Description with Enhanced Styling */}
-                        <p className="text-gray-600 leading-relaxed flex-grow text-base group-hover:text-gray-700 transition-colors duration-300 mb-8 relative">
+                        {/* Description */}
+                        <p className="text-gray-600 leading-relaxed flex-grow text-base group-hover:text-gray-700 transition-colors duration-300 mb-8">
                           {solution.description}
-                          
-                          {/* Shimmer Effect on Hover */}
-                          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 opacity-0 group-hover:opacity-100"></div>
                         </p>
                         
-                        {/* Enhanced Interactive CTA */}
-                        <div className="flex items-center justify-between pt-4 border-t border-gray-100 group-hover:border-gray-200 transition-colors duration-300">
-                          <div className="flex items-center gap-3 text-gray-800 font-semibold group-hover:gap-5 transition-all duration-300">
-                            <span className="group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-purple-600 group-hover:bg-clip-text transition-all duration-300">
-                              Explore Products
-                            </span>
-                            <div className={`w-10 h-10 bg-gradient-to-r ${solution.gradient} rounded-full flex items-center justify-center shadow-md group-hover:shadow-xl transition-all duration-300 group-hover:scale-125 group-hover:rotate-90 transform-gpu`}>
+                        {/* Enhanced CTA */}
+                        <div className="flex items-center justify-between pt-4 border-t border-gray-100">
+                          <div className="flex items-center gap-3 text-gray-800 font-semibold group-hover:gap-4 transition-all duration-300">
+                            <span className="group-hover:text-blue-600 transition-colors duration-300">Explore Products</span>
+                            <div className={`w-10 h-10 bg-gradient-to-r ${solution.gradient} rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-110`}>
                               <ChevronRight className="w-5 h-5 text-white group-hover:translate-x-0.5 transition-transform duration-300" />
                             </div>
                           </div>
                           
-                          {/* Enhanced Progress Indicator */}
+                          {/* Progress Indicator */}
                           <div className="w-16 h-1 bg-gray-200 rounded-full overflow-hidden">
-                            <div className={`w-0 group-hover:w-full h-full bg-gradient-to-r ${solution.gradient} transition-all duration-700 rounded-full relative`}>
-                              <div className="absolute inset-0 bg-white/30 animate-[shimmer_1s_ease-in-out_infinite] group-hover:animate-none"></div>
-                            </div>
+                            <div className={`w-0 group-hover:w-full h-full bg-gradient-to-r ${solution.gradient} transition-all duration-700 rounded-full`}></div>
                           </div>
                         </div>
                       </div>
                     </div>
                     
-                    {/* Enhanced Decorative Elements */}
-                    <div className={`absolute -top-8 -right-8 w-32 h-32 bg-gradient-to-br ${solution.gradient} rounded-full blur-3xl opacity-10 group-hover:opacity-30 transition-opacity duration-700 animate-[morph_20s_ease-in-out_infinite]`}></div>
+                    {/* Decorative Elements */}
+                    <div className={`absolute -top-8 -right-8 w-32 h-32 bg-gradient-to-br ${solution.gradient} rounded-full blur-3xl opacity-10 group-hover:opacity-20 transition-opacity duration-700`}></div>
                     <div className="absolute bottom-6 left-6 w-20 h-20 bg-white/30 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div className="absolute top-1/4 right-1/4 w-16 h-16 bg-gradient-to-br from-white/20 to-transparent rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
                     
-                    {/* Enhanced Shine Effect */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-3xl animate-[shimmer_2s_ease-in-out_infinite] opacity-0 group-hover:opacity-100"></div>
-                    
-                    {/* Holographic Border Effect */}
-                    <div className="absolute inset-0 rounded-3xl border border-transparent group-hover:border-white/30 transition-all duration-500 bg-gradient-to-r from-transparent via-white/10 to-transparent group-hover:from-blue-500/20 group-hover:via-purple-500/20 group-hover:to-green-500/20"></div>
+                    {/* Shine Effect */}
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-3xl"></div>
                   </div>
-                  
-                  {/* 3D Shadow */}
-                  <div className="absolute inset-0 bg-black/20 rounded-3xl blur-xl transform translate-y-4 scale-95 opacity-0 group-hover:opacity-100 transition-all duration-500 -z-10"></div>
                 </div>
               );
             })}
