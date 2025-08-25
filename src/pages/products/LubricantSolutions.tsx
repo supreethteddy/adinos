@@ -153,7 +153,7 @@ const LubricantSolutions = () => {
             </div>
 
             {/* HDDO - Heavy Duty Diesel Engine Oils */}
-            <div className="relative overflow-hidden space-y-6">
+            <div className="relative overflow-hidden">
               {/* Header Card */}
               <div className="bg-white rounded-2xl shadow-2xl border border-orange-200/50">
                 <div className="bg-gradient-to-r from-orange-600 to-red-600 p-6 rounded-t-2xl">
@@ -269,28 +269,6 @@ const LubricantSolutions = () => {
                           </div>
                         </div>
                       </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Engine Component Protection Card */}
-              <div className="bg-white rounded-2xl shadow-2xl border border-orange-200/50 overflow-hidden">
-                <div className="relative min-h-[400px] group">
-                  <div className="absolute inset-0 overflow-hidden">
-                    <img 
-                      src="/lovable-uploads/ea1efcd6-ff25-4f84-affa-2d226c965d60.png"
-                      alt="Engine components with Adinos lubricant protection - pistons and gears"
-                      className="w-full h-full object-contain object-center transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
-                      loading="lazy"
-                    />
-                    <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/40 via-transparent to-transparent"></div>
-                    <div className="absolute top-0 right-0 h-full w-24 bg-gradient-to-l from-primary/30 to-transparent"></div>
-                  </div>
-                  <div className="absolute bottom-4 left-4 right-4 lg:bottom-8 lg:left-8 lg:right-8">
-                    <div className="bg-background/80 backdrop-blur-md rounded-xl p-4 border border-border/60 shadow-lg">
-                      <h5 className="font-bold text-adinos-navy text-sm mb-1">Engine Component Protection</h5>
-                      <p className="text-xs text-muted-foreground">Advanced lubrication for pistons, gears, and critical engine parts</p>
                     </div>
                   </div>
                 </div>
