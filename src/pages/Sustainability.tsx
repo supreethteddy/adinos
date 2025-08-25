@@ -242,6 +242,21 @@ const Sustainability = () => {
                 Sustainability is more than a promise; it's a guiding mindset.
               </p>
               
+              {/* ReLoop Visual */}
+              <div className="flex justify-center mb-12 animate-fade-in" style={{animationDelay: '0.3s'}}>
+                <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 shadow-2xl hover:bg-white/15 transition-all duration-300 hover:scale-105 max-w-md">
+                  <img 
+                    src="/lovable-uploads/671c8e3b-a361-456e-bb78-b448648062f2.png" 
+                    alt="ReLoop - Circular Innovation in Motion" 
+                    className="w-full h-48 object-contain opacity-95 hover:opacity-100 transition-opacity duration-300" 
+                  />
+                  <div className="mt-6 text-center">
+                    <h3 className="text-xl font-bold text-white mb-2">ReLoop Platform</h3>
+                    <p className="text-green-200 text-sm">Transforming Industrial Sustainability</p>
+                  </div>
+                </div>
+              </div>
+              
               <p className="text-lg text-green-100 leading-relaxed max-w-5xl mx-auto animate-fade-in" style={{animationDelay: '0.4s'}}>
                 Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
                 and build a smarter, cleaner industrial future. This vision unfolds through two transformative pillars:
