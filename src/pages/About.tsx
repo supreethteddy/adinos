@@ -99,19 +99,27 @@ const About = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section - Diagonal Split Layout */}
+      {/* Hero Section - Redesigned with Team Image */}
       <section className="relative min-h-screen">
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-800"></div>
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img
+            src="/lovable-uploads/0a41acec-c575-480c-9193-5eb6d1a7b3e0.png"
+            alt="Adinos team members holding a globe representing our global commitment to sustainability"
+            className="w-full h-full object-cover"
+          />
+          {/* Gradient overlay for text readability */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+        </div>
         
-        {/* Diagonal Split Design */}
-        <div className="relative h-screen flex">
-          {/* Left Content Side */}
-          <div className="w-full lg:w-1/2 flex items-center justify-center p-8 lg:pl-8 lg:pr-20 relative z-10">
-            <div className="max-w-xl text-white">
+        {/* Content */}
+        <div className="relative h-screen flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
               <div className="mb-8">
                 <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
                   <Factory className="w-5 h-5 text-adinos-green" />
-                  <span className="text-sm font-medium">About Adinos</span>
+                  <span className="text-sm font-medium text-white">About Adinos</span>
                 </div>
                 
                 <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
@@ -128,7 +136,7 @@ const About = () => {
                   Powering Industry with Purpose
                 </h2>
                 
-                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 text-justify">
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
                   Adinos was born from a simple belief: industry can grow without compromising the planet.
                   What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
                 </p>
@@ -138,15 +146,6 @@ const About = () => {
                 </Button>
               </div>
             </div>
-          </div>
-          
-          {/* Right Image Side - Enlarged to fill half template */}
-          <div className="hidden lg:block w-1/2 relative z-10">
-            <img
-              src="/lovable-uploads/c6d588bc-b7e2-4190-b7dd-d30837c19365.png"
-              alt="Adinos team members holding a globe representing our global reach"
-              className="w-full h-full object-cover"
-            />
           </div>
         </div>
       </section>
