@@ -122,12 +122,12 @@ const Contact = () => {
                   custom solutions, or simply want to learn more — we're always ready to connect.
                 </p>
                 
-                <a 
-                  href="mailto:connect@adinosnewgen.com"
+                <Button 
+                  onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
                   className="inline-flex items-center gap-2 bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-colors duration-300"
                 >
                   Get in Touch <ArrowRight className="ml-2 w-5 h-5" />
-                </a>
+                </Button>
               </div>
             </div>
           </div>
