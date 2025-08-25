@@ -186,27 +186,107 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {children}
       </main>
 
-      {/* Footer Contact Snippet */}
-      <footer className="bg-adinos-navy text-white">
-        <div className="container mx-auto px-4 py-6">
-          <div className="text-center">
-            <h3 className="text-lg font-semibold mb-3 text-adinos-green">Adinos Newgen LLP</h3>
-            <div className="flex flex-col md:flex-row justify-center items-center gap-4 text-sm text-gray-300">
-              <div className="flex items-center">
-                <MapPin className="w-4 h-4 mr-2 text-adinos-green" />
-                <span>E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802</span>
+      {/* Footer */}
+      <footer className="bg-blue-900 text-white">
+        <div className="container mx-auto px-4 py-12">
+          {/* Main Footer Content */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+            {/* Company Info Section */}
+            <div className="space-y-4">
+              <div className="mb-4">
+                <img 
+                  src="https://adinos.in/assets/images/adinos-logo-light.png" 
+                  alt="Adinos Logo" 
+                  className="h-12 w-auto mb-4"
+                />
               </div>
-              <div className="flex items-center">
-                <Mail className="w-4 h-4 mr-2 text-adinos-green" />
-                <a href="mailto:connect@adinosnewgen.com" className="hover:text-adinos-green transition-colors">connect@adinosnewgen.com</a>
-              </div>
-              <div className="flex items-center">
-                <Phone className="w-4 h-4 mr-2 text-adinos-green" />
-                <a href="tel:+919820386287" className="hover:text-adinos-green transition-colors">+91 98203 86287</a>
+              <p className="text-gray-300 leading-relaxed">
+                Adinos Newgen LLP - Molecules in Momentum. Powering industry with purpose through 
+                sustainable fuels, advanced lubricants, and specialty chemicals.
+              </p>
+              <div className="flex space-x-4 mt-4">
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                  <Facebook className="w-5 h-5" />
+                </a>
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                  <Twitter className="w-5 h-5" />
+                </a>
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                  <Linkedin className="w-5 h-5" />
+                </a>
+                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                  <Instagram className="w-5 h-5" />
+                </a>
               </div>
             </div>
-            <div className="border-t border-gray-700 mt-4 pt-4">
-              <p className="text-xs text-gray-400">
+
+            {/* Quick Links Section */}
+            <div>
+              <h3 className="text-xl font-semibold mb-6">Quick Links</h3>
+              <ul className="space-y-3">
+                <li>
+                  <Link to="/" className="text-gray-300 hover:text-white transition-colors">
+                    Home
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/about" className="text-gray-300 hover:text-white transition-colors">
+                    About Us
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/products" className="text-gray-300 hover:text-white transition-colors">
+                    Products
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/sustainability" className="text-gray-300 hover:text-white transition-colors">
+                    Sustainable Initiatives
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/career" className="text-gray-300 hover:text-white transition-colors">
+                    Career
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/contact" className="text-gray-300 hover:text-white transition-colors">
+                    Contact Us
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Contact Section */}
+            <div>
+              <h3 className="text-xl font-semibold mb-6">Contact</h3>
+              <div className="space-y-4">
+                <div className="flex items-start">
+                  <MapPin className="w-5 h-5 mr-3 mt-0.5 text-blue-400 flex-shrink-0" />
+                  <span className="text-gray-300">
+                    E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
+                  </span>
+                </div>
+                <div className="flex items-center">
+                  <Phone className="w-5 h-5 mr-3 text-blue-400" />
+                  <a href="tel:+919820386287" className="text-gray-300 hover:text-white transition-colors">
+                    +91 98203 86287
+                  </a>
+                </div>
+                <div className="flex items-center">
+                  <Mail className="w-5 h-5 mr-3 text-blue-400" />
+                  <a href="mailto:connect@adinosnewgen.com" className="text-gray-300 hover:text-white transition-colors">
+                    connect@adinosnewgen.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Copyright Section */}
+          <div className="border-t border-blue-800 pt-6">
+            <div className="text-center">
+              <p className="text-gray-400">
                 © 2025 Adinos Newgen LLP. All rights reserved.
               </p>
             </div>
