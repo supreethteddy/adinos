@@ -182,60 +182,49 @@ const FuelAdditives = () => {
             </div>
 
             {/* Cold Flow & Stability Solutions */}
-            <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100 relative overflow-hidden">
-              {/* Background Image for Cold Flow Section */}
-              <div className="absolute top-0 right-0 w-1/3 h-full opacity-10">
-                <img 
-                  src="/lovable-uploads/245685c5-7d60-4547-ae65-fc7388ffc381.png"
-                  alt="Zyfrost cold flow improver"
-                  className="w-full h-full object-contain"
-                />
+            <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
+              <div className="flex items-center gap-4 mb-8">
+                <Snowflake className="w-12 h-12 text-blue-600" />
+                <h3 className="text-4xl font-bold text-adinos-navy">Cold Flow & Stability Solutions</h3>
               </div>
               
-              <div className="relative z-10">
-                <div className="flex items-center gap-4 mb-8">
-                  <Snowflake className="w-12 h-12 text-blue-600" />
-                  <h3 className="text-4xl font-bold text-adinos-navy">Cold Flow & Stability Solutions</h3>
+              <div className="space-y-8">
+                {/* Zyfrost */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-blue-600" />
+                    Zyfrost – CFPP Improver
+                  </h4>
+                  <p className="text-gray-700 leading-relaxed">
+                    Prevents gelling in diesel and biodiesel at low temperatures, ensuring smooth flow and reliable cold starts.
+                  </p>
                 </div>
-                
-                <div className="space-y-8">
-                  {/* Zyfrost */}
-                  <div className="bg-white/90 rounded-2xl p-8 border border-blue-200 backdrop-blur-sm">
-                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
-                      <CheckCircle className="w-6 h-6 text-blue-600" />
-                      Zyfrost – CFPP Improver
-                    </h4>
-                    <p className="text-gray-700 leading-relaxed">
-                      Prevents gelling in diesel and biodiesel at low temperatures, ensuring smooth flow and reliable cold starts.
-                    </p>
-                  </div>
 
-                  {/* Oxiguard Series */}
-                  <div className="bg-white/90 rounded-2xl p-8 border border-blue-200 backdrop-blur-sm">
-                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
-                      <CheckCircle className="w-6 h-6 text-blue-600" />
-                      Oxiguard Series – Antioxidants for Fuel Stability
-                    </h4>
-                    <p className="text-gray-700 leading-relaxed mb-4">
-                      Protects diesel, biodiesel, and gasoline from oxidation, sludge formation, and degradation during storage.
+                {/* Oxiguard Series */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-blue-600" />
+                    Oxiguard Series – Antioxidants for Fuel Stability
+                  </h4>
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    Protects diesel, biodiesel, and gasoline from oxidation, sludge formation, and degradation during storage.
+                  </p>
+                  <div className="bg-blue-50 rounded-xl p-4">
+                    <p className="text-sm text-gray-600">
+                      <strong>Variants:</strong> Oxiguard D (Diesel), Oxiguard B (Biodiesel), Oxiguard G (Gasoline)
                     </p>
-                    <div className="bg-blue-50 rounded-xl p-4">
-                      <p className="text-sm text-gray-600">
-                        <strong>Variants:</strong> Oxiguard D (Diesel), Oxiguard B (Biodiesel), Oxiguard G (Gasoline)
-                      </p>
-                    </div>
                   </div>
+                </div>
 
-                  {/* PourPoint-X */}
-                  <div className="bg-white/90 rounded-2xl p-8 border border-blue-200 backdrop-blur-sm">
-                    <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
-                      <CheckCircle className="w-6 h-6 text-blue-600" />
-                      PourPoint-X – Pour Point Depressant (PPD)
-                    </h4>
-                    <p className="text-gray-700 leading-relaxed">
-                      Lowers the pour point of fuels to prevent wax crystallization and solidification, ensuring fluidity and operability in extremely cold climates.
-                    </p>
-                  </div>
+                {/* PourPoint-X */}
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                    <CheckCircle className="w-6 h-6 text-blue-600" />
+                    PourPoint-X – Pour Point Depressant (PPD)
+                  </h4>
+                  <p className="text-gray-700 leading-relaxed">
+                    Lowers the pour point of fuels to prevent wax crystallization and solidification, ensuring fluidity and operability in extremely cold climates.
+                  </p>
                 </div>
               </div>
             </div>
@@ -448,7 +437,7 @@ const FuelAdditives = () => {
             </div>
             
             <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-2xl p-8 text-center">
                   <Zap className="w-12 h-12 text-emerald-600 mx-auto mb-4" />
                   <h4 className="font-bold text-adinos-navy text-xl mb-4">Enhanced Performance</h4>
@@ -466,7 +455,7 @@ const FuelAdditives = () => {
                   <h4 className="font-bold text-adinos-navy text-xl mb-4">Cost Savings</h4>
                   <p className="text-gray-700">Lower fuel consumption and maintenance costs</p>
                 </div>
-               </div>
+              </div>
             </div>
           </div>
         </div>
