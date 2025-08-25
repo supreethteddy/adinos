@@ -62,8 +62,8 @@ const LubricantSolutions = () => {
       <section className="relative min-h-screen">
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/18769558-de4a-4a42-9598-605fec4ef234.png"
-            alt="Adinos constant protection for heavy-duty engines"
+            src="/lovable-uploads/bd84488b-2911-40a0-9919-62b6e1d25703.png"
+            alt="Adinos lubricant products - Pure Grit. Pure Performance."
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-orange-900/65 to-amber-900/70"></div>
