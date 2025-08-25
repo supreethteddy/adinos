@@ -171,22 +171,50 @@ const Sustainability = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {missionGoals.map((goal, index) => <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in`} style={{
-            animationDelay: `${index * 0.2}s`
-          }}>
-                <CardContent className="p-8 text-center h-full">
-                  <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                    <goal.icon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
-                    {goal.title}
-                  </h3>
-                  <p className="text-gray-600 leading-relaxed">
-                    {goal.description}
-                  </p>
-                </CardContent>
-              </Card>)}
+          <div className="max-w-6xl mx-auto">
+            {/* Top row - 3 cards */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+              {missionGoals.slice(0, 3).map((goal, index) => (
+                <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105`} style={{
+                  animationDelay: `${index * 0.2}s`
+                }}>
+                  <CardContent className="p-8 text-center h-full">
+                    <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                      <goal.icon className="w-8 h-8 text-white" />
+                    </div>
+                    <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
+                      {goal.title}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed">
+                      {goal.description}
+                    </p>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+            
+            {/* Bottom row - 2 cards centered */}
+            <div className="flex justify-center">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
+                {missionGoals.slice(3, 5).map((goal, index) => (
+                  <Card key={index + 3} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105`} style={{
+                    animationDelay: `${(index + 3) * 0.2}s`
+                  }}>
+                    <CardContent className="p-8 text-center h-full">
+                      <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                        <goal.icon className="w-8 h-8 text-white" />
+                      </div>
+                      <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
+                        {goal.title}
+                      </h3>
+                      <p className="text-gray-600 leading-relaxed">
+                        {goal.description}
+                      </p>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
