@@ -235,12 +235,9 @@ const Sustainability = () => {
               {/* Title with Logo */}
               <div className="flex flex-col lg:flex-row items-center justify-center gap-8 mb-8">
                 <div className="lg:flex-1 text-center lg:text-right">
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-center">
-                    <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent block">
-                      ♻️ Adinos ReLoop
-                    </span>
-                    <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent block">
-                      — Circular Innovation in Motion
+                  <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                    <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent">
+                      ♻️ Adinos ReLoop — Circular Innovation in Motion
                     </span>
                   </h2>
                 </div>
