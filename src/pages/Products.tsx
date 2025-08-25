@@ -53,7 +53,11 @@ const Products = () => {
       description: 'Renewable biofuels and advanced additives designed to lower emissions and reduce carbon footprint without compromising performance.',
       image: '/lovable-uploads/4904be2a-7dcc-4130-b6ee-68927d7b99a6.png',
       route: '/products/fuel-solutions',
-      gradient: 'from-green-600 to-emerald-600'
+      gradient: 'from-green-600 to-emerald-600',
+      subcategories: [
+        { name: 'Renewable Fuels', route: '/products/fuel-solutions' },
+        { name: 'Fuel Additives', route: '/products/fuel-additives' }
+      ]
     },
     {
       icon: Wrench,
@@ -61,7 +65,10 @@ const Products = () => {
       description: 'High-performance lubricants engineered for durability, efficiency, and sustainability across automotive and industrial applications.',
       image: '/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png',
       route: '/products/lubricant-solutions',
-      gradient: 'from-blue-600 to-indigo-600'
+      gradient: 'from-blue-600 to-indigo-600',
+      subcategories: [
+        { name: 'Lubricants', route: '/products/lubricant-solutions' }
+      ]
     },
     {
       icon: Beaker,
@@ -136,11 +143,7 @@ const Products = () => {
             {products.map((product, index) => (
               <div 
                 key={index}
-                onClick={() => {
-                  console.log('Card clicked, navigating to:', product.route);
-                  navigate(product.route);
-                }}
-                className="group relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105 cursor-pointer"
+                className="group relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105"
               >
                 {/* Background Image */}
                 <div className="relative h-64 overflow-hidden">
@@ -164,14 +167,33 @@ const Products = () => {
                   <h3 className="text-2xl font-bold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-blue-600 group-hover:bg-clip-text transition-all duration-300">
                     {product.title}
                   </h3>
-                  <p className="text-gray-600 mb-6 leading-relaxed">
+                  <p className="text-gray-600 mb-4 leading-relaxed">
                     {product.description}
                   </p>
                   
+                  {/* Subcategories */}
+                  {product.subcategories && (
+                    <div className="mb-6">
+                      <p className="text-sm font-semibold text-adinos-navy mb-3">Available Solutions:</p>
+                      <div className="flex flex-wrap gap-2">
+                        {product.subcategories.map((sub, subIndex) => (
+                          <button
+                            key={subIndex}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              navigate(sub.route);
+                            }}
+                            className="px-3 py-1 text-xs font-medium bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-full transition-colors duration-200"
+                          >
+                            {sub.name}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  
                   <Button 
                     onClick={() => {
-                      console.log('Button clicked, navigating to:', product.route);
-                      console.log('Product title:', product.title);
                       navigate(product.route);
                     }}
                     className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-6 py-3 rounded-full transition-all duration-300 group-hover:shadow-lg`}
