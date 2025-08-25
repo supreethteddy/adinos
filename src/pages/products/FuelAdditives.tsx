@@ -74,7 +74,7 @@ const FuelAdditives = () => {
           <Button 
             onClick={() => navigate('/products')}
             variant="outline"
-            className="border-white/30 text-blue-400 hover:bg-white hover:text-adinos-navy backdrop-blur-sm bg-white/10 transition-all duration-300"
+            className="border-white text-white hover:bg-white hover:text-black backdrop-blur-md bg-black/50 transition-all duration-300 font-semibold shadow-lg"
           >
             <ArrowLeft className="mr-2 w-4 h-4" />
             Back to Products

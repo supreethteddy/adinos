@@ -138,7 +138,7 @@ const PetroleumProducts = () => {
           <Button 
             onClick={() => navigate('/products')}
             variant="outline"
-            className="border-white/30 text-black hover:bg-white/10 hover:text-gray-800 backdrop-blur-sm transition-all duration-300"
+            className="border-white text-white hover:bg-white hover:text-black backdrop-blur-md bg-black/50 transition-all duration-300 font-semibold shadow-lg"
           >
             <ArrowLeft className="mr-2 w-4 h-4" />
             Back to Products
