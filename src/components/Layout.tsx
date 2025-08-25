@@ -263,7 +263,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             <div className="space-y-4">
               <div className="mb-4">
                 <img 
-                  src="https://adinos.in/assets/images/adinos-logo-light.png" 
+                  src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
                   alt="Adinos Logo" 
                   className="h-12 w-auto mb-4"
                 />
