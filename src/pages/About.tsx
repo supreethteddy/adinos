@@ -208,7 +208,7 @@ const About = () => {
             <div>
               <div className="relative">
                 <img 
-                  src="/lovable-uploads/de65e5ad-efcc-48cf-8b38-5acfc7a6576f.png"
+                  src="/lovable-uploads/f07d36d8-8f7c-4b9f-b832-1a2144985a64.png"
                   alt="Laboratory flask with plant symbolizing sustainable chemical innovation and green technology"
                   className="rounded-3xl shadow-2xl w-full h-96 object-cover object-[20%_25%]"
                 />
