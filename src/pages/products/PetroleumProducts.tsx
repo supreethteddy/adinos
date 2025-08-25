@@ -211,14 +211,14 @@ const PetroleumProducts = () => {
             </div>
             
             {/* Redesigned Application Cards in Aligned Layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
               {applications.map((app, index) => {
                 const Icon = app.icon;
                 
                 return (
                   <div 
                     key={index}
-                    className="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-6 border border-gray-100 overflow-hidden"
+                    className="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-6 border border-gray-100 overflow-hidden h-full flex flex-col"
                     style={{ animationDelay: `${index * 200}ms` }}
                   >
                     {/* Enhanced Background Effects */}
@@ -236,7 +236,7 @@ const PetroleumProducts = () => {
                     </div>
                     
                     {/* Enhanced Content */}
-                    <div className="text-center">
+                    <div className="text-center flex-1">
                       <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-opacity-90 transition-all duration-300">
                         {app.title}
                       </h3>
