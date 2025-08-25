@@ -176,9 +176,9 @@ const LubricantSolutions = () => {
                 </div>
                 
                 <div className="p-8">
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                  {/* Applications & Benefits - Left Column */}
-                  <div className="lg:col-span-1 space-y-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  {/* Applications & Benefits */}
+                  <div className="space-y-6">
                     <div>
                       <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
                         <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
@@ -217,19 +217,7 @@ const LubricantSolutions = () => {
                     </div>
                   </div>
                   
-                  {/* Engine Protection Visual - Center Column */}
-                  <div className="lg:col-span-1 flex items-center justify-center">
-                    <div className="relative">
-                      <img 
-                        src="/lovable-uploads/8e46f01e-634c-4490-be90-9c313a1e92d1.png"
-                        alt="Engine components protection with Adinos lubricants - piston and gears"
-                        className="w-full max-w-sm h-auto rounded-2xl shadow-xl hover:scale-105 transition-transform duration-300"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-orange-500/20 to-transparent rounded-2xl pointer-events-none"></div>
-                    </div>
-                  </div>
-                  
-                  {/* Grades Available - Right Column */}
+                  {/* Grades Available */}
                     <div>
                       <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
                         <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
@@ -517,38 +505,50 @@ const LubricantSolutions = () => {
               </div>
 
               {/* Gear Oils */}
-              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
-                <div className="flex items-center gap-4 mb-6">
-                  <Cog className="w-10 h-10 text-slate-600" />
-                  <h3 className="text-3xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
-                </div>
-                <div className="space-y-6">
+              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50 relative overflow-hidden">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                   <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
-                    <div className="flex items-start gap-3 bg-slate-50 rounded-xl p-4">
-                      <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
-                      <span className="text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</span>
+                    <div className="flex items-center gap-4 mb-6">
+                      <Cog className="w-10 h-10 text-slate-600" />
+                      <h3 className="text-3xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
+                    </div>
+                    <div className="space-y-6">
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                        <div className="flex items-start gap-3 bg-slate-50 rounded-xl p-4">
+                          <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</span>
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                        <div className="space-y-3">
+                          <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
+                            <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
+                            <span className="text-gray-700 text-sm">High load carrying capacity and anti scuff protection</span>
+                          </div>
+                          <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
+                            <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
+                            <span className="text-gray-700 text-sm">Resists oxidation and sludge formation for extended drain intervals</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
+                        <div className="bg-slate-50 rounded-xl p-4 space-y-2">
+                          <div className="text-sm">Gearon XP – CLP 320</div>
+                          <div className="text-sm">Gearon XP – CLP 150</div>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
-                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
-                        <span className="text-gray-700 text-sm">High load carrying capacity and anti scuff protection</span>
-                      </div>
-                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
-                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
-                        <span className="text-gray-700 text-sm">Resists oxidation and sludge formation for extended drain intervals</span>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
-                    <div className="bg-slate-50 rounded-xl p-4 space-y-2">
-                      <div className="text-sm">Gearon XP – CLP 320</div>
-                      <div className="text-sm">Gearon XP – CLP 150</div>
-                    </div>
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/8e46f01e-634c-4490-be90-9c313a1e92d1.png"
+                      alt="Engine components protection - piston and gears with lubrication"
+                      className="w-full max-w-sm mx-auto rounded-2xl shadow-xl hover:scale-105 transition-transform duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-500/20 to-transparent rounded-2xl pointer-events-none"></div>
                   </div>
                 </div>
               </div>
