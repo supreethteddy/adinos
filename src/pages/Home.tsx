@@ -452,14 +452,11 @@ const Home = () => {
             </div>
             
             <h2 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Powering Industries with{' '}
-              <span className="text-transparent bg-gradient-to-r from-blue-600 via-green-600 to-purple-600 bg-clip-text">
-                Innovation
-              </span>
+              Solutions Driving the Future
             </h2>
             
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Advanced solutions that drive progress while protecting our planet for future generations.
+              At Adinos, innovation meets global reach. We deliver advanced products and expertise that power industries forward — with purpose, precision, and sustainability.
             </p>
           </div>
 
