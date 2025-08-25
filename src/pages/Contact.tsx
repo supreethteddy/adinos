@@ -106,11 +106,6 @@ const Contact = () => {
           <div className="w-full lg:w-1/2 flex items-center justify-center p-8 lg:p-16 relative z-10">
             <div className="max-w-xl text-white">
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
-                  <Mail className="w-5 h-5 text-adinos-green" />
-                  <span className="text-sm font-medium">Contact Adinos</span>
-                </div>
-                
                 <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
                   <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
                     Let's
