@@ -260,14 +260,20 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           {/* Main Footer Content */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
             {/* Company Info Section */}
-            <div className="space-y-4">
-              <div className="mb-4">
-                <img 
-                  src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
-                  alt="Adinos Logo" 
-                  className="h-12 w-auto mb-4"
-                />
+            <div className="space-y-6">
+              {/* Creative Logo Section */}
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-2xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
+                  <img 
+                    src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
+                    alt="Adinos Logo" 
+                    className="h-14 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-blue-600/10 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
               </div>
+              
               <p className="text-gray-300 leading-relaxed">
                 Adinos Newgen LLP - Molecules in Momentum. Powering industry with purpose through 
                 sustainable fuels, advanced lubricants, and specialty chemicals.
