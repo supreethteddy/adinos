@@ -63,7 +63,7 @@ const BannerCarousel = () => {
                 src={slide.image}
                 alt={slide.alt}
                 className={`w-full h-full object-cover ${
-                  index === 1 ? 'object-top' : 'object-center'
+                  index === 1 ? 'object-[center_20%]' : 'object-center'
                 }`}
               />
             </div>
