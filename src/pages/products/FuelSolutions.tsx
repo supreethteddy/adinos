@@ -150,7 +150,9 @@ const FuelSolutions = () => {
                 A clean-burning, 100% renewable biodiesel that significantly reduces harmful emissions and supports carbon-conscious operations.
               </p>
               
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
+                <div className="lg:col-span-2">
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 <div>
                   <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
                   <div className="space-y-4">
@@ -168,13 +170,23 @@ const FuelSolutions = () => {
                   </div>
                 </div>
                 
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Typical Applications:</h4>
-                  <div className="bg-white/80 rounded-xl p-6">
-                    <p className="text-gray-700 leading-relaxed">
-                      Fleets, heavy equipment, stationary engines, gensets in warmer climates
-                    </p>
+                    <div>
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-6">Typical Applications:</h4>
+                      <div className="bg-white/80 rounded-xl p-6">
+                        <p className="text-gray-700 leading-relaxed">
+                          Fleets, heavy equipment, stationary engines, gensets in warmer climates
+                        </p>
+                      </div>
+                    </div>
                   </div>
+                </div>
+                <div className="relative">
+                  <img 
+                    src="/lovable-uploads/4a08d18a-5b37-42d4-a094-d999cb0d66fb.png"
+                    alt="Bio fuel storage barrels and sustainable materials"
+                    className="w-full max-w-sm mx-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-green-500/20 to-transparent rounded-xl pointer-events-none"></div>
                 </div>
               </div>
             </div>
@@ -331,9 +343,29 @@ const FuelSolutions = () => {
             </div>
             
             <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-              <p className="text-xl text-gray-700 mb-12 leading-relaxed text-center">
-                Switching to Adinos biodiesel supports real-world environmental progress:
-              </p>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
+                <div>
+                  <p className="text-xl text-gray-700 mb-8 leading-relaxed">
+                    Switching to Adinos biodiesel supports real-world environmental progress through innovative sustainable fuel solutions:
+                  </p>
+                  <div className="bg-green-50 rounded-xl p-6">
+                    <p className="text-sm font-semibold text-green-800 mb-2">Our Sustainability Ecosystem:</p>
+                    <ul className="text-sm text-green-700 space-y-1">
+                      <li>• Advanced biofuel research and development</li>
+                      <li>• Carbon footprint reduction strategies</li>
+                      <li>• Renewable energy integration</li>
+                      <li>• Global environmental impact assessment</li>
+                    </ul>
+                  </div>
+                </div>
+                <div className="relative">
+                  <img 
+                    src="/lovable-uploads/460681bb-eb64-455f-a165-9087f06bac1a.png"
+                    alt="Sustainable fuel research and development ecosystem"
+                    className="w-full max-w-md mx-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+              </div>
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-2xl p-8 text-center">
