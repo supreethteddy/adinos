@@ -94,8 +94,8 @@ const Career = () => {
         
         {/* Angular Split Design */}
         <div className="relative h-screen flex z-10">
-          {/* Left Side - Angled Content */}
-          <div className="w-full lg:w-2/3 flex items-center justify-start p-8 lg:p-16 relative z-10">
+          {/* Content */}
+          <div className="w-full flex items-center justify-start p-8 lg:p-16 relative z-10">
             <div className="max-w-2xl text-white">
               <div className="mb-8">
                 <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
@@ -129,19 +129,6 @@ const Career = () => {
                   Join Our Team <ArrowRight className="ml-3 w-6 h-6" />
                 </Button>
               </div>
-            </div>
-          </div>
-          
-          {/* Right Side - Floating Elements */}
-          <div className="hidden lg:block w-1/3 relative">
-            <div className="absolute top-20 right-10 w-32 h-32 bg-gradient-to-r from-adinos-green/20 to-blue-500/20 rounded-3xl backdrop-blur-sm border border-white/10 flex items-center justify-center animate-float">
-              <Rocket className="w-16 h-16 text-adinos-green" />
-            </div>
-            <div className="absolute top-1/2 right-20 w-40 h-40 bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-full backdrop-blur-sm border border-white/10 flex items-center justify-center animate-float" style={{ animationDelay: '2s' }}>
-              <Building className="w-20 h-20 text-purple-400" />
-            </div>
-            <div className="absolute bottom-32 right-16 w-36 h-36 bg-gradient-to-r from-blue-500/20 to-cyan-500/20 rounded-2xl backdrop-blur-sm border border-white/10 flex items-center justify-center animate-float" style={{ animationDelay: '4s' }}>
-              <Target className="w-18 h-18 text-blue-400" />
             </div>
           </div>
         </div>
