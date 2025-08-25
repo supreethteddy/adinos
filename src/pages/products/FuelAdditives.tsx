@@ -62,8 +62,8 @@ const FuelAdditives = () => {
       <section className="relative min-h-screen">
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/d1b93c12-d436-46a5-888c-1013ac694b70.png"
-            alt="Adinos Zyfrost cold flow improver - Built to flow through ice"
+            src="/lovable-uploads/0f9088a4-1af4-4f61-b815-2e8c7d446c0b.png"
+            alt="Pure fuel additives - Clean droplet representing advanced fuel enhancement"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-purple-900/65 to-blue-900/70"></div>
