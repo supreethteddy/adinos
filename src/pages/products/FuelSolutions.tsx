@@ -227,10 +227,38 @@ const FuelSolutions = () => {
                 
                 <div>
                   <h4 className="text-2xl font-bold text-adinos-navy mb-6">Typical Applications:</h4>
-                  <div className="bg-white/80 rounded-xl p-6">
-                    <p className="text-gray-700 leading-relaxed">
-                      Remote power stations, colder geographies, marine, critical backup power
-                    </p>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
+                      <div className="flex items-center gap-3 mb-2">
+                        <Zap className="w-5 h-5 text-blue-600 flex-shrink-0" />
+                        <h5 className="font-semibold text-adinos-navy">Remote Power Stations</h5>
+                      </div>
+                      <p className="text-sm text-gray-600">Reliable fuel for off-grid power generation</p>
+                    </div>
+                    
+                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
+                      <div className="flex items-center gap-3 mb-2">
+                        <Snowflake className="w-5 h-5 text-blue-600 flex-shrink-0" />
+                        <h5 className="font-semibold text-adinos-navy">Colder Geographies</h5>
+                      </div>
+                      <p className="text-sm text-gray-600">Excellent cold flow performance</p>
+                    </div>
+                    
+                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
+                      <div className="flex items-center gap-3 mb-2">
+                        <Globe className="w-5 h-5 text-blue-600 flex-shrink-0" />
+                        <h5 className="font-semibold text-adinos-navy">Marine Applications</h5>
+                      </div>
+                      <p className="text-sm text-gray-600">Marine engines and vessel operations</p>
+                    </div>
+                    
+                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
+                      <div className="flex items-center gap-3 mb-2">
+                        <Shield className="w-5 h-5 text-blue-600 flex-shrink-0" />
+                        <h5 className="font-semibold text-adinos-navy">Critical Backup Power</h5>
+                      </div>
+                      <p className="text-sm text-gray-600">Emergency and backup power systems</p>
+                    </div>
                   </div>
                 </div>
               </div>
