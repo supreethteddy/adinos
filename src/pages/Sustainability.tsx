@@ -115,16 +115,16 @@ const Sustainability = () => {
                     </div>
                     
                     <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 leading-tight">
-                      <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-300 bg-clip-text text-transparent drop-shadow-2xl animate-fade-in">
+                      <span className="text-white font-extrabold animate-fade-in" style={{textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)'}}>
                         Progress with Purpose
                       </span>
                     </h1>
                     
-                    <h2 className="text-sm sm:text-base md:text-lg mb-4 text-cyan-200 font-medium drop-shadow-lg">
+                    <h2 className="text-sm sm:text-base md:text-lg mb-4 text-white font-semibold" style={{textShadow: '1px 1px 3px rgba(0,0,0,0.9), 0 0 6px rgba(0,0,0,0.7)'}}>
                       Advancing Industry, Honoring Earth
                     </h2>
                     
-                    <p className="text-sm sm:text-base leading-relaxed mb-6 text-gray-100 drop-shadow-md bg-black/10 backdrop-blur-sm rounded-lg p-3 border border-white/10">
+                    <p className="text-sm sm:text-base leading-relaxed mb-6 text-white font-medium bg-black/40 backdrop-blur-md rounded-lg p-4 border border-white/20" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.8)'}}>
                       At Adinos, we create lasting impact through sustainable fuel and chemical solutions, 
                       driving circularity and clean energy innovation.
                     </p>
