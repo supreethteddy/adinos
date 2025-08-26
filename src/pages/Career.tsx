@@ -67,25 +67,25 @@ const Career = () => {
           <div className="w-full flex items-center justify-start p-8 lg:p-16 relative z-10">
             <div className="max-w-2xl text-white">
               <div className="mb-8">
-                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight drop-shadow-lg">
-                  <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent drop-shadow-lg">
+                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
+                  <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
                     Join the
                   </span>
                   <br />
-                  <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent drop-shadow-lg">
+                  <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
                     Momentum
                   </span>
                   <br />
-                  <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent drop-shadow-lg">
+                  <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
                     at Adinos
                   </span>
                 </h1>
                 
-                <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-white opacity-90 leading-relaxed drop-shadow-md">
+                <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-white opacity-90 leading-relaxed">
                   Where Purpose Meets Progress, and Your Career Shapes the Future
                 </p>
                 
-                <p className="text-lg mb-10 text-white opacity-80 leading-relaxed max-w-xl drop-shadow-md">
+                <p className="text-lg mb-10 text-white opacity-80 leading-relaxed max-w-xl">
                   At Adinos, we're not just building a company — we're building a sustainable future. 
                   Join our team of innovators, problem-solvers, and change-makers.
                 </p>
