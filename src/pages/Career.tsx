@@ -53,12 +53,12 @@ const Career = () => {
         {/* Full Background Image */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/b7e1d462-b18c-4e85-bd51-47ed5ca2131d.png"
-            alt="Laboratory research and development - Science professionals at work"
+            src="/lovable-uploads/5c8c0e1f-4fa4-4940-88ca-af16a0410cf4.png"
+            alt="Professional climbing steps to success - Career growth and progression"
             className="w-full h-full object-cover"
           />
           {/* Dark overlay for text readability */}
-          <div className="absolute inset-0 bg-black/50"></div>
+          <div className="absolute inset-0 bg-black/30"></div>
         </div>
         
         {/* Angular Split Design */}
