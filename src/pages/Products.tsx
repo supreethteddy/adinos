@@ -90,10 +90,10 @@ const Products = () => {
           <img 
             src="/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png"
             alt="Adinos solutions overview"
-            className="w-full h-full object-cover object-[center_25%]"
+            className="w-full h-full object-cover object-[center_25%] brightness-110 contrast-105"
           />
-          {/* Dark overlay for text readability */}
-          <div className="absolute inset-0 bg-black/60"></div>
+          {/* Gradient overlay for text readability - matching About and Home page style */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
         </div>
         
         {/* Content */}

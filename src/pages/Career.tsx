@@ -55,10 +55,10 @@ const Career = () => {
           <img 
             src="/lovable-uploads/5c8c0e1f-4fa4-4940-88ca-af16a0410cf4.png"
             alt="Professional climbing steps to success - Career growth and progression"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover brightness-110 contrast-105"
           />
-          {/* Dark overlay for text readability */}
-          <div className="absolute inset-0 bg-black/40"></div>
+          {/* Gradient overlay for text readability - matching About and Home page style */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
         </div>
         
         {/* Angular Split Design */}

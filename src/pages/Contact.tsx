@@ -138,7 +138,7 @@ const Contact = () => {
               <img 
                 src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
                 alt="Adinos contact"
-                className="w-full h-full object-cover transform -skew-x-12 scale-110"
+                className="w-full h-full object-cover transform -skew-x-12 scale-110 brightness-110 contrast-105"
               />
               <div className="absolute inset-0 bg-gradient-to-l from-transparent to-adinos-navy/20"></div>
             </div>

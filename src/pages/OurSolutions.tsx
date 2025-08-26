@@ -13,17 +13,47 @@ const OurSolutions = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-6 leading-tight">
-              <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
-                Our Solutions
-              </span>
-            </h1>
-            <p className="text-xl md:text-2xl mb-8 text-blue-100">
-              Advanced Products. Global Expertise. Sustainable Innovation.
-            </p>
+      <section className="relative min-h-screen">
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/2b6d4d95-4df8-4102-a162-7634d0d767af.png"
+            alt="Adinos solutions portfolio - Advanced chemical and fuel technologies"
+            className="w-full h-full object-cover brightness-110 contrast-105"
+          />
+          {/* Gradient overlay for text readability - matching About and Home page style */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+        </div>
+        
+        {/* Content */}
+        <div className="relative h-screen flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="mb-8">
+                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
+                  <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                  <span className="text-sm font-medium text-white">Our Solutions</span>
+                </div>
+                
+                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
+                  <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
+                    Advanced Solutions
+                  </span>
+                  <br />
+                  <span className="bg-gradient-to-r from-adinos-green to-cyan-400 bg-clip-text text-transparent">
+                    Global Impact
+                  </span>
+                </h1>
+                
+                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
+                  Advanced Products. Global Expertise. Sustainable Innovation.
+                </h2>
+                
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
+                  Discover our comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation across diverse industries.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

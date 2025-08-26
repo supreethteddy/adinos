@@ -95,10 +95,14 @@ const Sustainability = () => {
       <section className="relative min-h-screen">
         <div className="absolute inset-0 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20" />
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-85" style={{
-        backgroundImage: 'url(/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png)'
-      }}>
-          <div className="absolute inset-0 bg-gradient-to-br from-green-900/80 via-emerald-900/75 to-teal-900/80"></div>
+        <div className="absolute inset-0">
+          <img 
+            src="/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png"
+            alt="Sustainability and environmental protection"
+            className="w-full h-full object-cover brightness-110 contrast-105"
+          />
+          {/* Gradient overlay for text readability - matching About and Home page style */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
         </div>
         
         <div className="relative h-screen flex items-center z-10">
