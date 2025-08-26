@@ -788,18 +788,14 @@ const Home = () => {
                 </p>
               </div>
               <div className="relative group">
-                <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/30 via-orange-400/30 to-red-400/30 rounded-xl blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative p-8 rounded-xl backdrop-blur-sm border-2 border-gradient-to-r from-yellow-300 to-orange-300 bg-gradient-to-r from-yellow-50/50 to-orange-50/50">
-                  <p className="text-center font-semibold text-xl text-transparent bg-gradient-to-r from-yellow-600 via-orange-500 to-red-500 bg-clip-text leading-relaxed">
-                    Through Jeevanam, we remind ourselves every day that business is not only about progress, but about humanity.
-                  </p>
-                  {/* Decorative elements */}
-                  <div className="flex justify-center items-center gap-2 mt-4">
-                    <div className="w-2 h-2 bg-yellow-400 rounded-full animate-pulse"></div>
-                    <div className="w-12 h-px bg-gradient-to-r from-yellow-400 to-orange-400"></div>
-                    <Heart className="w-4 h-4 text-orange-500" />
-                    <div className="w-12 h-px bg-gradient-to-r from-orange-400 to-red-400"></div>
-                    <div className="w-2 h-2 bg-red-400 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
+                <div className="absolute -inset-2 bg-gradient-to-r from-blue-500/10 via-green-500/10 to-blue-500/10 rounded-xl blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="relative p-8 rounded-xl bg-white/80 backdrop-blur-sm border border-gray-200 shadow-lg hover:shadow-xl transition-all duration-300">
+                  <div className="text-center">
+                    <div className="w-16 h-1 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-full mx-auto mb-6"></div>
+                    <p className="text-xl font-semibold text-gray-800 leading-relaxed mb-4">
+                      Through Jeevanam, we remind ourselves every day that business is not only about progress, but about humanity.
+                    </p>
+                    <div className="w-24 h-1 bg-gradient-to-r from-adinos-green to-adinos-navy rounded-full mx-auto opacity-60"></div>
                   </div>
                 </div>
               </div>
