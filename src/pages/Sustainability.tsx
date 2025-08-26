@@ -107,7 +107,7 @@ const Sustainability = () => {
           <div className="container mx-auto px-4">
             <div className="flex justify-start">
               <div className="max-w-xl w-full animate-slide-in-right">
-                <Card className="bg-gradient-to-br from-adinos-navy/30 to-black/20 backdrop-blur-md border border-white/30 shadow-xl transform hover:scale-105 transition-all duration-500 animate-fade-in">
+                <Card className="bg-adinos-navy/10 backdrop-blur-sm border border-white/20 shadow-xl transform hover:scale-105 transition-all duration-500 animate-fade-in">
                   <CardContent className="p-6 lg:p-8">
                     <div className="inline-flex items-center gap-2 bg-adinos-green/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-adinos-green/40 mb-4">
                       <Leaf className="w-4 h-4 text-adinos-green animate-pulse" />
