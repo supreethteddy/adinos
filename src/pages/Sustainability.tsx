@@ -92,48 +92,50 @@ const Sustainability = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen">
-        <div className="absolute inset-0 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-green-600/20 via-transparent to-emerald-600/20" />
+      <section className="relative min-h-screen overflow-hidden">
+        {/* Background Image with full clarity */}
         <div className="absolute inset-0">
           <img 
             src="/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png"
             alt="Sustainability and environmental protection"
-            className="w-full h-full object-cover brightness-110 contrast-105"
+            className="w-full h-full object-cover"
           />
-          {/* Gradient overlay for text readability - matching About and Home page style */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
         </div>
         
-        <div className="relative h-screen flex items-center z-10">
+        {/* Content Card - Sliding Animation */}
+        <div className="relative h-screen flex items-center justify-center z-10">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl">
-              <div className="mb-8">
-                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
-                  <Leaf className="w-5 h-5 text-adinos-green" />
-                  <span className="text-sm font-medium text-white">Sustainability</span>
-                </div>
-                
-                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
-                  <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
-                    Progress with
-                  </span>
-                  <br />
-                  <span className="bg-gradient-to-r from-adinos-green to-cyan-400 bg-clip-text text-transparent">
-                    Purpose
-                  </span>
-                </h1>
-                
-                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
-                  Advancing Industry, Honoring Earth
-                </h2>
-                
-                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
-                  At Adinos, we don't just deliver fuel and chemical solutions — we create lasting impact. 
-                  Sustainability shapes every innovation, partnership, and commitment we make toward circularity, 
-                  clean energy, and meaningful community engagement.
-                </p>
-                
+            <div className="flex justify-center">
+              <div className="max-w-4xl w-full animate-slide-in-right">
+                <Card className="bg-adinos-navy/90 backdrop-blur-lg border border-white/20 shadow-2xl">
+                  <CardContent className="p-8 lg:p-12 text-center">
+                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
+                      <Leaf className="w-5 h-5 text-adinos-green" />
+                      <span className="text-sm font-medium text-white">Sustainability</span>
+                    </div>
+                    
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                      <span className="text-white">
+                        Progress with Purpose
+                      </span>
+                    </h1>
+                    
+                    <h2 className="text-lg sm:text-xl md:text-2xl mb-8 text-gray-300 font-medium">
+                      Advancing Industry, Honoring Earth
+                    </h2>
+                    
+                    <p className="text-base sm:text-lg leading-relaxed mb-8 text-gray-300 max-w-3xl mx-auto">
+                      At Adinos, we don't just deliver fuel and chemical solutions — we create lasting impact. 
+                      Sustainability shapes every innovation, partnership, and commitment we make toward circularity, 
+                      clean energy, and meaningful community engagement.
+                    </p>
+                    
+                    <Button className="bg-adinos-green hover:bg-adinos-green/90 text-white px-8 py-3 text-lg font-medium rounded-full transition-all duration-300 hover:scale-105">
+                      <ArrowRight className="w-5 h-5 ml-2" />
+                      Learn More
+                    </Button>
+                  </CardContent>
+                </Card>
               </div>
             </div>
           </div>
