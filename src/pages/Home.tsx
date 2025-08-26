@@ -330,7 +330,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Company Intro with Card-Based Design */}
+      {/* Company Intro with Modern Design */}
       <section 
         id="intro"
         data-animate
@@ -341,10 +341,10 @@ const Home = () => {
         <div className="absolute inset-0 bg-gradient-to-br from-gray-50 to-blue-50/50"></div>
         
         <div className="container mx-auto px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            {/* Left Content Cards */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            {/* Left Content */}
             <div className="space-y-8">
-              {/* Header */}
+              {/* Title with modern styling */}
               <div className="space-y-4">
                 <div className="inline-flex items-center gap-3 px-4 py-2 bg-blue-50 rounded-full border border-blue-100">
                   <div className="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></div>
@@ -359,64 +359,49 @@ const Home = () => {
                 </h2>
               </div>
               
-              {/* Content Cards */}
+              {/* Content blocks with clean design */}
               <div className="space-y-6">
-                {/* Card 1 - Mission */}
-                <Card className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg bg-gradient-to-br from-blue-50 to-white">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
-                        <Globe className="w-6 h-6 text-white" />
-                      </div>
-                      <div>
-                        <h3 className="text-lg font-bold text-gray-900 mb-2">Global Solutions</h3>
-                        <p className="text-gray-700 leading-relaxed">
-                          We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
-                        </p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
-                {/* Card 2 - Innovation */}
-                <Card className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg bg-gradient-to-br from-green-50 to-white">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-green-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
-                        <Recycle className="w-6 h-6 text-white" />
-                      </div>
-                      <div>
-                        <h3 className="text-lg font-bold text-gray-900 mb-2">Circular Innovation</h3>
-                        <p className="text-gray-700 leading-relaxed">
-                          With a global presence, in-house technical expertise, and our circular initiative — 
-                          <span className="font-semibold text-green-600 bg-green-100 px-2 py-1 rounded ml-1"> Adinos ReLoop</span> — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
-                        </p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-
-                {/* Card 3 - Purpose */}
-                <Card className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg bg-gradient-to-br from-purple-50 to-white">
-                  <CardContent className="p-6">
-                    <div className="flex items-start gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-purple-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
-                        <Lightbulb className="w-6 h-6 text-white" />
-                      </div>
-                      <div>
-                        <h3 className="text-lg font-bold text-gray-900 mb-2">Purpose-Driven</h3>
-                        <p className="text-gray-700 leading-relaxed font-medium">
-                          Because progress matters most when it respects the planet. Every innovation, every partnership, and every solution is guided by our commitment to sustainability and environmental responsibility.
-                        </p>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
+                <p className="text-lg text-gray-700 leading-relaxed border-l-4 border-blue-200 pl-6 py-2">
+                  We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
+                </p>
+                
+                <p className="text-lg text-gray-700 leading-relaxed border-l-4 border-green-200 pl-6 py-2">
+                  With a global presence, in-house technical expertise, and our circular initiative — 
+                  <span className="font-semibold text-green-600 bg-green-50 px-2 py-1 rounded"> Adinos ReLoop</span> — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
+                </p>
+                
+                <div className="bg-gradient-to-r from-blue-50 to-green-50 p-6 rounded-xl border-l-4 border-blue-500">
+                  <p className="text-lg font-medium text-gray-800 leading-relaxed">
+                    Because progress matters most when it respects the planet.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Stats or highlights */}
+              <div className="grid grid-cols-3 gap-4 pt-6">
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <Globe className="w-6 h-6 text-blue-600" />
+                  </div>
+                  <div className="text-sm text-gray-600">Global Reach</div>
+                </div>
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <Recycle className="w-6 h-6 text-green-600" />
+                  </div>
+                  <div className="text-sm text-gray-600">Circular Solutions</div>
+                </div>
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <Lightbulb className="w-6 h-6 text-purple-600" />
+                  </div>
+                  <div className="text-sm text-gray-600">Innovation</div>
+                </div>
               </div>
             </div>
             
-            {/* Right Image - Keep Enhanced Design */}
-            <div className="relative group">
+            {/* Right Image - Keep as is */}
+            <div className="relative group mt-24">
               {/* Enhanced floating decorative elements */}
               <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-full blur-xl animate-float"></div>
               <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-blue-600/15 to-purple-500/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
