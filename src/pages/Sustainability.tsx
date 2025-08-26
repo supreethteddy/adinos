@@ -107,29 +107,29 @@ const Sustainability = () => {
           <div className="container mx-auto px-4">
             <div className="flex justify-start">
               <div className="max-w-xl w-full animate-slide-in-right">
-                <Card className="bg-adinos-navy/20 backdrop-blur-sm border border-white/20 shadow-xl transform hover:scale-105 transition-all duration-500 animate-fade-in">
+                <Card className="bg-gradient-to-br from-adinos-navy/30 to-black/20 backdrop-blur-md border border-white/30 shadow-xl transform hover:scale-105 transition-all duration-500 animate-fade-in">
                   <CardContent className="p-6 lg:p-8">
-                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
+                    <div className="inline-flex items-center gap-2 bg-adinos-green/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-adinos-green/40 mb-4">
                       <Leaf className="w-4 h-4 text-adinos-green animate-pulse" />
-                      <span className="text-xs font-medium text-white">Sustainability</span>
+                      <span className="text-xs font-medium text-adinos-green">Sustainability</span>
                     </div>
                     
                     <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 leading-tight">
-                      <span className="text-white drop-shadow-lg animate-fade-in">
+                      <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-300 bg-clip-text text-transparent drop-shadow-2xl animate-fade-in">
                         Progress with Purpose
                       </span>
                     </h1>
                     
-                    <h2 className="text-sm sm:text-base md:text-lg mb-4 text-white/90 font-medium drop-shadow-md">
+                    <h2 className="text-sm sm:text-base md:text-lg mb-4 text-cyan-200 font-medium drop-shadow-lg">
                       Advancing Industry, Honoring Earth
                     </h2>
                     
-                    <p className="text-sm sm:text-base leading-relaxed mb-6 text-white/80 drop-shadow-md">
+                    <p className="text-sm sm:text-base leading-relaxed mb-6 text-gray-100 drop-shadow-md bg-black/10 backdrop-blur-sm rounded-lg p-3 border border-white/10">
                       At Adinos, we create lasting impact through sustainable fuel and chemical solutions, 
                       driving circularity and clean energy innovation.
                     </p>
                     
-                    <Button className="bg-adinos-green/90 hover:bg-adinos-green text-white px-6 py-2.5 text-sm font-medium rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg group backdrop-blur-sm">
+                    <Button className="bg-gradient-to-r from-adinos-green to-emerald-500 hover:from-emerald-500 hover:to-adinos-green text-white px-6 py-2.5 text-sm font-medium rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl shadow-lg group border border-white/20">
                       Learn More
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300" />
                     </Button>
