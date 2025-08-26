@@ -899,27 +899,6 @@ const Home = () => {
                 </div>
               </div>
 
-            {/* CTA Buttons */}
-            <div className="flex flex-col md:flex-row gap-6 justify-center items-center mb-16">
-              <Button 
-                size="lg" 
-                className="group relative bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-12 py-6 text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden"
-              >
-                <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
-                <span className="relative z-10">Get Started Today</span>
-                <ChevronRight className="ml-3 w-6 h-6 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
-              </Button>
-              
-              <Button 
-                size="lg" 
-                variant="outline"
-                className="group relative bg-white/10 backdrop-blur-sm border-2 border-white/30 hover:bg-white/20 hover:border-white/50 text-white px-12 py-6 text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:-rotate-1 overflow-hidden"
-              >
-                <span className="absolute inset-0 bg-gradient-to-r from-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
-                <Play className="mr-3 w-6 h-6 group-hover:scale-125 transition-transform duration-300" />
-                <span className="relative z-10">Watch Our Story</span>
-              </Button>
-            </div>
 
             {/* Stats Section */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 relative">
