@@ -8,9 +8,6 @@ import { useIsMobile } from '@/hooks/use-mobile';
 interface VisibilityState {
   intro: boolean;
   products: boolean;
-  technical: boolean;
-  certifications: boolean;
-  applications: boolean;
   benefits: boolean;
 }
 
@@ -21,9 +18,6 @@ const FuelAdditives = () => {
   const [isVisible, setIsVisible] = useState<VisibilityState>({
     intro: false,
     products: false,
-    technical: false,
-    certifications: false,
-    applications: false,
     benefits: false,
   });
 
@@ -350,117 +344,6 @@ const FuelAdditives = () => {
         </div>
       </section>
 
-      {/* Technical Specifications */}
-      <section 
-        id="technical"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50 relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.technical ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <FlaskConical className="inline-block w-16 h-16 mr-4 text-blue-600" />
-                Technical Specifications
-              </h2>
-            </div>
-            
-            <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-              <p className="text-xl text-gray-700 mb-12 leading-relaxed text-center">
-                Our fuel additives are formulated using advanced chemistry and rigorous testing:
-              </p>
-              
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-8 text-center">
-                  <Zap className="w-12 h-12 text-blue-600 mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy text-xl mb-4">High Efficiency</h4>
-                  <p className="text-gray-700">Low treat rates for maximum cost-effectiveness</p>
-                </div>
-                
-                <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8 text-center">
-                  <Shield className="w-12 h-12 text-adinos-green mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy text-xl mb-4">Proven Stability</h4>
-                  <p className="text-gray-700">Tested under extreme conditions for reliability</p>
-                </div>
-                
-                <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl p-8 text-center">
-                  <Cog className="w-12 h-12 text-purple-600 mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy text-xl mb-4">Compatibility</h4>
-                  <p className="text-gray-700">Compatible with all fuel types and engine systems</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Industry Applications */}
-      <section 
-        id="applications"
-        data-animate
-        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.applications ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Factory className="inline-block w-16 h-16 mr-4 text-blue-600" />
-                Industry Applications
-              </h2>
-            </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {[
-                {
-                  icon: Fuel,
-                  title: 'Transportation',
-                  description: 'Fleet optimization, fuel economy improvement, emission reduction',
-                  color: 'from-blue-500 to-cyan-500'
-                },
-                {
-                  icon: Cog,
-                  title: 'Industrial',
-                  description: 'Manufacturing equipment, backup power systems, material handling',
-                  color: 'from-purple-500 to-indigo-500'
-                },
-                {
-                  icon: Wrench,
-                  title: 'Marine',
-                  description: 'Ship engines, offshore platforms, port equipment',
-                  color: 'from-green-500 to-emerald-500'
-                },
-                {
-                  icon: Zap,
-                  title: 'Aviation',
-                  description: 'Aircraft fuel systems, ground support equipment, fuel handling',
-                  color: 'from-orange-500 to-red-500'
-                }
-              ].map((application, index) => (
-                <div key={index} className="group relative h-full">
-                  <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl blur opacity-30 group-hover:opacity-100 transition duration-300"></div>
-                  <div className="relative bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/50 hover:shadow-2xl transition-all duration-300 h-full flex flex-col">
-                    <div className="flex items-center gap-4 mb-6">
-                      <div className={`w-16 h-16 rounded-xl bg-gradient-to-r ${application.color} flex items-center justify-center flex-shrink-0`}>
-                        <application.icon className="w-8 h-8 text-white" />
-                      </div>
-                      <div className="flex-grow">
-                        <CheckCircle className="w-6 h-6 text-adinos-green mb-2" />
-                        <h4 className="font-bold text-adinos-navy text-xl">{application.title}</h4>
-                      </div>
-                    </div>
-                    <p className="text-gray-700 leading-relaxed flex-grow">{application.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Benefits Summary */}
       <section 
         id="benefits"
@@ -529,7 +412,7 @@ const FuelAdditives = () => {
               onClick={() => navigate('/contact')}
               className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-purple-600 hover:to-blue-600 text-white px-12 py-4 rounded-full text-lg font-semibold transform hover:scale-105 transition-all duration-300 shadow-xl"
             >
-              Get Technical Support
+              Get Started Today
               <ArrowRight className="ml-3 w-6 h-6" />
             </Button>
           </div>
