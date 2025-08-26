@@ -704,7 +704,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Enhanced CSR Initiative */}
+      {/* Enhanced CSR Initiative - Jeevanam */}
       <section 
         id="csr"
         data-animate
@@ -712,121 +712,146 @@ const Home = () => {
           isVisible.csr ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-white via-green-50/50 to-blue-50/30"></div>
+        {/* Modern Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/30 to-green-50/40"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(59,130,246,0.08),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(34,197,94,0.08),transparent_50%)]"></div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto text-center">
-            <div className="mb-16 relative group">
-              {/* Enhanced floating elements */}
-              <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-full blur-xl animate-float"></div>
-              <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-orange-400/15 to-red-400/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
-              
-              <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
-              
-              {/* Enhanced carousel frame */}
-              <div className="relative p-2 bg-gradient-to-br from-white via-yellow-50 to-orange-50 rounded-3xl shadow-xl">
-                <JeevanamCarousel />
-                {/* Corner decorations with warm colors */}
-                <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-yellow-500 rounded-tl-lg"></div>
-                <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-orange-500 rounded-tr-lg"></div>
-                <div className="absolute bottom-4 left-4 w-6 h-6 border-l-3 border-b-3 border-orange-500 rounded-bl-lg"></div>
-                <div className="absolute bottom-4 right-4 w-6 h-6 border-r-3 border-b-3 border-red-500 rounded-br-lg"></div>
-              </div>
-            </div>
-            
-            {/* Enhanced header with warm decorations */}
+          <div className="max-w-6xl mx-auto">
+            {/* Modern Header */}
             <div className="text-center mb-16">
-              <div className="flex items-center justify-center gap-6 mb-8">
-                <div className="flex items-center gap-2">
-                  <div className="w-3 h-3 bg-yellow-400 rounded-full animate-pulse"></div>
-                  <div className="w-16 h-1 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full"></div>
-                </div>
-                
-                <div className="relative">
-                  <Heart className="w-12 h-12 text-yellow-500 animate-pulse" />
-                  <div className="absolute inset-0 bg-yellow-400/20 rounded-full blur-lg animate-pulse"></div>
-                </div>
-                <h2 className="text-5xl font-bold text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text leading-tight">
-                  💛 Jeevanam
-                </h2>
-                <div className="relative">
-                  <Heart className="w-12 h-12 text-yellow-500 animate-pulse" style={{ animationDelay: '0.5s' }} />
-                  <div className="absolute inset-0 bg-orange-400/20 rounded-full blur-lg animate-pulse" style={{ animationDelay: '0.5s' }}></div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-16 h-1 bg-gradient-to-l from-orange-400 to-red-400 rounded-full"></div>
-                  <div className="w-3 h-3 bg-red-400 rounded-full animate-pulse" style={{ animationDelay: '1s' }}></div>
-                </div>
+              <div className="inline-flex items-center gap-3 px-6 py-3 bg-white/80 backdrop-blur-sm rounded-full border border-gray-200 shadow-lg mb-8">
+                <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                <span className="text-gray-700 font-semibold text-sm uppercase tracking-wider">Corporate Social Responsibility</span>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
               </div>
+              
+              <h2 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                <span className="text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text">
+                  Jeevanam
+                </span>
+              </h2>
               
               <div className="relative">
-                <h3 className="text-2xl md:text-3xl text-transparent bg-gradient-to-r from-gray-700 via-yellow-600 to-orange-600 bg-clip-text font-semibold mb-8">
-                  Dignity in Every Moment
+                <h3 className="text-xl md:text-2xl text-gray-600 font-medium mb-8">
+                  Building Communities, Nurturing Lives
                 </h3>
-                <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 rounded-full"></div>
+                <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-full"></div>
+              </div>
+            </div>
+
+            {/* Image Showcase */}
+            <div className="mb-16 relative group">
+              <div className="absolute -inset-4 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-3xl blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative p-3 bg-white rounded-3xl shadow-2xl border border-gray-100">
+                <JeevanamCarousel />
+                {/* Modern corner accents */}
+                <div className="absolute top-6 left-6 w-8 h-8 border-l-2 border-t-2 border-adinos-green rounded-tl-xl"></div>
+                <div className="absolute top-6 right-6 w-8 h-8 border-r-2 border-t-2 border-blue-600 rounded-tr-xl"></div>
+                <div className="absolute bottom-6 left-6 w-8 h-8 border-l-2 border-b-2 border-blue-600 rounded-bl-xl"></div>
+                <div className="absolute bottom-6 right-6 w-8 h-8 border-r-2 border-b-2 border-adinos-green rounded-br-xl"></div>
               </div>
             </div>
             
-            {/* Enhanced content with better spacing and styling */}
-            <div className="text-lg text-gray-700 mb-16 max-w-4xl mx-auto leading-relaxed space-y-6">
-              <div className="relative group">
-                <div className="absolute -inset-3 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <p className="relative text-center p-6 rounded-xl backdrop-blur-sm border border-yellow-200/30 group-hover:bg-yellow-50/30 transition-all duration-300 font-medium">
-                  At Adinos, responsibility is not something we speak about — it's something we live quietly every day.
-                </p>
+            {/* Content Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+              {/* Mission Statement */}
+              <div className="space-y-6">
+                <div className="relative group">
+                  <div className="absolute -inset-2 bg-gradient-to-r from-adinos-navy/10 to-adinos-green/10 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-8 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-100 shadow-lg group-hover:shadow-xl transition-all duration-300">
+                    <div className="flex items-start gap-4 mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-xl flex items-center justify-center flex-shrink-0">
+                        <Users className="w-6 h-6 text-white" />
+                      </div>
+                      <div>
+                        <h4 className="text-xl font-bold text-gray-900 mb-2">Our Philosophy</h4>
+                        <p className="text-gray-700 leading-relaxed">
+                          At Adinos, responsibility is not something we speak about — it's something we live quietly every day.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div className="relative group">
-                <div className="absolute -inset-3 bg-gradient-to-r from-orange-400/20 to-red-400/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <p className="relative text-justify p-6 rounded-xl backdrop-blur-sm border border-orange-200/30 group-hover:bg-orange-50/30 transition-all duration-300 leading-relaxed">
-                  Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.
-                </p>
-              </div>
-              <div className="relative group">
-                <div className="absolute -inset-3 bg-gradient-to-r from-red-400/20 to-yellow-400/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <p className="relative text-center p-6 rounded-xl backdrop-blur-sm border border-yellow-200/30 group-hover:bg-red-50/30 transition-all duration-300 font-medium italic">
-                  It is not an initiative we run; it is a part of who we are.
-                </p>
-              </div>
-              <div className="relative group">
-                <div className="absolute -inset-2 bg-gradient-to-r from-blue-500/10 via-green-500/10 to-blue-500/10 rounded-xl blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative p-8 rounded-xl bg-white/80 backdrop-blur-sm border border-gray-200 shadow-lg hover:shadow-xl transition-all duration-300">
-                  <div className="text-center">
-                    <div className="w-16 h-1 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-full mx-auto mb-6"></div>
-                    <p className="text-xl font-semibold text-gray-800 leading-relaxed mb-4">
-                      Through Jeevanam, we remind ourselves every day that business is not only about progress, but about humanity.
-                    </p>
-                    <div className="w-24 h-1 bg-gradient-to-r from-adinos-green to-adinos-navy rounded-full mx-auto opacity-60"></div>
+
+              {/* Core Values */}
+              <div className="space-y-6">
+                <div className="relative group">
+                  <div className="absolute -inset-2 bg-gradient-to-r from-adinos-green/10 to-blue-600/10 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative p-8 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-100 shadow-lg group-hover:shadow-xl transition-all duration-300">
+                    <div className="flex items-start gap-4 mb-4">
+                      <div className="w-12 h-12 bg-gradient-to-r from-adinos-green to-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                        <Globe className="w-6 h-6 text-white" />
+                      </div>
+                      <div>
+                        <h4 className="text-xl font-bold text-gray-900 mb-2">Our Commitment</h4>
+                        <p className="text-gray-700 leading-relaxed">
+                          Through Jeevanam, we remind ourselves every day that business is not only about progress, but about humanity.
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-            
-            {/* Enhanced cards with better styling */}
+
+            {/* Mission Description */}
+            <div className="relative group mb-16">
+              <div className="absolute -inset-3 bg-gradient-to-r from-slate-200/50 to-blue-200/50 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="relative p-8 bg-gradient-to-r from-white via-slate-50 to-blue-50 rounded-2xl border border-gray-200 shadow-lg">
+                <p className="text-lg text-gray-700 leading-relaxed text-center max-w-4xl mx-auto">
+                  Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.
+                </p>
+              </div>
+            </div>
+
+            {/* Impact Areas */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
-                { icon: Heart, title: 'Compassionate Care', desc: 'Standing beside people in moments of hardship and animals in distress.', gradient: 'from-pink-500 to-red-600' },
-                { icon: Leaf, title: 'Green Spaces', desc: 'Nurturing green spaces that give life back to the earth.', gradient: 'from-green-500 to-emerald-600' },
-                { icon: Heart, title: 'Quiet Dignity', desc: 'Honouring those who leave this world with no one else to remember them.', gradient: 'from-purple-500 to-indigo-600' }
+                { 
+                  icon: Users, 
+                  title: 'Community Support', 
+                  desc: 'Standing beside people in moments of hardship and providing compassionate care where it\'s needed most.',
+                  gradient: 'from-blue-500 to-indigo-600',
+                  bgGradient: 'from-blue-50 to-indigo-50'
+                },
+                { 
+                  icon: Leaf, 
+                  title: 'Environmental Care', 
+                  desc: 'Nurturing green spaces and supporting environmental initiatives that give life back to the earth.',
+                  gradient: 'from-green-500 to-emerald-600',
+                  bgGradient: 'from-green-50 to-emerald-50'
+                },
+                { 
+                  icon: Globe, 
+                  title: 'Dignified Service', 
+                  desc: 'Honouring those who need support and ensuring dignity in every interaction and service we provide.',
+                  gradient: 'from-purple-500 to-violet-600',
+                  bgGradient: 'from-purple-50 to-violet-50'
+                }
               ].map((item, index) => (
                 <div 
                   key={index}
-                  className={`group relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border hover:border-adinos-green/20 transition-all duration-700 transform hover:scale-105 hover:-translate-y-2 animate-[slide-in-up_0.8s_ease-out]`}
+                  className={`group relative bg-gradient-to-br ${item.bgGradient} rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 hover:border-gray-200 transition-all duration-700 transform hover:scale-105 hover:-translate-y-2 animate-[slide-in-up_0.8s_ease-out]`}
                   style={{ animationDelay: `${index * 0.2}s` }}
                 >
-                  <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-10 rounded-2xl transition-opacity duration-500`}></div>
-                  <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-gray-300 to-transparent"></div>
+                  <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-5 rounded-2xl transition-opacity duration-500`}></div>
                   
-                  <div className="relative z-10 text-center">
+                  <div className="relative z-10">
                     <div className="relative mb-6">
-                      <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-full blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500`}></div>
-                      <div className="relative p-4 bg-gray-100/50 rounded-2xl backdrop-blur-sm border border-gray-200 group-hover:bg-gray-100 group-hover:border-gray-300 transition-all duration-500">
-                        <item.icon className="relative w-12 h-12 text-adinos-green mx-auto group-hover:scale-125 group-hover:rotate-12 transition-all duration-500" />
+                      <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500`}></div>
+                      <div className={`relative w-16 h-16 bg-gradient-to-r ${item.gradient} rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}>
+                        <item.icon className="w-8 h-8 text-white" />
                       </div>
                     </div>
-                    <h3 className="text-2xl font-semibold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-adinos-green group-hover:bg-clip-text transition-all duration-300">
+                    
+                    <h3 className="text-xl font-bold text-gray-900 mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-700 group-hover:bg-clip-text transition-all duration-300">
                       {item.title}
                     </h3>
-                    <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300 leading-relaxed text-justify">
+                    
+                    <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300 leading-relaxed">
                       {item.desc}
                     </p>
                   </div>
