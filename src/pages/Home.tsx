@@ -330,158 +330,98 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Company Overview - Professional & Modern Design */}
+      {/* Company Intro with Modern Design */}
       <section 
         id="intro"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-20 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Clean background with subtle pattern */}
-        <div className="absolute inset-0 bg-white"></div>
-        <div className="absolute inset-0 bg-[linear-gradient(0deg,transparent_24%,rgba(59,130,246,0.03)_25%,rgba(59,130,246,0.03)_26%,transparent_27%,transparent_74%,rgba(34,197,94,0.03)_75%,rgba(34,197,94,0.03)_76%,transparent_77%,transparent)] bg-[size:50px_50px]"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 to-blue-50/50"></div>
         
-        <div className="container mx-auto px-6 relative z-10 max-w-7xl">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-3 px-6 py-3 bg-gradient-to-r from-blue-50 to-green-50 rounded-full border border-blue-100/50 mb-6">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-green-500 rounded-full animate-pulse"></div>
-              <span className="text-gray-700 font-semibold text-sm uppercase tracking-wider">Company Overview</span>
-            </div>
-            
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight mb-6">
-              <span className="block">Where</span>
-              <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-green-600 bg-clip-text text-transparent">
-                Progress Meets Purpose
-              </span>
-            </h2>
-            
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Transforming industries through sustainable innovation and circular solutions
-            </p>
-          </div>
-
-          {/* Main Content Grid */}
-          <div className="grid grid-cols-1 xl:grid-cols-2 gap-16 items-start">
-            
-            {/* Left Content - Key Information Cards */}
+        <div className="container mx-auto px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            {/* Left Content */}
             <div className="space-y-8">
-              
-              {/* Mission Statement Card */}
-              <div className="bg-white rounded-2xl border border-gray-100 p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Globe className="w-6 h-6 text-white" />
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-2">Our Mission</h3>
-                    <div className="w-12 h-0.5 bg-gradient-to-r from-blue-500 to-green-500"></div>
-                  </div>
+              {/* Title with modern styling */}
+              <div className="space-y-4">
+                <div className="inline-flex items-center gap-3 px-4 py-2 bg-blue-50 rounded-full border border-blue-100">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full animate-pulse"></div>
+                  <span className="text-blue-700 font-medium text-sm">Company Overview</span>
                 </div>
-                <p className="text-gray-700 leading-relaxed text-lg">
+                
+                <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
+                  <span className="text-blue-600">🌍</span> At Adinos,{' '}
+                  <span className="text-transparent bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text">
+                    Progress Meets Purpose
+                  </span>
+                </h2>
+              </div>
+              
+              {/* Content blocks with clean design */}
+              <div className="space-y-6">
+                <p className="text-lg text-gray-700 leading-relaxed border-l-4 border-blue-200 pl-6 py-2">
                   We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
                 </p>
-              </div>
-
-              {/* Innovation Card */}
-              <div className="bg-white rounded-2xl border border-gray-100 p-8 shadow-lg hover:shadow-xl transition-all duration-300 group">
-                <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Recycle className="w-6 h-6 text-white" />
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-2">Circular Innovation</h3>
-                    <div className="w-12 h-0.5 bg-gradient-to-r from-green-500 to-blue-500"></div>
-                  </div>
-                </div>
-                <p className="text-gray-700 leading-relaxed text-lg mb-4">
+                
+                <p className="text-lg text-gray-700 leading-relaxed border-l-4 border-green-200 pl-6 py-2">
                   With a global presence, in-house technical expertise, and our circular initiative — 
-                  <span className="inline-flex items-center gap-1 font-semibold text-green-600 bg-green-50 px-3 py-1 rounded-lg mx-1">
-                    <Recycle className="w-4 h-4" />
-                    Adinos ReLoop
-                  </span> 
-                  — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
+                  <span className="font-semibold text-green-600 bg-green-50 px-2 py-1 rounded"> Adinos ReLoop</span> — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
                 </p>
-              </div>
-
-              {/* Impact Statement */}
-              <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-green-50 rounded-2xl border border-blue-100 p-8 shadow-lg">
-                <div className="text-center">
-                  <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-green-500 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                    <Heart className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Commitment</h3>
+                
+                <div className="bg-gradient-to-r from-blue-50 to-green-50 p-6 rounded-xl border-l-4 border-blue-500">
                   <p className="text-lg font-medium text-gray-800 leading-relaxed">
-                    "Progress matters most when it respects the planet"
+                    Because progress matters most when it respects the planet.
                   </p>
-                  <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-green-500 rounded-full mx-auto mt-4"></div>
+                </div>
+              </div>
+              
+              {/* Stats or highlights */}
+              <div className="grid grid-cols-3 gap-4 pt-6">
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <Globe className="w-6 h-6 text-blue-600" />
+                  </div>
+                  <div className="text-sm text-gray-600">Global Reach</div>
+                </div>
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <Recycle className="w-6 h-6 text-green-600" />
+                  </div>
+                  <div className="text-sm text-gray-600">Circular Solutions</div>
+                </div>
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-2">
+                    <Lightbulb className="w-6 h-6 text-purple-600" />
+                  </div>
+                  <div className="text-sm text-gray-600">Innovation</div>
                 </div>
               </div>
             </div>
             
-            {/* Right Content - Stats & Visual */}
-            <div className="space-y-8">
+            {/* Right Image - Keep as is */}
+            <div className="relative group mt-24">
+              {/* Enhanced floating decorative elements */}
+              <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-full blur-xl animate-float"></div>
+              <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-blue-600/15 to-purple-500/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
               
-              {/* Key Statistics */}
-              <div className="grid grid-cols-2 gap-6">
-                <div className="bg-white rounded-2xl border border-gray-100 p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300 group hover:scale-105">
-                  <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                    <Globe className="w-8 h-8 text-white" />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-900 mb-2">Global Reach</h4>
-                  <p className="text-sm text-gray-600">Worldwide presence with local expertise</p>
+              <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
+              
+              {/* Enhanced image frame with fixed aspect ratio */}
+              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl max-w-lg ml-0 lg:ml-8">
+                <div className="relative w-full aspect-square overflow-hidden rounded-2xl shadow-2xl">
+                  <img 
+                    src="/lovable-uploads/8adb8b8c-c349-402f-8569-6decce8d577e.png"
+                    alt="Adinos comprehensive solutions - from manufacturing to sustainability"
+                    className="absolute inset-0 w-full h-full object-contain object-center transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
+                  />
                 </div>
-                
-                <div className="bg-white rounded-2xl border border-gray-100 p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300 group hover:scale-105">
-                  <div className="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                    <Recycle className="w-8 h-8 text-white" />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-900 mb-2">Circular Solutions</h4>
-                  <p className="text-sm text-gray-600">Sustainable practices at every step</p>
-                </div>
-                
-                <div className="bg-white rounded-2xl border border-gray-100 p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300 group hover:scale-105">
-                  <div className="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                    <Lightbulb className="w-8 h-8 text-white" />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-900 mb-2">Innovation</h4>
-                  <p className="text-sm text-gray-600">Cutting-edge technology & solutions</p>
-                </div>
-                
-                <div className="bg-white rounded-2xl border border-gray-100 p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300 group hover:scale-105">
-                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                    <Users className="w-8 h-8 text-white" />
-                  </div>
-                  <h4 className="text-lg font-bold text-gray-900 mb-2">Partnership</h4>
-                  <p className="text-sm text-gray-600">Collaborative approach to success</p>
-                </div>
-              </div>
-
-              {/* Featured Visual */}
-              <div className="bg-white rounded-2xl border border-gray-100 p-6 shadow-lg">
-                <div className="relative group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 via-purple-400/20 to-green-400/20 rounded-xl blur-xl opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
-                  
-                  <div className="relative bg-gradient-to-br from-gray-50 to-white rounded-xl p-6 border border-gray-100">
-                    <img 
-                      src="/lovable-uploads/8adb8b8c-c349-402f-8569-6decce8d577e.png"
-                      alt="Adinos comprehensive solutions - from manufacturing to sustainability"
-                      className="w-full h-64 object-contain object-center transform group-hover:scale-105 transition-all duration-700 rounded-lg"
-                    />
-                    
-                    {/* Corner accents */}
-                    <div className="absolute top-2 left-2 w-6 h-6 border-l-2 border-t-2 border-blue-400 rounded-tl-lg"></div>
-                    <div className="absolute top-2 right-2 w-6 h-6 border-r-2 border-t-2 border-green-400 rounded-tr-lg"></div>
-                    <div className="absolute bottom-2 left-2 w-6 h-6 border-l-2 border-b-2 border-green-400 rounded-bl-lg"></div>
-                    <div className="absolute bottom-2 right-2 w-6 h-6 border-r-2 border-b-2 border-blue-400 rounded-br-lg"></div>
-                  </div>
-                </div>
-                
-                <div className="text-center mt-6">
-                  <h4 className="text-lg font-semibold text-gray-900 mb-2">Complete Solutions Portfolio</h4>
-                  <p className="text-sm text-gray-600">Comprehensive offerings across all industry segments</p>
-                </div>
+                {/* Corner decorations */}
+                <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-green rounded-tl-lg"></div>
+                <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-blue-600 rounded-tr-lg"></div>
+                <div className="absolute bottom-4 left-4 w-6 h-6 border-l-3 border-b-3 border-blue-600 rounded-bl-lg"></div>
+                <div className="absolute bottom-4 right-4 w-6 h-6 border-r-3 border-b-3 border-adinos-green rounded-br-lg"></div>
               </div>
             </div>
           </div>
