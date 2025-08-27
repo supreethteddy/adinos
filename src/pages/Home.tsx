@@ -569,11 +569,11 @@ const Home = () => {
         </div>
       </section>
 
-      {/* One Roof Section - Minimalistic Design */}
+      {/* One Roof Section - Compact Design */}
       <section 
         id="sourcing"
         data-animate
-        className={`py-20 relative overflow-hidden transition-all duration-1000 delay-300 transform ${
+        className={`py-16 relative overflow-hidden transition-all duration-1000 delay-300 transform ${
           isVisible.sourcing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -582,8 +582,8 @@ const Home = () => {
         
         <div className="container mx-auto px-6 relative z-10">
           {/* Header */}
-          <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4 leading-tight">
               🌐 One Roof. One Partner.
               <br />
               <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-300 bg-clip-text">
@@ -593,64 +593,69 @@ const Home = () => {
           </div>
 
           {/* Main Content Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-            {/* Left - Image */}
-            <div className="relative">
-              <img 
-                src="/lovable-uploads/c4fd013b-4947-4bd2-968b-8d9afc840bdc.png"
-                alt="Global team collaboration - diverse professionals united around the world"
-                className="w-full h-80 lg:h-96 object-cover rounded-2xl shadow-2xl"
-              />
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-center max-w-6xl mx-auto">
+            {/* Left - Image (2 columns) */}
+            <div className="lg:col-span-2">
+              <div className="relative overflow-hidden rounded-xl shadow-lg">
+                <img 
+                  src="/lovable-uploads/c4fd013b-4947-4bd2-968b-8d9afc840bdc.png"
+                  alt="Global team collaboration"
+                  className="w-full h-64 object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+              </div>
             </div>
 
-            {/* Right - Content */}
-            <div className="space-y-8 text-white">
-              <div className="space-y-4">
+            {/* Right - Content (3 columns) */}
+            <div className="lg:col-span-3 space-y-6 text-white">
+              <div className="space-y-3">
                 <p className="text-lg leading-relaxed">
                   Adinos is more than a manufacturer — we're your complete solutions partner.
                 </p>
                 
-                <p className="text-gray-300 leading-relaxed">
-                  We design and produce advanced fuels, lubricants, and specialty chemicals.
-                </p>
-                
-                <p className="text-gray-300 leading-relaxed">
-                  We source and supply petroleum products and high performance additives through a network that spans the globe.
+                <p className="text-gray-300 text-sm leading-relaxed">
+                  We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
                 </p>
               </div>
 
-              <div className="space-y-2">
-                <p className="font-semibold text-lg">Under one roof, you'll find everything you need:</p>
+              <div>
+                <p className="font-semibold mb-4">Under one roof, you'll find everything you need:</p>
+                
+                {/* Solutions with Icons */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div className="flex items-center gap-3 p-3 bg-white/5 rounded-lg border border-white/10">
+                    <div className="w-8 h-8 bg-blue-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Fuel className="w-4 h-4 text-blue-300" />
+                    </div>
+                    <p className="text-gray-200 text-sm">Fuels & Biofuels that cut emissions and drive efficiency.</p>
+                  </div>
+                  
+                  <div className="flex items-center gap-3 p-3 bg-white/5 rounded-lg border border-white/10">
+                    <div className="w-8 h-8 bg-green-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Wrench className="w-4 h-4 text-green-300" />
+                    </div>
+                    <p className="text-gray-200 text-sm">Lubricants & Additives engineered for protection and performance.</p>
+                  </div>
+                  
+                  <div className="flex items-center gap-3 p-3 bg-white/5 rounded-lg border border-white/10">
+                    <div className="w-8 h-8 bg-purple-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Beaker className="w-4 h-4 text-purple-300" />
+                    </div>
+                    <p className="text-gray-200 text-sm">Specialty Chemicals & Petrochemicals powering diverse industries.</p>
+                  </div>
+                  
+                  <div className="flex items-center gap-3 p-3 bg-white/5 rounded-lg border border-white/10">
+                    <div className="w-8 h-8 bg-orange-500/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Globe className="w-4 h-4 text-orange-300" />
+                    </div>
+                    <p className="text-gray-200 text-sm">Global sourcing strength delivering on time, every time.</p>
+                  </div>
+                </div>
               </div>
 
-              {/* Check List */}
-              <div className="space-y-3">
-                <div className="flex items-start gap-3">
-                  <span className="text-adinos-green text-xl">✅</span>
-                  <p className="text-gray-200">Fuels & Biofuels that cut emissions and drive efficiency.</p>
-                </div>
-                
-                <div className="flex items-start gap-3">
-                  <span className="text-adinos-green text-xl">✅</span>
-                  <p className="text-gray-200">Lubricants & Additives engineered for protection and performance.</p>
-                </div>
-                
-                <div className="flex items-start gap-3">
-                  <span className="text-adinos-green text-xl">✅</span>
-                  <p className="text-gray-200">Specialty Chemicals & Petrochemicals powering diverse industries.</p>
-                </div>
-                
-                <div className="flex items-start gap-3">
-                  <span className="text-adinos-green text-xl">✅</span>
-                  <p className="text-gray-200">Global sourcing strength delivering on time, every time.</p>
-                </div>
-              </div>
-
-              <div className="pt-4 space-y-2 text-center lg:text-left">
-                <p className="text-lg font-medium">
-                  Wherever your operations are, whatever your scale —
-                </p>
-                <p className="text-gray-300">
+              <div className="pt-2">
+                <p className="text-gray-300 text-sm text-center lg:text-left">
+                  <span className="font-medium">Wherever your operations are, whatever your scale —</span><br />
                   Adinos delivers with precision, reliability, and a worldwide presence you can trust.
                 </p>
               </div>
