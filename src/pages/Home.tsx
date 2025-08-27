@@ -676,86 +676,86 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Enhanced Sustainability Section */}
+      {/* Sustainability Section - Clean Style */}
       <section 
         id="sustainability"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-400 transform ${
+        className={`py-20 relative overflow-hidden transition-all duration-1000 delay-400 transform ${
           isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-emerald-900"></div>
-        <div className="absolute inset-0 bg-gradient-to-r from-adinos-green/20 via-transparent to-blue-600/20"></div>
+        {/* Clean Background matching other sections */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 to-gray-100"></div>
         
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-20">
-            {/* Enhanced nature-inspired header */}
-            <div className="flex justify-center items-center gap-4 mb-8">
-              <Leaf className="w-8 h-8 text-green-400 animate-float" />
-              <div className="w-16 h-1 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
-              <div className="w-4 h-4 bg-emerald-400 rounded-full animate-pulse"></div>
-              <div className="w-16 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
-              <Recycle className="w-8 h-8 text-teal-400 animate-float" style={{ animationDelay: '1s' }} />
+        <div className="container mx-auto px-6 relative z-10">
+          {/* Header Section */}
+          <div className="space-y-6 mb-12">
+            <div className="flex items-center gap-3">
+              <div className="w-1 h-12 bg-gradient-to-b from-adinos-green to-emerald-600 rounded-full"></div>
+              <div>
+                <p className="text-sm font-semibold text-adinos-green uppercase tracking-wider">Sustainability</p>
+                <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
+                  SUSTAINABILITY AT OUR CORE
+                </h2>
+              </div>
             </div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-transparent bg-gradient-to-r from-white via-green-200 to-emerald-400 bg-clip-text mb-6 leading-tight">
-              SUSTAINABILITY AT OUR CORE
-            </h2>
-            <div className="relative">
-              <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed text-justify">
-                Together with our customers, we drive innovation and responsible practices — building a cleaner, sustainable future.
-              </p>
-              <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-gradient-to-r from-green-400 via-emerald-500 to-teal-500 rounded-full animate-pulse"></div>
-            </div>
+            
+            <p className="text-lg text-gray-600 leading-relaxed max-w-3xl">
+              Together with our customers, we drive innovation and responsible practices — building a cleaner, sustainable future.
+            </p>
           </div>
 
-          {/* Enhanced sustainability points */}
-          <div className="max-w-4xl mx-auto space-y-8">
-            {sustainability.map((item, index) => (
-              <div 
-                key={index}
-                className={`group relative flex items-start gap-6 p-6 bg-gradient-to-r from-white/10 via-white/5 to-transparent backdrop-blur-sm rounded-2xl border border-white/10 hover:border-white/30 transition-all duration-700 animate-[slide-in-up_0.8s_ease-out]`}
-                style={{ animationDelay: `${index * 0.15}s` }}
-              >
-                {/* Enhanced background effects */}
-                <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-20 rounded-2xl transition-opacity duration-500`}></div>
-                
-                <div className="relative z-10 flex items-start gap-6 w-full">
-                  {/* Icon as bullet point */}
-                  <div className="relative flex-shrink-0 mt-1">
-                    <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-full blur-xl opacity-30 group-hover:opacity-60 transition-opacity duration-500`}></div>
-                    <item.icon className="relative w-8 h-8 text-white group-hover:scale-125 transition-all duration-500" />
-                  </div>
-                  
-                  {/* Content */}
-                  <div className="flex-1 text-white">
-                    <h3 className="text-xl font-semibold mb-2 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-green-300 group-hover:bg-clip-text transition-all duration-300">
-                      {item.title}
-                    </h3>
-                    <p className="opacity-90 group-hover:opacity-100 transition-opacity duration-300 leading-relaxed text-left">
-                      {item.description}
-                    </p>
-                  </div>
+          {/* Main Content Grid */}
+          <div className="max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
+              {/* Left - Content */}
+              <div className="space-y-8">
+                {/* Key Points */}
+                <div className="space-y-6">
+                  {sustainability.map((item, index) => (
+                    <div 
+                      key={index}
+                      className="flex items-start gap-4"
+                    >
+                      <div className={`w-10 h-10 bg-gradient-to-r ${item.gradient} rounded-lg flex items-center justify-center flex-shrink-0 mt-1`}>
+                        <item.icon className="w-5 h-5 text-white" />
+                      </div>
+                      <div className="flex-1">
+                        <h3 className="text-lg font-semibold text-gray-900 mb-2">
+                          {item.title}
+                        </h3>
+                        <p className="text-gray-600 leading-relaxed">
+                          {item.description}
+                        </p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Call to Action */}
+                <div className="pt-4">
+                  <Button 
+                    onClick={() => window.location.href = '/sustainability'}
+                    size="lg"
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
+                  >
+                    Discover Our Sustainability Initiatives
+                    <ChevronRight className="ml-2 w-5 h-5" />
+                  </Button>
                 </div>
               </div>
-            ))}
-          </div>
-          
-          <div className="text-center mt-16">
-            {/* Enhanced call to action */}
-            <div className="inline-block relative group">
-              <div className="absolute -inset-4 bg-gradient-to-r from-green-400/30 via-emerald-500/30 to-teal-500/30 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <Button 
-                size="lg" 
-                className="relative group bg-gradient-to-r from-adinos-green via-emerald-600 to-green-600 hover:from-emerald-600 hover:via-adinos-green hover:to-teal-600 text-white px-4 sm:px-8 md:px-12 py-3 sm:py-4 md:py-6 text-sm sm:text-base md:text-lg lg:text-xl font-semibold rounded-full transition-all duration-700 hover:scale-110 hover:shadow-2xl transform hover:rotate-1 overflow-hidden border-2 border-white/20"
-                onClick={() => window.location.href = '/sustainability'}
-              >
-                <span className="absolute inset-0 bg-gradient-to-r from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></span>
-                <span className="relative z-10 flex items-center gap-3">
-                  <Leaf className="w-5 h-5" />
-                  Discover Our Sustainability Initiatives
-                  <ChevronRight className="w-6 h-6 animate-bounce group-hover:translate-x-1 transition-transform duration-300" />
-                </span>
-              </Button>
+              
+              {/* Right - Simple Image */}
+              <div className="relative">
+                <div className="relative overflow-hidden rounded-2xl shadow-xl">
+                  <img 
+                    src="/lovable-uploads/8aec4179-9095-48b3-aebd-265a43605f7b.png"
+                    alt="Sustainability initiatives - environmental care and community support"
+                    className="w-full h-80 object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
