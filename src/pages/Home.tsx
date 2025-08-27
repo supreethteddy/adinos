@@ -338,7 +338,19 @@ const Home = () => {
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 to-blue-50/50"></div>
+        {/* Enhanced Professional Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/70 to-indigo-50/50"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_25%,rgba(59,130,246,0.08),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_75%,rgba(34,197,94,0.06),transparent_50%)]"></div>
+        
+        {/* Subtle Pattern Overlay */}
+        <div className="absolute inset-0 opacity-[0.015]" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23000000' fill-opacity='0.4'%3E%3Cpath d='m0 40 40-40h-40v40zm40 0v-40h-40l40 40z'/%3E%3C/g%3E%3C/svg%3E")`
+        }}></div>
+        
+        {/* Floating Elements */}
+        <div className="absolute top-20 left-10 w-96 h-96 bg-gradient-to-br from-blue-200/20 to-indigo-200/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-10 w-80 h-80 bg-gradient-to-tl from-green-200/20 to-emerald-200/10 rounded-full blur-3xl"></div>
         
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -454,8 +466,19 @@ const Home = () => {
           isVisible.solutions ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Clean Background matching other sections */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 to-gray-100"></div>
+        {/* Professional Tech Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-white via-slate-50/80 to-gray-100/60"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(99,102,241,0.08),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(168,85,247,0.06),transparent_50%)]"></div>
+        
+        {/* Grid Pattern */}
+        <div className="absolute inset-0 opacity-[0.02]" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23000000' fill-opacity='0.4'%3E%3Ccircle cx='30' cy='30' r='1.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
+        }}></div>
+        
+        {/* Dynamic Background Elements */}
+        <div className="absolute top-32 right-20 w-72 h-72 bg-gradient-to-br from-indigo-300/15 to-purple-300/10 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-32 left-20 w-64 h-64 bg-gradient-to-tr from-blue-300/15 to-cyan-300/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
         
         <div className="container mx-auto px-4 relative z-10">
           {/* Compact Header */}
@@ -568,8 +591,19 @@ const Home = () => {
           isVisible.sourcing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Simple Background matching website style */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 to-gray-100"></div>
+        {/* Corporate Professional Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-slate-50/90 to-zinc-50/70"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_40%_20%,rgba(34,197,94,0.08),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_60%_80%,rgba(59,130,246,0.06),transparent_50%)]"></div>
+        
+        {/* Hexagonal Pattern */}
+        <div className="absolute inset-0 opacity-[0.015]" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M28 0l14 14-14 14L14 14 28 0zm14 28l14 14-14 14-14-14 14-14z' fill='%23000000' fill-opacity='0.3'/%3E%3C/svg%3E")`
+        }}></div>
+        
+        {/* Floating Orbs */}
+        <div className="absolute top-40 left-1/4 w-80 h-80 bg-gradient-to-br from-emerald-200/20 to-green-200/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-40 right-1/4 w-96 h-96 bg-gradient-to-tl from-blue-200/15 to-sky-200/10 rounded-full blur-3xl"></div>
         
         <div className="container mx-auto px-6 relative z-10">
           {/* Compact Header */}
@@ -684,10 +718,19 @@ const Home = () => {
           isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Light background with subtle gradient */}
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-blue-50/40 to-green-50/30"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(34,197,94,0.06),transparent_60%)]"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(16,185,129,0.04),transparent_60%)]"></div>
+        {/* Enhanced Sustainability Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-green-50 via-emerald-50/60 to-teal-50/40"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(34,197,94,0.12),transparent_60%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(16,185,129,0.08),transparent_60%)]"></div>
+        
+        {/* Organic Pattern */}
+        <div className="absolute inset-0 opacity-[0.02]" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='50' height='50' viewBox='0 0 50 50' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M25 2.5C38.807 2.5 50 11.193 50 25S38.807 47.5 25 47.5 0 38.807 0 25 11.193 2.5 25 2.5zm0 5C13.954 7.5 5 16.454 5 27.5S13.954 42.5 25 42.5 45 36.046 45 25 36.046 7.5 25 7.5z' fill='%23059669' fill-opacity='0.4'/%3E%3C/svg%3E")`
+        }}></div>
+        
+        {/* Nature-inspired Elements */}
+        <div className="absolute top-16 right-16 w-64 h-64 bg-gradient-to-br from-green-300/20 to-emerald-300/15 rounded-full blur-2xl"></div>
+        <div className="absolute bottom-16 left-16 w-48 h-48 bg-gradient-to-tr from-teal-300/25 to-cyan-300/15 rounded-full blur-2xl"></div>
         
         <div className="container mx-auto px-6 relative z-10">
           {/* Centered Header */}
@@ -814,10 +857,19 @@ const Home = () => {
           isVisible.csr ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Modern Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/30 to-green-50/40"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(59,130,246,0.08),transparent_50%)]"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(34,197,94,0.08),transparent_50%)]"></div>
+        {/* Compassionate CSR Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-indigo-50/40 to-rose-50/30"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_25%,rgba(99,102,241,0.08),transparent_50%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_75%,rgba(236,72,153,0.06),transparent_50%)]"></div>
+        
+        {/* Heart Pattern */}
+        <div className="absolute inset-0 opacity-[0.015]" style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M24 8.5C31.5 2 42 7 42 17c0 10-18 23-18 23S6 27 6 17c0-10 10.5-15 18 8.5z' fill='%23ec4899' fill-opacity='0.3'/%3E%3C/svg%3E")`
+        }}></div>
+        
+        {/* Warm Community Elements */}
+        <div className="absolute top-24 left-12 w-88 h-88 bg-gradient-to-br from-indigo-200/20 to-purple-200/15 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-24 right-12 w-72 h-72 bg-gradient-to-tl from-rose-200/25 to-pink-200/15 rounded-full blur-3xl"></div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-6xl mx-auto">
