@@ -703,34 +703,92 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Compact Feature Grid */}
-          <div className="max-w-4xl mx-auto">
+          {/* Unique Feature Cards */}
+          <div className="max-w-5xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-              {sustainability.map((item, index) => (
-                <div 
-                  key={index}
-                  className="group relative bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-md border border-gray-200/50 hover:shadow-lg hover:border-gray-300/60 transition-all duration-300 transform hover:scale-[1.02]"
-                >
-                  <div className="relative z-10">
-                    {/* Compact Icon Section */}
-                    <div className="mb-4 relative">
-                      <div className={`relative w-12 h-12 bg-gradient-to-r ${item.gradient} rounded-lg flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110`}>
-                        <item.icon className="w-6 h-6 text-white" />
-                      </div>
+              {/* Card 1 - Circular Packaging - Large Featured Card */}
+              <div className="group relative bg-gradient-to-br from-green-50 to-emerald-100/60 rounded-2xl p-8 shadow-lg border-2 border-green-200/50 hover:shadow-xl hover:border-green-300/60 transition-all duration-300 transform hover:scale-[1.02] md:col-span-2">
+                <div className="flex flex-col md:flex-row items-center gap-6">
+                  <div className="relative">
+                    <div className="absolute inset-0 bg-gradient-to-r from-green-400 to-emerald-600 rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
+                    <div className="relative w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-600 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
+                      <Recycle className="w-10 h-10 text-white" />
                     </div>
-                    
-                    {/* Content */}
-                    <div className="space-y-3">
-                      <h3 className="text-lg font-bold text-gray-900 group-hover:text-gray-800 transition-colors duration-300">
-                        {item.title}
+                  </div>
+                  <div className="flex-1 text-center md:text-left">
+                    <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-green-700 transition-colors duration-300">
+                      {sustainability[0].title}
+                    </h3>
+                    <p className="text-gray-700 leading-relaxed">
+                      {sustainability[0].description}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Card 2 - Base Oil Recovery - Icon Top Card */}
+              <div className="group relative bg-white/90 backdrop-blur-sm rounded-xl p-6 shadow-md border border-blue-200/50 hover:shadow-lg hover:border-blue-300/60 transition-all duration-300 transform hover:scale-[1.02] hover:-translate-y-1">
+                <div className="text-center">
+                  <div className="relative mb-4 mx-auto w-fit">
+                    <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-cyan-600 rounded-full blur-lg opacity-20 group-hover:opacity-40 transition-opacity duration-500 scale-125"></div>
+                    <div className="relative w-16 h-16 bg-gradient-to-r from-blue-400 to-cyan-600 rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
+                      <Globe className="w-8 h-8 text-white" />
+                    </div>
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-900 mb-3 group-hover:text-blue-700 transition-colors duration-300">
+                    {sustainability[1].title}
+                  </h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">
+                    {sustainability[1].description}
+                  </p>
+                </div>
+              </div>
+
+              {/* Card 3 - Cleaner Energy - Side Icon Card */}
+              <div className="group relative bg-gradient-to-r from-lime-50 to-green-50 rounded-xl p-6 shadow-md border border-lime-200/50 hover:shadow-lg hover:border-lime-300/60 transition-all duration-300 transform hover:scale-[1.02]">
+                <div className="flex items-start gap-4">
+                  <div className="relative">
+                    <div className="absolute inset-0 bg-gradient-to-r from-green-500 to-lime-600 rounded-lg blur-md opacity-20 group-hover:opacity-40 transition-opacity duration-500"></div>
+                    <div className="relative w-12 h-12 bg-gradient-to-r from-green-500 to-lime-600 rounded-lg flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110 group-hover:-rotate-3">
+                      <Zap className="w-6 h-6 text-white" />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-green-700 transition-colors duration-300">
+                      {sustainability[2].title}
+                    </h3>
+                    <p className="text-sm text-gray-600 leading-relaxed">
+                      {sustainability[2].description}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Card 4 - Innovation - Minimal Card */}
+              <div className="group relative bg-white/70 backdrop-blur-sm rounded-xl p-6 shadow-md border-l-4 border-purple-400 hover:shadow-lg hover:border-l-purple-500 transition-all duration-300 transform hover:scale-[1.02] md:col-span-2">
+                <div className="flex items-center justify-between">
+                  <div className="flex-1">
+                    <div className="flex items-center gap-3 mb-3">
+                      <div className="w-8 h-8 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110">
+                        <Lightbulb className="w-4 h-4 text-white" />
+                      </div>
+                      <h3 className="text-lg font-bold text-gray-900 group-hover:text-purple-700 transition-colors duration-300">
+                        {sustainability[3].title}
                       </h3>
-                      <p className="text-sm text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
-                        {item.description}
-                      </p>
+                    </div>
+                    <p className="text-sm text-gray-600 leading-relaxed pr-4">
+                      {sustainability[3].description}
+                    </p>
+                  </div>
+                  <div className="hidden md:block">
+                    <div className="w-20 h-20 bg-gradient-to-br from-purple-100 to-pink-100 rounded-full flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-purple-200 group-hover:to-pink-200 transition-all duration-300">
+                      <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center opacity-20 group-hover:opacity-30 transition-opacity duration-300">
+                        <Lightbulb className="w-6 h-6 text-purple-600" />
+                      </div>
                     </div>
                   </div>
                 </div>
-              ))}
+              </div>
             </div>
             
             {/* Compact CTA */}
