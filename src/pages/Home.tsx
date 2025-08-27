@@ -569,7 +569,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* One Roof Section - Clean & Minimalistic */}
+      {/* One Roof Section - Inspired Design */}
       <section 
         id="sourcing"
         data-animate
@@ -577,86 +577,137 @@ const Home = () => {
           isVisible.sourcing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Enhanced Background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-blue-50/30 to-white"></div>
+        {/* Dark Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-900"></div>
         
-        {/* Subtle Background Pattern */}
-        <div className="absolute inset-0 opacity-[0.02]">
-          <div className="absolute top-20 left-20 w-40 h-40 border border-blue-300 rounded-full"></div>
-          <div className="absolute top-40 right-32 w-24 h-24 border border-green-300 rounded-full"></div>
-          <div className="absolute bottom-32 left-1/3 w-32 h-32 border border-purple-300 rounded-full"></div>
-          <div className="absolute bottom-20 right-20 w-20 h-20 border border-orange-300 rounded-full"></div>
+        {/* Subtle Pattern Overlay */}
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute inset-0 bg-gradient-to-r from-transparent via-adinos-green/20 to-transparent"></div>
         </div>
         
-        {/* Floating Geometric Elements */}
-        <div className="absolute top-1/4 left-10 w-2 h-2 bg-blue-400/20 rounded-full animate-float"></div>
-        <div className="absolute top-1/3 right-16 w-3 h-3 bg-green-400/20 rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
-        <div className="absolute bottom-1/4 left-1/4 w-2 h-2 bg-purple-400/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
-        <div className="absolute bottom-1/3 right-1/4 w-2 h-2 bg-orange-400/20 rounded-full animate-float" style={{ animationDelay: '3s' }}></div>
-        
         <div className="container mx-auto px-6 relative z-10">
-          {/* Clean Title Section */}
-          <div className="text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="w-8 h-0.5 bg-blue-600 rounded-full"></div>
-              <Globe className="w-6 h-6 text-blue-600" />
-              <div className="w-8 h-0.5 bg-blue-600 rounded-full"></div>
-            </div>
-            
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              One Roof. One Partner. Worldwide Reach.
-            </h2>
-            <div className="w-24 h-1 bg-blue-600 mx-auto rounded-full"></div>
-          </div>
-
-          {/* Clean Content Structure */}
-          <div className="max-w-4xl mx-auto">
-            {/* Main Description */}
-            <div className="text-center mb-12">
-              <p className="text-lg text-gray-700 leading-relaxed max-w-3xl mx-auto">
-                Adinos is more than a manufacturer — we're your complete solutions partner. We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+            {/* Left Content */}
+            <div className="space-y-6">
+              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white leading-tight">
+                One Roof. One Partner.
+                <br />
+                <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-400 bg-clip-text">
+                  Worldwide Reach.
+                </span>
+              </h2>
+              
+              <p className="text-lg text-gray-300 leading-relaxed">
+                Adinos is more than a manufacturer — we're your complete solutions partner.
+              </p>
+              
+              <p className="text-gray-400 leading-relaxed">
+                We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
               </p>
             </div>
-            
-            {/* Solutions Grid */}
-            <div className="text-center mb-8">
-              <h3 className="text-xl font-semibold text-gray-900 mb-8">
-                Under one roof, you'll find everything you need:
-              </h3>
+
+            {/* Right - Globe Visual */}
+            <div className="relative flex justify-center lg:justify-end">
+              <div className="relative w-80 h-80">
+                {/* Central Globe */}
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-48 h-48 rounded-full border-2 border-adinos-green/30 flex items-center justify-center bg-gradient-to-br from-blue-600/20 to-adinos-green/20 backdrop-blur-sm">
+                    <Globe className="w-20 h-20 text-adinos-green animate-pulse" />
+                  </div>
+                </div>
+                
+                {/* Orbiting Elements */}
+                <div className="absolute top-4 left-1/2 transform -translate-x-1/2">
+                  <div className="w-10 h-10 bg-blue-500/80 rounded-full flex items-center justify-center">
+                    <Fuel className="w-5 h-5 text-white" />
+                  </div>
+                </div>
+                
+                <div className="absolute top-1/2 right-4 transform -translate-y-1/2">
+                  <div className="w-10 h-10 bg-green-500/80 rounded-full flex items-center justify-center">
+                    <Wrench className="w-5 h-5 text-white" />
+                  </div>
+                </div>
+                
+                <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
+                  <div className="w-10 h-10 bg-purple-500/80 rounded-full flex items-center justify-center">
+                    <Beaker className="w-5 h-5 text-white" />
+                  </div>
+                </div>
+                
+                <div className="absolute top-1/2 left-4 transform -translate-y-1/2">
+                  <div className="w-10 h-10 bg-orange-500/80 rounded-full flex items-center justify-center">
+                    <Globe className="w-5 h-5 text-white" />
+                  </div>
+                </div>
+                
+                {/* Connection Lines */}
+                <div className="absolute inset-0 pointer-events-none">
+                  <svg className="w-full h-full">
+                    <defs>
+                      <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style={{stopColor: 'rgba(34, 197, 94, 0.3)', stopOpacity: 1}} />
+                        <stop offset="100%" style={{stopColor: 'rgba(34, 197, 94, 0)', stopOpacity: 0}} />
+                      </linearGradient>
+                    </defs>
+                    <line x1="50%" y1="15%" x2="50%" y2="50%" stroke="url(#lineGradient)" strokeWidth="1" />
+                    <line x1="85%" y1="50%" x2="50%" y2="50%" stroke="url(#lineGradient)" strokeWidth="1" />
+                    <line x1="50%" y1="85%" x2="50%" y2="50%" stroke="url(#lineGradient)" strokeWidth="1" />
+                    <line x1="15%" y1="50%" x2="50%" y2="50%" stroke="url(#lineGradient)" strokeWidth="1" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Solutions Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-blue-500/20 rounded-lg flex items-center justify-center">
+                  <Fuel className="w-5 h-5 text-blue-400" />
+                </div>
+                <h4 className="font-semibold text-white">Fuels & Biofuels</h4>
+              </div>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                Cut emissions and drive efficiency with our advanced fuel solutions.
+              </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-blue-200 transition-colors duration-300">
-                  <Fuel className="w-6 h-6 text-blue-600" />
+            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center">
+                  <Wrench className="w-5 h-5 text-green-400" />
                 </div>
-                <h4 className="font-semibold text-gray-900 mb-2">Fuels & Biofuels</h4>
-                <p className="text-gray-600 text-sm">Cut emissions and drive efficiency with our advanced fuel solutions.</p>
+                <h4 className="font-semibold text-white">Lubricants & Additives</h4>
               </div>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                Engineered for protection and performance in demanding conditions.
+              </p>
+            </div>
 
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors duration-300">
-                  <Wrench className="w-6 h-6 text-green-600" />
+            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-purple-500/20 rounded-lg flex items-center justify-center">
+                  <Beaker className="w-5 h-5 text-purple-400" />
                 </div>
-                <h4 className="font-semibold text-gray-900 mb-2">Lubricants & Additives</h4>
-                <p className="text-gray-600 text-sm">Engineered for protection and performance in demanding conditions.</p>
+                <h4 className="font-semibold text-white">Specialty Chemicals</h4>
               </div>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                Petrochemicals and specialty solutions powering diverse industries.
+              </p>
+            </div>
 
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-purple-200 transition-colors duration-300">
-                  <Beaker className="w-6 h-6 text-purple-600" />
+            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 bg-orange-500/20 rounded-lg flex items-center justify-center">
+                  <Globe className="w-5 h-5 text-orange-400" />
                 </div>
-                <h4 className="font-semibold text-gray-900 mb-2">Specialty Chemicals</h4>
-                <p className="text-gray-600 text-sm">Petrochemicals and specialty solutions powering diverse industries.</p>
+                <h4 className="font-semibold text-white">Global Sourcing</h4>
               </div>
-
-              <div className="text-center group">
-                <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange-200 transition-colors duration-300">
-                  <Globe className="w-6 h-6 text-orange-600" />
-                </div>
-                <h4 className="font-semibold text-gray-900 mb-2">Global Sourcing</h4>
-                <p className="text-gray-600 text-sm">Worldwide network delivering on time, every time with reliability.</p>
-              </div>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                Worldwide network delivering on time, every time with reliability.
+              </p>
             </div>
           </div>
         </div>
