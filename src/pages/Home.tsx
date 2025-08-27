@@ -881,14 +881,14 @@ const Home = () => {
                 <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
               </div>
               
-              <h2 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6 leading-tight">
                 <span className="text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text">
                   Jeevanam
                 </span>
               </h2>
               
               <div className="relative">
-                <h3 className="text-xl md:text-2xl text-gray-600 font-medium mb-8">
+                <h3 className="text-xl text-gray-600 leading-relaxed font-light mb-8">
                   Building Communities, Nurturing Lives
                 </h3>
                 <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-full"></div>
@@ -915,13 +915,13 @@ const Home = () => {
                 <div className="absolute -inset-3 bg-gradient-to-r from-slate-200/50 to-blue-200/50 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <div className="relative p-8 bg-gradient-to-r from-white via-slate-50 to-blue-50 rounded-2xl border border-gray-200 shadow-lg">
                   <div className="text-center space-y-6">
-                    <p className="text-lg text-gray-700 leading-relaxed">
+                    <p className="text-gray-700 leading-relaxed">
                       At Adinos, responsibility is not something we speak about — it's something we live quietly every day. Through Jeevanam, we remind ourselves that business is not only about progress, but about humanity.
                     </p>
                     
                     <div className="w-16 h-px bg-gradient-to-r from-transparent via-adinos-green to-transparent mx-auto my-6"></div>
                     
-                    <p className="text-lg text-gray-700 leading-relaxed">
+                    <p className="text-gray-700 leading-relaxed">
                       Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.
                     </p>
                   </div>
@@ -936,8 +936,8 @@ const Home = () => {
                       <Users className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-gray-900 mb-3">Community & Environmental Care</h4>
-                      <p className="text-gray-700 leading-relaxed">
+                      <h4 className="text-lg font-bold text-gray-900 mb-2">Community & Environmental Care</h4>
+                      <p className="text-gray-600 leading-relaxed">
                         Standing beside people in moments of hardship, nurturing green spaces that give life back to the earth, and providing compassionate care where it's needed most.
                       </p>
                     </div>
@@ -950,8 +950,8 @@ const Home = () => {
                       <Heart className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold text-gray-900 mb-3">Dignified Service</h4>
-                      <p className="text-gray-700 leading-relaxed">
+                      <h4 className="text-lg font-bold text-gray-900 mb-2">Dignified Service</h4>
+                      <p className="text-gray-600 leading-relaxed">
                         Honouring those who need support, ensuring dignity in every interaction, and remembering those who leave this world with no one else to remember them.
                       </p>
                     </div>
