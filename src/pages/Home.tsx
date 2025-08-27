@@ -528,7 +528,7 @@ const Home = () => {
                         src={solution.image} 
                         alt={solution.title}
                         className={`w-full h-full transition-transform duration-700 group-hover:scale-110 ${
-                          solution.title === 'Fuel Solutions' ? 'object-cover' : 'object-cover'
+                          solution.title === 'Fuel Solutions' ? 'object-cover scale-90' : 'object-cover'
                         }`}
                         style={
                           solution.title === 'Fuel Solutions' ? { objectPosition: 'center 60%' } :
