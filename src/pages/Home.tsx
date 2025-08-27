@@ -584,11 +584,7 @@ const Home = () => {
           {/* Compact Header */}
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 leading-tight">
-              🌐 One Roof. One Partner.
-              <br />
-              <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text">
-                Worldwide Reach.
-              </span>
+              🌐 One Roof. One Partner. <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text">Worldwide Reach.</span>
             </h2>
           </div>
 
