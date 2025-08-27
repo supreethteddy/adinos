@@ -530,7 +530,10 @@ const Home = () => {
                         className={`w-full h-full transition-transform duration-700 group-hover:scale-110 ${
                           solution.title === 'Fuel Solutions' ? 'object-cover' : 'object-cover'
                         }`}
-                        style={solution.title === 'Fuel Solutions' ? { objectPosition: 'center 60%' } : {}}
+                        style={
+                          solution.title === 'Fuel Solutions' ? { objectPosition: 'center 60%' } :
+                          solution.title === 'Petroleum Products' ? { objectPosition: 'center 70%' } : {}
+                        }
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                       
