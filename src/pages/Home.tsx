@@ -577,7 +577,22 @@ const Home = () => {
           isVisible.sourcing ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="absolute inset-0 bg-gray-50"></div>
+        {/* Enhanced Background */}
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-blue-50/30 to-white"></div>
+        
+        {/* Subtle Background Pattern */}
+        <div className="absolute inset-0 opacity-[0.02]">
+          <div className="absolute top-20 left-20 w-40 h-40 border border-blue-300 rounded-full"></div>
+          <div className="absolute top-40 right-32 w-24 h-24 border border-green-300 rounded-full"></div>
+          <div className="absolute bottom-32 left-1/3 w-32 h-32 border border-purple-300 rounded-full"></div>
+          <div className="absolute bottom-20 right-20 w-20 h-20 border border-orange-300 rounded-full"></div>
+        </div>
+        
+        {/* Floating Geometric Elements */}
+        <div className="absolute top-1/4 left-10 w-2 h-2 bg-blue-400/20 rounded-full animate-float"></div>
+        <div className="absolute top-1/3 right-16 w-3 h-3 bg-green-400/20 rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
+        <div className="absolute bottom-1/4 left-1/4 w-2 h-2 bg-purple-400/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute bottom-1/3 right-1/4 w-2 h-2 bg-orange-400/20 rounded-full animate-float" style={{ animationDelay: '3s' }}></div>
         
         <div className="container mx-auto px-6 relative z-10">
           {/* Clean Title Section */}
@@ -611,32 +626,32 @@ const Home = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
-              <div className="text-center">
-                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="text-center group">
+                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-blue-200 transition-colors duration-300">
                   <Fuel className="w-6 h-6 text-blue-600" />
                 </div>
                 <h4 className="font-semibold text-gray-900 mb-2">Fuels & Biofuels</h4>
                 <p className="text-gray-600 text-sm">Cut emissions and drive efficiency with our advanced fuel solutions.</p>
               </div>
 
-              <div className="text-center">
-                <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="text-center group">
+                <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-green-200 transition-colors duration-300">
                   <Wrench className="w-6 h-6 text-green-600" />
                 </div>
                 <h4 className="font-semibold text-gray-900 mb-2">Lubricants & Additives</h4>
                 <p className="text-gray-600 text-sm">Engineered for protection and performance in demanding conditions.</p>
               </div>
 
-              <div className="text-center">
-                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="text-center group">
+                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-purple-200 transition-colors duration-300">
                   <Beaker className="w-6 h-6 text-purple-600" />
                 </div>
                 <h4 className="font-semibold text-gray-900 mb-2">Specialty Chemicals</h4>
                 <p className="text-gray-600 text-sm">Petrochemicals and specialty solutions powering diverse industries.</p>
               </div>
 
-              <div className="text-center">
-                <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="text-center group">
+                <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange-200 transition-colors duration-300">
                   <Globe className="w-6 h-6 text-orange-600" />
                 </div>
                 <h4 className="font-semibold text-gray-900 mb-2">Global Sourcing</h4>
