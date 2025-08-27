@@ -955,16 +955,6 @@ const Home = () => {
                 </div>
               </div>
 
-              {/* Simple Mission Statement */}
-              <div className="text-center mb-16">
-                <div className="max-w-4xl mx-auto">
-                  <p className="text-lg text-gray-700 text-center leading-relaxed">
-                    Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, 
-                    staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring 
-                    those who leave this world with no one else to remember them.
-                  </p>
-                </div>
-              </div>
 
               {/* Impact Areas - Modern Grid */}
               <div className="text-center mb-12">
