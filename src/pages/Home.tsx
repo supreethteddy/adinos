@@ -265,7 +265,7 @@ const Home = () => {
       textGradient: 'from-black to-gray-900',
       delay: '0.2s',
       link: '/products/lubricant-solutions',
-      image: '/lovable-uploads/8cc0bef9-95c3-4987-9f65-296900a51582.png'
+      image: '/lovable-uploads/07d411d1-c194-4354-ad4d-5db00757fcf9.png'
     },
     {
       icon: Beaker,
@@ -276,7 +276,7 @@ const Home = () => {
       textGradient: 'from-gray-900 to-black',
       delay: '0.4s',
       link: '/products/industrial-chemicals',
-      image: industrialChemicalsImg
+      image: '/lovable-uploads/15255813-9f05-4f07-8077-98743db27e4b.png'
     },
     {
       icon: Droplet,
@@ -287,7 +287,7 @@ const Home = () => {
       textGradient: 'from-gray-900 to-black',
       delay: '0.6s',
       link: '/products/petroleum-products',
-      image: petroleumProductsImg
+      image: '/lovable-uploads/4797c4bd-36e6-4cc8-820c-904d6de73ad3.png'
     },
   ];
 
