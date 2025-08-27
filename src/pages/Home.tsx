@@ -254,7 +254,7 @@ const Home = () => {
       textGradient: 'from-gray-900 to-black',
       delay: '0s',
       link: '/products/fuel-solutions',
-      image: '/lovable-uploads/6e16eac6-d897-407e-aec8-043f30b6843e.png'
+      image: '/lovable-uploads/a2beedfb-0b63-4b59-9c3a-79a843751c09.png'
     },
     {
       icon: Wrench,
@@ -528,9 +528,9 @@ const Home = () => {
                         src={solution.image} 
                         alt={solution.title}
                         className={`w-full h-full transition-transform duration-700 group-hover:scale-110 ${
-                          solution.title === 'Fuel Solutions' ? 'object-cover scale-75' : 'object-cover'
+                          solution.title === 'Fuel Solutions' ? 'object-cover' : 'object-cover'
                         }`}
-                        style={solution.title === 'Fuel Solutions' ? { objectPosition: 'center center' } : {}}
+                        style={solution.title === 'Fuel Solutions' ? { objectPosition: 'center 60%' } : {}}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                       
