@@ -528,7 +528,7 @@ const Home = () => {
                         src={solution.image} 
                         alt={solution.title}
                         className={`w-full h-full transition-transform duration-700 group-hover:scale-110 ${
-                          solution.title === 'Fuel Solutions' ? 'object-cover object-top' : 'object-cover'
+                          solution.title === 'Fuel Solutions' ? 'object-cover object-bottom' : 'object-cover'
                         }`}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
