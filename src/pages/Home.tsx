@@ -254,7 +254,7 @@ const Home = () => {
       textGradient: 'from-gray-900 to-black',
       delay: '0s',
       link: '/products/fuel-solutions',
-      image: '/lovable-uploads/a2beedfb-0b63-4b59-9c3a-79a843751c09.png'
+      image: '/lovable-uploads/6e16eac6-d897-407e-aec8-043f30b6843e.png'
     },
     {
       icon: Wrench,
