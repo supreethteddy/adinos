@@ -7,6 +7,12 @@ import { useNavigate } from 'react-router-dom';
 import useEmblaCarousel from 'embla-carousel-react';
 import Autoplay from 'embla-carousel-autoplay';
 
+// Import solution images
+import fuelSolutionsImg from '@/assets/fuel-solutions.jpg';
+import lubricantSolutionsImg from '@/assets/lubricant-solutions.jpg';
+import industrialChemicalsImg from '@/assets/industrial-chemicals.jpg';
+import petroleumProductsImg from '@/assets/petroleum-products.jpg';
+
 interface VisibilityState {
   intro: boolean;
   solutions: boolean;
@@ -247,7 +253,8 @@ const Home = () => {
       cardGradient: 'from-blue-500/20 via-blue-400/15 to-adinos-green/20',
       textGradient: 'from-gray-900 to-black',
       delay: '0s',
-      link: '/products/fuel-solutions'
+      link: '/products/fuel-solutions',
+      image: fuelSolutionsImg
     },
     {
       icon: Wrench,
@@ -257,7 +264,8 @@ const Home = () => {
       cardGradient: 'from-adinos-green/20 via-emerald-400/15 to-teal-500/20',
       textGradient: 'from-black to-gray-900',
       delay: '0.2s',
-      link: '/products/lubricant-solutions'
+      link: '/products/lubricant-solutions',
+      image: lubricantSolutionsImg
     },
     {
       icon: Beaker,
@@ -267,7 +275,8 @@ const Home = () => {
       cardGradient: 'from-purple-500/20 via-violet-400/15 to-indigo-500/20',
       textGradient: 'from-gray-900 to-black',
       delay: '0.4s',
-      link: '/products/industrial-chemicals'
+      link: '/products/industrial-chemicals',
+      image: industrialChemicalsImg
     },
     {
       icon: Droplet,
@@ -277,7 +286,8 @@ const Home = () => {
       cardGradient: 'from-orange-500/20 via-red-400/15 to-pink-500/20',
       textGradient: 'from-gray-900 to-black',
       delay: '0.6s',
-      link: '/products/petroleum-products'
+      link: '/products/petroleum-products',
+      image: petroleumProductsImg
     },
   ];
 
@@ -512,26 +522,25 @@ const Home = () => {
                     {/* Gradient Top Strip */}
                     <div className={`h-1 bg-gradient-to-r ${solution.gradient}`}></div>
                     
-                    {/* Card Content - Reduced padding */}
-                    <div className="p-6 h-full flex flex-col">
-                      {/* Icon Section - Smaller */}
-                      <div className="relative mb-6">
-                        {/* Background Glow */}
-                        <div className={`absolute inset-0 bg-gradient-to-r ${solution.gradient} rounded-xl blur-xl opacity-20 group-hover:opacity-40 transition-all duration-500 scale-125`}></div>
-                        
-                        {/* Icon Container - Smaller */}
-                        <div className="relative">
-                          <div className={`w-14 h-14 bg-gradient-to-r ${solution.gradient} rounded-xl flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}>
-                            <Icon className="w-7 h-7 text-white group-hover:scale-110 transition-transform duration-300" />
-                          </div>
-                          
-                          {/* Floating Indicator - Smaller */}
-                          <div className="absolute -top-1 -right-1 w-4 h-4 bg-white rounded-full shadow-md border-2 border-gray-100 opacity-0 group-hover:opacity-100 transition-all duration-500 transform scale-75 group-hover:scale-100">
-                            <div className="w-full h-full bg-gradient-to-br from-green-400 to-blue-500 rounded-full animate-pulse"></div>
-                          </div>
+                    {/* Image Section */}
+                    <div className="relative h-48 overflow-hidden">
+                      <img 
+                        src={solution.image} 
+                        alt={solution.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+                      
+                      {/* Icon overlay on image */}
+                      <div className="absolute top-4 left-4">
+                        <div className={`w-12 h-12 bg-gradient-to-r ${solution.gradient} rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300`}>
+                          <Icon className="w-6 h-6 text-white" />
                         </div>
                       </div>
-                      
+                    </div>
+                    
+                    {/* Card Content - Reduced padding */}
+                    <div className="p-6 h-full flex flex-col">
                       {/* Content Section - Compact */}
                       <div className="flex flex-col flex-grow">
                         {/* Title - Smaller */}
