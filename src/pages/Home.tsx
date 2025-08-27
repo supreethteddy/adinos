@@ -937,60 +937,111 @@ const Home = () => {
               </div>
             </div>
             
-            {/* Simplified Content Section */}
-            <div className="max-w-4xl mx-auto mb-16">
-              {/* Philosophy and Mission Combined */}
-              <div className="relative group mb-12">
-                <div className="absolute -inset-3 bg-gradient-to-r from-slate-200/50 to-blue-200/50 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative p-8 bg-gradient-to-r from-white via-slate-50 to-blue-50 rounded-2xl border border-gray-200 shadow-lg">
-                  <div className="text-center space-y-6">
-                    <p className="text-gray-700 leading-relaxed">
-                      At Adinos, responsibility is not something we speak about — it's something we live quietly every day. Through Jeevanam, we remind ourselves that business is not only about progress, but about humanity.
-                    </p>
-                    
-                    <div className="w-16 h-px bg-gradient-to-r from-transparent via-adinos-green to-transparent mx-auto my-6"></div>
-                    
-                    <p className="text-gray-700 leading-relaxed">
-                      Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.
-                    </p>
-                  </div>
+            {/* Redesigned Content Section */}
+            <div className="max-w-6xl mx-auto mb-16">
+              {/* Main Philosophy - Hero Style */}
+              <div className="text-center mb-16">
+                <div className="max-w-4xl mx-auto">
+                  <blockquote className="text-2xl md:text-3xl font-light text-gray-800 leading-relaxed italic mb-8">
+                    "At Adinos, responsibility is not something we speak about — 
+                    <span className="font-medium text-transparent bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text"> it's something we live quietly every day.</span>"
+                  </blockquote>
+                  
+                  <div className="w-24 h-1 bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 mx-auto mb-8 rounded-full"></div>
+                  
+                  <p className="text-xl text-gray-600 leading-relaxed">
+                    Through Jeevanam, we remind ourselves that business is not only about progress, but about humanity.
+                  </p>
                 </div>
               </div>
 
-              {/* Core Impact Areas */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="group relative bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 hover:border-gray-200 transition-all duration-700 transform hover:scale-105">
-                  <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center flex-shrink-0">
-                      <Users className="w-6 h-6 text-white" />
+              {/* Mission Statement - Card Layout */}
+              <div className="relative mb-16">
+                <div className="absolute inset-0 bg-gradient-to-r from-indigo-100/50 via-purple-100/30 to-pink-100/50 rounded-3xl blur-xl"></div>
+                <div className="relative bg-white/80 backdrop-blur-sm border border-gray-200 rounded-3xl p-8 md:p-12 shadow-xl">
+                  <div className="flex items-center justify-center mb-8">
+                    <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center shadow-lg">
+                      <Heart className="w-8 h-8 text-white" />
                     </div>
-                    <div>
-                      <h4 className="text-lg font-bold mb-2">
+                  </div>
+                  
+                  <h3 className="text-2xl md:text-3xl font-bold text-center mb-8">
+                    <span className="bg-gradient-to-r from-purple-600 via-pink-600 to-indigo-600 bg-clip-text text-transparent">
+                      Our Promise to Humanity
+                    </span>
+                  </h3>
+                  
+                  <p className="text-lg text-gray-700 text-center leading-relaxed max-w-4xl mx-auto">
+                    Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, 
+                    staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring 
+                    those who leave this world with no one else to remember them.
+                  </p>
+                </div>
+              </div>
+
+              {/* Impact Areas - Modern Grid */}
+              <div className="text-center mb-12">
+                <h3 className="text-2xl font-bold mb-4">
+                  <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
+                    Where We Make a Difference
+                  </span>
+                </h3>
+                <p className="text-gray-600 max-w-2xl mx-auto">
+                  Every action we take through Jeevanam reflects our commitment to compassionate service and environmental stewardship.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                {/* Community Care */}
+                <div className="group relative">
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-indigo-500/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative bg-white border border-blue-100 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:border-blue-200">
+                    <div className="flex flex-col items-center text-center">
+                      <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        <Users className="w-8 h-8 text-white" />
+                      </div>
+                      
+                      <h4 className="text-xl font-bold mb-4">
                         <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
                           Community & Environmental Care
                         </span>
                       </h4>
+                      
                       <p className="text-gray-600 leading-relaxed">
-                        Standing beside people in moments of hardship, nurturing green spaces that give life back to the earth, and providing compassionate care where it's needed most.
+                        Standing beside people in moments of hardship, nurturing green spaces that give life back to the earth, 
+                        and providing compassionate care where it's needed most.
                       </p>
+                      
+                      <div className="mt-6 w-full h-1 bg-gradient-to-r from-blue-200 to-indigo-200 rounded-full">
+                        <div className="h-full bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full w-0 group-hover:w-full transition-all duration-1000"></div>
+                      </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="group relative bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 hover:border-gray-200 transition-all duration-700 transform hover:scale-105">
-                  <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-600 rounded-xl flex items-center justify-center flex-shrink-0">
-                      <Heart className="w-6 h-6 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="text-lg font-bold mb-2">
-                        <span className="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+                {/* Dignified Service */}
+                <div className="group relative">
+                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-400/20 to-green-500/20 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="relative bg-white border border-emerald-100 rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:border-emerald-200">
+                    <div className="flex flex-col items-center text-center">
+                      <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-green-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        <Leaf className="w-8 h-8 text-white" />
+                      </div>
+                      
+                      <h4 className="text-xl font-bold mb-4">
+                        <span className="bg-gradient-to-r from-emerald-600 to-green-600 bg-clip-text text-transparent">
                           Dignified Service
                         </span>
                       </h4>
+                      
                       <p className="text-gray-600 leading-relaxed">
-                        Honouring those who need support, ensuring dignity in every interaction, and remembering those who leave this world with no one else to remember them.
+                        Honouring those who need support, ensuring dignity in every interaction, and remembering 
+                        those who leave this world with no one else to remember them.
                       </p>
+                      
+                      <div className="mt-6 w-full h-1 bg-gradient-to-r from-emerald-200 to-green-200 rounded-full">
+                        <div className="h-full bg-gradient-to-r from-emerald-500 to-green-600 rounded-full w-0 group-hover:w-full transition-all duration-1000"></div>
+                      </div>
                     </div>
                   </div>
                 </div>
