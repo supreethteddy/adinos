@@ -908,109 +908,56 @@ const Home = () => {
               </div>
             </div>
             
-            {/* Content Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
-              {/* Mission Statement */}
-              <div className="space-y-6">
-                <div className="relative group">
-                  <div className="absolute -inset-2 bg-gradient-to-r from-adinos-navy/10 to-adinos-green/10 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <div className="relative p-8 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-100 shadow-lg group-hover:shadow-xl transition-all duration-300">
-                    <div className="flex items-start gap-4 mb-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-adinos-navy to-adinos-green rounded-xl flex items-center justify-center flex-shrink-0">
-                        <Users className="w-6 h-6 text-white" />
-                      </div>
-                      <div>
-                        <h4 className="text-xl font-bold text-gray-900 mb-2">Our Philosophy</h4>
-                        <p className="text-gray-700 leading-relaxed">
-                          At Adinos, responsibility is not something we speak about — it's something we live quietly every day.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Core Values */}
-              <div className="space-y-6">
-                <div className="relative group">
-                  <div className="absolute -inset-2 bg-gradient-to-r from-adinos-green/10 to-blue-600/10 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <div className="relative p-8 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-100 shadow-lg group-hover:shadow-xl transition-all duration-300">
-                    <div className="flex items-start gap-4 mb-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-adinos-green to-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">
-                        <Globe className="w-6 h-6 text-white" />
-                      </div>
-                      <div>
-                        <h4 className="text-xl font-bold text-gray-900 mb-2">Our Commitment</h4>
-                        <p className="text-gray-700 leading-relaxed">
-                          Through Jeevanam, we remind ourselves every day that business is not only about progress, but about humanity.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Mission Description */}
-            <div className="relative group mb-16">
-              <div className="absolute -inset-3 bg-gradient-to-r from-slate-200/50 to-blue-200/50 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="relative p-8 bg-gradient-to-r from-white via-slate-50 to-blue-50 rounded-2xl border border-gray-200 shadow-lg">
-                <p className="text-lg text-gray-700 leading-relaxed text-center max-w-4xl mx-auto">
-                  Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.
-                </p>
-              </div>
-            </div>
-
-            {/* Impact Areas */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {[
-                { 
-                  icon: Users, 
-                  title: 'Community Support', 
-                  desc: 'Standing beside people in moments of hardship and providing compassionate care where it\'s needed most.',
-                  gradient: 'from-blue-500 to-indigo-600',
-                  bgGradient: 'from-blue-50 to-indigo-50'
-                },
-                { 
-                  icon: Leaf, 
-                  title: 'Environmental Care', 
-                  desc: 'Nurturing green spaces and supporting environmental initiatives that give life back to the earth.',
-                  gradient: 'from-green-500 to-emerald-600',
-                  bgGradient: 'from-green-50 to-emerald-50'
-                },
-                { 
-                  icon: Globe, 
-                  title: 'Dignified Service', 
-                  desc: 'Honouring those who need support and ensuring dignity in every interaction and service we provide.',
-                  gradient: 'from-purple-500 to-violet-600',
-                  bgGradient: 'from-purple-50 to-violet-50'
-                }
-              ].map((item, index) => (
-                <div 
-                  key={index}
-                  className={`group relative bg-gradient-to-br ${item.bgGradient} rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 hover:border-gray-200 transition-all duration-700 transform hover:scale-105 hover:-translate-y-2 animate-[slide-in-up_0.8s_ease-out]`}
-                  style={{ animationDelay: `${index * 0.2}s` }}
-                >
-                  <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} opacity-0 group-hover:opacity-5 rounded-2xl transition-opacity duration-500`}></div>
-                  
-                  <div className="relative z-10">
-                    <div className="relative mb-6">
-                      <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500`}></div>
-                      <div className={`relative w-16 h-16 bg-gradient-to-r ${item.gradient} rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}>
-                        <item.icon className="w-8 h-8 text-white" />
-                      </div>
-                    </div>
+            {/* Simplified Content Section */}
+            <div className="max-w-4xl mx-auto mb-16">
+              {/* Philosophy and Mission Combined */}
+              <div className="relative group mb-12">
+                <div className="absolute -inset-3 bg-gradient-to-r from-slate-200/50 to-blue-200/50 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="relative p-8 bg-gradient-to-r from-white via-slate-50 to-blue-50 rounded-2xl border border-gray-200 shadow-lg">
+                  <div className="text-center space-y-6">
+                    <p className="text-lg text-gray-700 leading-relaxed">
+                      At Adinos, responsibility is not something we speak about — it's something we live quietly every day. Through Jeevanam, we remind ourselves that business is not only about progress, but about humanity.
+                    </p>
                     
-                    <h3 className="text-xl font-bold text-gray-900 mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-gray-900 group-hover:to-gray-700 group-hover:bg-clip-text transition-all duration-300">
-                      {item.title}
-                    </h3>
+                    <div className="w-16 h-px bg-gradient-to-r from-transparent via-adinos-green to-transparent mx-auto my-6"></div>
                     
-                    <p className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300 leading-relaxed">
-                      {item.desc}
+                    <p className="text-lg text-gray-700 leading-relaxed">
+                      Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring those who leave this world with no one else to remember them.
                     </p>
                   </div>
                 </div>
-              ))}
+              </div>
+
+              {/* Core Impact Areas */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="group relative bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 hover:border-gray-200 transition-all duration-700 transform hover:scale-105">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <Users className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-bold text-gray-900 mb-3">Community & Environmental Care</h4>
+                      <p className="text-gray-700 leading-relaxed">
+                        Standing beside people in moments of hardship, nurturing green spaces that give life back to the earth, and providing compassionate care where it's needed most.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="group relative bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8 shadow-lg hover:shadow-2xl border border-gray-100 hover:border-gray-200 transition-all duration-700 transform hover:scale-105">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <Heart className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-bold text-gray-900 mb-3">Dignified Service</h4>
+                      <p className="text-gray-700 leading-relaxed">
+                        Honouring those who need support, ensuring dignity in every interaction, and remembering those who leave this world with no one else to remember them.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
