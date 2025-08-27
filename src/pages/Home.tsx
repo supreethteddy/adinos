@@ -955,81 +955,14 @@ const Home = () => {
                 </div>
               </div>
 
-              {/* Our Promise - Redesigned with Multiple Focus Areas */}
-              <div className="relative mb-16">
-                <div className="absolute inset-0 bg-gradient-to-r from-indigo-100/50 via-purple-100/30 to-pink-100/50 rounded-3xl blur-xl"></div>
-                <div className="relative bg-white/80 backdrop-blur-sm border border-gray-200 rounded-3xl p-8 md:p-12 shadow-xl">
-                  <div className="text-center mb-12">
-                    <div className="flex items-center justify-center mb-8">
-                      <div className="w-20 h-20 bg-gradient-to-r from-purple-500 to-pink-500 rounded-3xl flex items-center justify-center shadow-lg">
-                        <Heart className="w-10 h-10 text-white" />
-                      </div>
-                    </div>
-                    
-                    <h3 className="text-2xl md:text-3xl font-bold mb-6">
-                      <span className="bg-gradient-to-r from-purple-600 via-pink-600 to-indigo-600 bg-clip-text text-transparent">
-                        Our Promise to Humanity
-                      </span>
-                    </h3>
-                    
-                    <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto mb-12">
-                      Jeevanam is our commitment to being present where presence matters most. Through quiet action and unwavering compassion, we stand as guardians of life in all its forms.
-                    </p>
-                  </div>
-
-                  {/* Promise Areas Grid */}
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    {/* Human Compassion */}
-                    <div className="group text-center p-6 rounded-2xl bg-gradient-to-br from-rose-50 to-pink-50 border border-rose-100 hover:border-rose-200 transition-all duration-300 hover:shadow-lg">
-                      <div className="w-12 h-12 bg-gradient-to-r from-rose-400 to-pink-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                        <Users className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-gray-900 mb-2">Human Care</h4>
-                      <p className="text-sm text-gray-600 leading-relaxed">
-                        Standing beside people in moments of hardship and vulnerability
-                      </p>
-                    </div>
-
-                    {/* Animal Welfare */}
-                    <div className="group text-center p-6 rounded-2xl bg-gradient-to-br from-emerald-50 to-green-50 border border-emerald-100 hover:border-emerald-200 transition-all duration-300 hover:shadow-lg">
-                      <div className="w-12 h-12 bg-gradient-to-r from-emerald-400 to-green-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                        <Heart className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-gray-900 mb-2">Animal Welfare</h4>
-                      <p className="text-sm text-gray-600 leading-relaxed">
-                        Staying close to animals in distress and providing sanctuary
-                      </p>
-                    </div>
-
-                    {/* Environmental Stewardship */}
-                    <div className="group text-center p-6 rounded-2xl bg-gradient-to-br from-teal-50 to-cyan-50 border border-teal-100 hover:border-teal-200 transition-all duration-300 hover:shadow-lg">
-                      <div className="w-12 h-12 bg-gradient-to-r from-teal-400 to-cyan-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                        <Leaf className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-gray-900 mb-2">Earth Care</h4>
-                      <p className="text-sm text-gray-600 leading-relaxed">
-                        Nurturing green spaces that give life back to our planet
-                      </p>
-                    </div>
-
-                    {/* Legacy & Memory */}
-                    <div className="group text-center p-6 rounded-2xl bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-100 hover:border-indigo-200 transition-all duration-300 hover:shadow-lg">
-                      <div className="w-12 h-12 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                        <Lightbulb className="w-6 h-6 text-white" />
-                      </div>
-                      <h4 className="font-bold text-gray-900 mb-2">Dignified Memory</h4>
-                      <p className="text-sm text-gray-600 leading-relaxed">
-                        Honoring those who leave this world with compassionate remembrance
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Bottom Quote */}
-                  <div className="text-center mt-12 pt-8 border-t border-gray-200">
-                    <p className="text-lg font-medium text-gray-700 italic">
-                      "Every act of kindness creates ripples that extend far beyond what we can see."
-                    </p>
-                  </div>
+              {/* Simple Mission Statement */}
+              <div className="text-center mb-16">
+                <div className="max-w-4xl mx-auto">
+                  <p className="text-lg text-gray-700 text-center leading-relaxed">
+                    Jeevanam is our way of being present where presence matters most: standing beside people in moments of hardship, 
+                    staying close to animals in distress, nurturing green spaces that give life back to the earth, and honouring 
+                    those who leave this world with no one else to remember them.
+                  </p>
                 </div>
               </div>
 
