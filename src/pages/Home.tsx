@@ -407,12 +407,12 @@ const Home = () => {
                 {/* Call to Action */}
                 <div className="pt-4">
                   <Button 
-                    onClick={() => navigate('/our-solutions')}
-                    variant="default"
-                    className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3"
+                    onClick={() => navigate('/products')}
+                    size="lg"
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
                   >
                     Explore Our Solutions
-                    <ChevronRight className="ml-2 w-4 h-4" />
+                    <ChevronRight className="ml-2 w-5 h-5" />
                   </Button>
                 </div>
               </div>
