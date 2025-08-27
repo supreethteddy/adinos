@@ -265,7 +265,7 @@ const Home = () => {
       textGradient: 'from-black to-gray-900',
       delay: '0.2s',
       link: '/products/lubricant-solutions',
-      image: lubricantSolutionsImg
+      image: '/lovable-uploads/8cc0bef9-95c3-4987-9f65-296900a51582.png'
     },
     {
       icon: Beaker,
