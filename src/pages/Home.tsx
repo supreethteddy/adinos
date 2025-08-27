@@ -943,8 +943,8 @@ const Home = () => {
               <div className="text-center mb-16">
                 <div className="max-w-4xl mx-auto">
                   <blockquote className="text-2xl md:text-3xl font-light text-gray-800 leading-relaxed italic mb-8">
-                    "At Adinos, responsibility is not something we speak about — 
-                    <span className="font-medium text-transparent bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text"> it's something we live quietly every day.</span>"
+                    "At Adinos, responsibility is not something we speak about — <br />
+                    <span className="font-medium text-transparent bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text">it's something we live quietly every day.</span>"
                   </blockquote>
                   
                   <div className="w-24 h-1 bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 mx-auto mb-8 rounded-full"></div>
