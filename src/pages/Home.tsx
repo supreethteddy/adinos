@@ -589,19 +589,19 @@ const Home = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
             {/* Left Content */}
             <div className="space-y-6">
-              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white leading-tight">
+              <h2 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-white leading-tight drop-shadow-lg">
                 One Roof. One Partner.
                 <br />
-                <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-400 bg-clip-text">
+                <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-300 bg-clip-text drop-shadow-lg">
                   Worldwide Reach.
                 </span>
               </h2>
               
-              <p className="text-lg text-gray-300 leading-relaxed">
+              <p className="text-lg text-white leading-relaxed drop-shadow-md">
                 Adinos is more than a manufacturer — we're your complete solutions partner.
               </p>
               
-              <p className="text-gray-400 leading-relaxed">
+              <p className="text-gray-200 leading-relaxed drop-shadow-md">
                 We design and produce advanced fuels, lubricants, and specialty chemicals. We source and supply petroleum products and high performance additives through a network that spans the globe.
               </p>
             </div>
@@ -662,50 +662,50 @@ const Home = () => {
 
           {/* Solutions Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+            <div className="bg-white/15 backdrop-blur-sm border border-white/30 rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group shadow-lg">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-blue-500/20 rounded-lg flex items-center justify-center">
-                  <Fuel className="w-5 h-5 text-blue-400" />
+                <div className="w-10 h-10 bg-blue-500/30 rounded-lg flex items-center justify-center">
+                  <Fuel className="w-5 h-5 text-blue-300" />
                 </div>
-                <h4 className="font-semibold text-white">Fuels & Biofuels</h4>
+                <h4 className="font-semibold text-white drop-shadow-md">Fuels & Biofuels</h4>
               </div>
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-100 text-sm leading-relaxed drop-shadow-sm">
                 Cut emissions and drive efficiency with our advanced fuel solutions.
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+            <div className="bg-white/15 backdrop-blur-sm border border-white/30 rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group shadow-lg">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center">
-                  <Wrench className="w-5 h-5 text-green-400" />
+                <div className="w-10 h-10 bg-green-500/30 rounded-lg flex items-center justify-center">
+                  <Wrench className="w-5 h-5 text-green-300" />
                 </div>
-                <h4 className="font-semibold text-white">Lubricants & Additives</h4>
+                <h4 className="font-semibold text-white drop-shadow-md">Lubricants & Additives</h4>
               </div>
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-100 text-sm leading-relaxed drop-shadow-sm">
                 Engineered for protection and performance in demanding conditions.
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+            <div className="bg-white/15 backdrop-blur-sm border border-white/30 rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group shadow-lg">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-purple-500/20 rounded-lg flex items-center justify-center">
-                  <Beaker className="w-5 h-5 text-purple-400" />
+                <div className="w-10 h-10 bg-purple-500/30 rounded-lg flex items-center justify-center">
+                  <Beaker className="w-5 h-5 text-purple-300" />
                 </div>
-                <h4 className="font-semibold text-white">Specialty Chemicals</h4>
+                <h4 className="font-semibold text-white drop-shadow-md">Specialty Chemicals</h4>
               </div>
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-100 text-sm leading-relaxed drop-shadow-sm">
                 Petrochemicals and specialty solutions powering diverse industries.
               </p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white/15 transition-all duration-300 group">
+            <div className="bg-white/15 backdrop-blur-sm border border-white/30 rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group shadow-lg">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-orange-500/20 rounded-lg flex items-center justify-center">
-                  <Globe className="w-5 h-5 text-orange-400" />
+                <div className="w-10 h-10 bg-orange-500/30 rounded-lg flex items-center justify-center">
+                  <Globe className="w-5 h-5 text-orange-300" />
                 </div>
-                <h4 className="font-semibold text-white">Global Sourcing</h4>
+                <h4 className="font-semibold text-white drop-shadow-md">Global Sourcing</h4>
               </div>
-              <p className="text-gray-300 text-sm leading-relaxed">
+              <p className="text-gray-100 text-sm leading-relaxed drop-shadow-sm">
                 Worldwide network delivering on time, every time with reliability.
               </p>
             </div>
