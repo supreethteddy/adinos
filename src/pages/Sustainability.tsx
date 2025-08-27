@@ -102,39 +102,38 @@ const Sustainability = () => {
           />
         </div>
         
-        {/* Content Card - Smaller and Animated */}
-        <div className="relative h-screen flex items-center justify-start z-10">
+        {/* Gradient overlay for text readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+        
+        {/* Content */}
+        <div className="relative h-screen flex items-center z-10">
           <div className="container mx-auto px-4">
-            <div className="flex justify-start">
-              <div className="max-w-xl w-full animate-slide-in-right">
-                <Card className="bg-adinos-navy/10 backdrop-blur-sm border border-white/20 shadow-xl transform hover:scale-105 transition-all duration-500 animate-fade-in">
-                  <CardContent className="p-6 lg:p-8">
-                    <div className="inline-flex items-center gap-2 bg-adinos-green/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-adinos-green/40 mb-4">
-                      <Leaf className="w-4 h-4 text-adinos-green animate-pulse" />
-                      <span className="text-xs font-medium text-adinos-green">Sustainability</span>
-                    </div>
-                    
-                    <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 leading-tight">
-                      <span className="text-white font-extrabold animate-fade-in" style={{textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)'}}>
-                        Progress with Purpose
-                      </span>
-                    </h1>
-                    
-                    <h2 className="text-sm sm:text-base md:text-lg mb-4 text-white font-semibold" style={{textShadow: '1px 1px 3px rgba(0,0,0,0.9), 0 0 6px rgba(0,0,0,0.7)'}}>
-                      Advancing Industry, Honoring Earth
-                    </h2>
-                    
-                    <p className="text-sm sm:text-base leading-relaxed mb-6 text-white font-medium bg-black/40 backdrop-blur-md rounded-lg p-4 border border-white/20" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.8)'}}>
-                      At Adinos, we create lasting impact through sustainable fuel and chemical solutions, 
-                      driving circularity and clean energy innovation.
-                    </p>
-                    
-                    <Button className="bg-gradient-to-r from-adinos-green to-emerald-500 hover:from-emerald-500 hover:to-adinos-green text-white px-6 py-2.5 text-sm font-medium rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl shadow-lg group border border-white/20">
-                      Learn More
-                      <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-300" />
-                    </Button>
-                  </CardContent>
-                </Card>
+            <div className="max-w-4xl">
+              <div className="mb-8">
+                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
+                  <Leaf className="w-5 h-5 text-adinos-green" />
+                  <span className="text-sm font-medium text-white">Sustainability</span>
+                </div>
+                
+                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
+                  <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
+                    Progress with
+                  </span>
+                  <br />
+                  <span className="bg-gradient-to-r from-adinos-green to-cyan-400 bg-clip-text text-transparent">
+                    Purpose
+                  </span>
+                </h1>
+                
+                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
+                  Advancing Industry, Honoring Earth
+                </h2>
+                
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
+                  At Adinos, we create lasting impact through sustainable fuel and chemical solutions, 
+                  driving circularity and clean energy innovation for a better tomorrow.
+                </p>
+                
               </div>
             </div>
           </div>
