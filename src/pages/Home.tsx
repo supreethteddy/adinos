@@ -712,7 +712,7 @@ const Home = () => {
                   <div className="relative">
                     <div className="absolute inset-0 bg-gradient-to-r from-green-400 to-emerald-600 rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
                     <div className="relative w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-600 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
-                      <Heart className="w-10 h-10 text-white" />
+                      <Recycle className="w-10 h-10 text-white" />
                     </div>
                   </div>
                   <div className="flex-1 text-center md:text-left">
