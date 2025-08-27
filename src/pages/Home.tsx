@@ -596,13 +596,13 @@ const Home = () => {
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 items-center max-w-6xl mx-auto">
             {/* Left - Image (2 columns) */}
             <div className="lg:col-span-2">
-              <div className="relative overflow-hidden rounded-xl shadow-lg">
+              <div className="relative h-64 overflow-hidden">
                 <img 
                   src="/lovable-uploads/c4fd013b-4947-4bd2-968b-8d9afc840bdc.png"
                   alt="Global team collaboration"
-                  className="w-full h-64 object-cover"
+                  className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-black/30 to-transparent"></div>
               </div>
             </div>
 
