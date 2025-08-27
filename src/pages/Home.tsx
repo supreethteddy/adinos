@@ -485,8 +485,10 @@ const Home = () => {
         <div className="container mx-auto px-4 relative z-10">
           {/* Compact Header */}
           <div className="text-center mb-12 relative">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 leading-tight">
-              Solutions Driving the Future
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4 leading-tight">
+              <span className="bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-500 bg-clip-text text-transparent">
+                Solutions Driving the Future
+              </span>
             </h2>
             
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
@@ -610,8 +612,13 @@ const Home = () => {
         <div className="container mx-auto px-6 relative z-10">
           {/* Compact Header */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 leading-tight">
-              🌐 One Roof. One Partner. <span className="text-transparent bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text">Worldwide Reach.</span>
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4 leading-tight">
+              <span className="bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 bg-clip-text text-transparent">
+                🌐 One Roof. One Partner.
+              </span>{" "}
+              <span className="bg-gradient-to-r from-adinos-green via-emerald-500 to-teal-500 bg-clip-text text-transparent">
+                Worldwide Reach.
+              </span>
             </h2>
           </div>
 
@@ -1026,7 +1033,7 @@ const Home = () => {
                 <div className="relative z-10 p-8">
                   <div className="relative inline-block mb-6">
                     <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-500 rounded-full blur-2xl opacity-30 animate-pulse"></div>
-                    <Fuel className="relative w-16 h-16 mx-auto text-adinos-green animate-bounce" />
+                    <Lightbulb className="relative w-16 h-16 mx-auto text-adinos-green animate-bounce" />
                   </div>
                   
                   <h2 className="text-5xl md:text-7xl font-bold mb-8 leading-tight drop-shadow-2xl">
