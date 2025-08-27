@@ -676,112 +676,73 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Sustainability Section - Dark Contrast Design */}
+      {/* Sustainability Section - Compact Light Design */}
       <section 
         id="sustainability"
         data-animate
-        className={`py-24 relative overflow-hidden transition-all duration-1000 delay-400 transform ${
+        className={`py-16 relative overflow-hidden transition-all duration-1000 delay-400 transform ${
           isVisible.sustainability ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Dark contrast background with green accents */}
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(34,197,94,0.15),transparent_60%)]"></div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(16,185,129,0.1),transparent_60%)]"></div>
-        
-        {/* Animated particles */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-adinos-green rounded-full animate-pulse opacity-60"></div>
-          <div className="absolute top-3/4 right-1/3 w-1 h-1 bg-emerald-400 rounded-full animate-ping opacity-40"></div>
-          <div className="absolute top-1/2 right-1/4 w-3 h-3 bg-green-400/30 rounded-full animate-pulse" style={{ animationDelay: '1s' }}></div>
-        </div>
+        {/* Light background with subtle gradient */}
+        <div className="absolute inset-0 bg-gradient-to-br from-gray-50 via-blue-50/40 to-green-50/30"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(34,197,94,0.06),transparent_60%)]"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(16,185,129,0.04),transparent_60%)]"></div>
         
         <div className="container mx-auto px-6 relative z-10">
-          {/* Header with left alignment */}
-          <div className="max-w-6xl mx-auto mb-20">
-            <div className="flex items-start gap-6 mb-12">
-              <div className="flex items-center gap-3">
-                <div className="w-1 h-16 bg-gradient-to-b from-adinos-green to-emerald-400 rounded-full"></div>
-                <div className="text-left">
-                  <p className="text-sm font-semibold text-adinos-green uppercase tracking-wider mb-2">Our Mission</p>
-                  <h2 className="text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">
-                    SUSTAINABILITY AT OUR CORE
-                  </h2>
-                  <p className="text-xl text-gray-300 leading-relaxed max-w-3xl">
-                    Together with our customers, we drive innovation and responsible practices — building a cleaner, sustainable future.
-                  </p>
-                </div>
-              </div>
+          {/* Centered Header */}
+          <div className="text-center mb-12 max-w-4xl mx-auto">
+            <div className="space-y-4 mb-8">
+              <p className="text-sm font-semibold text-adinos-green uppercase tracking-wider">Our Mission</p>
+              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
+                SUSTAINABILITY AT OUR CORE
+              </h2>
+              <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
+                Together with our customers, we drive innovation and responsible practices — building a cleaner, sustainable future.
+              </p>
             </div>
+          </div>
 
-            {/* Feature Showcase - Horizontal Layout */}
-            <div className="space-y-16">
+          {/* Compact Feature Grid */}
+          <div className="max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
               {sustainability.map((item, index) => (
                 <div 
                   key={index}
-                  className={`flex flex-col lg:flex-row items-center gap-12 ${
-                    index % 2 === 1 ? 'lg:flex-row-reverse' : ''
-                  }`}
+                  className="group relative bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-md border border-gray-200/50 hover:shadow-lg hover:border-gray-300/60 transition-all duration-300 transform hover:scale-[1.02]"
                 >
-                  {/* Icon & Visual Side */}
-                  <div className="flex-shrink-0 lg:w-1/3">
-                    <div className="relative group">
-                      {/* Large icon container */}
-                      <div className="relative">
-                        <div className={`absolute inset-0 bg-gradient-to-r ${item.gradient} rounded-3xl blur-2xl opacity-30 group-hover:opacity-50 transition-opacity duration-500 scale-110`}></div>
-                        <div className={`relative w-32 h-32 bg-gradient-to-r ${item.gradient} rounded-3xl flex items-center justify-center shadow-2xl group-hover:shadow-3xl transition-all duration-500 group-hover:scale-110 group-hover:rotate-3`}>
-                          <item.icon className="w-16 h-16 text-white" />
-                        </div>
-                        
-                        {/* Floating elements */}
-                        <div className="absolute -top-2 -right-2 w-8 h-8 bg-white/20 rounded-full backdrop-blur-sm border border-white/30 opacity-0 group-hover:opacity-100 transition-all duration-500">
-                          <div className="w-full h-full bg-gradient-to-br from-adinos-green to-emerald-400 rounded-full animate-pulse"></div>
-                        </div>
+                  <div className="relative z-10">
+                    {/* Compact Icon Section */}
+                    <div className="mb-4 relative">
+                      <div className={`relative w-12 h-12 bg-gradient-to-r ${item.gradient} rounded-lg flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110`}>
+                        <item.icon className="w-6 h-6 text-white" />
                       </div>
                     </div>
-                  </div>
-                  
-                  {/* Content Side */}
-                  <div className="flex-1 lg:w-2/3 space-y-6 text-center lg:text-left">
-                    <h3 className="text-3xl lg:text-4xl font-bold text-white leading-tight group-hover:text-gray-100 transition-colors duration-300">
-                      {item.title}
-                    </h3>
-                    <p className="text-lg text-gray-300 leading-relaxed max-w-2xl">
-                      {item.description}
-                    </p>
                     
-                    {/* Progress bar */}
-                    <div className="pt-4">
-                      <div className="w-full h-2 bg-gray-700 rounded-full overflow-hidden">
-                        <div 
-                          className={`h-full bg-gradient-to-r ${item.gradient} rounded-full transition-all duration-1000 ease-out`}
-                          style={{ 
-                            width: isVisible.sustainability ? '85%' : '0%',
-                            transitionDelay: `${index * 200}ms`
-                          }}
-                        ></div>
-                      </div>
+                    {/* Content */}
+                    <div className="space-y-3">
+                      <h3 className="text-lg font-bold text-gray-900 group-hover:text-gray-800 transition-colors duration-300">
+                        {item.title}
+                      </h3>
+                      <p className="text-sm text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
+                        {item.description}
+                      </p>
                     </div>
                   </div>
                 </div>
               ))}
             </div>
             
-            {/* Bottom CTA */}
-            <div className="text-center mt-20 pt-12 border-t border-gray-700">
-              <div className="space-y-6">
-                <p className="text-gray-300 text-lg">
-                  Ready to join us in building a sustainable future?
-                </p>
-                <Button 
-                  size="lg" 
-                  onClick={() => navigate('/sustainability')}
-                  className="bg-gradient-to-r from-adinos-green to-emerald-500 hover:from-emerald-500 hover:to-green-600 text-white px-10 py-4 rounded-full transition-all duration-300 hover:scale-105 shadow-2xl hover:shadow-green-500/25 text-lg font-semibold"
-                >
-                  Discover Our Sustainability Journey
-                  <ChevronRight className="ml-3 w-6 h-6" />
-                </Button>
-              </div>
+            {/* Compact CTA */}
+            <div className="text-center">
+              <Button 
+                size="default" 
+                onClick={() => navigate('/sustainability')}
+                className="bg-gradient-to-r from-adinos-green to-emerald-500 hover:from-emerald-500 hover:to-green-600 text-white px-6 py-2 rounded-full transition-all duration-300 hover:scale-105 shadow-md text-sm font-semibold"
+              >
+                Learn More About Our Sustainability
+                <ChevronRight className="ml-2 w-4 h-4" />
+              </Button>
             </div>
           </div>
         </div>
