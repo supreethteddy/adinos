@@ -712,7 +712,7 @@ const Home = () => {
                   <div className="relative">
                     <div className="absolute inset-0 bg-gradient-to-r from-green-400 to-emerald-600 rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
                     <div className="relative w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-600 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
-                      <Recycle className="w-10 h-10 text-white" />
+                      <Heart className="w-10 h-10 text-white" />
                     </div>
                   </div>
                   <div className="flex-1 text-center md:text-left">
@@ -732,7 +732,7 @@ const Home = () => {
                   <div className="relative mb-4 mx-auto w-fit">
                     <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-cyan-600 rounded-full blur-lg opacity-20 group-hover:opacity-40 transition-opacity duration-500 scale-125"></div>
                     <div className="relative w-16 h-16 bg-gradient-to-r from-blue-400 to-cyan-600 rounded-full flex items-center justify-center shadow-md group-hover:shadow-lg transition-all duration-300 group-hover:scale-110">
-                      <Globe className="w-8 h-8 text-white" />
+                      <Droplet className="w-8 h-8 text-white" />
                     </div>
                   </div>
                   <h3 className="text-lg font-bold text-gray-900 mb-3 group-hover:text-blue-700 transition-colors duration-300">
@@ -750,7 +750,7 @@ const Home = () => {
                   <div className="relative">
                     <div className="absolute inset-0 bg-gradient-to-r from-green-500 to-lime-600 rounded-lg blur-md opacity-20 group-hover:opacity-40 transition-opacity duration-500"></div>
                     <div className="relative w-12 h-12 bg-gradient-to-r from-green-500 to-lime-600 rounded-lg flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110 group-hover:-rotate-3">
-                      <Zap className="w-6 h-6 text-white" />
+                      <Leaf className="w-6 h-6 text-white" />
                     </div>
                   </div>
                   <div className="flex-1">
@@ -770,7 +770,7 @@ const Home = () => {
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-3">
                       <div className="w-8 h-8 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110">
-                        <Lightbulb className="w-4 h-4 text-white" />
+                        <Users className="w-4 h-4 text-white" />
                       </div>
                       <h3 className="text-lg font-bold text-gray-900 group-hover:text-purple-700 transition-colors duration-300">
                         {sustainability[3].title}
@@ -783,7 +783,7 @@ const Home = () => {
                   <div className="hidden md:block">
                     <div className="w-20 h-20 bg-gradient-to-br from-purple-100 to-pink-100 rounded-full flex items-center justify-center group-hover:bg-gradient-to-br group-hover:from-purple-200 group-hover:to-pink-200 transition-all duration-300">
                       <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full flex items-center justify-center opacity-20 group-hover:opacity-30 transition-opacity duration-300">
-                        <Lightbulb className="w-6 h-6 text-purple-600" />
+                        <Users className="w-6 h-6 text-purple-600" />
                       </div>
                     </div>
                   </div>
