@@ -362,8 +362,10 @@ const Home = () => {
                   <div className="w-1 h-12 bg-gradient-to-b from-blue-600 to-green-600 rounded-full"></div>
                   <div>
                     <p className="text-sm font-semibold text-blue-600 uppercase tracking-wider">Company Overview</p>
-                    <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
-                      Shaping Tomorrow's Energy
+                    <h2 className="text-3xl lg:text-4xl font-bold leading-tight">
+                      <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-adinos-green bg-clip-text text-transparent">
+                        Shaping Tomorrow's Energy
+                      </span>
                     </h2>
                   </div>
                 </div>
@@ -644,8 +646,10 @@ const Home = () => {
 
             {/* Solutions Grid - Clean Style */}
             <div className="text-center mb-8">
-              <h3 className="text-xl font-semibold text-gray-800">
-                Under one roof, you'll find everything you need:
+                <h3 className="text-xl font-semibold">
+                <span className="bg-gradient-to-r from-orange-600 via-red-500 to-pink-600 bg-clip-text text-transparent">
+                  Under one roof, you'll find everything you need:
+                </span>
               </h3>
             </div>
             
@@ -655,7 +659,11 @@ const Home = () => {
                 <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
                   <Fuel className="w-6 h-6 text-blue-600" />
                 </div>
-                <h4 className="font-semibold text-gray-800 mb-2 text-center">Fuels & Biofuels</h4>
+                <h4 className="font-semibold mb-2 text-center">
+                  <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
+                    Fuels & Biofuels
+                  </span>
+                </h4>
                 <p className="text-gray-600 text-sm text-center leading-relaxed">
                   Cut emissions and drive efficiency.
                 </p>
@@ -666,7 +674,11 @@ const Home = () => {
                 <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
                   <Wrench className="w-6 h-6 text-adinos-green" />
                 </div>
-                <h4 className="font-semibold text-gray-800 mb-2 text-center">Lubricants & Additives</h4>
+                <h4 className="font-semibold mb-2 text-center">
+                  <span className="bg-gradient-to-r from-emerald-600 to-green-500 bg-clip-text text-transparent">
+                    Lubricants & Additives
+                  </span>
+                </h4>
                 <p className="text-gray-600 text-sm text-center leading-relaxed">
                   Protection and performance solutions.
                 </p>
@@ -677,7 +689,11 @@ const Home = () => {
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
                   <Beaker className="w-6 h-6 text-purple-600" />
                 </div>
-                <h4 className="font-semibold text-gray-800 mb-2 text-center">Specialty Chemicals</h4>
+                <h4 className="font-semibold mb-2 text-center">
+                  <span className="bg-gradient-to-r from-purple-600 to-violet-500 bg-clip-text text-transparent">
+                    Specialty Chemicals
+                  </span>
+                </h4>
                 <p className="text-gray-600 text-sm text-center leading-relaxed">
                   Powering diverse industries.
                 </p>
@@ -688,7 +704,11 @@ const Home = () => {
                 <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
                   <Globe className="w-6 h-6 text-orange-600" />
                 </div>
-                <h4 className="font-semibold text-gray-800 mb-2 text-center">Global Sourcing</h4>
+                <h4 className="font-semibold mb-2 text-center">
+                  <span className="bg-gradient-to-r from-orange-600 to-red-500 bg-clip-text text-transparent">
+                    Global Sourcing
+                  </span>
+                </h4>
                 <p className="text-gray-600 text-sm text-center leading-relaxed">
                   Delivering on time, every time.
                 </p>
@@ -737,8 +757,10 @@ const Home = () => {
           <div className="text-center mb-12 max-w-4xl mx-auto">
             <div className="space-y-4 mb-8">
               <p className="text-sm font-semibold text-adinos-green uppercase tracking-wider">Our Mission</p>
-              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
-                SUSTAINABILITY AT OUR CORE
+              <h2 className="text-3xl lg:text-4xl font-bold leading-tight">
+                <span className="bg-gradient-to-r from-emerald-600 via-green-500 to-teal-600 bg-clip-text text-transparent">
+                  SUSTAINABILITY AT OUR CORE
+                </span>
               </h2>
               <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
                 Together with our customers, we drive innovation and responsible practices — building a cleaner, sustainable future.
@@ -881,8 +903,8 @@ const Home = () => {
                 <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" style={{ animationDelay: '0.5s' }}></div>
               </div>
               
-              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6 leading-tight">
-                <span className="text-transparent bg-gradient-to-r from-adinos-navy via-blue-700 to-adinos-green bg-clip-text">
+              <h2 className="text-3xl lg:text-4xl font-bold mb-6 leading-tight">
+                <span className="text-transparent bg-gradient-to-r from-pink-500 via-purple-600 to-indigo-600 bg-clip-text">
                   Jeevanam
                 </span>
               </h2>
@@ -936,7 +958,11 @@ const Home = () => {
                       <Users className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <h4 className="text-lg font-bold text-gray-900 mb-2">Community & Environmental Care</h4>
+                      <h4 className="text-lg font-bold mb-2">
+                        <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                          Community & Environmental Care
+                        </span>
+                      </h4>
                       <p className="text-gray-600 leading-relaxed">
                         Standing beside people in moments of hardship, nurturing green spaces that give life back to the earth, and providing compassionate care where it's needed most.
                       </p>
@@ -950,7 +976,11 @@ const Home = () => {
                       <Heart className="w-6 h-6 text-white" />
                     </div>
                     <div>
-                      <h4 className="text-lg font-bold text-gray-900 mb-2">Dignified Service</h4>
+                      <h4 className="text-lg font-bold mb-2">
+                        <span className="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
+                          Dignified Service
+                        </span>
+                      </h4>
                       <p className="text-gray-600 leading-relaxed">
                         Honouring those who need support, ensuring dignity in every interaction, and remembering those who leave this world with no one else to remember them.
                       </p>
