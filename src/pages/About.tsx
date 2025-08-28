@@ -8,7 +8,6 @@ interface VisibilityState {
   story: boolean;
   vision: boolean;
   values: boolean;
-  why: boolean;
   certifications: boolean;
 }
 
@@ -19,7 +18,6 @@ const About = () => {
     story: false,
     vision: false,
     values: false,
-    why: false,
     certifications: false
   });
 
@@ -76,26 +74,6 @@ const About = () => {
     }
   ];
 
-  const whyChooseUs = [
-    {
-      icon: Factory,
-      title: 'Everything Under One Roof',
-      description: 'From manufacturing to global sourcing and supply.',
-      image: '/lovable-uploads/78a21ab5-c4d8-4ba0-950a-a9bd77b3ba77.png'
-    },
-    {
-      icon: Award,
-      title: 'World Class Standards',
-      description: 'API, ISO, ASTM, and leading global benchmarks.',
-      image: '/lovable-uploads/90a1eba5-ab1e-43a0-96ff-32c714c71ee0.png'
-    },
-    {
-      icon: Recycle,
-      title: 'Sustainability at Heart',
-      description: 'Circular practices, recycling, and clean energy focus.',
-      image: '/lovable-uploads/af6f8ce4-bae0-40e4-9879-955e46d4b282.png'
-    }
-  ];
 
   return (
     <div className="overflow-hidden">
@@ -410,46 +388,6 @@ const About = () => {
         </div>
       </section>
 
-      {/* Why Choose Us - Clean Grid Layout */}
-      <section 
-        id="why"
-        data-animate
-        className={`py-20 bg-white transition-all duration-1000 delay-400 transform ${
-          isVisible.why ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-5xl font-bold text-adinos-navy mb-4">✨ Why Choose Us</h2>
-            <p className="text-xl text-gray-600">Experience the Adinos advantage across every aspect of our service</p>
-          </div>
-
-          {/* Main Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-            {[
-              { icon: Factory, title: 'Everything Under One Roof', desc: 'From manufacturing to global sourcing and supply.' },
-              { icon: Award, title: 'World Class Standards', desc: 'API, ISO, ASTM, and leading global benchmarks.' },
-              { icon: Recycle, title: 'Sustainability at Heart', desc: 'Circular practices, recycling, and clean energy focus.' },
-              { icon: Beaker, title: 'Technical Expertise', desc: 'Decades of know-how and on-site training support.' },
-              { icon: Globe, title: 'Global Reach, Local Commitment', desc: 'Seamless supply chain with a personal touch.' },
-              { icon: Lightbulb, title: 'Innovation That Delivers', desc: 'Next generation solutions designed for performance and purpose.' }
-            ].map((item, index) => (
-              <div key={index} className="group bg-gradient-to-br from-gray-50 to-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-adinos-green/20">
-                <div className="flex items-start gap-4 mb-4">
-                  <div className="w-14 h-14 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
-                    <item.icon className="w-7 h-7 text-white" />
-                  </div>
-                  <CheckCircle className="w-6 h-6 text-green-500 mt-1 flex-shrink-0" />
-                </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-3 group-hover:text-adinos-green transition-colors duration-300">
-                  {item.title}
-                </h3>
-                <p className="text-gray-600 leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Certifications - Compact Layout */}
       <section 
