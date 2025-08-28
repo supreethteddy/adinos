@@ -98,42 +98,41 @@ const Contact = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/70 via-adinos-navy/40 to-transparent"></div>
         </div>
         
-        {/* Content */}
+        {/* Content with Professional Text Background */}
         <div className="relative h-screen flex items-center z-10">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
-                  <MessageSquare className="w-5 h-5 text-adinos-green" />
-                  <span className="text-sm font-medium text-white">Contact Us</span>
+                {/* Professional Text Container with Backdrop */}
+                <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-8 lg:p-12 shadow-2xl border border-white/20 max-w-2xl">
+                  <div className="inline-flex items-center gap-2 bg-adinos-green/10 px-4 py-2 rounded-full border border-adinos-green/20 mb-6">
+                    <MessageSquare className="w-5 h-5 text-adinos-green" />
+                    <span className="text-sm font-semibold text-adinos-green">Contact Us</span>
+                  </div>
+                  
+                  <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
+                    <span className="bg-gradient-to-r from-adinos-navy via-blue-600 to-adinos-green bg-clip-text text-transparent">
+                      Let's Connect
+                    </span>
+                  </h1>
+                  
+                  <h2 className="text-lg md:text-xl lg:text-2xl mb-6 text-adinos-navy font-medium">
+                    Building Partnerships for a Sustainable Future
+                  </h2>
+                  
+                  <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-700 font-light">
+                    At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
+                    and more sustainable future. Whether you're exploring partnerships, custom solutions, 
+                    or have questions — we're here to connect.
+                  </p>
+                  
+                  <Button 
+                    onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg font-semibold"
+                  >
+                    Start the Conversation <ArrowRight className="ml-2 w-5 h-5" />
+                  </Button>
                 </div>
-                
-                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
-                  <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
-                    Let's
-                  </span>
-                  <br />
-                  <span className="bg-gradient-to-r from-adinos-green to-cyan-400 bg-clip-text text-transparent">
-                    Connect
-                  </span>
-                </h1>
-                
-                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
-                  Building Partnerships for a Sustainable Future
-                </h2>
-                
-                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
-                  At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
-                  and more sustainable future. Whether you're exploring a partnership, looking for 
-                  custom solutions, or simply want to learn more — we're always ready to connect.
-                </p>
-                
-                <Button 
-                  onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
-                >
-                  Get in Touch <ArrowRight className="ml-2 w-5 h-5" />
-                </Button>
               </div>
             </div>
           </div>
