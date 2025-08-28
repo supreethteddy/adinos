@@ -30,9 +30,9 @@ const OurSolutions = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="mb-8">
-                {/* Enhanced Text Container with More Transparency */}
-                <div className="bg-black/15 backdrop-blur-md rounded-xl p-6 lg:p-8 border border-white/20 max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/25 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
+                {/* Enhanced Text Container with Maximum Transparency */}
+                <div className="bg-black/8 backdrop-blur-md rounded-xl p-6 lg:p-8 border border-white/20 max-w-xl shadow-2xl">
+                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
                     <Cog className="w-4 h-4 text-white" />
                     <span className="text-xs font-semibold text-white">Our Solutions</span>
                   </div>
