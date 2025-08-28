@@ -85,27 +85,29 @@ const Contact = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section - Diagonal Split Design matching About/Career pages */}
+      {/* Hero Section - Full Width Banner like other pages */}
       <section className="relative min-h-screen">
-        <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy via-blue-900 to-slate-800"></div>
-        
-        {/* Floating Animation Icons */}
-        <div className="absolute top-20 left-20 animate-bounce delay-1000">
-          <MessageSquare className="w-8 h-8 text-white/40" />
-        </div>
-        <div className="absolute top-32 right-32 animate-pulse delay-2000">
-          <Sparkles className="w-6 h-6 text-adinos-green/60" />
-        </div>
-        <div className="absolute bottom-40 left-40 animate-bounce delay-3000">
-          <Target className="w-10 h-10 text-white/30" />
+        {/* Background Image */}
+        <div className="absolute inset-0">
+          <img
+            src="/lovable-uploads/1db675a9-61e8-4d0b-b2f1-6ff9ce0b7ae3.png"
+            alt="Global chemical solutions - Earth with molecular structures and golden oil drop"
+            className="w-full h-full object-cover brightness-110 contrast-105"
+          />
+          {/* Gradient overlay for text readability - matching other pages */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
         </div>
         
-        {/* Diagonal Split Design */}
-        <div className="relative h-screen flex">
-          {/* Left Content Side */}
-          <div className="w-full lg:w-1/2 flex items-center justify-center p-8 lg:p-16 relative z-10">
-            <div className="max-w-xl text-white">
+        {/* Content */}
+        <div className="relative h-screen flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
               <div className="mb-8">
+                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
+                  <MessageSquare className="w-5 h-5 text-adinos-green" />
+                  <span className="text-sm font-medium text-white">Contact Us</span>
+                </div>
+                
                 <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
                   <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
                     Let's
@@ -116,7 +118,11 @@ const Contact = () => {
                   </span>
                 </h1>
                 
-                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300">
+                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
+                  Building Partnerships for a Sustainable Future
+                </h2>
+                
+                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
                   At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
                   and more sustainable future. Whether you're exploring a partnership, looking for 
                   custom solutions, or simply want to learn more — we're always ready to connect.
@@ -124,23 +130,11 @@ const Contact = () => {
                 
                 <Button 
                   onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="inline-flex items-center gap-2 bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-colors duration-300"
+                  className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
                 >
                   Get in Touch <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </div>
-            </div>
-          </div>
-          
-          {/* Right Image Side - Diagonal Cut */}
-          <div className="hidden lg:block w-1/2 relative">
-            <div className="absolute inset-0 transform skew-x-12 origin-top-left overflow-hidden">
-              <img 
-                src="/lovable-uploads/4db54b4f-a05f-4fd8-aa54-ac82617aecf6.png"
-                alt="Adinos contact"
-                className="w-full h-full object-cover transform -skew-x-12 scale-110 brightness-110 contrast-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-l from-transparent to-adinos-navy/20"></div>
             </div>
           </div>
         </div>
