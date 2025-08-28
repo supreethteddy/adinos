@@ -287,144 +287,174 @@ const Sustainability = () => {
             </div>
           </div>
 
-          {/* Section 1: Circular Packaging - Alternating Layout */}
-          <div className="mb-20">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              <div className="order-2 lg:order-1">
-                <div className="relative">
-                  <img 
-                    src="/lovable-uploads/f1e60f2a-dbc8-44f4-8977-916eb51795ea.png"
-                    alt="Modern manufacturing facility with automated packaging systems and industrial drums"
-                    className="rounded-3xl shadow-2xl w-full h-96 object-cover"
-                  />
-                  <div className="absolute -bottom-6 -right-6 bg-adinos-green text-white p-6 rounded-2xl shadow-xl">
-                    <Recycle className="w-8 h-8 mb-2" />
-                    <p className="font-semibold text-sm">Circular Packaging</p>
+          {/* PILLAR ONE - CIRCULAR PACKAGING */}
+          <div className="mb-32">
+            {/* Pillar Header */}
+            <div className="text-center mb-16">
+              <div className="inline-flex items-center gap-4 bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full mb-6 shadow-lg">
+                <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center font-bold text-lg">1</div>
+                <span className="text-xl font-bold">FIRST PILLAR</span>
+              </div>
+              <h3 className="text-4xl md:text-5xl font-bold text-adinos-navy mb-4">
+                🔄 Circular Packaging
+              </h3>
+              <p className="text-xl text-gray-600 font-light">Redefining Reuse</p>
+            </div>
+
+            {/* Pillar Content */}
+            <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-green-50 p-8 md:p-12 rounded-3xl shadow-xl border border-green-100">
+              {/* Main Content */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
+                <div className="order-2 lg:order-1">
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/f1e60f2a-dbc8-44f4-8977-916eb51795ea.png"
+                      alt="Modern manufacturing facility with automated packaging systems and industrial drums"
+                      className="rounded-3xl shadow-2xl w-full h-96 object-cover"
+                    />
+                    <div className="absolute -bottom-6 -right-6 bg-adinos-green text-white p-6 rounded-2xl shadow-xl">
+                      <Recycle className="w-8 h-8 mb-2" />
+                      <p className="font-semibold text-sm">Circular Packaging</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="order-1 lg:order-2">
+                  <div className="space-y-6">
+                    <p className="text-lg text-gray-700 leading-relaxed">
+                      We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
+                      to the highest safety and compliance standards.
+                    </p>
+                    <p className="text-lg text-gray-700 leading-relaxed font-medium">
+                      This simple yet powerful act diverts waste from landfills, reduces demand for virgin materials, 
+                      and rewards customers who join us on this sustainable journey.
+                    </p>
+                    <div className="flex items-center gap-4">
+                      <div className="w-3 h-3 bg-adinos-green rounded-full"></div>
+                      <span className="text-adinos-green font-semibold text-lg">Earn While You Return</span>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div className="order-1 lg:order-2">
-                <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-8 rounded-3xl">
-                  <h3 className="text-3xl font-bold text-adinos-navy mb-6">🔄 Circular Packaging — Redefining Reuse</h3>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
-                    to the highest safety and compliance standards.
-                  </p>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed font-medium">
-                    This simple yet powerful act diverts waste from landfills, reduces demand for virgin materials, 
-                    and rewards customers who join us on this sustainable journey.
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-2 h-2 bg-adinos-green rounded-full"></div>
-                    <span className="text-adinos-green font-semibold">Earn While You Return</span>
+
+              {/* Manufacturing Process Showcase */}
+              <div className="border-t border-green-200 pt-16">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                  <div>
+                    <div className="space-y-6">
+                      <h4 className="text-3xl font-bold text-adinos-navy">🏭 Smart Manufacturing Process</h4>
+                      <p className="text-lg text-gray-700 leading-relaxed">
+                        Our state-of-the-art facilities utilize advanced automation and quality control systems 
+                        to ensure every container meets the highest standards for reuse.
+                      </p>
+                      <p className="text-lg text-gray-700 leading-relaxed">
+                        From collection to certification, every step is designed for maximum efficiency 
+                        and environmental impact reduction.
+                      </p>
+                      <div className="flex items-center gap-4">
+                        <div className="w-3 h-3 bg-blue-600 rounded-full"></div>
+                        <span className="text-blue-600 font-semibold text-lg">Cleaned. Checked. Ready for Reuse.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <div className="relative">
+                      <img 
+                        src="/lovable-uploads/4ba3720e-3fc2-4720-a40d-6a4120b56253.png"
+                        alt="Industrial warehouse with workers handling blue containers and drums in organized storage system"
+                        className="rounded-3xl shadow-2xl w-full h-96 object-cover"
+                      />
+                      <div className="absolute -bottom-6 -left-6 bg-blue-600 text-white p-6 rounded-2xl shadow-xl">
+                        <Shield className="w-8 h-8 mb-2" />
+                        <p className="font-semibold text-sm">Quality Assured</p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Manufacturing Process Showcase */}
+          {/* PILLAR TWO - BASE OIL RECOVERY */}
           <div className="mb-20">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              <div>
-                <div className="bg-gradient-to-br from-blue-50 to-cyan-50 p-8 rounded-3xl">
-                  <h3 className="text-3xl font-bold text-adinos-navy mb-6">🏭 Smart Manufacturing Process</h3>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    Our state-of-the-art facilities utilize advanced automation and quality control systems 
-                    to ensure every container meets the highest standards for reuse.
-                  </p>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    From collection to certification, every step is designed for maximum efficiency 
-                    and environmental impact reduction.
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
-                    <span className="text-blue-600 font-semibold">Cleaned. Checked. Ready for Reuse.</span>
-                  </div>
-                </div>
+            {/* Pillar Header */}
+            <div className="text-center mb-16">
+              <div className="inline-flex items-center gap-4 bg-gradient-to-r from-orange-600 to-amber-600 text-white px-8 py-4 rounded-full mb-6 shadow-lg">
+                <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center font-bold text-lg">2</div>
+                <span className="text-xl font-bold">SECOND PILLAR</span>
               </div>
-              <div>
-                <div className="relative">
-                  <img 
-                    src="/lovable-uploads/4ba3720e-3fc2-4720-a40d-6a4120b56253.png"
-                    alt="Industrial warehouse with workers handling blue containers and drums in organized storage system"
-                    className="rounded-3xl shadow-2xl w-full h-96 object-cover"
-                  />
-                  <div className="absolute -bottom-6 -left-6 bg-blue-600 text-white p-6 rounded-2xl shadow-xl">
-                    <Shield className="w-8 h-8 mb-2" />
-                    <p className="font-semibold text-sm">Quality Assured</p>
-                  </div>
-                </div>
-              </div>
+              <h3 className="text-4xl md:text-5xl font-bold text-adinos-navy mb-4">
+                🛢️ Base Oil Recovery
+              </h3>
+              <p className="text-xl text-gray-600 font-light">Liquid Gold Reclaimed</p>
             </div>
-          </div>
 
-          {/* Section 2: Base Oil Recovery - Alternating Layout */}
-          <div className="mb-20">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              <div className="order-2 lg:order-1">
-                <div className="relative">
-                  <img 
-                    src="/lovable-uploads/44496855-14d3-4c76-832b-f24fa0a88667.png"
-                    alt="Advanced sustainability processing facility showing waste oil input and premium base oil output"
-                    className="rounded-3xl shadow-2xl w-full h-96 object-cover"
-                  />
-                  <div className="absolute -bottom-6 -right-6 bg-orange-600 text-white p-6 rounded-2xl shadow-xl">
-                    <Droplets className="w-8 h-8 mb-2" />
-                    <p className="font-semibold text-sm">Liquid Gold</p>
+            {/* Pillar Content */}
+            <div className="bg-gradient-to-br from-orange-50 via-amber-50 to-orange-50 p-8 md:p-12 rounded-3xl shadow-xl border border-orange-100">
+              {/* Main Content */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
+                <div className="order-2 lg:order-1">
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/44496855-14d3-4c76-832b-f24fa0a88667.png"
+                      alt="Advanced sustainability processing facility showing waste oil input and premium base oil output"
+                      className="rounded-3xl shadow-2xl w-full h-96 object-cover"
+                    />
+                    <div className="absolute -bottom-6 -right-6 bg-orange-600 text-white p-6 rounded-2xl shadow-xl">
+                      <Droplets className="w-8 h-8 mb-2" />
+                      <p className="font-semibold text-sm">Liquid Gold</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="order-1 lg:order-2">
+                  <div className="space-y-6">
+                    <p className="text-lg text-gray-700 leading-relaxed">
+                      Used base oils don't have to end their story in the ground. Through our advanced 
+                      recovery processes, we transform waste into valuable, high-quality products.
+                    </p>
+                    <p className="text-lg text-gray-700 leading-relaxed font-medium">
+                      Every liter reclaimed is a victory for efficiency, resource conservation, 
+                      and environmental stewardship.
+                    </p>
+                    <div className="flex items-center gap-4">
+                      <div className="w-3 h-3 bg-orange-600 rounded-full"></div>
+                      <span className="text-orange-600 font-semibold text-lg">Premium Base Oil Output</span>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div className="order-1 lg:order-2">
-                <div className="bg-gradient-to-br from-orange-50 to-amber-50 p-8 rounded-3xl">
-                  <h3 className="text-3xl font-bold text-adinos-navy mb-6">🛢️ Base Oil Recovery — Liquid Gold Reclaimed</h3>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    Used base oils don't have to end their story in the ground. Through our advanced 
-                    recovery processes, we transform waste into valuable, high-quality products.
-                  </p>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed font-medium">
-                    Every liter reclaimed is a victory for efficiency, resource conservation, 
-                    and environmental stewardship.
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-2 h-2 bg-orange-600 rounded-full"></div>
-                    <span className="text-orange-600 font-semibold">Premium Base Oil Output</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
 
-          {/* Closed-Loop Process Highlight */}
-          <div className="mb-20">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              <div>
-                <div className="bg-gradient-to-br from-purple-50 to-indigo-50 p-8 rounded-3xl">
-                  <h3 className="text-3xl font-bold text-adinos-navy mb-6">🔄 Closed-Loop Re-Refining Process</h3>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    Our sophisticated closed-loop system ensures maximum resource recovery while maintaining 
-                    the highest quality standards throughout the entire process.
-                  </p>
-                  <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-                    From used base oil input through distillation, hydrotreating, to premium base oil output - 
-                    every step is optimized for sustainability and quality.
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <div className="w-2 h-2 bg-purple-600 rounded-full"></div>
-                    <span className="text-purple-600 font-semibold">Track Your Impact</span>
+              {/* Closed-Loop Process Highlight */}
+              <div className="border-t border-orange-200 pt-16">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                  <div>
+                    <div className="space-y-6">
+                      <h4 className="text-3xl font-bold text-adinos-navy">🔄 Closed-Loop Re-Refining Process</h4>
+                      <p className="text-lg text-gray-700 leading-relaxed">
+                        Our sophisticated closed-loop system ensures maximum resource recovery while maintaining 
+                        the highest quality standards throughout the entire process.
+                      </p>
+                      <p className="text-lg text-gray-700 leading-relaxed">
+                        From used base oil input through distillation, hydrotreating, to premium base oil output - 
+                        every step is optimized for sustainability and quality.
+                      </p>
+                      <div className="flex items-center gap-4">
+                        <div className="w-3 h-3 bg-purple-600 rounded-full"></div>
+                        <span className="text-purple-600 font-semibold text-lg">Track Your Impact</span>
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </div>
-              <div>
-                <div className="relative">
-                  <img 
-                    src="/lovable-uploads/bc04ff34-26c8-4d1a-8b7b-ec0a6c0f0c0f.png"
-                    alt="Closed-loop re-refining process diagram showing industrial facility with advanced processing equipment"
-                    className="rounded-3xl shadow-2xl w-full h-96 object-cover object-center"
-                  />
-                  <div className="absolute -bottom-6 -left-6 bg-purple-600 text-white p-6 rounded-2xl shadow-xl">
-                    <Globe className="w-8 h-8 mb-2" />
-                    <p className="font-semibold text-sm">Closed Loop</p>
+                  <div>
+                    <div className="relative">
+                      <img 
+                        src="/lovable-uploads/bc04ff34-26c8-4d1a-8b7b-ec0a6c0f0c0f.png"
+                        alt="Closed-loop re-refining process diagram showing industrial facility with advanced processing equipment"
+                        className="rounded-3xl shadow-2xl w-full h-96 object-cover object-center"
+                      />
+                      <div className="absolute -bottom-6 -left-6 bg-purple-600 text-white p-6 rounded-2xl shadow-xl">
+                        <Globe className="w-8 h-8 mb-2" />
+                        <p className="font-semibold text-sm">Closed Loop</p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
