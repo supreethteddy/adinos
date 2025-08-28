@@ -499,112 +499,65 @@ const Sustainability = () => {
       </section>
 
       {/* Jeevanam Section */}
-      <section id="jeevanam" data-animate className={`py-24 bg-gradient-to-br from-amber-50 via-yellow-50 to-orange-50 relative overflow-hidden transition-all duration-1000 transform ${isVisible.jeevanam ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
-        <div className="absolute inset-0 bg-gradient-to-r from-amber-400/5 via-transparent to-orange-400/5"></div>
-        
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-16">
-              <div className="flex items-center justify-center mb-8">
-                <div className="flex items-center gap-4">
-                  <TreePine className="w-10 h-10 text-amber-600 animate-pulse" />
-                  <Heart className="h-16 w-16 text-yellow-600 animate-pulse" style={{
-                  animationDelay: '0.5s'
-                }} />
-                  <Flower2 className="w-10 h-10 text-orange-600 animate-pulse" style={{
-                  animationDelay: '1s'
-                }} />
-                </div>
-              </div>
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-adinos-navy mb-6">
-                💛 Jeevanam — Compassion in Action, Life with Dignity
-              </h2>
-              <p className="text-xl text-gray-600 max-w-4xl mx-auto">
-                At Adinos, responsibility goes beyond sustainability — it begins with humanity.
-              </p>
+      <section id="jeevanam" data-animate className={`py-20 bg-gradient-to-br from-amber-50 to-orange-50 transition-all duration-1000 transform ${isVisible.jeevanam ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
+        <div className="container mx-auto px-4">
+          
+          {/* Header Section */}
+          <div className="text-center mb-16">
+            <div className="inline-flex items-center gap-3 bg-amber-500/10 px-6 py-3 rounded-full border border-amber-500/20 mb-8">
+              <Heart className="w-6 h-6 text-amber-600" />
+              <span className="text-lg font-medium text-amber-700">Compassion in Action</span>
             </div>
+            
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 leading-tight">
+              <span className="bg-gradient-to-r from-adinos-navy via-amber-600 to-orange-600 bg-clip-text text-transparent">
+                Jeevanam — Life with Dignity
+              </span>
+            </h2>
+            
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light">
+              At Adinos, responsibility goes beyond sustainability — it begins with humanity.
+            </p>
+          </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
-              <div className="space-y-8">
-                <div className="relative group">
-                  <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-amber-500/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <div className="relative p-6 rounded-xl bg-white/80 backdrop-blur-sm border border-yellow-200 group-hover:bg-white/90 transition-all duration-300">
-                    <p className="text-lg text-gray-700 leading-relaxed">
-                      Jeevanam, our CSR initiative, embodies our unwavering dedication to uplifting those who are unseen, unheard, and vulnerable.
-                    </p>
-                  </div>
-                </div>
-                
-                <div className="relative group">
-                  <div className="absolute -inset-4 bg-gradient-to-r from-amber-400/20 to-orange-500/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <div className="relative p-6 rounded-xl bg-white/80 backdrop-blur-sm border border-amber-200 group-hover:bg-white/90 transition-all duration-300">
-                    <p className="text-lg text-gray-700 leading-relaxed font-medium italic">
-                      We stand beside them, not to fix, but to support with presence and care:
-                    </p>
-                  </div>
-                </div>
-              </div>
-              
+          {/* Main Content - Alternating Layout */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
+            <div className="order-2 lg:order-1">
               <div className="relative">
-                <div className="bg-gradient-to-br from-white/80 to-yellow-50/80 backdrop-blur-lg rounded-2xl p-8 border border-yellow-200/50 shadow-xl">
-                  <div className="space-y-6">
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-yellow-500 to-amber-600 rounded-full flex items-center justify-center">
-                        <Heart className="w-6 h-6 text-white" />
-                      </div>
-                      <span className="text-gray-700">A warm meal for someone in need.</span>
-                    </div>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-amber-500 to-orange-600 rounded-full flex items-center justify-center">
-                        <Users className="w-6 h-6 text-white" />
-                      </div>
-                      <span className="text-gray-700">A gentle rescue for an animal in distress.</span>
-                    </div>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full flex items-center justify-center">
-                        <TreePine className="w-6 h-6 text-white" />
-                      </div>
-                      <span className="text-gray-700">A sapling planted in barren earth.</span>
-                    </div>
-                    <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-violet-600 rounded-full flex items-center justify-center">
-                        <Flower2 className="w-6 h-6 text-white" />
-                      </div>
-                      <span className="text-gray-700">A dignified farewell for a forgotten soul.</span>
-                    </div>
-                  </div>
+                <div className="grid grid-cols-2 gap-4">
+                  <img 
+                    src="/lovable-uploads/8aec4179-9095-48b3-aebd-265a43605f7b.png"
+                    alt="Jeevanam - Caring for animals in need"
+                    className="rounded-2xl shadow-xl w-full h-48 object-cover"
+                  />
+                  <img 
+                    src="/lovable-uploads/e496009a-91af-45e8-8c9e-ae68bbc93997.png"
+                    alt="Jeevanam - Supporting elderly community members"
+                    className="rounded-2xl shadow-xl w-full h-48 object-cover"
+                  />
+                </div>
+                <div className="absolute -bottom-6 -left-6 bg-amber-600 text-white p-6 rounded-2xl shadow-xl">
+                  <Heart className="w-8 h-8 mb-2" />
+                  <p className="font-semibold text-sm">Life with Dignity</p>
                 </div>
               </div>
             </div>
-
-            <div className="text-center space-y-8">
-              <div className="relative group">
-                <div className="absolute -inset-4 bg-gradient-to-r from-orange-400/20 to-red-400/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="relative p-8 rounded-xl bg-white/80 backdrop-blur-sm border border-orange-200 group-hover:bg-white/90 transition-all duration-300">
-                  <p className="text-lg text-gray-700 leading-relaxed font-medium">
-                    No fanfare. No spotlight. Just genuine compassion where it's needed most.
+            <div className="order-1 lg:order-2">
+              <div className="bg-gradient-to-br from-amber-50 to-orange-50 p-8 rounded-3xl border border-amber-200">
+                <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+                  Jeevanam, our CSR initiative, embodies our unwavering dedication to uplifting those who are unseen, unheard, and vulnerable.
+                </p>
+                <p className="text-lg text-gray-700 mb-8 leading-relaxed font-medium">
+                  We stand beside them with genuine compassion — providing warm meals, rescuing animals in distress, 
+                  planting hope in barren earth, and ensuring dignified farewells for forgotten souls.
+                </p>
+                
+                <div className="bg-white/70 p-6 rounded-2xl">
+                  <p className="text-xl font-semibold text-amber-700 mb-4">Why It Matters</p>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    True progress isn't just measured in profits or products — it's measured in how kindly we care for one another. 
+                    Jeevanam is more than an initiative; it's a reminder that compassion remains the most powerful force.
                   </p>
-                </div>
-              </div>
-              
-              <div className="space-y-6">
-                <h3 className="text-2xl font-bold text-amber-700">
-                  Why It Matters
-                </h3>
-                <div className="relative group">
-                  <div className="absolute -inset-4 bg-gradient-to-r from-yellow-400/20 to-amber-500/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <div className="relative p-6 rounded-xl bg-white/80 backdrop-blur-sm border border-yellow-200 group-hover:bg-white/90 transition-all duration-300">
-                    <p className="text-xl font-medium text-amber-700">
-                      True progress isn't just measured in profits or products — it's measured in how kindly we care for one another.
-                    </p>
-                  </div>
-                </div>
-                <div className="relative group">
-                  <div className="absolute -inset-4 bg-gradient-to-r from-amber-400/20 to-orange-500/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                  <div className="relative p-6 rounded-xl bg-white/80 backdrop-blur-sm border border-amber-200 group-hover:bg-white/90 transition-all duration-300">
-                    <p className="text-lg text-gray-700 leading-relaxed">Jeevanam is more than an initiative; it's a way of being.
- A reminder that even in an industrial world, compassion remains the most human and powerful force.</p>
-                  </div>
                 </div>
               </div>
             </div>
