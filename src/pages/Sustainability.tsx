@@ -163,9 +163,9 @@ const Sustainability = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
               {missionGoals.slice(0, 3).map((goal, index) => {
                 const cardStyles = [
-                  // Energy & Climate - Gradient with glow
+                  // Energy & Climate - Gradient with glow (rectangular)
                   {
-                    container: "w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-yellow-400/20 via-orange-400/30 to-yellow-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-yellow-400/30 group-hover:shadow-yellow-400/50",
+                    container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-yellow-400/20 via-orange-400/30 to-yellow-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-yellow-400/30 group-hover:shadow-yellow-400/50",
                     image: "w-20 h-20 object-contain filter drop-shadow-lg"
                   },
                   // Circular Packaging - Rotating border effect
@@ -173,9 +173,9 @@ const Sustainability = () => {
                     container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-emerald-400/20 via-green-400/30 to-emerald-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-emerald-400/40 group-hover:shadow-emerald-400/50 relative before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-emerald-400 before:to-green-400 before:opacity-0 group-hover:before:opacity-20 before:transition-opacity before:duration-500",
                     image: "w-20 h-20 object-contain filter drop-shadow-lg relative z-10"
                   },
-                  // Water - Ripple effect
+                  // Water - Ripple effect (rectangular)
                   {
-                    container: "w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-blue-400/20 via-cyan-400/30 to-blue-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-blue-400/30 group-hover:shadow-blue-400/50 relative overflow-hidden before:absolute before:inset-0 before:rounded-full before:bg-gradient-to-r before:from-transparent before:via-blue-300/30 before:to-transparent before:scale-0 group-hover:before:scale-150 before:transition-transform before:duration-700",
+                    container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-blue-400/20 via-cyan-400/30 to-blue-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-blue-400/30 group-hover:shadow-blue-400/50 relative overflow-hidden before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-transparent before:via-blue-300/30 before:to-transparent before:scale-0 group-hover:before:scale-150 before:transition-transform before:duration-700",
                     image: "w-20 h-20 object-contain filter drop-shadow-lg relative z-10"
                   }
                 ];
