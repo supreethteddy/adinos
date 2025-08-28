@@ -467,32 +467,32 @@ const Sustainability = () => {
             </div>
           </div>
 
-          {/* Impact Statement - Full Width */}
-          <div className="bg-gradient-to-br from-adinos-navy via-blue-900 to-adinos-navy text-white p-12 rounded-3xl shadow-2xl">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="mb-8">
-                <div className="w-20 h-20 bg-gradient-to-r from-adinos-green to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <Globe className="w-10 h-10 text-white" />
+          {/* Impact Statement - Compact Version */}
+          <div className="bg-gradient-to-br from-adinos-navy via-blue-900 to-adinos-navy text-white p-6 rounded-2xl shadow-xl">
+            <div className="max-w-3xl mx-auto text-center">
+              <div className="mb-4">
+                <div className="w-14 h-14 bg-gradient-to-r from-adinos-green to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Globe className="w-7 h-7 text-white" />
                 </div>
-                <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">Together, We Close the Loop</h3>
+                <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">Together, We Close the Loop</h3>
               </div>
               
-              <p className="text-xl text-green-200 leading-relaxed mb-8">
+              <p className="text-lg text-green-200 leading-relaxed mb-4">
                 Every container returned, every liter reclaimed, every partnership forged moves us closer to 
                 an economy where waste becomes resource, and resource becomes opportunity.
               </p>
               
-              <p className="text-lg text-gray-300 leading-relaxed mb-8">
+              <p className="text-base text-gray-300 leading-relaxed mb-6">
                 Join us in redefining what it means to create lasting value — for your business, 
                 your industry, and our shared planet.
               </p>
 
               <Button 
-                size="lg" 
-                className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
+                size="default" 
+                className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-2 rounded-full transition-all duration-300 hover:scale-105"
               >
                 Join Our Circular Program
-                <ArrowRight className="ml-2 w-5 h-5" />
+                <ArrowRight className="ml-2 w-4 h-4" />
               </Button>
             </div>
           </div>
