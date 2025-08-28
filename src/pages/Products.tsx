@@ -97,19 +97,32 @@ const Products = () => {
         </div>
         
         {/* Content */}
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center text-white px-4">
-            <div className="mb-8">
-              
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent">
-                Adinos Solutions
-              </span>
-            </h1>
-              
-            <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300 leading-relaxed max-w-3xl mx-auto">
-              Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation.
-            </p>
+        <div className="relative h-screen flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
+              <div className="mb-8">
+                {/* Compact Transparent Text Container */}
+                <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
+                  <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                    <Fuel className="w-4 h-4 text-white" />
+                    <span className="text-xs font-semibold text-white">Our Products</span>
+                  </div>
+                  
+                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
+                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
+                      Adinos Solutions
+                    </span>
+                  </h1>
+                  
+                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium drop-shadow-lg">
+                    Comprehensive Product Portfolio
+                  </h2>
+                  
+                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium drop-shadow-2xl" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
+                    Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation across diverse industries.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

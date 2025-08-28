@@ -80,44 +80,42 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
             <div className="relative z-10 h-full flex items-center">
               <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                  {/* Text Content - Left Side with Clean Styling */}
+                  {/* Text Content - Left Side with Compact Container */}
                   <div className="relative space-y-8 animate-[slide-in-up_1.5s_ease-out]">
-                    {/* Category Badge */}
-                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
-                      <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
-                      <span className="text-sm font-medium text-white">
-                        {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
-                      </span>
-                    </div>
-                    
-                    {/* Title with Clean Typography */}
-                    <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6">
-                      <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
-                        {slide.title}
-                      </span>
-                    </h1>
-                    
-                    {slide.subtitle && (
-                      <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300 leading-relaxed">
-                        {slide.subtitle}
-                      </h2>
-                    )}
-                    
-                    {slide.description && (
-                      <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300">
-                        {slide.description}
-                      </p>
-                    )}
-                    
-                    <div className="pt-4">
-                      {/* Clean Button Styling */}
+                    {/* Compact Transparent Text Container */}
+                    <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
+                      <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                        <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                        <span className="text-xs font-semibold text-white">
+                          {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
+                        </span>
+                      </div>
+                      
+                      <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
+                        <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
+                          {slide.title}
+                        </span>
+                      </h1>
+                      
+                      {slide.subtitle && (
+                        <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium drop-shadow-lg">
+                          {slide.subtitle}
+                        </h2>
+                      )}
+                      
+                      {slide.description && (
+                        <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium drop-shadow-2xl" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
+                          {slide.description}
+                        </p>
+                      )}
+                      
                       <Button 
                         size="lg" 
-                        className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
+                        className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-sm"
                         onClick={() => navigate('/products')}
                       >
                         Discover Our Solutions
-                        <ChevronRight className="ml-2 w-5 h-5" />
+                        <ChevronRight className="ml-2 w-4 h-4" />
                       </Button>
                     </div>
                   </div>

@@ -117,30 +117,28 @@ const About = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20 mb-6">
-                  <Factory className="w-5 h-5 text-adinos-green" />
-                  <span className="text-sm font-medium text-white">About Adinos</span>
+                {/* Compact Transparent Text Container */}
+                <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
+                  <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                    <Factory className="w-4 h-4 text-white" />
+                    <span className="text-xs font-semibold text-white">About Adinos</span>
+                  </div>
+                  
+                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
+                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
+                      Molecules in Momentum
+                    </span>
+                  </h1>
+                  
+                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium drop-shadow-lg">
+                    Powering Industry with Purpose
+                  </h2>
+                  
+                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium drop-shadow-2xl" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
+                    Adinos was born from a simple belief: industry can grow without compromising the planet.
+                    What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
+                  </p>
                 </div>
-                
-                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
-                  <span className="bg-gradient-to-r from-white to-adinos-green bg-clip-text text-transparent">
-                    Molecules in
-                  </span>
-                  <br />
-                  <span className="bg-gradient-to-r from-adinos-green to-cyan-400 bg-clip-text text-transparent">
-                    Momentum
-                  </span>
-                </h1>
-                
-                <h2 className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-gray-300">
-                  Powering Industry with Purpose
-                </h2>
-                
-                <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-300 max-w-2xl">
-                  Adinos was born from a simple belief: industry can grow without compromising the planet.
-                  What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
-                </p>
-                
               </div>
             </div>
           </div>
