@@ -31,27 +31,27 @@ const Sustainability = () => {
     return () => observer.disconnect();
   }, []);
   const missionGoals = [{
-    icon: Zap,
+    image: "/lovable-uploads/f5725878-de55-4e60-91da-e24dbb1b46e8.png",
     title: "Energy & Climate",
     description: "Reduce energy consumption and greenhouse gas emissions through cleaner processes and renewable energy adoption.",
     gradient: "from-yellow-500 to-orange-600"
   }, {
-    icon: Recycle,
+    image: "/lovable-uploads/22085299-ef66-49d3-a102-a003b4f7befa.png",
     title: "Circular Packaging & Oil Recovery",
     description: "Reuse and recycle industrial drums, containers, and base oils to minimize waste and conserve resources.",
     gradient: "from-green-500 to-emerald-600"
   }, {
-    icon: Droplets,
+    image: "/lovable-uploads/ef0789fa-2f50-4e4b-b39b-c4392540226a.png",
     title: "Water",
     description: "Lower water consumption through recycling, reuse, and efficient process design.",
     gradient: "from-blue-500 to-cyan-600"
   }, {
-    icon: Trash,
+    image: "/lovable-uploads/dabd955d-54c0-4779-812d-43fce5c642a2.png",
     title: "Waste",
     description: "Minimize waste generation by maximizing recycling, reusing materials, and moving toward zero-waste operations.",
     gradient: "from-purple-500 to-violet-600"
   }, {
-    icon: Truck,
+    image: "/lovable-uploads/c9055f2c-3c27-446f-9b1d-d1ebd6de0a99.png",
     title: "Green Supply Chain",
     description: "Implement eco-friendly sourcing, packaging, and transportation practices to reduce environmental impact.",
     gradient: "from-teal-500 to-green-600"
@@ -165,8 +165,12 @@ const Sustainability = () => {
               animationDelay: `${index * 0.2}s`
             }}>
                   <CardContent className="p-8 text-center h-full">
-                    <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                      <goal.icon className="w-8 h-8 text-white" />
+                    <div className={`w-20 h-20 mx-auto mb-6 rounded-2xl bg-white/90 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg border border-white/20`}>
+                      <img 
+                        src={goal.image} 
+                        alt={goal.title} 
+                        className="w-16 h-16 object-contain"
+                      />
                     </div>
                     <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
                       {goal.title}
@@ -185,8 +189,12 @@ const Sustainability = () => {
                 animationDelay: `${(index + 3) * 0.2}s`
               }}>
                     <CardContent className="p-8 text-center h-full">
-                      <div className={`w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br ${goal.gradient} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                        <goal.icon className="w-8 h-8 text-white" />
+                      <div className={`w-20 h-20 mx-auto mb-6 rounded-2xl bg-white/90 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg border border-white/20`}>
+                        <img 
+                          src={goal.image} 
+                          alt={goal.title} 
+                          className="w-16 h-16 object-contain"
+                        />
                       </div>
                       <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
                         {goal.title}
