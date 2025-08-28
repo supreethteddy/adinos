@@ -206,7 +206,7 @@ const Sustainability = () => {
             
             {/* Bottom row - 2 cards centered */}
             <div className="flex justify-center">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-xl">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
                 {missionGoals.slice(3, 5).map((goal, index) => {
                   const cardStyles = [
                     // Waste - Hexagonal with pulse
@@ -222,10 +222,10 @@ const Sustainability = () => {
                   ];
                   
                   return (
-                    <Card key={index + 3} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105 bg-gradient-to-br from-white via-gray-50/80 to-white`} style={{
+                    <Card key={index + 3} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105 bg-gradient-to-br from-white via-gray-50/80 to-white h-full`} style={{
                       animationDelay: `${(index + 3) * 0.2}s`
                     }}>
-                      <CardContent className="p-6 text-center h-full">
+                      <CardContent className="p-6 text-center h-full flex flex-col">
                         <div className={cardStyles[index].container}>
                           <img 
                             src={goal.image} 
@@ -236,7 +236,7 @@ const Sustainability = () => {
                         <h3 className="text-lg font-bold text-adinos-navy mb-3 group-hover:text-green-600 transition-colors">
                           {goal.title}
                         </h3>
-                        <p className="text-gray-600 leading-relaxed text-sm">
+                        <p className="text-gray-600 leading-relaxed text-sm flex-grow">
                           {goal.description}
                         </p>
                       </CardContent>
