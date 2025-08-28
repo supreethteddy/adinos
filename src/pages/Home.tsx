@@ -324,7 +324,7 @@ const Home = () => {
       </div>
 
       {/* Hero Section with Banner Carousel */}
-      <section className="relative h-screen overflow-hidden">
+      <section className="relative h-[90vh] overflow-hidden">
         {/* Banner Carousel with integrated content */}
         <BannerCarousel navigate={navigate} />
 

@@ -49,7 +49,7 @@ const Career = () => {
   return (
     <div className="overflow-hidden">
       {/* Hero Section with Background Image */}
-      <section className="relative h-[80vh]">
+      <section className="relative h-[90vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img

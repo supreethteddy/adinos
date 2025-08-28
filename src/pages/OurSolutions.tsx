@@ -13,7 +13,7 @@ const OurSolutions = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-[80vh]">
+      <section className="relative h-[90vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
