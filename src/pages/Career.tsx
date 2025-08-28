@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Mail, Briefcase, Target, Award, Send, ArrowRight } from 'lucide-react';
+import { Mail, Briefcase, ArrowRight } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
@@ -123,7 +123,7 @@ const Career = () => {
                 step: '01',
                 title: 'Apply & Connect',
                 description: 'Send us your CV and tell us about your passion for sustainable innovation.',
-                icon: Send,
+                
                 image: '/lovable-uploads/b0008d45-d429-447c-b3d1-d28980b8bf1b.png',
                 color: 'from-blue-600 to-indigo-600'
               },
@@ -131,7 +131,7 @@ const Career = () => {
                 step: '02',
                 title: 'Grow & Learn',
                 description: 'Develop your skills through mentorship, training, and challenging projects.',
-                icon: Target,
+                
                 image: '/lovable-uploads/c0d439a0-2f1d-45c2-9caa-dccefa8b5be7.png',
                 color: 'from-green-600 to-emerald-600'
               },
@@ -139,7 +139,7 @@ const Career = () => {
                 step: '03',
                 title: 'Lead & Impact',
                 description: 'Shape the future of sustainable industry and make a global difference.',
-                icon: Award,
+                
                 image: '/lovable-uploads/d994b81b-b656-4df5-b2b7-e1204b739656.png',
                 color: 'from-purple-600 to-violet-600'
               }
@@ -170,12 +170,6 @@ const Career = () => {
                   
                   {/* Content */}
                   <div className="p-8 text-center">
-                    <div className="flex items-center justify-center mb-4">
-                      <div className={`w-16 h-16 bg-gradient-to-r ${item.color} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                        <item.icon className="w-8 h-8 text-white" />
-                      </div>
-                    </div>
-                    
                     <h3 className="text-2xl font-bold text-adinos-navy mb-4">{item.title}</h3>
                     <p className="text-gray-600 leading-relaxed">{item.description}</p>
                   </div>
