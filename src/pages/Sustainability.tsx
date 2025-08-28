@@ -92,7 +92,7 @@ const Sustainability = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="relative h-[90vh]">
+      <section className="relative h-[95vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
