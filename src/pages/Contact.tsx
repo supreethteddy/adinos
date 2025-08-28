@@ -160,8 +160,12 @@ const Contact = () => {
             {/* Left Side - Form Content */}
             <div>
               <div className="mb-8">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-adinos-navy mb-6">Drop Us a Message</h2>
-                <p className="text-lg text-gray-700 leading-relaxed">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+                  <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-adinos-green bg-clip-text text-transparent">
+                    Drop Us a Message
+                  </span>
+                </h2>
+                <p className="text-lg text-gray-700 leading-relaxed font-light">
                   Got a question, idea, or opportunity? Let's talk — we're here to help.
                   Please fill out the form below, and a member of our team will get back to you shortly.
                 </p>
@@ -293,8 +297,12 @@ const Contact = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-adinos-navy mb-6">Find Us on the Map</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+              <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-adinos-green bg-clip-text text-transparent">
+                Find Us on the Map
+              </span>
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto font-light">
               Located in the heart of MIDC, Pune - easily accessible and ready to welcome you
             </p>
           </div>
