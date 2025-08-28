@@ -57,8 +57,8 @@ const Career = () => {
             alt="Career Growth - Professional climbing steps to success with growth trajectory"
             className="w-full h-full object-cover brightness-110 contrast-105"
           />
-          {/* Gradient overlay for text readability - lighter for better image visibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/70 via-adinos-navy/40 to-transparent"></div>
+          {/* Gradient overlay for text readability - no blue hue */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
         </div>
         
         {/* Content with Professional Text Background */}
@@ -147,7 +147,7 @@ const Career = () => {
               <div key={index} className="relative">
                 {/* Connection Line */}
                 {index < 2 && (
-                  <div className="hidden md:block absolute top-1/2 -right-4 w-8 h-px bg-gradient-to-r from-adinos-green to-blue-600 z-10"></div>
+                  <div className="hidden md:block absolute top-1/2 -right-4 w-8 h-px bg-gradient-to-r from-adinos-green to-green-600 z-10"></div>
                 )}
                 
                 <div className="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group relative">
@@ -184,7 +184,7 @@ const Career = () => {
       <section 
         id="contact"
         data-animate
-        className={`py-12 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900 transition-all duration-1000 delay-400 transform ${
+        className={`py-12 bg-gradient-to-br from-adinos-navy via-gray-900 to-slate-900 transition-all duration-1000 delay-400 transform ${
           isVisible.contact ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >

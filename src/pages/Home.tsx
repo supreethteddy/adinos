@@ -72,8 +72,8 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                   index === 1 ? 'object-[center_25%]' : 'object-center'
                 } brightness-110 contrast-105`}
               />
-              {/* Gradient overlay for text readability - matching About page style */}
-              <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+              {/* Gradient overlay for text readability - no blue hue */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
             </div>
             
             {/* Content with Clean Typography */}

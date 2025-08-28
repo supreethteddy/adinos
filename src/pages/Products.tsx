@@ -92,8 +92,8 @@ const Products = () => {
             alt="Adinos solutions overview"
             className="w-full h-full object-cover object-[center_25%] brightness-110 contrast-105"
           />
-          {/* Gradient overlay for text readability - matching About and Home page style */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+          {/* Gradient overlay for text readability - no blue hue */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
         </div>
         
         {/* Content */}
@@ -102,7 +102,7 @@ const Products = () => {
             <div className="mb-8">
               
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-white to-green-300 bg-clip-text text-transparent">
                 Adinos Solutions
               </span>
             </h1>
@@ -161,7 +161,7 @@ const Products = () => {
 
                 {/* Content */}
                 <div className="p-8">
-                  <h3 className="text-2xl font-bold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-blue-600 group-hover:bg-clip-text transition-all duration-300">
+                  <h3 className="text-2xl font-bold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-green-600 group-hover:bg-clip-text transition-all duration-300">
                     {product.title}
                   </h3>
                   <p className="text-gray-600 mb-6 leading-relaxed">
@@ -191,10 +191,10 @@ const Products = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900 relative overflow-hidden">
+      <section className="py-20 bg-gradient-to-br from-adinos-navy via-gray-900 to-slate-900 relative overflow-hidden">
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-10">
-          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-adinos-green/30 to-blue-500/30 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-adinos-green/30 to-emerald-500/30 rounded-full blur-3xl animate-float"></div>
           <div className="absolute bottom-20 right-20 w-48 h-48 bg-gradient-to-r from-purple-500/30 to-pink-500/30 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
         </div>
 

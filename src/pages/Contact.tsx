@@ -94,8 +94,8 @@ const Contact = () => {
             alt="Contact Us - Professional digital communication with global connectivity"
             className="w-full h-full object-cover brightness-110 contrast-105"
           />
-          {/* Gradient overlay for text readability - lighter for better image visibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/70 via-adinos-navy/40 to-transparent"></div>
+          {/* Gradient overlay for text readability - no blue hue */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
         </div>
         
         {/* Content with Professional Text Background */}
