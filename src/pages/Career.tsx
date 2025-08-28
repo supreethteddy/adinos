@@ -124,6 +124,7 @@ const Career = () => {
                 title: 'Apply & Connect',
                 description: 'Send us your CV and tell us about your passion for sustainable innovation.',
                 icon: Send,
+                image: '/lovable-uploads/b0008d45-d429-447c-b3d1-d28980b8bf1b.png',
                 color: 'from-blue-600 to-indigo-600'
               },
               {
@@ -131,6 +132,7 @@ const Career = () => {
                 title: 'Grow & Learn',
                 description: 'Develop your skills through mentorship, training, and challenging projects.',
                 icon: Target,
+                image: '/lovable-uploads/c0d439a0-2f1d-45c2-9caa-dccefa8b5be7.png',
                 color: 'from-green-600 to-emerald-600'
               },
               {
@@ -138,6 +140,7 @@ const Career = () => {
                 title: 'Lead & Impact',
                 description: 'Shape the future of sustainable industry and make a global difference.',
                 icon: Award,
+                image: '/lovable-uploads/d994b81b-b656-4df5-b2b7-e1204b739656.png',
                 color: 'from-purple-600 to-violet-600'
               }
             ].map((item, index) => (
@@ -147,18 +150,30 @@ const Career = () => {
                   <div className="hidden md:block absolute top-1/2 -right-4 w-8 h-px bg-gradient-to-r from-adinos-green to-blue-600 z-10"></div>
                 )}
                 
-                <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group relative overflow-hidden">
-                  <div className={`absolute inset-0 bg-gradient-to-r ${item.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
-                  
-                  <div className="relative z-10 text-center">
-                    <div className="flex items-center justify-center mb-6">
-                      <div className={`w-20 h-20 bg-gradient-to-r ${item.color} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                        <item.icon className="w-10 h-10 text-white" />
+                <div className="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group relative">
+                  {/* Background Image */}
+                  <div className="relative h-48 overflow-hidden">
+                    <img 
+                      src={item.image} 
+                      alt={`${item.title} - Journey step illustration`}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                    
+                    {/* Step Number Overlay */}
+                    <div className="absolute top-4 left-4">
+                      <div className={`text-4xl font-bold bg-gradient-to-r ${item.color} bg-clip-text text-transparent bg-white/90 backdrop-blur-sm rounded-lg px-3 py-1`}>
+                        {item.step}
                       </div>
                     </div>
-                    
-                    <div className={`text-6xl font-bold bg-gradient-to-r ${item.color} bg-clip-text text-transparent mb-4 opacity-20`}>
-                      {item.step}
+                  </div>
+                  
+                  {/* Content */}
+                  <div className="p-8 text-center">
+                    <div className="flex items-center justify-center mb-4">
+                      <div className={`w-16 h-16 bg-gradient-to-r ${item.color} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
+                        <item.icon className="w-8 h-8 text-white" />
+                      </div>
                     </div>
                     
                     <h3 className="text-2xl font-bold text-adinos-navy mb-4">{item.title}</h3>
