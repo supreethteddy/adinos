@@ -505,7 +505,7 @@ const Sustainability = () => {
           {/* Header Section */}
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-3 bg-amber-500/10 px-6 py-3 rounded-full border border-amber-500/20 mb-8">
-              <Heart className="w-6 h-6 text-amber-600" />
+              <Users className="w-6 h-6 text-amber-600" />
               <span className="text-lg font-medium text-amber-700">Compassion in Action</span>
             </div>
             
@@ -537,7 +537,7 @@ const Sustainability = () => {
                   />
                 </div>
                 <div className="absolute -bottom-6 -left-6 bg-amber-600 text-white p-6 rounded-2xl shadow-xl">
-                  <Heart className="w-8 h-8 mb-2" />
+                  <Users className="w-8 h-8 mb-2" />
                   <p className="font-semibold text-sm">Life with Dignity</p>
                 </div>
               </div>
@@ -581,7 +581,7 @@ const Sustainability = () => {
             <Globe className="w-16 h-16 text-emerald-400 animate-pulse" style={{
             animationDelay: '0.5s'
           }} />
-            <Heart className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{
+            <Sparkles className="w-12 h-12 text-teal-400 ml-4 animate-pulse" style={{
             animationDelay: '1s'
           }} />
           </div>
