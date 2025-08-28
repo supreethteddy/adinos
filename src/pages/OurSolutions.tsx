@@ -13,7 +13,7 @@ const OurSolutions = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative min-h-screen">
+      <section className="relative h-[80vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
@@ -26,7 +26,7 @@ const OurSolutions = () => {
         </div>
         
         {/* Content */}
-        <div className="relative h-screen flex items-center z-10">
+        <div className="relative h-full flex items-center z-10">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="mb-8">

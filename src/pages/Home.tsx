@@ -76,8 +76,8 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
               <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
             </div>
             
-            {/* Content with Clean Typography */}
-            <div className="relative z-10 h-full flex items-center">
+        {/* Content with Clean Typography */}
+        <div className="relative z-10 h-full flex items-center">
               <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                   {/* Text Content - Left Side with Compact Container */}

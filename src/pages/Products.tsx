@@ -84,7 +84,7 @@ const Products = () => {
   return (
     <div className="overflow-hidden">
       {/* Hero Section with Background Image */}
-      <section className="relative min-h-screen">
+      <section className="relative h-[80vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
@@ -97,7 +97,7 @@ const Products = () => {
         </div>
         
         {/* Content */}
-        <div className="relative h-screen flex items-center z-10">
+        <div className="relative h-full flex items-center z-10">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">

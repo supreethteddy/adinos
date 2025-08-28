@@ -86,7 +86,7 @@ const Contact = () => {
   return (
     <div className="overflow-hidden">
       {/* Hero Section - Full Width Banner like other pages */}
-      <section className="relative min-h-screen">
+      <section className="relative h-[80vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
@@ -99,7 +99,7 @@ const Contact = () => {
         </div>
         
         {/* Content with Professional Text Background */}
-        <div className="relative h-screen flex items-center z-10">
+        <div className="relative h-full flex items-center z-10">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
