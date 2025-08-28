@@ -90,8 +90,8 @@ const Contact = () => {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
-            src="/lovable-uploads/1db675a9-61e8-4d0b-b2f1-6ff9ce0b7ae3.png"
-            alt="Global chemical solutions - Earth with molecular structures and golden oil drop"
+            src="/lovable-uploads/f3bfa901-0acf-4b6d-867e-cdb19f3752df.png"
+            alt="Contact us - Hand touching digital communication icons"
             className="w-full h-full object-cover brightness-110 contrast-105"
           />
           {/* Gradient overlay for text readability - lighter for better image visibility */}
