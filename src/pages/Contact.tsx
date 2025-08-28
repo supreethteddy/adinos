@@ -94,8 +94,8 @@ const Contact = () => {
             alt="Global chemical solutions - Earth with molecular structures and golden oil drop"
             className="w-full h-full object-cover brightness-110 contrast-105"
           />
-          {/* Gradient overlay for text readability - matching other pages */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+          {/* Gradient overlay for text readability - lighter for better image visibility */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/70 via-adinos-navy/40 to-transparent"></div>
         </div>
         
         {/* Content */}
