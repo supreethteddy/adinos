@@ -50,53 +50,51 @@ const Career = () => {
     <div className="overflow-hidden">
       {/* Hero Section with Background Image */}
       <section className="relative min-h-screen">
-        {/* Full Background Image */}
+        {/* Background Image */}
         <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/5c8c0e1f-4fa4-4940-88ca-af16a0410cf4.png"
-            alt="Professional climbing steps to success - Career growth and progression"
+          <img
+            src="/lovable-uploads/7b696c02-a99a-4577-8299-9abbdb8f91ef.png"
+            alt="Career Growth - Professional climbing steps to success with growth trajectory"
             className="w-full h-full object-cover brightness-110 contrast-105"
           />
-          {/* Gradient overlay for text readability - matching About and Home page style */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/90 via-adinos-navy/60 to-transparent"></div>
+          {/* Gradient overlay for text readability - lighter for better image visibility */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/70 via-adinos-navy/40 to-transparent"></div>
         </div>
         
-        {/* Angular Split Design */}
-        <div className="relative h-screen flex z-10">
-          {/* Content */}
-          <div className="w-full flex items-center justify-start p-8 lg:p-16 relative z-10">
-            <div className="max-w-2xl text-white">
+        {/* Content with Professional Text Background */}
+        <div className="relative h-screen flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
               <div className="mb-8">
-                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl font-bold mb-8 leading-tight">
-                  <span className="bg-gradient-to-r from-white to-blue-300 bg-clip-text text-transparent">
-                    Join the
-                  </span>
-                  <br />
-                  <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
-                    Momentum
-                  </span>
-                  <br />
-                  <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-                    at Adinos
-                  </span>
-                </h1>
-                
-                <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-8 text-white opacity-90 leading-relaxed">
-                  Where Purpose Meets Progress, and Your Career Shapes the Future
-                </p>
-                
-                <p className="text-lg mb-10 text-white opacity-80 leading-relaxed max-w-xl">
-                  At Adinos, we're not just building a company — we're building a sustainable future. 
-                  Join our team of innovators, problem-solvers, and change-makers.
-                </p>
-                
-                <Button 
-                  size="lg"
-                  className="bg-gradient-to-r from-adinos-green to-emerald-600 hover:from-emerald-600 hover:to-adinos-green text-white px-10 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105"
-                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                >
-                  Join Our Team <ArrowRight className="ml-3 w-6 h-6" />
-                </Button>
+                {/* Compact Transparent Text Container */}
+                <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
+                  <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                    <Briefcase className="w-4 h-4 text-white" />
+                    <span className="text-xs font-semibold text-white">Career Opportunities</span>
+                  </div>
+                  
+                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
+                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
+                      Join the Momentum
+                    </span>
+                  </h1>
+                  
+                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium drop-shadow-lg">
+                    Where Purpose Meets Progress at Adinos
+                  </h2>
+                  
+                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium drop-shadow-2xl" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
+                    At Adinos, we're not just building a company — we're building a sustainable future. 
+                    Join our team of innovators, problem-solvers, and change-makers who are shaping tomorrow's industry.
+                  </p>
+                  
+                  <Button 
+                    onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-sm"
+                  >
+                    Start Your Journey <ArrowRight className="ml-2 w-4 h-4" />
+                  </Button>
+                </div>
               </div>
             </div>
           </div>
