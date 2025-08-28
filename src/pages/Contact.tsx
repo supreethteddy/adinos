@@ -120,7 +120,7 @@ const Contact = () => {
                     Building Partnerships for a Sustainable Future
                   </h2>
                   
-                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white/95 font-light drop-shadow-md">
+                  <p className="text-base md:text-lg leading-relaxed mb-6 text-white font-medium drop-shadow-2xl" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
                     At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
                     and more sustainable future. Whether you're exploring partnerships, custom solutions, 
                     or have questions — we're here to connect.
