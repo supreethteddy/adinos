@@ -103,24 +103,27 @@ const Contact = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                {/* Compact Transparent Text Container */}
-                <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
-                  <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
-                    <MessageSquare className="w-4 h-4 text-white" />
-                    <span className="text-xs font-semibold text-white">Contact Us</span>
+                {/* Ultra Transparent Text Container with Enhanced Text Visibility */}
+                <div className="bg-black/10 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/5 max-w-xl">
+                  <div className="inline-flex items-center gap-2 bg-black/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/10 mb-4">
+                    <MessageSquare className="w-4 h-4 text-white drop-shadow-lg" />
+                    <span className="text-xs font-bold text-white drop-shadow-lg">Contact Us</span>
                   </div>
                   
                   <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
-                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
+                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent" 
+                          style={{ textShadow: '0 0 30px rgba(255,255,255,0.8), 0 0 60px rgba(255,255,255,0.4)' }}>
                       Let's Connect
                     </span>
                   </h1>
                   
-                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium drop-shadow-lg">
+                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-bold" 
+                      style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
                     Building Partnerships for a Sustainable Future
                   </h2>
                   
-                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white/95 font-light drop-shadow-md">
+                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium" 
+                     style={{ textShadow: '1px 1px 6px rgba(0,0,0,0.9), 0 0 15px rgba(255,255,255,0.2)' }}>
                     At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
                     and more sustainable future. Whether you're exploring partnerships, custom solutions, 
                     or have questions — we're here to connect.
@@ -128,7 +131,7 @@ const Contact = () => {
                   
                   <Button 
                     onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-sm"
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl font-bold shadow-xl text-sm border border-white/20"
                   >
                     Start the Conversation <ArrowRight className="ml-2 w-4 h-4" />
                   </Button>
