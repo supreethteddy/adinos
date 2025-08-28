@@ -160,23 +160,23 @@ const Sustainability = () => {
 
           <div className="max-w-6xl mx-auto">
             {/* Top row - 3 cards */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
               {missionGoals.slice(0, 3).map((goal, index) => {
                 const cardStyles = [
                   // Energy & Climate - Gradient with glow (rectangular)
                   {
-                    container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-yellow-400/20 via-orange-400/30 to-yellow-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-yellow-400/30 group-hover:shadow-yellow-400/50",
-                    image: "w-20 h-20 object-contain filter drop-shadow-lg"
+                    container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-yellow-400/20 via-orange-400/30 to-yellow-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-yellow-400/30 group-hover:shadow-yellow-400/50",
+                    image: "w-16 h-16 object-contain filter drop-shadow-lg"
                   },
                   // Circular Packaging - Rotating border effect
                   {
-                    container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-emerald-400/20 via-green-400/30 to-emerald-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-emerald-400/40 group-hover:shadow-emerald-400/50 relative before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-emerald-400 before:to-green-400 before:opacity-0 group-hover:before:opacity-20 before:transition-opacity before:duration-500",
-                    image: "w-20 h-20 object-contain filter drop-shadow-lg relative z-10"
+                    container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-emerald-400/20 via-green-400/30 to-emerald-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-emerald-400/40 group-hover:shadow-emerald-400/50 relative before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-emerald-400 before:to-green-400 before:opacity-0 group-hover:before:opacity-20 before:transition-opacity before:duration-500",
+                    image: "w-16 h-16 object-contain filter drop-shadow-lg relative z-10"
                   },
                   // Water - Ripple effect (rectangular)
                   {
-                    container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-blue-400/20 via-cyan-400/30 to-blue-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-blue-400/30 group-hover:shadow-blue-400/50 relative overflow-hidden before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-transparent before:via-blue-300/30 before:to-transparent before:scale-0 group-hover:before:scale-150 before:transition-transform before:duration-700",
-                    image: "w-20 h-20 object-contain filter drop-shadow-lg relative z-10"
+                    container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-blue-400/20 via-cyan-400/30 to-blue-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-blue-400/30 group-hover:shadow-blue-400/50 relative overflow-hidden before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-transparent before:via-blue-300/30 before:to-transparent before:scale-0 group-hover:before:scale-150 before:transition-transform before:duration-700",
+                    image: "w-16 h-16 object-contain filter drop-shadow-lg relative z-10"
                   }
                 ];
                 
@@ -184,7 +184,7 @@ const Sustainability = () => {
                   <Card key={index} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105 bg-gradient-to-br from-white via-gray-50/80 to-white`} style={{
                     animationDelay: `${index * 0.2}s`
                   }}>
-                    <CardContent className="p-8 text-center h-full">
+                    <CardContent className="p-6 text-center h-full">
                       <div className={cardStyles[index].container}>
                         <img 
                           src={goal.image} 
@@ -192,10 +192,10 @@ const Sustainability = () => {
                           className={cardStyles[index].image}
                         />
                       </div>
-                      <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
+                      <h3 className="text-lg font-bold text-adinos-navy mb-3 group-hover:text-green-600 transition-colors">
                         {goal.title}
                       </h3>
-                      <p className="text-gray-600 leading-relaxed">
+                      <p className="text-gray-600 leading-relaxed text-sm">
                         {goal.description}
                       </p>
                     </CardContent>
@@ -206,18 +206,18 @@ const Sustainability = () => {
             
             {/* Bottom row - 2 cards centered */}
             <div className="flex justify-center">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-xl">
                 {missionGoals.slice(3, 5).map((goal, index) => {
                   const cardStyles = [
                     // Waste - Hexagonal with pulse
                     {
-                      container: "w-32 h-32 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-purple-400/20 via-violet-400/30 to-purple-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-purple-400/30 group-hover:shadow-purple-400/50 relative before:absolute before:inset-2 before:rounded-xl before:bg-gradient-to-br before:from-purple-300/20 before:to-violet-300/20 before:animate-pulse",
-                      image: "w-20 h-20 object-contain filter drop-shadow-lg relative z-10"
+                      container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-purple-400/20 via-violet-400/30 to-purple-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-purple-400/30 group-hover:shadow-purple-400/50 relative before:absolute before:inset-2 before:rounded-xl before:bg-gradient-to-br before:from-purple-300/20 before:to-violet-300/20 before:animate-pulse",
+                      image: "w-16 h-16 object-contain filter drop-shadow-lg relative z-10"
                     },
                     // Green Supply Chain - Organic shape with shadow
                     {
-                      container: "w-32 h-32 mx-auto mb-6 rounded-3xl bg-gradient-to-br from-teal-400/20 via-green-400/30 to-teal-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-teal-400/30 group-hover:shadow-teal-400/50 transform group-hover:rotate-2",
-                      image: "w-20 h-20 object-contain filter drop-shadow-xl relative z-10 group-hover:rotate-[-2deg] transition-transform duration-500"
+                      container: "w-24 h-24 mx-auto mb-4 rounded-3xl bg-gradient-to-br from-teal-400/20 via-green-400/30 to-teal-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-teal-400/30 group-hover:shadow-teal-400/50 transform group-hover:rotate-2",
+                      image: "w-16 h-16 object-contain filter drop-shadow-xl relative z-10 group-hover:rotate-[-2deg] transition-transform duration-500"
                     }
                   ];
                   
@@ -225,7 +225,7 @@ const Sustainability = () => {
                     <Card key={index + 3} className={`group hover:shadow-2xl transition-all duration-500 border-0 shadow-lg overflow-hidden animate-fade-in hover:scale-105 bg-gradient-to-br from-white via-gray-50/80 to-white`} style={{
                       animationDelay: `${(index + 3) * 0.2}s`
                     }}>
-                      <CardContent className="p-8 text-center h-full">
+                      <CardContent className="p-6 text-center h-full">
                         <div className={cardStyles[index].container}>
                           <img 
                             src={goal.image} 
@@ -233,10 +233,10 @@ const Sustainability = () => {
                             className={cardStyles[index].image}
                           />
                         </div>
-                        <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-green-600 transition-colors">
+                        <h3 className="text-lg font-bold text-adinos-navy mb-3 group-hover:text-green-600 transition-colors">
                           {goal.title}
                         </h3>
-                        <p className="text-gray-600 leading-relaxed">
+                        <p className="text-gray-600 leading-relaxed text-sm">
                           {goal.description}
                         </p>
                       </CardContent>
