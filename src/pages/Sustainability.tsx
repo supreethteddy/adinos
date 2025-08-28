@@ -528,12 +528,22 @@ const Sustainability = () => {
                   <img 
                     src="/lovable-uploads/8aec4179-9095-48b3-aebd-265a43605f7b.png"
                     alt="Jeevanam - Caring for animals in need"
-                    className="rounded-2xl shadow-xl w-full h-48 object-cover"
+                    className="rounded-2xl shadow-xl w-full h-40 object-cover"
                   />
                   <img 
                     src="/lovable-uploads/e496009a-91af-45e8-8c9e-ae68bbc93997.png"
                     alt="Jeevanam - Supporting elderly community members"
-                    className="rounded-2xl shadow-xl w-full h-48 object-cover"
+                    className="rounded-2xl shadow-xl w-full h-40 object-cover"
+                  />
+                  <img 
+                    src="/lovable-uploads/2afeb08e-5502-41c7-8619-8c8c4060f0c8.png"
+                    alt="Jeevanam - Compassionate care for animals"
+                    className="rounded-2xl shadow-xl w-full h-40 object-cover"
+                  />
+                  <img 
+                    src="/lovable-uploads/f8567bec-b51b-42fd-bf21-ef7ef83e6b60.png"
+                    alt="Jeevanam - Food distribution and community service"
+                    className="rounded-2xl shadow-xl w-full h-40 object-cover"
                   />
                 </div>
                 <div className="absolute -bottom-6 -left-6 bg-amber-600 text-white p-6 rounded-2xl shadow-xl">
