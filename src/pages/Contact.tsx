@@ -103,24 +103,24 @@ const Contact = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                {/* Professional Text Container with Backdrop */}
-                <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-8 lg:p-12 shadow-2xl border border-white/20 max-w-2xl">
-                  <div className="inline-flex items-center gap-2 bg-adinos-green/10 px-4 py-2 rounded-full border border-adinos-green/20 mb-6">
-                    <MessageSquare className="w-5 h-5 text-adinos-green" />
-                    <span className="text-sm font-semibold text-adinos-green">Contact Us</span>
+                {/* Professional Transparent Text Container */}
+                <div className="bg-white/20 backdrop-blur-md rounded-2xl p-8 lg:p-12 shadow-xl border border-white/30 max-w-2xl">
+                  <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full border border-white/30 mb-6">
+                    <MessageSquare className="w-5 h-5 text-white" />
+                    <span className="text-sm font-semibold text-white">Contact Us</span>
                   </div>
                   
                   <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
-                    <span className="bg-gradient-to-r from-adinos-navy via-blue-600 to-adinos-green bg-clip-text text-transparent">
+                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-lg">
                       Let's Connect
                     </span>
                   </h1>
                   
-                  <h2 className="text-lg md:text-xl lg:text-2xl mb-6 text-adinos-navy font-medium">
+                  <h2 className="text-lg md:text-xl lg:text-2xl mb-6 text-white font-medium drop-shadow-md">
                     Building Partnerships for a Sustainable Future
                   </h2>
                   
-                  <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-gray-700 font-light">
+                  <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-8 text-white/90 font-light drop-shadow-sm">
                     At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
                     and more sustainable future. Whether you're exploring partnerships, custom solutions, 
                     or have questions — we're here to connect.
@@ -128,7 +128,7 @@ const Contact = () => {
                   
                   <Button 
                     onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg font-semibold"
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg"
                   >
                     Start the Conversation <ArrowRight className="ml-2 w-5 h-5" />
                   </Button>
