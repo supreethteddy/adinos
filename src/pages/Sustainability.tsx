@@ -383,7 +383,7 @@ const Sustainability = () => {
                 <span className="text-xl font-bold">SECOND PILLAR</span>
               </div>
               <h3 className="text-4xl md:text-5xl font-bold text-adinos-navy mb-4">
-                🛢️ Base Oil Recovery
+                Base Oil Recovery
               </h3>
               <p className="text-xl text-gray-600 font-light">Liquid Gold Reclaimed</p>
             </div>
