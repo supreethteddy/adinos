@@ -73,8 +73,8 @@ const Career = () => {
                     <span className="text-xs font-semibold text-white">Career Opportunities</span>
                   </div>
                   
-                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
-                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
+                  <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold mb-4 leading-tight">
+                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl" style={{ textShadow: '0 0 30px rgba(255,255,255,0.8), 2px 2px 10px rgba(0,0,0,0.9)' }}>
                       Join the Momentum
                     </span>
                   </h1>
