@@ -254,48 +254,41 @@ const Sustainability = () => {
         <div className="container mx-auto px-4">
           
           {/* Header Section */}
-          <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-3 bg-adinos-green/10 px-6 py-3 rounded-full border border-adinos-green/20 mb-6">
+          <div className="text-center mb-16">
+            <div className="inline-flex items-center gap-3 bg-adinos-green/10 px-6 py-3 rounded-full border border-adinos-green/20 mb-8">
               <Recycle className="w-6 h-6 text-adinos-green animate-spin-slow" />
               <span className="text-lg font-medium text-adinos-green">Circular Innovation</span>
             </div>
             
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 leading-tight">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-8 leading-tight">
               <span className="bg-gradient-to-r from-adinos-navy via-adinos-green to-emerald-600 bg-clip-text text-transparent">
-                ♻️ Adinos ReLoop — Circular Innovation in Motion
+                Adinos ReLoop — Circular Innovation in Motion
               </span>
             </h2>
             
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center mb-8">
-              {/* Left Content */}
-              <div className="text-center lg:text-right">
-                <p className="text-lg text-gray-600 font-light leading-relaxed">
-                  Sustainability is more than a promise; it's a guiding mindset.
-                </p>
+            <div className="max-w-4xl mx-auto mb-12">
+              <p className="text-xl text-gray-600 mb-6 font-light leading-relaxed">
+                Sustainability is more than a promise; it's a guiding mindset.
+              </p>
+              
+              <div className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-3xl shadow-lg mb-8 inline-block">
+                <img 
+                  src="/lovable-uploads/e945a1bc-c70a-4d96-941e-74ea67afdccf.png" 
+                  alt="ReLoop - Circular Innovation in Motion" 
+                  className="w-72 h-44 object-contain mx-auto"
+                />
               </div>
               
-              {/* Center - ReLoop Logo */}
-              <div className="flex justify-center">
-                <div className="bg-gradient-to-br from-green-50 to-blue-50 p-6 rounded-3xl shadow-lg">
-                  <img 
-                    src="/lovable-uploads/e945a1bc-c70a-4d96-941e-74ea67afdccf.png" 
-                    alt="ReLoop - Circular Innovation in Motion" 
-                    className="w-64 h-40 object-contain mx-auto"
-                  />
-                </div>
-              </div>
+              <p className="text-lg text-gray-700 leading-relaxed mb-6">
+                Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
+                and build a smarter, cleaner industrial future.
+              </p>
               
-              {/* Right Content */}
-              <div className="text-center lg:text-left">
-                <p className="text-lg text-gray-700 leading-relaxed">
-                  Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
-                  and build a smarter, cleaner industrial future.
+              <div className="bg-gradient-to-r from-adinos-navy/5 to-adinos-green/5 p-6 rounded-2xl border border-adinos-green/20">
+                <p className="text-xl font-semibold text-adinos-navy">
+                  This vision unfolds through two transformative pillars:
                 </p>
               </div>
-            </div>
-            
-            <div className="text-center">
-              <p className="text-xl font-semibold text-adinos-navy mb-4">This vision unfolds through two transformative pillars:</p>
             </div>
           </div>
 
