@@ -100,8 +100,8 @@ const Sustainability = () => {
             alt="Sustainability and environmental protection"
             className="w-full h-full object-cover"
           />
-          {/* Gradient overlay for text readability - without blue hue */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/60 via-adinos-navy/30 to-transparent"></div>
+          {/* Gradient overlay for text readability - no color cast */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
         </div>
         
         {/* Content with Professional Text Background */}
