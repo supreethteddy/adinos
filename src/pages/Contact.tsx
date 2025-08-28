@@ -104,7 +104,7 @@ const Contact = () => {
             <div className="max-w-4xl">
               <div className="mb-8">
                 {/* Compact Transparent Text Container */}
-                <div className="bg-white/3 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
+                <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
                   <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
                     <MessageSquare className="w-4 h-4 text-white" />
                     <span className="text-xs font-semibold text-white">Contact Us</span>
