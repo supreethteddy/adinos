@@ -341,7 +341,7 @@ const Sustainability = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                   <div>
                     <div className="space-y-6">
-                      <h4 className="text-3xl font-bold text-adinos-navy">🏭 Smart Manufacturing Process</h4>
+                      <h4 className="text-3xl font-bold text-adinos-navy">Smart Manufacturing Process</h4>
                       <p className="text-lg text-gray-700 leading-relaxed">
                         Our state-of-the-art facilities utilize advanced automation and quality control systems 
                         to ensure every container meets the highest standards for reuse.
@@ -428,7 +428,7 @@ const Sustainability = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                   <div>
                     <div className="space-y-6">
-                      <h4 className="text-3xl font-bold text-adinos-navy">🔄 Closed-Loop Re-Refining Process</h4>
+                      <h4 className="text-3xl font-bold text-adinos-navy">Closed-Loop Re-Refining Process</h4>
                       <p className="text-lg text-gray-700 leading-relaxed">
                         Our sophisticated closed-loop system ensures maximum resource recovery while maintaining 
                         the highest quality standards throughout the entire process.
