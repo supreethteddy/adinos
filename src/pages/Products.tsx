@@ -101,24 +101,22 @@ const Products = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                {/* Compact Transparent Text Container */}
-                <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 lg:p-8 border border-white/10 max-w-xl">
-                  <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                {/* Enhanced Text Container with Better Visibility */}
+                <div className="bg-black/30 backdrop-blur-md rounded-xl p-6 lg:p-8 border border-white/20 max-w-xl shadow-2xl">
+                  <div className="inline-flex items-center gap-2 bg-black/40 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
                     <Fuel className="w-4 h-4 text-white" />
                     <span className="text-xs font-semibold text-white">Our Products</span>
                   </div>
                   
-                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight">
-                    <span className="bg-gradient-to-r from-white via-adinos-green to-cyan-400 bg-clip-text text-transparent drop-shadow-2xl">
-                      Adinos Solutions
-                    </span>
+                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
+                    Adinos Solutions
                   </h1>
                   
-                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium drop-shadow-lg">
+                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Comprehensive Product Portfolio
                   </h2>
                   
-                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium drop-shadow-2xl" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.3)' }}>
+                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation across diverse industries.
                   </p>
                 </div>
