@@ -296,7 +296,7 @@ const Sustainability = () => {
                 <span className="text-xl font-bold">FIRST PILLAR</span>
               </div>
               <h3 className="text-4xl md:text-5xl font-bold text-adinos-navy mb-4">
-                🔄 Circular Packaging
+                Circular Packaging
               </h3>
               <p className="text-xl text-gray-600 font-light">Redefining Reuse</p>
             </div>
