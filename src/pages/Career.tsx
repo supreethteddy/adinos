@@ -184,36 +184,36 @@ const Career = () => {
       <section 
         id="contact"
         data-animate
-        className={`py-20 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900 transition-all duration-1000 delay-400 transform ${
+        className={`py-12 bg-gradient-to-br from-adinos-navy via-blue-900 to-purple-900 transition-all duration-1000 delay-400 transform ${
           isVisible.contact ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-3xl mx-auto text-center">
             {/* Main Contact Card */}
-            <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-12 border border-white/20 shadow-2xl">
-              <div className="mb-8">
-                <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">Get in Touch</h2>
-                <div className="w-24 h-1 bg-adinos-green mx-auto mb-8"></div>
+            <div className="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/20 shadow-2xl">
+              <div className="mb-6">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">Get in Touch</h2>
+                <div className="w-20 h-1 bg-adinos-green mx-auto"></div>
               </div>
 
-              <div className="mb-12">
-                <h3 className="text-3xl font-semibold text-white mb-6">Think you'd be a great fit?</h3>
-                <p className="text-xl text-gray-300 leading-relaxed mb-8 max-w-2xl mx-auto">
+              <div className="mb-8">
+                <h3 className="text-2xl font-semibold text-white mb-4">Think you'd be a great fit?</h3>
+                <p className="text-lg text-gray-300 leading-relaxed mb-6 max-w-2xl mx-auto">
                   We're always interested in connecting with talented professionals who align with our values and vision. 
                   Send us your CV and tell us why you'd like to be part of the Adinos family.
                 </p>
               </div>
 
               {/* Contact Information */}
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 mb-8">
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 mb-6">
                 <div className="flex items-center justify-center gap-4 mb-4">
-                  <div className="w-16 h-16 bg-adinos-green rounded-2xl flex items-center justify-center">
-                    <Mail className="w-8 h-8 text-white" />
+                  <div className="w-14 h-14 bg-adinos-green rounded-2xl flex items-center justify-center">
+                    <Mail className="w-7 h-7 text-white" />
                   </div>
                   <div className="text-left">
-                    <p className="text-lg text-gray-300 mb-1">👉 Send your CV and a short note about yourself to:</p>
-                    <p className="text-2xl font-bold text-white">📩 connect@adinosnewgen.com</p>
+                    <p className="text-base text-gray-300 mb-1">👉 Send your CV and a short note about yourself to:</p>
+                    <p className="text-xl font-bold text-white">📩 connect@adinosnewgen.com</p>
                   </div>
                 </div>
               </div>
@@ -221,14 +221,14 @@ const Career = () => {
               {/* CTA Button */}
               <Button 
                 size="lg"
-                className="bg-adinos-green hover:bg-emerald-600 text-white px-12 py-4 rounded-full text-xl font-semibold transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-xl"
+                className="bg-adinos-green hover:bg-emerald-600 text-white px-10 py-3 rounded-full text-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-xl"
                 onClick={() => window.location.href = 'mailto:connect@adinosnewgen.com?subject=Career Inquiry - Join the Momentum at Adinos&body=Dear Adinos Team,%0A%0AI am interested in joining your team and would like to be considered for opportunities at Adinos.%0A%0AAttached is my CV and below is a short note about myself:%0A%0A[Please write a short note about yourself here]%0A%0AThank you for your consideration.%0A%0ABest regards,'}
               >
-                <Mail className="mr-3 w-6 h-6" />
+                <Mail className="mr-3 w-5 h-5" />
                 Start Your Journey Today
               </Button>
 
-              <p className="text-gray-400 mt-6 text-sm">
+              <p className="text-gray-400 mt-4 text-sm">
                 Join the momentum. Shape the future. Make an impact.
               </p>
             </div>
