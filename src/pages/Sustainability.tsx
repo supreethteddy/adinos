@@ -83,7 +83,7 @@ const Sustainability = () => {
         <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-green-400/10 to-emerald-500/10 rounded-full blur-3xl animate-pulse" style={{
         animationDelay: '0s'
       }}></div>
-        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-blue-400/10 to-cyan-500/10 rounded-full blur-3xl animate-pulse" style={{
+        <div className="absolute top-96 right-20 w-96 h-96 bg-gradient-to-r from-green-400/10 to-emerald-500/10 rounded-full blur-3xl animate-pulse" style={{
         animationDelay: '2s'
       }}></div>
         <div className="absolute bottom-32 left-1/3 w-64 h-64 bg-gradient-to-r from-emerald-400/10 to-teal-500/10 rounded-full blur-3xl animate-pulse" style={{
@@ -98,10 +98,10 @@ const Sustainability = () => {
           <img 
             src="/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png"
             alt="Sustainability and environmental protection"
-            className="w-full h-full object-cover brightness-110 contrast-105"
+            className="w-full h-full object-cover"
           />
-          {/* Gradient overlay for text readability - lighter for better image visibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/70 via-adinos-navy/40 to-transparent"></div>
+          {/* Gradient overlay for text readability - without blue hue */}
+          <div className="absolute inset-0 bg-gradient-to-r from-adinos-navy/60 via-adinos-navy/30 to-transparent"></div>
         </div>
         
         {/* Content with Professional Text Background */}
@@ -173,9 +173,9 @@ const Sustainability = () => {
                     container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-emerald-400/20 via-green-400/30 to-emerald-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-emerald-400/40 group-hover:shadow-emerald-400/50 relative before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-emerald-400 before:to-green-400 before:opacity-0 group-hover:before:opacity-20 before:transition-opacity before:duration-500",
                     image: "w-16 h-16 object-contain filter drop-shadow-lg relative z-10"
                   },
-                  // Water - Ripple effect (rectangular)
+                  // Water - Clean styling without blue hue
                   {
-                    container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-blue-400/20 via-cyan-400/30 to-blue-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-blue-400/30 group-hover:shadow-blue-400/50 relative overflow-hidden before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-transparent before:via-blue-300/30 before:to-transparent before:scale-0 group-hover:before:scale-150 before:transition-transform before:duration-700",
+                    container: "w-24 h-24 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-teal-400/20 via-cyan-400/30 to-teal-600/20 backdrop-blur-sm flex items-center justify-center group-hover:scale-110 transition-all duration-500 shadow-2xl border-2 border-teal-400/30 group-hover:shadow-teal-400/50 relative overflow-hidden before:absolute before:inset-0 before:rounded-2xl before:bg-gradient-to-r before:from-transparent before:via-teal-300/30 before:to-transparent before:scale-0 group-hover:before:scale-150 before:transition-transform before:duration-700",
                     image: "w-16 h-16 object-contain filter drop-shadow-lg relative z-10"
                   }
                 ];
@@ -271,8 +271,8 @@ const Sustainability = () => {
                 Sustainability is more than a promise; it's a guiding mindset.
               </p>
               
-              {/* Compact Image Container */}
-              <div className="bg-gradient-to-br from-green-50 to-blue-50 p-6 rounded-2xl shadow-lg mb-6 inline-block">
+              {/* Compact Image Container - No Blue Hue */}
+              <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-2xl shadow-lg mb-6 inline-block">
                 <img 
                   src="/lovable-uploads/e945a1bc-c70a-4d96-941e-74ea67afdccf.png" 
                   alt="ReLoop - Circular Innovation in Motion" 
@@ -467,8 +467,8 @@ const Sustainability = () => {
             </div>
           </div>
 
-          {/* Impact Statement - Compact Version */}
-          <div className="bg-gradient-to-br from-adinos-navy via-blue-900 to-adinos-navy text-white p-6 rounded-2xl shadow-xl">
+          {/* Impact Statement - Compact Version - No Blue Hue */}
+          <div className="bg-gradient-to-br from-adinos-navy via-slate-800 to-adinos-navy text-white p-6 rounded-2xl shadow-xl">
             <div className="max-w-3xl mx-auto text-center">
               <div className="mb-4">
                 <div className="w-14 h-14 bg-gradient-to-r from-adinos-green to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-4">
