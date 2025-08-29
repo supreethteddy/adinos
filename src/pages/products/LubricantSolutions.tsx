@@ -166,11 +166,11 @@ const LubricantSolutions = () => {
               <div className="bg-white rounded-3xl shadow-2xl border border-orange-200/50 overflow-hidden group hover:shadow-orange-500/25 transition-all duration-500">
                 
                 {/* Full-width Hero Image */}
-                <div className="relative h-80 overflow-hidden">
+                <div className="relative h-auto overflow-hidden">
                   <img 
                     src="/lovable-uploads/296f6e02-75c0-41cd-a502-fa2e1718035c.png"
                     alt="Constant protection for heavy-duty engines with ADINOS lubricants"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                   
