@@ -218,7 +218,7 @@ const PetroleumProducts = () => {
               <span className="text-sm font-semibold text-adinos-green uppercase tracking-wider">Applications</span>
               <div className="w-3 h-3 bg-gradient-to-r from-orange-400 to-red-500 rounded-full animate-pulse"></div>
             </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-adinos-navy mb-6 leading-tight">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6 leading-tight">
               Core Applications
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
@@ -303,7 +303,7 @@ const PetroleumProducts = () => {
               <span className="text-sm font-semibold text-adinos-green uppercase tracking-wider">Premium Products</span>
               <div className="w-3 h-3 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full animate-pulse"></div>
             </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-adinos-navy mb-6 leading-tight">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6 leading-tight">
               Key Offerings
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
