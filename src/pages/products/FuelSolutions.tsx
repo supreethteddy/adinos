@@ -88,17 +88,41 @@ const FuelSolutions = () => {
           <div className="absolute bottom-20 left-1/4 w-16 h-16 bg-emerald-400/30 rounded-full blur-lg animate-pulse delay-2000"></div>
         </div>
         
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-8xl font-bold mb-12 leading-tight">
-              <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-cyan-400 bg-clip-text text-transparent animate-fade-in">
-                Renewable Fuels
-              </span>
-              <br />
-              <span className="text-white/90 text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl">
-                for a Sustainable Future
-              </span>
-            </h1>
+        {/* Content */}
+        <div className="relative h-full flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
+              <div className="mb-8">
+                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
+                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
+                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
+                    <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                    <span className="text-xs font-semibold text-white">Renewable Fuels</span>
+                  </div>
+                  
+                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
+                    Sustainable Energy Solutions
+                  </h1>
+                  
+                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                    For a Cleaner Future
+                  </h2>
+                  
+                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                    Renewable biofuels designed to lower emissions and reduce carbon footprint without compromising performance.
+                  </p>
+                  
+                  <Button 
+                    size="lg"
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
+                    onClick={() => navigate('/contact')}
+                  >
+                    Learn More
+                    <ArrowLeft className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4 rotate-180" />
+                  </Button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

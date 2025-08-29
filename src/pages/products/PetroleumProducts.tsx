@@ -139,26 +139,39 @@ const PetroleumProducts = () => {
           <div className="absolute top-1/3 right-1/4 w-20 h-20 bg-gradient-to-r from-blue-400/20 to-indigo-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '3s' }}></div>
         </div>
         
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <div className="animate-fade-in">
-              <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight drop-shadow-2xl">
-                <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-lg animate-pulse">
-                  Petroleum Products
-                </span>
-              </h1>
-              
-              <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold mb-8 md:mb-10 text-white/95 drop-shadow-xl">
-                The Foundation Behind Every High-Performance Fuel & Lubricant
-              </h2>
-              
-              <div className="relative">
-                <p className="text-base md:text-xl lg:text-2xl text-white font-medium leading-relaxed max-w-5xl mx-auto mb-12 md:mb-16 px-4 drop-shadow-lg">
-                  At Adinos, we provide carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals. With rigorous quality control and global supply chain expertise, our petroleum products deliver the reliability and consistency required to drive your operations forward sustainably.
-                </p>
-                
-                {/* Decorative line */}
-                <div className="w-32 h-1 bg-gradient-to-r from-orange-400 via-red-400 to-yellow-400 mx-auto mb-8 rounded-full shadow-lg"></div>
+        {/* Content */}
+        <div className="relative h-full flex items-center z-10">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl">
+              <div className="mb-8">
+                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
+                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
+                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
+                    <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                    <span className="text-xs font-semibold text-white">Petroleum Products</span>
+                  </div>
+                  
+                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
+                    Premium Components
+                  </h1>
+                  
+                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                    Foundation of Quality
+                  </h2>
+                  
+                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                    Premium petroleum components sourced globally, forming the backbone of high-quality fuels and lubricants.
+                  </p>
+                  
+                  <Button 
+                    size="lg"
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
+                    onClick={() => navigate('/contact')}
+                  >
+                    Learn More
+                    <ArrowLeft className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4 rotate-180" />
+                  </Button>
+                </div>
               </div>
             </div>
           </div>
