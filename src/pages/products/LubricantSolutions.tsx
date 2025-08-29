@@ -702,75 +702,85 @@ const LubricantSolutions = () => {
       <section 
         id="metalworking"
         data-animate
-        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-gray-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.metalworking ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="container mx-auto px-4 relative z-10">
+        <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Wrench className="inline-block w-16 h-16 mr-4 text-gray-600" />
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-adinos-navy mb-2">
                 Metalworking Fluids
               </h2>
+              <div className="w-24 h-1 bg-primary mx-auto"></div>
             </div>
             
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-              {/* Machinex ZM */}
-              <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl p-8 shadow-xl border border-emerald-100">
-                <h3 className="text-3xl font-bold text-adinos-navy mb-6">Machinex ZM – Semi Synthetic Coolant</h3>
-                <div className="space-y-6">
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
-                    <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
-                      <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-1" />
-                      <span className="text-gray-700">CNC machining, lathe work, milling, and grinding operations.</span>
-                    </div>
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
-                    <div className="space-y-3">
-                      {[
-                        'Delivers an optimal balance of cooling and lubrication for precision work',
-                        'Low foam formulation for uninterrupted operations and superior surface finish',
-                        'Biostable, clean, and operator friendly for long sump life'
-                      ].map((benefit, index) => (
-                        <div key={index} className="flex items-start gap-3 bg-white/80 rounded-xl p-3">
-                          <CheckCircle className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-1" />
-                          <span className="text-gray-700 text-sm">{benefit}</span>
-                        </div>
-                      ))}
+            {/* Machinex ZM Section */}
+            <div className="mb-16">
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                <div className="lg:col-span-1">
+                  <img 
+                    src="/lovable-uploads/1eb4904d-e675-4b69-83f5-47145de701b7.png"
+                    alt="CNC machining with coolant fluid"
+                    className="w-full h-64 object-cover"
+                  />
+                </div>
+                
+                <div className="lg:col-span-2 space-y-6">
+                  <div className="border-l-4 border-emerald-500 pl-6">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-4">Machinex ZM – Semi Synthetic Coolant</h3>
+                    
+                    <div className="space-y-4">
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
+                        <p className="text-gray-700">CNC machining, lathe work, milling, and grinding operations.</p>
+                      </div>
+                      
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
+                        <ul className="text-gray-700 space-y-1">
+                          <li>• Delivers an optimal balance of cooling and lubrication for precision work</li>
+                          <li>• Low foam formulation for uninterrupted operations and superior surface finish</li>
+                          <li>• Biostable, clean, and operator friendly for long sump life</li>
+                        </ul>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
+            </div>
 
-              {/* Cutnex SS */}
-              <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-8 shadow-xl border border-amber-100">
-                <h3 className="text-3xl font-bold text-adinos-navy mb-6">Cutnex SS – Straight Cutting Oil</h3>
-                <div className="space-y-6">
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
-                    <div className="flex items-start gap-3 bg-white/80 rounded-xl p-4">
-                      <CheckCircle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-1" />
-                      <span className="text-gray-700">Tapping, drilling, broaching, gear cutting, and high speed machining.</span>
+            {/* Cutnex SS Section */}
+            <div>
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                <div className="lg:col-span-2 space-y-6 order-2 lg:order-1">
+                  <div className="border-l-4 border-amber-500 pl-6">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-4">Cutnex SS – Straight Cutting Oil</h3>
+                    
+                    <div className="space-y-4">
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
+                        <p className="text-gray-700">Tapping, drilling, broaching, gear cutting, and high speed machining.</p>
+                      </div>
+                      
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
+                        <ul className="text-gray-700 space-y-1">
+                          <li>• Neat oil with high pressure additives for tough operations</li>
+                          <li>• Reduces tool wear and heat generation under heavy loads</li>
+                          <li>• Ensures enhanced surface finish and longer tool life</li>
+                        </ul>
+                      </div>
                     </div>
                   </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
-                    <div className="space-y-3">
-                      {[
-                        'Neat oil with high pressure additives for tough operations',
-                        'Reduces tool wear and heat generation under heavy loads',
-                        'Ensures enhanced surface finish and longer tool life'
-                      ].map((benefit, index) => (
-                        <div key={index} className="flex items-start gap-3 bg-white/80 rounded-xl p-3">
-                          <CheckCircle className="w-4 h-4 text-amber-600 flex-shrink-0 mt-1" />
-                          <span className="text-gray-700 text-sm">{benefit}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
+                </div>
+                
+                <div className="lg:col-span-1 order-1 lg:order-2">
+                  <img 
+                    src="/lovable-uploads/6b49db42-d857-43ea-a05e-d7ca082537a3.png"
+                    alt="Precision gear cutting with lubricant oil"
+                    className="w-full h-64 object-cover"
+                  />
                 </div>
               </div>
             </div>
