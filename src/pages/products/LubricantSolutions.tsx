@@ -381,185 +381,219 @@ const LubricantSolutions = () => {
             </div>
 
             {/* Additional Automotive Products */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               {/* Hydraulic Oils */}
-              <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-3xl p-8 shadow-xl border border-cyan-100">
-                <div className="flex items-center gap-3 mb-6">
-                  <Droplets className="w-10 h-10 text-cyan-600" />
-                  <h4 className="text-xl font-bold text-adinos-navy">💧 Hydraulic Oils (Torquon)</h4>
+              <Card className="overflow-hidden bg-white shadow-2xl border-0 hover:shadow-3xl transition-all duration-300">
+                <div className="bg-gradient-to-r from-cyan-600 via-blue-600 to-indigo-600 p-4">
+                  <div className="flex items-center gap-3">
+                    <div className="bg-white/20 backdrop-blur-sm rounded-xl p-2">
+                      <Droplets className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-bold text-white">Hydraulic Oils</h4>
+                      <p className="text-white/90 text-sm">Torquon Series</p>
+                    </div>
+                  </div>
                 </div>
                 
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
-                    alt="Construction equipment using hydraulic oils"
-                    className="w-full h-40 object-cover rounded-xl"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                      Applications:
-                    </p>
-                    <div className="space-y-2">
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Hydraulic systems in construction, mining, and industrial equipment.</span>
-                      </div>
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Designed for high load and high temperature environments.</span>
+                <CardContent className="p-0">
+                  <div className="aspect-video relative overflow-hidden">
+                    <img 
+                      src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
+                      alt="Construction equipment using hydraulic oils"
+                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-cyan-600/20 via-transparent to-transparent"></div>
+                    <div className="absolute bottom-3 left-3">
+                      <div className="bg-white/90 backdrop-blur-sm rounded-lg px-2 py-1">
+                        <span className="text-cyan-700 font-semibold text-xs">TO 4, 10W</span>
                       </div>
                     </div>
                   </div>
                   
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                      Key Benefits:
-                    </p>
-                    <div className="space-y-2">
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Excellent anti wear protection for pumps and components.</span>
+                  <div className="p-6 space-y-4">
+                    {/* Applications */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Applications</h5>
                       </div>
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">High oxidation stability to extend service intervals.</span>
+                      <div className="space-y-2">
+                        <div className="flex items-start gap-2">
+                          <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                          <p className="text-xs text-gray-600">Construction, mining & industrial equipment</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                          <p className="text-xs text-gray-600">High load & temperature environments</p>
+                        </div>
                       </div>
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Maintains viscosity and performance across temperature ranges.</span>
+                    </div>
+                    
+                    {/* Key Benefits */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
+                      </div>
+                      <div className="space-y-2">
+                        {[
+                          'Excellent anti-wear protection',
+                          'High oxidation stability',
+                          'Maintains viscosity across temperatures'
+                        ].map((benefit, index) => (
+                          <div key={index} className="flex items-start gap-2">
+                            <Shield className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                            <p className="text-xs text-gray-600">{benefit}</p>
+                          </div>
+                        ))}
                       </div>
                     </div>
                   </div>
-                  
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                      Grade:
-                    </p>
-                    <p className="text-sm text-gray-700">• TO 4, 10W</p>
-                  </div>
-                </div>
-              </div>
+                </CardContent>
+              </Card>
 
               {/* UTTO */}
-              <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
-                <div className="flex items-center gap-3 mb-6">
-                  <Settings className="w-10 h-10 text-green-600" />
-                  <h4 className="text-xl font-bold text-adinos-navy">🚜 UTTO – Universal Tractor Transmission Oils (Trionex)</h4>
-                </div>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
-                    alt="Agricultural tractor for UTTO applications"
-                    className="w-full h-40 object-cover rounded-xl"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                      Applications:
-                    </p>
-                    <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-                      <span className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</span>
+              <Card className="overflow-hidden bg-white shadow-2xl border-0 hover:shadow-3xl transition-all duration-300">
+                <div className="bg-gradient-to-r from-green-600 via-emerald-600 to-teal-600 p-4">
+                  <div className="flex items-center gap-3">
+                    <div className="bg-white/20 backdrop-blur-sm rounded-xl p-2">
+                      <Settings className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-bold text-white">UTTO</h4>
+                      <p className="text-white/90 text-sm">Trionex Series</p>
                     </div>
                   </div>
-                  
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                      Key Benefits:
-                    </p>
-                    <div className="space-y-2">
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Versatile multi purpose performance.</span>
-                      </div>
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Reduces brake chatter and noise.</span>
-                      </div>
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Protects components from wear and rust.</span>
+                </div>
+                
+                <CardContent className="p-0">
+                  <div className="aspect-video relative overflow-hidden">
+                    <img 
+                      src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
+                      alt="Agricultural tractor for UTTO applications"
+                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-green-600/20 via-transparent to-transparent"></div>
+                    <div className="absolute bottom-3 left-3">
+                      <div className="bg-white/90 backdrop-blur-sm rounded-lg px-2 py-1">
+                        <span className="text-green-700 font-semibold text-xs">GL 4, 10W 30 / 80W</span>
                       </div>
                     </div>
                   </div>
                   
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                      Grades Available:
-                    </p>
-                    <p className="text-sm text-gray-700">• GL 4, 10W 30 / 80W</p>
+                  <div className="p-6 space-y-4">
+                    {/* Applications */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Applications</h5>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                        <p className="text-xs text-gray-600">Agricultural tractors with combined transmission, hydraulics & wet brake systems</p>
+                      </div>
+                    </div>
+                    
+                    {/* Key Benefits */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
+                      </div>
+                      <div className="space-y-2">
+                        {[
+                          'Versatile multi-purpose performance',
+                          'Reduces brake chatter and noise',
+                          'Protects components from wear & rust'
+                        ].map((benefit, index) => (
+                          <div key={index} className="flex items-start gap-2">
+                            <Shield className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                            <p className="text-xs text-gray-600">{benefit}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </div>
+                </CardContent>
+              </Card>
 
               {/* ATF */}
-              <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8 shadow-xl border border-purple-100">
-                <div className="flex items-center gap-3 mb-6">
-                  <Zap className="w-10 h-10 text-purple-600" />
-                  <h4 className="text-xl font-bold text-adinos-navy">🔄 Automatic Transmission Fluids (Tranzion Series)</h4>
-                </div>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/5549258e-19a8-454e-9480-45906047bf1d.png"
-                    alt="Transmission parts and automotive components"
-                    className="w-full h-40 object-cover rounded-xl"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
-                      Applications:
-                    </p>
-                    <div className="flex items-start gap-2">
-                      <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
-                      <span className="text-sm text-gray-700">Automatic transmissions in commercial vehicles, passenger cars, and equipment.</span>
+              <Card className="overflow-hidden bg-white shadow-2xl border-0 hover:shadow-3xl transition-all duration-300">
+                <div className="bg-gradient-to-r from-purple-600 via-indigo-600 to-violet-600 p-4">
+                  <div className="flex items-center gap-3">
+                    <div className="bg-white/20 backdrop-blur-sm rounded-xl p-2">
+                      <Zap className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-bold text-white">ATF</h4>
+                      <p className="text-white/90 text-sm">Tranzion Series</p>
                     </div>
                   </div>
-                  
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
-                      Key Benefits:
-                    </p>
-                    <div className="space-y-2">
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Smooth shifting with excellent oxidation resistance.</span>
-                      </div>
-                      <div className="flex items-start gap-2">
-                        <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-gray-700">Protects seals and components for longer service life.</span>
+                </div>
+                
+                <CardContent className="p-0">
+                  <div className="aspect-video relative overflow-hidden">
+                    <img 
+                      src="/lovable-uploads/5549258e-19a8-454e-9480-45906047bf1d.png"
+                      alt="Transmission parts and automotive components"
+                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-purple-600/20 via-transparent to-transparent"></div>
+                    <div className="absolute bottom-3 left-3">
+                      <div className="bg-white/90 backdrop-blur-sm rounded-lg px-2 py-1">
+                        <span className="text-purple-700 font-semibold text-xs">DEX III / DEX IV</span>
                       </div>
                     </div>
                   </div>
                   
-                  <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2 flex items-center gap-2">
-                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
-                      Grades Available:
-                    </p>
-                    <div className="space-y-1">
-                      <p className="text-sm text-gray-700">• DEX III – Tranzion DX III</p>
-                      <p className="text-sm text-gray-700">• DEX IV – Tranzion DX IV</p>
+                  <div className="p-6 space-y-4">
+                    {/* Applications */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Applications</h5>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                        <p className="text-xs text-gray-600">Automatic transmissions in commercial vehicles, passenger cars & equipment</p>
+                      </div>
+                    </div>
+                    
+                    {/* Key Benefits */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
+                      </div>
+                      <div className="space-y-2">
+                        {[
+                          'Smooth shifting with oxidation resistance',
+                          'Protects seals & components',
+                          'Extended service life performance'
+                        ].map((benefit, index) => (
+                          <div key={index} className="flex items-start gap-2">
+                            <Shield className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                            <p className="text-xs text-gray-600">{benefit}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                    
+                    {/* Grades */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                        <h5 className="font-semibold text-gray-900 text-sm">Available Grades</h5>
+                      </div>
+                      <div className="space-y-1">
+                        <p className="text-xs text-gray-600">• Tranzion DX III (DEX III)</p>
+                        <p className="text-xs text-gray-600">• Tranzion DX IV (DEX IV)</p>
+                      </div>
                     </div>
                   </div>
-                </div>
-              </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </div>
