@@ -858,85 +858,205 @@ const LubricantSolutions = () => {
             </div>
             
             {/* BASEtrAX - Group I */}
-            <div className="mb-16">
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-                <div className="lg:col-span-1">
-                  <div className="relative group">
-                    <img 
-                      src="/lovable-uploads/e7682cce-ef75-4d2a-8e7f-ca3d58b194be.png"
-                      alt="Group I Base Oils laboratory testing - Excellent Oxidative Stability"
-                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
-                  </div>
-                </div>
-                
-                <div className="lg:col-span-2">
-                  <div className="border-l-4 border-green-500 pl-6">
-                    <h3 className="text-2xl font-bold text-adinos-navy mb-4">BASEtrAX – Group I (SN 150 / SN 500)</h3>
-                    
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                      <div>
-                        <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
-                        <ul className="text-gray-700 space-y-1">
-                          <li>• General purpose lubricants and process oils</li>
-                          <li>• Suitable for automotive, industrial, and metalworking formulations</li>
-                        </ul>
+            <div className="mb-20">
+              <Card className="overflow-hidden bg-white shadow-2xl border-0 hover:shadow-3xl transition-all duration-300">
+                <div className="bg-gradient-to-r from-emerald-600 via-teal-600 to-green-600 p-6">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                        <FlaskConical className="w-8 h-8 text-white" />
                       </div>
-                      
                       <div>
-                        <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
-                        <ul className="text-gray-700 space-y-1">
-                          <li>• Excellent oxidative stability for extended service life</li>
-                          <li>• Reliable performance across wide applications</li>
-                          <li>• Significantly lower environmental impact compared to virgin base oils</li>
-                        </ul>
+                        <h3 className="text-3xl font-bold text-white">BASEtrAX</h3>
+                        <p className="text-white/90 text-lg">Group I Base Oils (SN 150 / SN 500)</p>
+                      </div>
+                    </div>
+                    <div className="hidden lg:flex items-center gap-3">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2">
+                        <span className="text-white/90 text-sm font-medium">Re-Refined Excellence</span>
                       </div>
                     </div>
                   </div>
                 </div>
-              </div>
+                
+                <CardContent className="p-0">
+                  <div className="grid grid-cols-1 lg:grid-cols-5 gap-0">
+                    {/* Image Section */}
+                    <div className="lg:col-span-2 relative">
+                      <div className="aspect-[4/3] lg:aspect-auto lg:h-full relative overflow-hidden">
+                        <img 
+                          src="/lovable-uploads/e7682cce-ef75-4d2a-8e7f-ca3d58b194be.png"
+                          alt="Group I Base Oils laboratory testing - Excellent Oxidative Stability"
+                          className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-emerald-600/20 via-transparent to-transparent"></div>
+                        <div className="absolute bottom-4 left-4">
+                          <div className="bg-white/90 backdrop-blur-sm rounded-lg px-3 py-1">
+                            <span className="text-emerald-700 font-semibold text-sm">Laboratory Tested</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    {/* Content Section */}
+                    <div className="lg:col-span-3 p-8">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 h-full">
+                        {/* Applications */}
+                        <div className="space-y-4">
+                          <div className="flex items-center gap-3 mb-4">
+                            <div className="w-3 h-3 bg-emerald-500 rounded-full"></div>
+                            <h4 className="text-xl font-bold text-gray-900">Applications</h4>
+                          </div>
+                          <div className="space-y-3">
+                            <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-4">
+                              <div className="flex items-start gap-3">
+                                <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                                <div>
+                                  <p className="font-medium text-gray-900 mb-1">General Purpose Lubricants</p>
+                                  <p className="text-sm text-gray-600">Process oils and industrial applications</p>
+                                </div>
+                              </div>
+                            </div>
+                            <div className="bg-emerald-50 border border-emerald-200 rounded-lg p-4">
+                              <div className="flex items-start gap-3">
+                                <CheckCircle className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                                <div>
+                                  <p className="font-medium text-gray-900 mb-1">Multi-Industry Formulations</p>
+                                  <p className="text-sm text-gray-600">Automotive, industrial, and metalworking</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        {/* Key Benefits */}
+                        <div className="space-y-4">
+                          <div className="flex items-center gap-3 mb-4">
+                            <div className="w-3 h-3 bg-emerald-500 rounded-full"></div>
+                            <h4 className="text-xl font-bold text-gray-900">Key Benefits</h4>
+                          </div>
+                          <div className="space-y-3">
+                            {[
+                              { title: 'Oxidative Stability', desc: 'Extended service life performance' },
+                              { title: 'Wide Application Range', desc: 'Reliable across diverse uses' },
+                              { title: 'Environmental Impact', desc: 'Significantly lower than virgin oils' }
+                            ].map((benefit, index) => (
+                              <div key={index} className="flex items-start gap-3 p-3 hover:bg-emerald-50 rounded-lg transition-colors">
+                                <Shield className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+                                <div>
+                                  <p className="font-medium text-gray-900 text-sm">{benefit.title}</p>
+                                  <p className="text-xs text-gray-600">{benefit.desc}</p>
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
 
             {/* Rovonix - Group II */}
             <div>
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
-                <div className="lg:col-span-2 order-2 lg:order-1">
-                  <div className="border-l-4 border-emerald-500 pl-6">
-                    <h3 className="text-2xl font-bold text-adinos-navy mb-4">Rovonix – Group II (SN 500)</h3>
-                    
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                      <div>
-                        <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
-                        <ul className="text-gray-700 space-y-1">
-                          <li>• Premium lubricant blending for automotive and industrial use</li>
-                          <li>• Ideal for high performance formulations demanding purity and stability</li>
-                        </ul>
+              <Card className="overflow-hidden bg-white shadow-2xl border-0 hover:shadow-3xl transition-all duration-300">
+                <div className="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 p-6">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                        <Zap className="w-8 h-8 text-white" />
                       </div>
-                      
                       <div>
-                        <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
-                        <ul className="text-gray-700 space-y-1">
-                          <li>• Enhanced purity and color stability for consistent quality</li>
-                          <li>• Lower sulphur content ensuring improved performance</li>
-                          <li>• Sustainable choice supporting circular economy initiatives</li>
-                        </ul>
+                        <h3 className="text-3xl font-bold text-white">Rovonix</h3>
+                        <p className="text-white/90 text-lg">Group II Base Oils (SN 500)</p>
+                      </div>
+                    </div>
+                    <div className="hidden lg:flex items-center gap-3">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2">
+                        <span className="text-white/90 text-sm font-medium">Premium Quality</span>
                       </div>
                     </div>
                   </div>
                 </div>
                 
-                <div className="lg:col-span-1 order-1 lg:order-2">
-                  <div className="relative group">
-                    <img 
-                      src="/lovable-uploads/cbe13211-d6a8-49b9-8585-ae6c52eb50f6.png"
-                      alt="Rovonix Group II base oil laboratory testing and quality control"
-                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
+                <CardContent className="p-0">
+                  <div className="grid grid-cols-1 lg:grid-cols-5 gap-0">
+                    {/* Content Section */}
+                    <div className="lg:col-span-3 p-8 order-2 lg:order-1">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 h-full">
+                        {/* Applications */}
+                        <div className="space-y-4">
+                          <div className="flex items-center gap-3 mb-4">
+                            <div className="w-3 h-3 bg-blue-500 rounded-full"></div>
+                            <h4 className="text-xl font-bold text-gray-900">Applications</h4>
+                          </div>
+                          <div className="space-y-3">
+                            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                              <div className="flex items-start gap-3">
+                                <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                                <div>
+                                  <p className="font-medium text-gray-900 mb-1">Premium Lubricant Blending</p>
+                                  <p className="text-sm text-gray-600">Automotive and industrial applications</p>
+                                </div>
+                              </div>
+                            </div>
+                            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                              <div className="flex items-start gap-3">
+                                <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                                <div>
+                                  <p className="font-medium text-gray-900 mb-1">High Performance Formulations</p>
+                                  <p className="text-sm text-gray-600">Demanding purity and stability requirements</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                        {/* Key Benefits */}
+                        <div className="space-y-4">
+                          <div className="flex items-center gap-3 mb-4">
+                            <div className="w-3 h-3 bg-blue-500 rounded-full"></div>
+                            <h4 className="text-xl font-bold text-gray-900">Key Benefits</h4>
+                          </div>
+                          <div className="space-y-3">
+                            {[
+                              { title: 'Enhanced Purity', desc: 'Superior color stability and consistency' },
+                              { title: 'Lower Sulfur Content', desc: 'Improved performance characteristics' },
+                              { title: 'Sustainable Choice', desc: 'Supporting circular economy initiatives' }
+                            ].map((benefit, index) => (
+                              <div key={index} className="flex items-start gap-3 p-3 hover:bg-blue-50 rounded-lg transition-colors">
+                                <Shield className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                                <div>
+                                  <p className="font-medium text-gray-900 text-sm">{benefit.title}</p>
+                                  <p className="text-xs text-gray-600">{benefit.desc}</p>
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    {/* Image Section */}
+                    <div className="lg:col-span-2 relative order-1 lg:order-2">
+                      <div className="aspect-[4/3] lg:aspect-auto lg:h-full relative overflow-hidden">
+                        <img 
+                          src="/lovable-uploads/cbe13211-d6a8-49b9-8585-ae6c52eb50f6.png"
+                          alt="Rovonix Group II base oil laboratory testing and quality control"
+                          className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-blue-600/20 via-transparent to-transparent"></div>
+                        <div className="absolute bottom-4 right-4">
+                          <div className="bg-white/90 backdrop-blur-sm rounded-lg px-3 py-1">
+                            <span className="text-blue-700 font-semibold text-sm">Quality Control</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                   </div>
-                </div>
-              </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </div>
