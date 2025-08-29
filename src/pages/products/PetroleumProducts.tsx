@@ -320,13 +320,10 @@ const PetroleumProducts = () => {
                     
                     {/* Horizontal Layout */}
                     <div className="flex items-center gap-4">
-                      {/* Category Badge & Number */}
+                      {/* Number */}
                       <div className="flex-shrink-0 flex flex-col items-center gap-2">
                         <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                           <span className="text-xs font-bold text-white">{index + 1}</span>
-                        </div>
-                        <div className="px-2 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md">
-                          {product.category}
                         </div>
                       </div>
                       
