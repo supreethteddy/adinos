@@ -107,17 +107,24 @@ const FuelAdditives = () => {
       <section 
         id="intro"
         data-animate
-        className={`py-16 bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto">
-            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-lg border border-white/30">
-              <p className="text-lg md:text-xl text-gray-800 leading-relaxed mb-6 text-center">
+          <div className="max-w-6xl mx-auto">
+            {/* Header */}
+            <div className="text-center mb-16">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
+                <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                  Fuel Additives
+                </span>
+              </h2>
+              <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-8"></div>
+              <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
                 At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
               </p>
-              <p className="text-base md:text-lg text-gray-700 text-center">
+              <p className="text-lg text-gray-500 max-w-4xl mx-auto mt-4 leading-relaxed">
                 From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
               </p>
             </div>
