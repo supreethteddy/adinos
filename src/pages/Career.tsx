@@ -66,31 +66,32 @@ const Career = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                {/* Enhanced Text Container with Maximum Transparency */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-6 lg:p-8 border border-white/20 max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
-                    <Briefcase className="w-4 h-4 text-white" />
+                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
+                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
+                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
+                    <Briefcase className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
                     <span className="text-xs font-semibold text-white">Career Opportunities</span>
                   </div>
                   
-                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
+                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
                     Join the Momentum
                   </h1>
                   
-                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Where Purpose Meets Progress at Adinos
                   </h2>
                   
-                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     At Adinos, we're not just building a company — we're building a sustainable future. 
                     Join our team of innovators, problem-solvers, and change-makers who are shaping tomorrow's industry.
                   </p>
                   
                   <Button 
                     onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-sm"
+                    size={isMobile ? "default" : "lg"}
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
                   >
-                    Start Your Journey <ArrowRight className="ml-2 w-4 h-4" />
+                    Start Your Journey <ArrowRight className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4" />
                   </Button>
                 </div>
               </div>

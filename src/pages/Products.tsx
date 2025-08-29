@@ -101,22 +101,22 @@ const Products = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
               <div className="mb-8">
-                {/* Enhanced Text Container with Maximum Transparency */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-6 lg:p-8 border border-white/20 max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
-                    <Fuel className="w-4 h-4 text-white" />
+                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
+                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
+                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
+                    <Fuel className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
                     <span className="text-xs font-semibold text-white">Our Products</span>
                   </div>
                   
-                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
+                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
                     Adinos Solutions
                   </h1>
                   
-                  <h2 className="text-base md:text-lg lg:text-xl mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Comprehensive Product Portfolio
                   </h2>
                   
-                  <p className="text-sm md:text-base leading-relaxed mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation across diverse industries.
                   </p>
                 </div>
@@ -143,7 +143,7 @@ const Products = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
             {products.map((product, index) => (
               <div 
                 key={index}
@@ -151,10 +151,10 @@ const Products = () => {
                   console.log('Card clicked, navigating to:', product.route);
                   navigate(product.route);
                 }}
-                className="group relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105 cursor-pointer"
+                className="group relative bg-white rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:scale-105 cursor-pointer"
               >
                 {/* Background Image */}
-                <div className="relative h-64 overflow-hidden">
+                <div className="relative h-48 sm:h-56 md:h-64 overflow-hidden">
                   <img 
                     src={product.image}
                     alt={product.title}
@@ -163,19 +163,19 @@ const Products = () => {
                   <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors duration-300"></div>
                   
                   {/* Icon Overlay */}
-                  <div className="absolute top-6 left-6">
-                    <div className={`w-16 h-16 bg-gradient-to-r ${product.gradient} rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
-                      <product.icon className="w-8 h-8 text-white" />
+                  <div className="absolute top-4 left-4 sm:top-6 sm:left-6">
+                    <div className={`w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r ${product.gradient} rounded-xl sm:rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
+                      <product.icon className="w-6 h-6 sm:w-8 sm:h-8 text-white" />
                     </div>
                   </div>
                 </div>
 
                 {/* Content */}
-                <div className="p-8">
-                  <h3 className="text-2xl font-bold text-adinos-navy mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-green-600 group-hover:bg-clip-text transition-all duration-300">
+                <div className="p-4 sm:p-6 lg:p-8">
+                  <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-adinos-navy mb-3 sm:mb-4 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-adinos-navy group-hover:to-green-600 group-hover:bg-clip-text transition-all duration-300">
                     {product.title}
                   </h3>
-                  <p className="text-gray-600 mb-6 leading-relaxed">
+                  <p className="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6 leading-relaxed">
                     {product.description}
                   </p>
                   
@@ -185,16 +185,17 @@ const Products = () => {
                       console.log('Product title:', product.title);
                       navigate(product.route);
                     }}
-                    className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-6 py-3 rounded-full transition-all duration-300 group-hover:shadow-lg`}
+                    size={isMobile ? "sm" : "default"}
+                    className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 group-hover:shadow-lg w-full sm:w-auto text-xs sm:text-sm`}
                   >
-                    <Eye className="mr-2 w-4 h-4" />
+                    <Eye className="mr-1 sm:mr-2 w-3 h-3 sm:w-4 sm:h-4" />
                     View Details
-                    <ArrowRight className="ml-2 w-4 h-4" />
+                    <ArrowRight className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4" />
                   </Button>
                 </div>
 
                 {/* Hover Glow Effect */}
-                <div className={`absolute inset-0 bg-gradient-to-r ${product.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-3xl`}></div>
+                <div className={`absolute inset-0 bg-gradient-to-r ${product.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-2xl sm:rounded-3xl`}></div>
               </div>
             ))}
           </div>
