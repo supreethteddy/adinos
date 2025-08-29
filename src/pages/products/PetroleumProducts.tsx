@@ -142,7 +142,7 @@ const PetroleumProducts = () => {
           <div className="max-w-4xl mx-auto text-center px-4">
             <div className="animate-fade-in">
               {/* Card Container */}
-              <div className="bg-white/95 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
                 <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
                   <span className="bg-gradient-to-r from-orange-500 via-red-500 to-yellow-500 bg-clip-text text-transparent">
                     Petroleum Products
