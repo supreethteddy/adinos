@@ -423,6 +423,15 @@ const LubricantSolutions = () => {
                   <Droplets className="w-10 h-10 text-cyan-600" />
                   <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Torquon)</h4>
                 </div>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
+                    alt="Construction equipment using hydraulic oils"
+                    className="w-full h-40 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
@@ -441,6 +450,15 @@ const LubricantSolutions = () => {
                   <Settings className="w-10 h-10 text-green-600" />
                   <h4 className="text-2xl font-bold text-adinos-navy">UTTO (Trionex)</h4>
                 </div>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
+                    alt="Agricultural tractor for UTTO applications"
+                    className="w-full h-40 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
@@ -459,6 +477,15 @@ const LubricantSolutions = () => {
                   <Zap className="w-10 h-10 text-purple-600" />
                   <h4 className="text-2xl font-bold text-adinos-navy">ATF (Tranzion Series)</h4>
                 </div>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/5549258e-19a8-454e-9480-45906047bf1d.png"
+                    alt="Transmission parts and automotive components"
+                    className="w-full h-40 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
@@ -812,118 +839,6 @@ const LubricantSolutions = () => {
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Product Cards Section */}
-      <section className="py-20 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-              
-              {/* Hydraulic Oils (Torquon) */}
-              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-blue-100">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-blue-500/20 p-3 rounded-2xl">
-                    <Droplets className="w-8 h-8 text-blue-600" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-blue-900">Hydraulic Oils (Torquon)</h3>
-                </div>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
-                    alt="Construction equipment using hydraulic oils"
-                    className="w-full h-48 object-cover rounded-2xl"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <div>
-                    <h4 className="font-bold text-blue-900 mb-2">Applications:</h4>
-                    <p className="text-blue-800 leading-relaxed">
-                      Hydraulic systems in construction, mining, and industrial equipment. 
-                      Designed for high load and high temperature environments.
-                    </p>
-                  </div>
-                  
-                  <div>
-                    <h4 className="font-bold text-blue-900 mb-2">Grade:</h4>
-                    <p className="text-blue-800">TO 4, 10W</p>
-                  </div>
-                </div>
-              </div>
-
-              {/* UTTO (Trionex) */}
-              <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-green-100">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-green-500/20 p-3 rounded-2xl">
-                    <Settings className="w-8 h-8 text-green-600" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-green-900">UTTO (Trionex)</h3>
-                </div>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
-                    alt="Agricultural tractor for UTTO applications"
-                    className="w-full h-48 object-cover rounded-2xl"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <div>
-                    <h4 className="font-bold text-green-900 mb-2">Applications:</h4>
-                    <p className="text-green-800 leading-relaxed">
-                      Agricultural tractors and off highway equipment with 
-                      combined transmission, hydraulics, and wet brake systems.
-                    </p>
-                  </div>
-                  
-                  <div>
-                    <h4 className="font-bold text-green-900 mb-2">Grade:</h4>
-                    <p className="text-green-800">GL 4, 10W 30 / 80W</p>
-                  </div>
-                </div>
-              </div>
-
-              {/* ATF (Tranzion Series) */}
-              <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-100">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-purple-500/20 p-3 rounded-2xl">
-                    <Zap className="w-8 h-8 text-purple-600" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-purple-900">ATF (Tranzion Series)</h3>
-                </div>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/5549258e-19a8-454e-9480-45906047bf1d.png"
-                    alt="Transmission parts and automotive components"
-                    className="w-full h-48 object-cover rounded-2xl"
-                  />
-                </div>
-                
-                <div className="space-y-4">
-                  <div>
-                    <h4 className="font-bold text-purple-900 mb-2">Applications:</h4>
-                    <p className="text-purple-800 leading-relaxed">
-                      Automatic transmissions in commercial vehicles, passenger cars, and equipment.
-                    </p>
-                  </div>
-                  
-                  <div>
-                    <h4 className="font-bold text-purple-900 mb-2">Grades:</h4>
-                    <p className="text-purple-800">
-                      DEX III – Tranzion DX III<br />
-                      DEX IV – Tranzion DX IV
-                    </p>
-                  </div>
-                </div>
-              </div>
-              
             </div>
           </div>
         </div>
