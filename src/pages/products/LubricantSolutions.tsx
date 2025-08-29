@@ -886,7 +886,7 @@ const LubricantSolutions = () => {
                 <img 
                   src="/lovable-uploads/6cc9a5df-9184-4073-ac75-2157afffcf51.png"
                   alt="Comparison between used oil and RRBO"
-                  className="w-full max-w-3xl mx-auto rounded-xl shadow-lg"
+                  className="w-full max-w-2xl mx-auto h-48 object-cover rounded-xl shadow-lg"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/5 to-transparent rounded-xl"></div>
               </div>
