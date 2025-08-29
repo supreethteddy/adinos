@@ -220,20 +220,22 @@ const FuelAdditives = () => {
               </div>
 
               {/* Right Column - Image */}
-              <div className="relative group order-first lg:order-last">
-                <div className="absolute inset-0 bg-gradient-to-br from-orange-400/20 to-yellow-600/20 rounded-2xl transform rotate-2 group-hover:-rotate-1 transition-transform duration-700"></div>
-                <img 
-                  src="/lovable-uploads/7636fd68-3d48-40d2-93f0-3ef1dd56568f.png"
-                  alt="Adinos Zyfrost - Built to flow through ice"
-                  className="relative w-full h-64 object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
-                />
-                <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-r from-orange-400 to-yellow-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
-                
-                <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-xs font-bold text-adinos-navy">Zyfrost CFPP</span>
-                </div>
-                <div className="absolute bottom-4 right-4 bg-blue-500/90 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-xs font-bold text-white">Cold Flow</span>
+              <div className="relative group order-first lg:order-last flex items-center">
+                <div className="relative w-full">
+                  <div className="absolute inset-0 bg-gradient-to-br from-orange-400/20 to-yellow-600/20 rounded-2xl transform rotate-2 group-hover:-rotate-1 transition-transform duration-700"></div>
+                  <img 
+                    src="/lovable-uploads/7636fd68-3d48-40d2-93f0-3ef1dd56568f.png"
+                    alt="Adinos Zyfrost - Built to flow through ice"
+                    className="relative w-full h-80 object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                  />
+                  <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-r from-orange-400 to-yellow-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
+                  
+                  <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                    <span className="text-xs font-bold text-adinos-navy">Zyfrost CFPP</span>
+                  </div>
+                  <div className="absolute bottom-4 right-4 bg-blue-500/90 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                    <span className="text-xs font-bold text-white">Cold Flow</span>
+                  </div>
                 </div>
               </div>
             </div>
