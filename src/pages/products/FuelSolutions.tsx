@@ -328,7 +328,7 @@ const FuelSolutions = () => {
                 <div className="order-1 lg:order-2">
                   <div className="relative">
                     <img 
-                      src="/lovable-uploads/biodiesel-truck-station.png"
+                      src="/lovable-uploads/2a93193a-ed62-4afe-aa47-557aa6571a5d.png"
                       alt="NeoFuel B100 Biodiesel truck refueling at sustainable fuel station"
                       className="w-full h-auto rounded-2xl shadow-2xl"
                     />
@@ -348,7 +348,7 @@ const FuelSolutions = () => {
                 <div className="order-1">
                   <div className="relative">
                     <img 
-                      src="/lovable-uploads/distilled-biodiesel-engine.png"
+                      src="/lovable-uploads/944046ec-b57d-48c7-8fd9-b5cd01e8361b.png"
                       alt="NeuDiesel premium distilled biodiesel engine in cold conditions"
                       className="w-full h-auto rounded-2xl shadow-2xl"
                     />
