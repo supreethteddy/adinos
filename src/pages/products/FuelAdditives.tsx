@@ -207,67 +207,68 @@ const FuelAdditives = () => {
                 </div>
               </div>
             </div>
+
             {/* Cold Flow & Stability Solutions */}
-            <div className="border-l-4 border-blue-500 pl-8 py-8">
+            <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
               <div className="flex items-center gap-4 mb-8">
                 <Snowflake className="w-12 h-12 text-blue-600" />
                 <h3 className="text-2xl md:text-3xl font-bold text-adinos-navy">Cold Flow & Stability Solutions</h3>
               </div>
               
-              <div className="space-y-6">
+              <div className="space-y-8">
                 {/* Zyfrost - Featured Product */}
-                <div className="border-b border-gray-200 pb-6">
-                  <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
-                    <div className="lg:col-span-2 space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200 relative overflow-hidden">
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
                         <CheckCircle className="w-6 h-6 text-blue-600" />
                         Zyfrost – CFPP Improver
                       </h4>
-                      <p className="text-gray-700 leading-relaxed">
+                      <p className="text-gray-700 leading-relaxed mb-4">
                         Prevents gelling in diesel and biodiesel at low temperatures, ensuring smooth flow and reliable cold starts.
                       </p>
-                      <div className="bg-blue-50/50 border-l-2 border-blue-200 pl-4 py-2">
-                        <p className="text-sm font-semibold text-blue-800 mb-1">Key Features:</p>
-                        <div className="text-sm text-blue-700 space-y-0.5">
-                          <div>• Built to flow through ice</div>
-                          <div>• Optimal cold weather performance</div>
-                          <div>• Prevents fuel system blockages</div>
-                        </div>
+                      <div className="bg-blue-50 rounded-xl p-4">
+                        <p className="text-sm font-semibold text-blue-800 mb-2">Key Features:</p>
+                        <ul className="text-sm text-blue-700 space-y-1">
+                          <li>• Built to flow through ice</li>
+                          <li>• Optimal cold weather performance</li>
+                          <li>• Prevents fuel system blockages</li>
+                        </ul>
                       </div>
                     </div>
-                    <div className="flex justify-center lg:justify-end">
+                    <div className="relative">
                       <img 
                         src="/lovable-uploads/7636fd68-3d48-40d2-93f0-3ef1dd56568f.png"
                         alt="Adinos Zyfrost - Built to flow through ice"
-                        className="w-full max-w-xs rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300"
+                        className="w-full max-w-md mx-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
                       />
                     </div>
                   </div>
                 </div>
 
                 {/* Oxiguard Series */}
-                <div className="border-b border-gray-200 pb-6">
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
                     <CheckCircle className="w-6 h-6 text-blue-600" />
                     Oxiguard Series – Antioxidants for Fuel Stability
                   </h4>
-                  <p className="text-gray-700 leading-relaxed mb-3 ml-9">
+                  <p className="text-gray-700 leading-relaxed mb-4">
                     Protects diesel, biodiesel, and gasoline from oxidation, sludge formation, and degradation during storage.
                   </p>
-                  <div className="ml-9 bg-blue-50/50 border-l-2 border-blue-200 pl-4 py-2">
-                    <p className="text-sm text-gray-700">
+                  <div className="bg-blue-50 rounded-xl p-4">
+                    <p className="text-sm text-gray-600">
                       <strong>Variants:</strong> Oxiguard D (Diesel), Oxiguard B (Biodiesel), Oxiguard G (Gasoline)
                     </p>
                   </div>
                 </div>
 
                 {/* PourPoint-X */}
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
+                <div className="bg-white/80 rounded-2xl p-8 border border-blue-200">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
                     <CheckCircle className="w-6 h-6 text-blue-600" />
                     PourPoint-X – Pour Point Depressant (PPD)
                   </h4>
-                  <p className="text-gray-700 leading-relaxed ml-9">
+                  <p className="text-gray-700 leading-relaxed">
                     Lowers the pour point of fuels to prevent wax crystallization and solidification, ensuring fluidity and operability in extremely cold climates.
                   </p>
                 </div>
