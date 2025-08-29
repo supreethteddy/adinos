@@ -207,7 +207,6 @@ const FuelAdditives = () => {
                 </div>
               </div>
             </div>
-
             {/* Cold Flow & Stability Solutions */}
             <div className="border-l-4 border-blue-500 pl-8 py-8">
               <div className="flex items-center gap-4 mb-8">
