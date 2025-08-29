@@ -430,25 +430,38 @@ const LubricantSolutions = () => {
                       </div>
                     </div>
                     
-                    {/* Key Benefits */}
-                    <div>
-                      <div className="flex items-center gap-2 mb-3">
-                        <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                        <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
-                      </div>
-                      <div className="space-y-2">
-                        {[
-                          'Excellent anti-wear protection',
-                          'High oxidation stability',
-                          'Maintains viscosity across temperatures'
-                        ].map((benefit, index) => (
-                          <div key={index} className="flex items-start gap-2">
-                            <Shield className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
-                            <p className="text-xs text-gray-600">{benefit}</p>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
+                     {/* Key Benefits */}
+                     <div>
+                       <div className="flex items-center gap-2 mb-3">
+                         <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                         <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
+                       </div>
+                       <div className="space-y-2">
+                         {[
+                           'Excellent anti-wear protection',
+                           'High oxidation stability',
+                           'Maintains viscosity across temperatures'
+                         ].map((benefit, index) => (
+                           <div key={index} className="flex items-start gap-2">
+                             <Shield className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                             <p className="text-xs text-gray-600">{benefit}</p>
+                           </div>
+                         ))}
+                       </div>
+                     </div>
+                     
+                     {/* Available Grades */}
+                     <div>
+                       <div className="flex items-center gap-2 mb-2">
+                         <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                         <h5 className="font-semibold text-gray-900 text-sm">Available Grades</h5>
+                       </div>
+                       <div className="space-y-1">
+                         <p className="text-xs text-gray-600">• TO 4, 10W - Torquon HT</p>
+                         <p className="text-xs text-gray-600">• AW 46 - Torquon AW</p>
+                         <p className="text-xs text-gray-600">• AW 68 - Torquon AW</p>
+                       </div>
+                     </div>
                   </div>
                 </CardContent>
               </Card>
@@ -495,25 +508,38 @@ const LubricantSolutions = () => {
                       </div>
                     </div>
                     
-                    {/* Key Benefits */}
-                    <div>
-                      <div className="flex items-center gap-2 mb-3">
-                        <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                        <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
-                      </div>
-                      <div className="space-y-2">
-                        {[
-                          'Versatile multi-purpose performance',
-                          'Reduces brake chatter and noise',
-                          'Protects components from wear & rust'
-                        ].map((benefit, index) => (
-                          <div key={index} className="flex items-start gap-2">
-                            <Shield className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-                            <p className="text-xs text-gray-600">{benefit}</p>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
+                     {/* Key Benefits */}
+                     <div>
+                       <div className="flex items-center gap-2 mb-3">
+                         <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                         <h5 className="font-semibold text-gray-900 text-sm">Key Benefits</h5>
+                       </div>
+                       <div className="space-y-2">
+                         {[
+                           'Versatile multi-purpose performance',
+                           'Reduces brake chatter and noise',
+                           'Protects components from wear & rust'
+                         ].map((benefit, index) => (
+                           <div key={index} className="flex items-start gap-2">
+                             <Shield className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                             <p className="text-xs text-gray-600">{benefit}</p>
+                           </div>
+                         ))}
+                       </div>
+                     </div>
+                     
+                     {/* Available Grades */}
+                     <div>
+                       <div className="flex items-center gap-2 mb-2">
+                         <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                         <h5 className="font-semibold text-gray-900 text-sm">Available Grades</h5>
+                       </div>
+                       <div className="space-y-1">
+                         <p className="text-xs text-gray-600">• GL 4, 10W 30 - Trionex</p>
+                         <p className="text-xs text-gray-600">• GL 4, 80W - Trionex</p>
+                         <p className="text-xs text-gray-600">• Trionex S</p>
+                       </div>
+                     </div>
                   </div>
                 </CardContent>
               </Card>
