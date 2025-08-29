@@ -174,7 +174,7 @@ const FuelAdditives = () => {
           <div className="max-w-7xl mx-auto space-y-20">
             
             {/* Performance & Efficiency Enhancers */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
               {/* Left Column - Content */}
               <div>
                 <div className="inline-flex items-center gap-3 mb-6">
@@ -226,7 +226,7 @@ const FuelAdditives = () => {
                   <img 
                     src="/lovable-uploads/7636fd68-3d48-40d2-93f0-3ef1dd56568f.png"
                     alt="Adinos Zyfrost - Built to flow through ice"
-                    className="relative w-full h-80 object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                    className="relative w-full h-56 md:h-64 lg:h-full object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
                   />
                   <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-r from-orange-400 to-yellow-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
                   
@@ -241,14 +241,14 @@ const FuelAdditives = () => {
             </div>
 
             {/* Cold Flow & Stability Solutions */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
               {/* Left Column - Image */}
               <div className="relative group">
                 <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-cyan-600/20 rounded-2xl transform rotate-1 group-hover:-rotate-1 transition-transform duration-700"></div>
                 <img 
                   src="/lovable-uploads/38c60cd4-fe67-4dc0-ab4f-a3ef20bffb71.png"
                   alt="Adinos Triboost bulk storage containers"
-                  className="relative w-full h-64 object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                  className="relative w-full h-56 md:h-64 lg:h-full object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
                 />
                 <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-25 blur-2xl group-hover:opacity-40 transition-opacity duration-700"></div>
                 
