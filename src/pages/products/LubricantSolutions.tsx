@@ -421,7 +421,7 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-3xl p-8 shadow-xl border border-cyan-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Droplets className="w-10 h-10 text-cyan-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">💧 Hydraulic Oils (Torquon)</h4>
+                  <h4 className="text-xl font-bold text-adinos-navy">💧 Hydraulic Oils (Torquon)</h4>
                 </div>
                 
                 <div className="mb-6">
@@ -434,7 +434,10 @@ const LubricantSolutions = () => {
                 
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3">Applications:</p>
+                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                      Applications:
+                    </p>
                     <div className="space-y-2">
                       <div className="flex items-start gap-2">
                         <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
@@ -446,8 +449,12 @@ const LubricantSolutions = () => {
                       </div>
                     </div>
                   </div>
+                  
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3">Key Benefits:</p>
+                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                      Key Benefits:
+                    </p>
                     <div className="space-y-2">
                       <div className="flex items-start gap-2">
                         <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
@@ -463,8 +470,12 @@ const LubricantSolutions = () => {
                       </div>
                     </div>
                   </div>
+                  
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
+                    <p className="font-semibold text-adinos-navy mb-2 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+                      Grade:
+                    </p>
                     <p className="text-sm text-gray-700">• TO 4, 10W</p>
                   </div>
                 </div>
@@ -474,7 +485,7 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Settings className="w-10 h-10 text-green-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">🚜 UTTO – Universal Tractor Transmission Oils (Trionex)</h4>
+                  <h4 className="text-xl font-bold text-adinos-navy">🚜 UTTO – Universal Tractor Transmission Oils (Trionex)</h4>
                 </div>
                 
                 <div className="mb-6">
@@ -487,14 +498,21 @@ const LubricantSolutions = () => {
                 
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3">Applications:</p>
+                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                      Applications:
+                    </p>
                     <div className="flex items-start gap-2">
                       <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
                       <span className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</span>
                     </div>
                   </div>
+                  
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3">Key Benefits:</p>
+                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                      Key Benefits:
+                    </p>
                     <div className="space-y-2">
                       <div className="flex items-start gap-2">
                         <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
@@ -510,8 +528,12 @@ const LubricantSolutions = () => {
                       </div>
                     </div>
                   </div>
+                  
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grades Available:</p>
+                    <p className="font-semibold text-adinos-navy mb-2 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                      Grades Available:
+                    </p>
                     <p className="text-sm text-gray-700">• GL 4, 10W 30 / 80W</p>
                   </div>
                 </div>
@@ -521,7 +543,7 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8 shadow-xl border border-purple-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Zap className="w-10 h-10 text-purple-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">🔄 Automatic Transmission Fluids (Tranzion Series)</h4>
+                  <h4 className="text-xl font-bold text-adinos-navy">🔄 Automatic Transmission Fluids (Tranzion Series)</h4>
                 </div>
                 
                 <div className="mb-6">
@@ -534,14 +556,21 @@ const LubricantSolutions = () => {
                 
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3">Applications:</p>
+                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                      Applications:
+                    </p>
                     <div className="flex items-start gap-2">
                       <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
                       <span className="text-sm text-gray-700">Automatic transmissions in commercial vehicles, passenger cars, and equipment.</span>
                     </div>
                   </div>
+                  
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-3">Key Benefits:</p>
+                    <p className="font-semibold text-adinos-navy mb-3 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                      Key Benefits:
+                    </p>
                     <div className="space-y-2">
                       <div className="flex items-start gap-2">
                         <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
@@ -553,8 +582,12 @@ const LubricantSolutions = () => {
                       </div>
                     </div>
                   </div>
+                  
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grades Available:</p>
+                    <p className="font-semibold text-adinos-navy mb-2 flex items-center gap-2">
+                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                      Grades Available:
+                    </p>
                     <div className="space-y-1">
                       <p className="text-sm text-gray-700">• DEX III – Tranzion DX III</p>
                       <p className="text-sm text-gray-700">• DEX IV – Tranzion DX IV</p>
