@@ -454,12 +454,10 @@ const LubricantSolutions = () => {
                      <div>
                        <div className="flex items-center gap-2 mb-2">
                          <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                         <h5 className="font-semibold text-gray-900 text-sm">Available Grades</h5>
+                         <h5 className="font-semibold text-gray-900 text-sm">Grade</h5>
                        </div>
                        <div className="space-y-1">
-                         <p className="text-xs text-gray-600">• TO 4, 10W - Torquon HT</p>
-                         <p className="text-xs text-gray-600">• AW 46 - Torquon AW</p>
-                         <p className="text-xs text-gray-600">• AW 68 - Torquon AW</p>
+                         <p className="text-xs text-gray-600">• TO 4, 10W</p>
                        </div>
                      </div>
                   </div>
@@ -532,12 +530,10 @@ const LubricantSolutions = () => {
                      <div>
                        <div className="flex items-center gap-2 mb-2">
                          <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                         <h5 className="font-semibold text-gray-900 text-sm">Available Grades</h5>
+                         <h5 className="font-semibold text-gray-900 text-sm">Grades Available</h5>
                        </div>
                        <div className="space-y-1">
-                         <p className="text-xs text-gray-600">• GL 4, 10W 30 - Trionex</p>
-                         <p className="text-xs text-gray-600">• GL 4, 80W - Trionex</p>
-                         <p className="text-xs text-gray-600">• Trionex S</p>
+                         <p className="text-xs text-gray-600">• GL 4, 10W 30 / 80W</p>
                        </div>
                      </div>
                   </div>
