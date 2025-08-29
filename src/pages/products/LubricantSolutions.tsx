@@ -65,7 +65,7 @@ const LubricantSolutions = () => {
           <img 
             src="/lovable-uploads/d728b6d9-fa57-42dd-bc3a-ec93bf8d0680.png"
             alt="Adinos lubricant products - Pure Grit. Pure Performance."
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain"
           />
         </div>
         
