@@ -107,22 +107,17 @@ const FuelAdditives = () => {
       <section 
         id="intro"
         data-animate
-        className={`py-24 bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                  Fuel Additives
-                </span>
-              </h2>
-              <p className="text-xl text-gray-700 leading-relaxed">
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-lg border border-white/30">
+              <p className="text-xl md:text-2xl text-gray-800 leading-relaxed mb-6 text-center">
                 At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
               </p>
-              <p className="text-lg text-gray-600 mt-6">
+              <p className="text-lg md:text-xl text-gray-700 text-center">
                 From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
               </p>
             </div>
