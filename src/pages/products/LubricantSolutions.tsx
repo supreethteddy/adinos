@@ -163,88 +163,77 @@ const LubricantSolutions = () => {
             
             {/* HDDO - Heavy Duty Diesel Engine Oils */}
             <div className="relative overflow-hidden">
-              <div className="bg-white rounded-3xl shadow-2xl border border-orange-200/50 overflow-hidden group hover:shadow-orange-500/25 transition-all duration-500">
+              <div className="bg-white rounded-2xl shadow-xl border border-orange-200/50 overflow-hidden group hover:shadow-orange-500/20 transition-all duration-300">
                 
-                {/* Full-width Hero Image */}
-                <div className="relative h-auto overflow-hidden">
-                  <img 
-                    src="/lovable-uploads/296f6e02-75c0-41cd-a502-fa2e1718035c.png"
-                    alt="Constant protection for heavy-duty engines with ADINOS lubricants"
-                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
-                  
-                  {/* Floating Header */}
-                  <div className="absolute top-6 left-6 right-6">
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-4">
-                        <div className="bg-orange-500/90 backdrop-blur-lg p-3 rounded-2xl shadow-xl">
-                          <Truck className="w-8 h-8 text-white" />
-                        </div>
-                        <div>
-                          <h3 className="text-3xl font-bold text-white">HDDO</h3>
-                          <p className="text-orange-100 text-lg font-medium">Heavy Duty Diesel Engine Oils</p>
-                        </div>
-                      </div>
-                      <div className="hidden lg:block">
-                        <div className="bg-white/10 backdrop-blur-lg rounded-xl px-4 py-2 border border-white/20">
-                          <span className="text-white text-sm font-medium">Premium Grade</span>
-                        </div>
-                      </div>
+                {/* Compact Header */}
+                <div className="bg-gradient-to-r from-orange-600 to-red-600 p-4">
+                  <div className="flex items-center gap-3">
+                    <div className="bg-white/20 backdrop-blur-sm rounded-lg p-2">
+                      <Truck className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold text-white">HDDO - Heavy Duty Diesel Engine Oils</h3>
+                      <p className="text-orange-100 text-sm">Premium Grade Protection</p>
                     </div>
                   </div>
                 </div>
                 
-                {/* Compact Content */}
-                <div className="p-8">
-                  <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                {/* Compact Image */}
+                <div className="p-4">
+                  <img 
+                    src="/lovable-uploads/296f6e02-75c0-41cd-a502-fa2e1718035c.png"
+                    alt="Constant protection for heavy-duty engines with ADINOS lubricants"
+                    className="w-full h-auto object-contain rounded-lg shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </div>
+                
+                {/* Compact Content Grid */}
+                <div className="p-4 pt-0">
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                     
                     {/* Applications */}
-                    <div className="space-y-4">
-                      <h4 className="text-lg font-bold text-adinos-navy flex items-center gap-2">
-                        <div className="w-2 h-6 bg-gradient-to-b from-orange-400 to-red-500 rounded-full"></div>
+                    <div>
+                      <h4 className="text-sm font-bold text-adinos-navy mb-2 flex items-center gap-1">
+                        <div className="w-1 h-4 bg-orange-500 rounded-full"></div>
                         Applications
                       </h4>
-                      <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-xl p-4 border border-orange-200/50">
-                        <div className="space-y-2 text-sm text-gray-700">
-                          <p>• On/off road diesel engines</p>
-                          <p>• Heavy trucks & construction equipment</p>
-                          <p>• Agricultural machinery & gensets</p>
-                        </div>
+                      <div className="bg-orange-50 rounded-lg p-3 text-xs text-gray-700 space-y-1">
+                        <p>• Heavy trucks & diesel engines</p>
+                        <p>• Construction equipment</p>
+                        <p>• Agricultural machinery</p>
                       </div>
                     </div>
                     
                     {/* Key Benefits */}
-                    <div className="space-y-4">
-                      <h4 className="text-lg font-bold text-adinos-navy flex items-center gap-2">
-                        <div className="w-2 h-6 bg-gradient-to-b from-orange-400 to-red-500 rounded-full"></div>
+                    <div>
+                      <h4 className="text-sm font-bold text-adinos-navy mb-2 flex items-center gap-1">
+                        <div className="w-1 h-4 bg-orange-500 rounded-full"></div>
                         Key Benefits
                       </h4>
-                      <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-xl p-4 border border-orange-200/50">
-                        <div className="space-y-2 text-sm text-gray-700">
-                          <p>• Superior wear protection</p>
-                          <p>• High thermal stability</p>
-                          <p>• Maintains engine cleanliness</p>
-                          <p>• Reduces emissions</p>
-                        </div>
+                      <div className="bg-orange-50 rounded-lg p-3 text-xs text-gray-700 space-y-1">
+                        <p>• Superior wear protection</p>
+                        <p>• High thermal stability</p>
+                        <p>• Engine cleanliness</p>
                       </div>
                     </div>
                     
-                    {/* Grades Available */}
-                    <div className="space-y-4">
-                      <h4 className="text-lg font-bold text-adinos-navy flex items-center gap-2">
-                        <div className="w-2 h-6 bg-gradient-to-b from-orange-400 to-red-500 rounded-full"></div>
+                    {/* Grades */}
+                    <div>
+                      <h4 className="text-sm font-bold text-adinos-navy mb-2 flex items-center gap-1">
+                        <div className="w-1 h-4 bg-orange-500 rounded-full"></div>
                         Available Grades
                       </h4>
-                      <div className="bg-gradient-to-br from-orange-50 to-red-50 rounded-xl p-4 border border-orange-200/50">
-                        <div className="space-y-3">
-                          <div className="flex justify-between items-center bg-white/80 rounded-lg p-3 shadow-sm">
-                            <span className="font-semibold text-adinos-navy text-sm">Engenova CKX</span>
-                            <span className="text-orange-600 text-sm font-medium">10W 40</span>
+                      <div className="space-y-2">
+                        <div className="bg-orange-50 rounded-lg p-2 text-xs">
+                          <div className="flex justify-between">
+                            <span className="font-medium text-adinos-navy">Engenova CKX</span>
+                            <span className="text-orange-600">10W 40</span>
                           </div>
-                          <div className="flex justify-between items-center bg-white/80 rounded-lg p-3 shadow-sm">
-                            <span className="font-semibold text-adinos-navy text-sm">Engenova CIX</span>
-                            <span className="text-orange-600 text-sm font-medium">15W 40</span>
+                        </div>
+                        <div className="bg-orange-50 rounded-lg p-2 text-xs">
+                          <div className="flex justify-between">
+                            <span className="font-medium text-adinos-navy">Engenova CIX</span>
+                            <span className="text-orange-600">15W 40</span>
                           </div>
                         </div>
                       </div>
