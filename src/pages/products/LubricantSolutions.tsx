@@ -421,13 +421,13 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-3xl p-8 shadow-xl border border-cyan-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Droplets className="w-10 h-10 text-cyan-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Torquon)</h4>
+                  <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h4>
                 </div>
                 
                 <div className="mb-6">
                   <img 
-                    src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
-                    alt="Construction equipment using hydraulic oils"
+                    src="/lovable-uploads/b33a7642-327f-4dd3-af35-736f50aed380.png"
+                    alt="Industrial hydraulic equipment and systems"
                     className="w-full h-40 object-cover rounded-xl"
                   />
                 </div>
@@ -435,26 +435,26 @@ const LubricantSolutions = () => {
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Hydraulic systems in construction, mining, and industrial equipment. Designed for high load and high temperature environments.</p>
+                    <p className="text-sm text-gray-700">Hydraulic systems in factories, presses, injection molding, and construction equipment.</p>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
-                    <p className="text-sm text-gray-700">TO 4, 10W</p>
+                    <p className="font-semibold text-adinos-navy mb-2">Grades:</p>
+                    <p className="text-sm text-gray-700">Hydrranex EPZ – HLP 46/68<br />Hydrranex HVZ – HVLP 46/68</p>
                   </div>
                 </div>
               </div>
 
-              {/* UTTO */}
+              {/* Gear Oils */}
               <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
                 <div className="flex items-center gap-3 mb-6">
-                  <Settings className="w-10 h-10 text-green-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">UTTO (Trionex)</h4>
+                  <Cog className="w-10 h-10 text-green-600" />
+                  <h4 className="text-2xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h4>
                 </div>
                 
                 <div className="mb-6">
                   <img 
-                    src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
-                    alt="Agricultural tractor for UTTO applications"
+                    src="/lovable-uploads/dd1c05dc-3c8b-41c2-ac40-c4fd5cc79e38.png"
+                    alt="Precision gear assembly and transmission components"
                     className="w-full h-40 object-cover rounded-xl"
                   />
                 </div>
@@ -462,11 +462,11 @@ const LubricantSolutions = () => {
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</p>
+                    <p className="text-sm text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</p>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
-                    <p className="text-sm text-gray-700">GL 4, 10W 30 / 80W</p>
+                    <p className="font-semibold text-adinos-navy mb-2">Grades:</p>
+                    <p className="text-sm text-gray-700">Gearon XP – CLP 320<br />Gearon XP – CLP 150</p>
                   </div>
                 </div>
               </div>
