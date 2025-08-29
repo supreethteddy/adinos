@@ -845,31 +845,34 @@ const LubricantSolutions = () => {
       <section 
         id="rrbo"
         data-animate
-        className={`py-16 bg-gray-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.rrbo ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-adinos-navy mb-2">
-                Re-Refined Base Oils (RRBO)
-              </h2>
-              <div className="w-24 h-1 bg-primary mx-auto mb-4"></div>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                Sourced through advanced re-refining processes, these high purity base oils offer cost effective, sustainable alternatives for modern lubricants.
-              </p>
-            </div>
-
-            {/* RRBO Comparison Image */}
-            <div className="mb-16 text-center">
-              <div className="relative inline-block">
-                <img 
-                  src="/lovable-uploads/6cc9a5df-9184-4073-ac75-2157afffcf51.png"
-                  alt="Comparison between used oil and RRBO"
-                  className="w-full max-w-2xl mx-auto h-48 object-cover rounded-xl shadow-lg"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/5 to-transparent rounded-xl"></div>
+            {/* Header Section with Image */}
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start mb-16">
+              <div className="lg:col-span-2 space-y-6">
+                <div className="border-l-4 border-green-500 pl-6">
+                  <h2 className="text-3xl font-bold text-adinos-navy mb-4">
+                    Re-Refined Base Oils (RRBO)
+                  </h2>
+                  <p className="text-lg text-gray-700 leading-relaxed">
+                    Sourced through advanced re-refining processes, these high purity base oils offer cost effective, sustainable alternatives for modern lubricants.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="lg:col-span-1">
+                <div className="relative group">
+                  <img 
+                    src="/lovable-uploads/6cc9a5df-9184-4073-ac75-2157afffcf51.png"
+                    alt="Comparison between used oil and RRBO"
+                    className="w-full h-48 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
+                </div>
               </div>
             </div>
             
