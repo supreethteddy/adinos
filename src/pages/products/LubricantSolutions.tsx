@@ -804,50 +804,54 @@ const LubricantSolutions = () => {
       <section 
         id="emission"
         data-animate
-        className={`py-24 bg-gradient-to-br from-sky-50 via-blue-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.emission ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Shield className="inline-block w-16 h-16 mr-4 text-sky-600" />
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-adinos-navy mb-2">
                 Emission Control Fluid
               </h2>
+              <div className="w-24 h-1 bg-primary mx-auto"></div>
             </div>
             
-            <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-              <h3 className="text-3xl font-bold text-adinos-navy mb-8">Adinex Blue – AUS 32 / AdBlue (Diesel Exhaust Fluid)</h3>
-              
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Applications:</h4>
-                  <div className="flex items-start gap-4 bg-sky-50 rounded-xl p-4 mb-8">
-                    <CheckCircle className="w-6 h-6 text-sky-600 flex-shrink-0 mt-1" />
-                    <span className="text-gray-700">Selective Catalytic Reduction (SCR) systems in diesel vehicles and equipment.</span>
-                  </div>
-                  
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
-                  <div className="space-y-4">
-                    {[
-                      'Significantly reduces NOx emissions to meet stringent emission standards',
-                      'ISO 22241 compliant formulation ensures system compatibility',
-                      'Maintains long term reliability of SCR and emission control systems'
-                    ].map((benefit, index) => (
-                      <div key={index} className="flex items-start gap-4 bg-sky-50 rounded-xl p-4">
-                        <CheckCircle className="w-6 h-6 text-sky-600 flex-shrink-0 mt-1" />
-                        <span className="text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
-                  </div>
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+              <div className="lg:col-span-1">
+                <div className="relative group">
+                  <img 
+                    src="/lovable-uploads/6fcb8d89-6dc6-4821-b59f-3203f57e9279.png"
+                    alt="DEF 32 Diesel Exhaust Fluid system"
+                    className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
                 </div>
-                
-                <div className="flex items-center justify-center">
-                  <div className="bg-sky-100 rounded-3xl p-8 text-center">
-                    <Shield className="w-24 h-24 text-sky-600 mx-auto mb-4" />
-                    <h4 className="text-2xl font-bold text-adinos-navy mb-4">ISO 22241 Compliant</h4>
-                    <p className="text-gray-700">Meeting international standards for emission control systems</p>
+              </div>
+              
+              <div className="lg:col-span-2 space-y-6">
+                <div className="border-l-4 border-sky-500 pl-6">
+                  <h3 className="text-2xl font-bold text-adinos-navy mb-4">Adinex Blue – AUS 32 / AdBlue (Diesel Exhaust Fluid)</h3>
+                  
+                  <div className="space-y-4">
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
+                      <p className="text-gray-700">Selective Catalytic Reduction (SCR) systems in diesel vehicles and equipment.</p>
+                    </div>
+                    
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
+                      <ul className="text-gray-700 space-y-1">
+                        <li>• Significantly reduces NOx emissions to meet stringent emission standards</li>
+                        <li>• ISO 22241 compliant formulation ensures system compatibility</li>
+                        <li>• Maintains long term reliability of SCR and emission control systems</li>
+                      </ul>
+                    </div>
+                    
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">Compliance</h4>
+                      <p className="text-gray-700">ISO 22241 Compliant - Meeting international standards for emission control systems</p>
+                    </div>
                   </div>
                 </div>
               </div>
