@@ -221,19 +221,19 @@ const FuelAdditives = () => {
 
               {/* Right Column - Image */}
               <div className="relative group order-first lg:order-last">
-                <div className="absolute inset-0 bg-gradient-to-br from-orange-400/20 to-yellow-600/20 rounded-3xl transform rotate-2 group-hover:-rotate-1 transition-transform duration-700"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-orange-400/20 to-yellow-600/20 rounded-2xl transform rotate-2 group-hover:-rotate-1 transition-transform duration-700"></div>
                 <img 
                   src="/lovable-uploads/7636fd68-3d48-40d2-93f0-3ef1dd56568f.png"
                   alt="Adinos Zyfrost - Built to flow through ice"
-                  className="relative w-full h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                  className="relative w-full h-64 object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
                 />
-                <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-gradient-to-r from-orange-400 to-yellow-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
+                <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-r from-orange-400 to-yellow-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
                 
-                <div className="absolute top-6 left-6 bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-sm font-bold text-adinos-navy">Zyfrost CFPP</span>
+                <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-xs font-bold text-adinos-navy">Zyfrost CFPP</span>
                 </div>
-                <div className="absolute bottom-6 right-6 bg-blue-500/90 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-sm font-bold text-white">Cold Flow</span>
+                <div className="absolute bottom-4 right-4 bg-blue-500/90 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-xs font-bold text-white">Cold Flow</span>
                 </div>
               </div>
             </div>
@@ -242,19 +242,19 @@ const FuelAdditives = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
               {/* Left Column - Image */}
               <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-cyan-600/20 rounded-3xl transform rotate-1 group-hover:-rotate-1 transition-transform duration-700"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-400/20 to-cyan-600/20 rounded-2xl transform rotate-1 group-hover:-rotate-1 transition-transform duration-700"></div>
                 <img 
                   src="/lovable-uploads/38c60cd4-fe67-4dc0-ab4f-a3ef20bffb71.png"
                   alt="Adinos Triboost bulk storage containers"
-                  className="relative w-full h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                  className="relative w-full h-64 object-cover rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
                 />
-                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-25 blur-2xl group-hover:opacity-40 transition-opacity duration-700"></div>
+                <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-25 blur-2xl group-hover:opacity-40 transition-opacity duration-700"></div>
                 
-                <div className="absolute top-6 left-6 bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-sm font-bold text-adinos-navy">Triboost</span>
+                <div className="absolute top-4 left-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-xs font-bold text-adinos-navy">Triboost</span>
                 </div>
-                <div className="absolute bottom-6 right-6 bg-green-500/90 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-sm font-bold text-white">Bulk Storage</span>
+                <div className="absolute bottom-4 right-4 bg-green-500/90 backdrop-blur-sm rounded-full px-3 py-1 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-xs font-bold text-white">Bulk Storage</span>
                 </div>
               </div>
 
