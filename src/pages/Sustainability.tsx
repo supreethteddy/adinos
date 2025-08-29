@@ -77,7 +77,8 @@ const Sustainability = () => {
     title: 'Cleaned. Checked. Ready for Reuse',
     description: 'Safe, compliant packaging prepared for its next lifecycle.'
   }];
-  return <div className="min-h-screen overflow-hidden">
+  return (
+    <div className="min-h-screen overflow-hidden">
       {/* Animated Background Elements */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-green-400/10 to-emerald-500/10 rounded-full blur-3xl animate-pulse" style={{
@@ -574,51 +575,81 @@ const Sustainability = () => {
         </div>
       </section>
 
-      {/* Call to Action - Compact Design */}
-      <section className="py-12 bg-gradient-to-r from-green-900 to-emerald-900 text-white relative overflow-hidden">
+      {/* Call to Action - Expanded Design */}
+      <section className="py-24 md:py-32 bg-gradient-to-br from-green-900 via-emerald-900 to-teal-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-green-600/10 to-emerald-600/10"></div>
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;charset=utf-8,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%239C92AC\" fill-opacity=\"0.05\"%3E%3Ccircle cx=\"30\" cy=\"30\" r=\"1\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-8 max-w-5xl mx-auto">
-            
-            {/* Left Side - Circular Image with floating effect */}
-            <div className="relative flex-shrink-0">
-              <div className="relative">
-                {/* Floating background circles */}
-                <div className="absolute -inset-4 bg-gradient-to-r from-green-400/20 to-emerald-400/20 rounded-full blur-xl animate-pulse"></div>
-                <div className="absolute -inset-2 bg-gradient-to-r from-emerald-400/30 to-teal-400/30 rounded-full blur-lg animate-pulse" style={{animationDelay: '0.5s'}}></div>
-                
-                {/* Main circular image */}
-                <img 
-                  src="/lovable-uploads/bf2887f2-1927-49ea-ab0c-b9548d64efc7.png" 
-                  alt="Hands holding Earth - building a sustainable future together" 
-                  className="relative w-32 h-32 md:w-40 md:h-40 object-cover rounded-full shadow-2xl hover:scale-110 transition-all duration-500 border-4 border-white/20" 
-                />
-                
-                {/* Small floating icons around the circle */}
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-green-400 rounded-full flex items-center justify-center animate-bounce">
-                  <Leaf className="w-4 h-4 text-white" />
-                </div>
-                <div className="absolute -bottom-2 -left-2 w-8 h-8 bg-emerald-400 rounded-full flex items-center justify-center animate-bounce" style={{animationDelay: '0.5s'}}>
-                  <Globe className="w-4 h-4 text-white" />
+          <div className="max-w-7xl mx-auto">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              
+              {/* Left Side - Full Image */}
+              <div className="relative order-2 lg:order-1">
+                <div className="relative group">
+                  {/* Floating background effects */}
+                  <div className="absolute -inset-8 bg-gradient-to-r from-green-400/10 to-emerald-400/10 rounded-3xl blur-2xl opacity-70 group-hover:opacity-100 transition-all duration-700"></div>
+                  <div className="absolute -inset-4 bg-gradient-to-r from-emerald-400/20 to-teal-400/20 rounded-2xl blur-xl opacity-50 group-hover:opacity-80 transition-all duration-500"></div>
+                  
+                  {/* Main image - full size, not circular */}
+                  <img 
+                    src="/lovable-uploads/e03b5260-71c2-47de-b714-4942f4e9e3c2.png" 
+                    alt="Hands holding Earth - building a sustainable future together" 
+                    className="relative w-full h-96 md:h-[500px] object-cover rounded-2xl shadow-2xl group-hover:scale-105 transition-all duration-700 border border-white/10" 
+                  />
+                  
+                  {/* Floating icons around the image */}
+                  <div className="absolute top-8 right-8 w-12 h-12 bg-green-500/20 backdrop-blur-sm rounded-full flex items-center justify-center animate-bounce border border-green-400/30">
+                    <Leaf className="w-6 h-6 text-green-300" />
+                  </div>
+                  <div className="absolute bottom-8 left-8 w-12 h-12 bg-emerald-500/20 backdrop-blur-sm rounded-full flex items-center justify-center animate-bounce border border-emerald-400/30" style={{animationDelay: '1s'}}>
+                    <Globe className="w-6 h-6 text-emerald-300" />
+                  </div>
+                  <div className="absolute top-20 left-12 w-10 h-10 bg-teal-500/20 backdrop-blur-sm rounded-full flex items-center justify-center animate-bounce border border-teal-400/30" style={{animationDelay: '2s'}}>
+                    <Recycle className="w-5 h-5 text-teal-300" />
+                  </div>
                 </div>
               </div>
+              
+              {/* Right Side - Enhanced Content */}
+              <div className="order-1 lg:order-2 text-center lg:text-left">
+                <div className="mb-6">
+                  <span className="inline-block px-4 py-2 bg-green-500/20 backdrop-blur-sm rounded-full text-green-300 text-sm font-medium border border-green-400/30 mb-6">
+                    Our Commitment
+                  </span>
+                </div>
+                
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 bg-gradient-to-r from-white via-green-200 to-emerald-300 bg-clip-text text-transparent leading-tight">
+                  Join Us in Building a Sustainable Future
+                </h2>
+                
+                <p className="text-xl md:text-2xl text-green-100 leading-relaxed mb-8 max-w-2xl lg:max-w-none">
+                  Together, we can create a world where industry thrives in harmony with nature, 
+                  and where every action contributes to a cleaner, more compassionate tomorrow.
+                </p>
+                
+                <p className="text-lg text-green-200/80 leading-relaxed mb-10 max-w-2xl lg:max-w-none">
+                  Your partnership with us means joining a movement that prioritizes environmental stewardship, 
+                  social responsibility, and sustainable innovation at every step of our journey.
+                </p>
+                
+                {/* Call to action buttons */}
+                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                  <button className="px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 border border-green-400/30">
+                    Partner With Us
+                  </button>
+                  <button className="px-8 py-4 bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white font-semibold rounded-xl border border-white/20 hover:border-white/40 transition-all duration-300">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+              
             </div>
-            
-            {/* Right Side - Content */}
-            <div className="flex-1 text-center md:text-left">
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 bg-gradient-to-r from-white via-green-200 to-emerald-300 bg-clip-text text-transparent leading-tight">
-                Join Us in Building a Sustainable Future
-              </h2>
-              <p className="text-base md:text-lg text-green-100 leading-relaxed max-w-2xl">
-                Together, we can create a world where industry thrives in harmony with nature, 
-                and where every action contributes to a cleaner, more compassionate tomorrow.
-              </p>
-            </div>
-            
           </div>
         </div>
       </section>
-    </div>;
+    </div>
+  );
 };
+
 export default Sustainability;
