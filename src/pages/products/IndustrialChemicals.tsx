@@ -503,8 +503,8 @@ const IndustrialChemicals = () => {
       >
         {/* Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-l from-indigo-100/30 to-transparent rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
-          <div className="absolute bottom-0 left-0 w-64 h-64 bg-gradient-to-r from-purple-100/30 to-transparent rounded-full transform -translate-x-1/2 translate-y-1/2"></div>
+          <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-l from-indigo-100/50 to-transparent rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
+          <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-r from-purple-100/50 to-transparent rounded-full transform -translate-x-1/2 translate-y-1/2"></div>
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
@@ -516,65 +516,65 @@ const IndustrialChemicals = () => {
               <span className="text-sm font-semibold text-adinos-green uppercase tracking-wide">Product Portfolio</span>
             </div>
             <h2 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-4">
-              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">Key Products</span>
+              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">Key Product Portfolio</span>
             </h2>
             <div className="w-16 h-0.5 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto"></div>
           </div>
 
-          {/* Compact Product Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mb-8">
-            {products.map((product, index) => (
-              <div key={index} className="bg-white/80 backdrop-blur-sm rounded-xl p-4 shadow-lg hover:shadow-xl border border-white/50 hover:border-indigo-200 transition-all duration-300 group hover:-translate-y-1">
-                {/* Product Header */}
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300 flex-shrink-0">
-                    <span className="text-white font-bold text-xs">{product.name.charAt(0)}</span>
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="font-semibold text-adinos-navy text-sm group-hover:text-blue-700 transition-colors duration-300 truncate">{product.name}</div>
-                    <div className="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full inline-block mt-1">{product.category}</div>
-                  </div>
-                </div>
-                
-                {/* Product Type */}
-                <div className="mb-3">
-                  <div className="bg-indigo-50 border border-indigo-100 rounded-lg px-3 py-1.5 text-xs">
-                    <span className="text-indigo-700 font-medium">{product.type}</span>
-                  </div>
-                </div>
-                
-                {/* Benefits */}
-                <div className="text-xs text-gray-600 leading-relaxed group-hover:text-gray-800 transition-colors duration-300 line-clamp-3">
-                  {product.benefits}
-                </div>
-                
-                {/* Hover Effect */}
-                <div className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 transition-all duration-300">
-                  <div className="w-2 h-2 bg-gradient-to-r from-indigo-400 to-purple-400 rounded-full"></div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Summary Stats */}
-          <div className="bg-white/60 backdrop-blur-sm rounded-2xl p-6 border border-white/40 shadow-lg">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-              <div>
-                <div className="text-2xl font-bold text-indigo-600 mb-1">{products.length}</div>
-                <div className="text-xs text-gray-600 uppercase tracking-wide">Total Products</div>
-              </div>
-              <div>
-                <div className="text-2xl font-bold text-purple-600 mb-1">{[...new Set(products.map(p => p.category))].length}</div>
-                <div className="text-xs text-gray-600 uppercase tracking-wide">Categories</div>
-              </div>
-              <div>
-                <div className="text-2xl font-bold text-blue-600 mb-1">ISO</div>
-                <div className="text-xs text-gray-600 uppercase tracking-wide">Certified</div>
-              </div>
-              <div>
-                <div className="text-2xl font-bold text-emerald-600 mb-1">99.9%</div>
-                <div className="text-xs text-gray-600 uppercase tracking-wide">Purity</div>
-              </div>
+          {/* Compact Products Table */}
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-white/50">
+            <div className="overflow-x-auto">
+              <table className="w-full">
+                <thead className="bg-gradient-to-r from-adinos-navy via-blue-800 to-indigo-800 text-white">
+                  <tr>
+                    <th className="text-left p-4 font-semibold text-base">
+                      <div className="flex items-center gap-2">
+                        <TestTube className="w-4 h-4" />
+                        Product
+                      </div>
+                    </th>
+                    <th className="text-left p-4 font-semibold text-base">
+                      <div className="flex items-center gap-2">
+                        <Droplets className="w-4 h-4" />
+                        Type
+                      </div>
+                    </th>
+                    <th className="text-left p-4 font-semibold text-base">
+                      <div className="flex items-center gap-2">
+                        <Zap className="w-4 h-4" />
+                        Key Benefits
+                      </div>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {products.map((product, index) => (
+                    <tr key={index} className={`border-b border-gray-100 hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300 group ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50/50'}`}>
+                      <td className="p-4">
+                        <div className="flex items-center gap-3">
+                          <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span className="text-white font-bold text-xs">{product.name.charAt(0)}</span>
+                          </div>
+                          <div>
+                            <div className="font-semibold text-adinos-navy group-hover:text-blue-700 transition-colors duration-300">{product.name}</div>
+                            <div className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mt-1">{product.category}</div>
+                          </div>
+                        </div>
+                      </td>
+                      <td className="p-4">
+                        <div className="bg-indigo-50 border border-indigo-100 rounded-xl px-3 py-1 inline-block">
+                          <span className="text-indigo-700 font-medium text-sm">{product.type}</span>
+                        </div>
+                      </td>
+                      <td className="p-4">
+                        <div className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
+                          {product.benefits}
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
