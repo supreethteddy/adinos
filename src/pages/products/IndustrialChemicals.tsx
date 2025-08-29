@@ -614,108 +614,163 @@ const IndustrialChemicals = () => {
       </section>
 
       {/* Why Choose Adinos Specialty Additives Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 relative overflow-hidden">
-        {/* Animated Background */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-gray-100 relative overflow-hidden">
+        {/* Background Elements */}
         <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-br from-blue-900/95 via-indigo-900/95 to-purple-900/95"></div>
-          {/* Floating Orbs */}
-          <div className="absolute top-20 left-20 w-32 h-32 bg-blue-400/20 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-20 right-20 w-48 h-48 bg-purple-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/2 w-24 h-24 bg-cyan-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '1s' }}></div>
-          
-          {/* Grid Pattern */}
-          <div className="absolute inset-0 opacity-5">
-            <div className="h-full w-full" style={{
-              backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
-              backgroundSize: '50px 50px'
-            }}></div>
-          </div>
+          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/10 to-cyan-400/10 rounded-full blur-2xl"></div>
+          <div className="absolute bottom-10 right-10 w-40 h-40 bg-gradient-to-r from-purple-400/10 to-pink-400/10 rounded-full blur-2xl"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-gradient-to-r from-green-400/10 to-emerald-400/10 rounded-full blur-xl"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
+          {/* Section Header */}
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-8">
-              Why Choose Adinos Specialty Additives
+            <div className="flex justify-center items-center gap-3 mb-6">
+              <div className="w-12 h-0.5 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full"></div>
+              <div className="w-3 h-3 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full animate-pulse"></div>
+              <div className="w-12 h-0.5 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full"></div>
+            </div>
+            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-4">
+              Why Choose 
+              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"> Adinos</span>
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto animate-pulse"></div>
+            <h3 className="text-2xl lg:text-3xl font-semibold text-gray-600">
+              Specialty Additives
+            </h3>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-            {/* Card 1 */}
-            <div className="group bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-r from-yellow-400/0 via-orange-400/0 to-purple-400/0 group-hover:from-yellow-400/15 group-hover:via-orange-400/15 group-hover:to-purple-400/15 transition-all duration-500 rounded-3xl"></div>
+          {/* Features Grid */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto">
+            
+            {/* Feature 1 - International Standards */}
+            <div className="group bg-white rounded-3xl p-8 shadow-xl border border-gray-200/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-50/50 to-purple-50/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               
               <div className="relative z-10">
-                <div className="mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <img src="/lovable-uploads/267ba85f-3e4b-49c9-9a91-4a4926faf977.png" alt="International Standards" className="w-20 h-20 mx-auto" />
+                <div className="flex items-start gap-6">
+                  <div className="flex-shrink-0">
+                    <div className="w-24 h-24 bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl p-4 group-hover:scale-110 transition-transform duration-300">
+                      <img 
+                        src="/lovable-uploads/267ba85f-3e4b-49c9-9a91-4a4926faf977.png" 
+                        alt="International Standards" 
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-3 group-hover:text-blue-600 transition-colors duration-300">
+                      Proven Formulations
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed text-lg mb-4">
+                      Proven formulations aligned with API, ASTM, and ISO standards
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <span className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">API Certified</span>
+                      <span className="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">ASTM Standards</span>
+                      <span className="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">ISO Compliant</span>
+                    </div>
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-yellow-200 transition-colors duration-300">
-                  International Standards
-                </h3>
-                <p className="text-gray-300 leading-relaxed text-lg group-hover:text-gray-200 transition-colors duration-300">
-                  Proven formulations aligned with API, ASTM, and ISO standards
-                </p>
               </div>
-              
-              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-yellow-400/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </div>
 
-            {/* Card 2 */}
-            <div className="group bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-r from-blue-400/0 via-cyan-400/0 to-purple-400/0 group-hover:from-blue-400/15 group-hover:via-cyan-400/15 group-hover:to-purple-400/15 transition-all duration-500 rounded-3xl"></div>
+            {/* Feature 2 - Technical Expertise */}
+            <div className="group bg-white rounded-3xl p-8 shadow-xl border border-gray-200/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-cyan-50/50 to-blue-50/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               
               <div className="relative z-10">
-                <div className="mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <img src="/lovable-uploads/3a4df97e-3758-4b33-82a3-005e640520d4.png" alt="Technical Expertise" className="w-20 h-20 mx-auto" />
+                <div className="flex items-start gap-6">
+                  <div className="flex-shrink-0">
+                    <div className="w-24 h-24 bg-gradient-to-br from-cyan-100 to-blue-100 rounded-2xl p-4 group-hover:scale-110 transition-transform duration-300">
+                      <img 
+                        src="/lovable-uploads/3a4df97e-3758-4b33-82a3-005e640520d4.png" 
+                        alt="Technical Expertise" 
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-3 group-hover:text-cyan-600 transition-colors duration-300">
+                      Technical Excellence
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed text-lg mb-4">
+                      Technical expertise for custom blending and solution design
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <span className="bg-cyan-100 text-cyan-700 px-3 py-1 rounded-full text-sm font-medium">Custom Blending</span>
+                      <span className="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Solution Design</span>
+                      <span className="bg-teal-100 text-teal-700 px-3 py-1 rounded-full text-sm font-medium">R&D Innovation</span>
+                    </div>
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-cyan-200 transition-colors duration-300">
-                  Technical Expertise
-                </h3>
-                <p className="text-gray-300 leading-relaxed text-lg group-hover:text-gray-200 transition-colors duration-300">
-                  Technical expertise for custom blending and solution design
-                </p>
               </div>
-              
-              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-cyan-400/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </div>
 
-            {/* Card 3 */}
-            <div className="group bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-r from-purple-400/0 via-pink-400/0 to-indigo-400/0 group-hover:from-purple-400/15 group-hover:via-pink-400/15 group-hover:to-indigo-400/15 transition-all duration-500 rounded-3xl"></div>
+            {/* Feature 3 - Multi-Sector Reach */}
+            <div className="group bg-white rounded-3xl p-8 shadow-xl border border-gray-200/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-purple-50/50 to-pink-50/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               
               <div className="relative z-10">
-                <div className="mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <img src="/lovable-uploads/375ae607-9b03-4607-8f5f-777c6f236f9c.png" alt="Multi-Sector Reach" className="w-20 h-20 mx-auto" />
+                <div className="flex items-start gap-6">
+                  <div className="flex-shrink-0">
+                    <div className="w-24 h-24 bg-gradient-to-br from-purple-100 to-pink-100 rounded-2xl p-4 group-hover:scale-110 transition-transform duration-300">
+                      <img 
+                        src="/lovable-uploads/375ae607-9b03-4607-8f5f-777c6f236f9c.png" 
+                        alt="Multi-Sector Reach" 
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-3 group-hover:text-purple-600 transition-colors duration-300">
+                      Multi-Sector Applicability
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed text-lg mb-4">
+                      Multi-sector applicability across automotive, industrial, energy, and manufacturing
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <span className="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">Automotive</span>
+                      <span className="bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-sm font-medium">Industrial</span>
+                      <span className="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">Energy</span>
+                      <span className="bg-violet-100 text-violet-700 px-3 py-1 rounded-full text-sm font-medium">Manufacturing</span>
+                    </div>
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-pink-200 transition-colors duration-300">
-                  Multi-Sector Reach
-                </h3>
-                <p className="text-gray-300 leading-relaxed text-lg group-hover:text-gray-200 transition-colors duration-300">
-                  Multi-sector applicability across automotive, industrial, energy, and manufacturing
-                </p>
               </div>
-              
-              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-pink-400/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </div>
 
-            {/* Card 4 */}
-            <div className="group bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-r from-green-400/0 via-emerald-400/0 to-teal-400/0 group-hover:from-green-400/15 group-hover:via-emerald-400/15 group-hover:to-teal-400/15 transition-all duration-500 rounded-3xl"></div>
+            {/* Feature 4 - Sustainable Innovation */}
+            <div className="group bg-white rounded-3xl p-8 shadow-xl border border-gray-200/50 hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+              <div className="absolute inset-0 bg-gradient-to-br from-green-50/50 to-emerald-50/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               
               <div className="relative z-10">
-                <div className="mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <img src="/lovable-uploads/da19d9d5-f0bf-4591-874c-5ea03ff7264d.png" alt="Sustainable Innovation" className="w-20 h-20 mx-auto" />
+                <div className="flex items-start gap-6">
+                  <div className="flex-shrink-0">
+                    <div className="w-24 h-24 bg-gradient-to-br from-green-100 to-emerald-100 rounded-2xl p-4 group-hover:scale-110 transition-transform duration-300">
+                      <img 
+                        src="/lovable-uploads/da19d9d5-f0bf-4591-874c-5ea03ff7264d.png" 
+                        alt="Sustainable Innovation" 
+                        className="w-full h-full object-contain"
+                      />
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-3 group-hover:text-green-600 transition-colors duration-300">
+                      Sustainable Development
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed text-lg mb-4">
+                      Sustainably developed to support performance, protection, and operational longevity
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">Eco-Friendly</span>
+                      <span className="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-medium">Performance</span>
+                      <span className="bg-teal-100 text-teal-700 px-3 py-1 rounded-full text-sm font-medium">Longevity</span>
+                    </div>
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-emerald-200 transition-colors duration-300">
-                  Sustainable Innovation
-                </h3>
-                <p className="text-gray-300 leading-relaxed text-lg group-hover:text-gray-200 transition-colors duration-300">
-                  Sustainably developed to support performance, protection, and operational longevity
-                </p>
               </div>
-              
-              <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-emerald-400/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </div>
+
           </div>
         </div>
       </section>
