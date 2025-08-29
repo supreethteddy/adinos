@@ -152,42 +152,42 @@ const FuelAdditives = () => {
           <div className="max-w-6xl mx-auto space-y-20">
             
             {/* Performance & Efficiency Enhancers */}
-            <div className="bg-gradient-to-br from-orange-50 via-yellow-50 to-white rounded-3xl p-12 shadow-xl border border-orange-100">
+            <div className="border-l-4 border-orange-500 pl-8 py-8">
               <div className="flex items-center gap-4 mb-8">
                 <Zap className="w-12 h-12 text-orange-600" />
                 <h3 className="text-2xl md:text-3xl font-bold text-adinos-navy">Performance & Efficiency Enhancers</h3>
               </div>
               
-              <div className="space-y-8">
+              <div className="space-y-6">
                 {/* Boostane-X */}
-                <div className="bg-white/80 rounded-2xl p-8 border border-orange-200">
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                <div className="border-b border-gray-200 pb-6">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
                     <CheckCircle className="w-6 h-6 text-orange-600" />
                     Boostane-X – Cetane Improver (Diesel)
                   </h4>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-gray-700 leading-relaxed ml-9">
                     Enhances ignition quality and combustion efficiency, helping reduce emissions and improve fuel economy.
                   </p>
                 </div>
 
                 {/* BOOSTRON */}
-                <div className="bg-white/80 rounded-2xl p-8 border border-orange-200">
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                <div className="border-b border-gray-200 pb-6">
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
                     <CheckCircle className="w-6 h-6 text-orange-600" />
                     BOOSTRON – Octane Booster (Gasoline)
                   </h4>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-gray-700 leading-relaxed ml-9">
                     Increases octane number to prevent knocking and improve power output in high-performance engines.
                   </p>
                 </div>
 
                 {/* Dynafuel M */}
-                <div className="bg-white/80 rounded-2xl p-8 border border-orange-200">
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                <div>
+                  <h4 className="text-2xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
                     <CheckCircle className="w-6 h-6 text-orange-600" />
                     Dynafuel M – Multi-functional Biodegradable Additive
                   </h4>
-                  <p className="text-gray-700 leading-relaxed">
+                  <p className="text-gray-700 leading-relaxed ml-9">
                     A green, all-in-one additive that boosts lubricity, improves combustion, and extends storage life.
                   </p>
                 </div>
