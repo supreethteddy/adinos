@@ -103,19 +103,43 @@ const LubricantSolutions = () => {
         </div>
       </section>
 
-      {/* Introduction */}
-      <section 
-        id="intro"
-        data-animate
-        className={`py-24 bg-gradient-to-br from-orange-50 via-yellow-50 to-amber-50 relative overflow-hidden transition-all duration-1000 transform ${
-          isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
-        }`}
-      >
+      {/* Enhanced Description Section */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-gray-100 relative overflow-hidden">
+        {/* Background decorative elements */}
+        <div className="absolute inset-0">
+          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-orange-400/20 to-amber-400/20 rounded-full blur-2xl"></div>
+          <div className="absolute bottom-10 right-10 w-40 h-40 bg-gradient-to-r from-yellow-400/20 to-orange-400/20 rounded-full blur-2xl"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-gradient-to-r from-amber-400/15 to-yellow-400/15 rounded-full blur-xl"></div>
+        </div>
+        
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto text-center">
-            <p className="text-xl text-gray-700 leading-relaxed">
-              Adinos offers a full spectrum of lubricant solutions designed to maximize equipment life, improve operational efficiency, and support sustainability across industries. Our products meet rigorous standards for performance and reliability.
-            </p>
+            {/* Decorative top element */}
+            <div className="flex justify-center items-center gap-3 mb-8">
+              <div className="w-12 h-0.5 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full"></div>
+              <div className="w-3 h-3 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full animate-pulse"></div>
+              <div className="w-12 h-0.5 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full"></div>
+            </div>
+            
+            {/* Enhanced text container */}
+            <div className="relative bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-xl border border-gray-200/50 group hover:shadow-2xl transition-all duration-700">
+              {/* Inner decorative elements */}
+              <div className="absolute top-0 left-0 w-20 h-20 bg-gradient-to-br from-orange-100/50 to-amber-100/50 rounded-full -translate-x-10 -translate-y-10 group-hover:scale-125 transition-transform duration-700"></div>
+              <div className="absolute bottom-0 right-0 w-24 h-24 bg-gradient-to-br from-yellow-100/50 to-orange-100/50 rounded-full translate-x-12 translate-y-12 group-hover:scale-110 transition-transform duration-700"></div>
+              
+              <div className="relative z-10">
+                <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-medium">
+                  Adinos offers a full spectrum of lubricant solutions designed to maximize equipment life, improve operational efficiency, and support sustainability across industries. Our products meet rigorous standards for performance and reliability.
+                </p>
+              </div>
+            </div>
+            
+            {/* Decorative bottom element */}
+            <div className="flex justify-center items-center gap-3 mt-8">
+              <div className="w-8 h-0.5 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full"></div>
+              <div className="w-2 h-2 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full"></div>
+              <div className="w-8 h-0.5 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full"></div>
+            </div>
           </div>
         </div>
       </section>
