@@ -88,13 +88,13 @@ const FuelAdditives = () => {
             <div className="animate-fade-in">
               {/* Card Container */}
               <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
+                <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight">
                   <span className="bg-gradient-to-r from-blue-500 via-purple-500 to-cyan-500 bg-clip-text text-transparent">
                     Fuel Additives
                   </span>
                 </h1>
                 
-                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
+                <h2 className="text-lg md:text-2xl lg:text-3xl font-semibold text-adinos-navy">
                   Performance Enhancement Solutions
                 </h2>
               </div>
@@ -114,10 +114,10 @@ const FuelAdditives = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto">
             <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-lg border border-white/30">
-              <p className="text-xl md:text-2xl text-gray-800 leading-relaxed mb-6 text-center">
+              <p className="text-lg md:text-xl text-gray-800 leading-relaxed mb-6 text-center">
                 At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
               </p>
-              <p className="text-lg md:text-xl text-gray-700 text-center">
+              <p className="text-base md:text-lg text-gray-700 text-center">
                 From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
               </p>
             </div>
@@ -140,7 +140,7 @@ const FuelAdditives = () => {
             <div className="bg-gradient-to-br from-orange-50 via-yellow-50 to-white rounded-3xl p-12 shadow-xl border border-orange-100">
               <div className="flex items-center gap-4 mb-8">
                 <Zap className="w-12 h-12 text-orange-600" />
-                <h3 className="text-4xl font-bold text-adinos-navy">Performance & Efficiency Enhancers</h3>
+                <h3 className="text-2xl md:text-3xl font-bold text-adinos-navy">Performance & Efficiency Enhancers</h3>
               </div>
               
               <div className="space-y-8">
@@ -183,7 +183,7 @@ const FuelAdditives = () => {
             <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
               <div className="flex items-center gap-4 mb-8">
                 <Snowflake className="w-12 h-12 text-blue-600" />
-                <h3 className="text-4xl font-bold text-adinos-navy">Cold Flow & Stability Solutions</h3>
+                <h3 className="text-2xl md:text-3xl font-bold text-adinos-navy">Cold Flow & Stability Solutions</h3>
               </div>
               
               <div className="space-y-8">
@@ -250,7 +250,7 @@ const FuelAdditives = () => {
             <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-white rounded-3xl p-12 shadow-xl border border-green-100">
               <div className="flex items-center gap-4 mb-8">
                 <Shield className="w-12 h-12 text-emerald-600" />
-                <h3 className="text-4xl font-bold text-adinos-navy">Protection & System Integrity</h3>
+                <h3 className="text-2xl md:text-3xl font-bold text-adinos-navy">Protection & System Integrity</h3>
               </div>
               
               {/* Featured Triboost Product */}
@@ -356,8 +356,8 @@ const FuelAdditives = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-20">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Award className="inline-block w-16 h-16 mr-4 text-adinos-green" />
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-adinos-navy mb-8">
+                <Award className="inline-block w-12 h-12 mr-4 text-adinos-green" />
                 Why Choose Adinos Fuel Additives
               </h2>
             </div>
@@ -367,7 +367,7 @@ const FuelAdditives = () => {
                 <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
                   <Zap className="w-20 h-20 text-emerald-600 mx-auto mb-6" />
                 </div>
-                <h4 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6">Enhanced Performance</h4>
+                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-6">Enhanced Performance</h4>
                 <p className="text-lg text-gray-700 leading-relaxed">Improved power, efficiency, and reliability across all operational conditions</p>
               </div>
               
@@ -375,7 +375,7 @@ const FuelAdditives = () => {
                 <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
                   <Shield className="w-20 h-20 text-blue-600 mx-auto mb-6" />
                 </div>
-                <h4 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6">Equipment Protection</h4>
+                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-6">Equipment Protection</h4>
                 <p className="text-lg text-gray-700 leading-relaxed">Extended engine life and reduced maintenance with superior system protection</p>
               </div>
               
@@ -383,7 +383,7 @@ const FuelAdditives = () => {
                 <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
                   <Cog className="w-20 h-20 text-purple-600 mx-auto mb-6" />
                 </div>
-                <h4 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6">Cost Savings</h4>
+                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-6">Cost Savings</h4>
                 <p className="text-lg text-gray-700 leading-relaxed">Lower fuel consumption and maintenance costs for optimal operational efficiency</p>
               </div>
             </div>
@@ -397,7 +397,7 @@ const FuelAdditives = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center text-white">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8">
               <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
                 Optimize Your Fuel
               </span>
