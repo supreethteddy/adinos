@@ -859,25 +859,40 @@ const LubricantSolutions = () => {
             
             {/* BASEtrAX - Group I */}
             <div className="mb-16">
-              <div className="border-l-4 border-green-500 pl-6">
-                <h3 className="text-2xl font-bold text-adinos-navy mb-4">BASEtrAX – Group I (SN 150 / SN 500)</h3>
-                
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
-                    <ul className="text-gray-700 space-y-1">
-                      <li>• General purpose lubricants and process oils</li>
-                      <li>• Suitable for automotive, industrial, and metalworking formulations</li>
-                    </ul>
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                <div className="lg:col-span-1">
+                  <div className="relative group">
+                    <img 
+                      src="/lovable-uploads/e7682cce-ef75-4d2a-8e7f-ca3d58b194be.png"
+                      alt="Group I Base Oils laboratory testing - Excellent Oxidative Stability"
+                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
                   </div>
-                  
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
-                    <ul className="text-gray-700 space-y-1">
-                      <li>• Excellent oxidative stability for extended service life</li>
-                      <li>• Reliable performance across wide applications</li>
-                      <li>• Significantly lower environmental impact compared to virgin base oils</li>
-                    </ul>
+                </div>
+                
+                <div className="lg:col-span-2">
+                  <div className="border-l-4 border-green-500 pl-6">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-4">BASEtrAX – Group I (SN 150 / SN 500)</h3>
+                    
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
+                        <ul className="text-gray-700 space-y-1">
+                          <li>• General purpose lubricants and process oils</li>
+                          <li>• Suitable for automotive, industrial, and metalworking formulations</li>
+                        </ul>
+                      </div>
+                      
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
+                        <ul className="text-gray-700 space-y-1">
+                          <li>• Excellent oxidative stability for extended service life</li>
+                          <li>• Reliable performance across wide applications</li>
+                          <li>• Significantly lower environmental impact compared to virgin base oils</li>
+                        </ul>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -885,25 +900,40 @@ const LubricantSolutions = () => {
 
             {/* Rovonix - Group II */}
             <div>
-              <div className="border-l-4 border-emerald-500 pl-6">
-                <h3 className="text-2xl font-bold text-adinos-navy mb-4">Rovonix – Group II (SN 500)</h3>
-                
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
-                    <ul className="text-gray-700 space-y-1">
-                      <li>• Premium lubricant blending for automotive and industrial use</li>
-                      <li>• Ideal for high performance formulations demanding purity and stability</li>
-                    </ul>
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                <div className="lg:col-span-2 order-2 lg:order-1">
+                  <div className="border-l-4 border-emerald-500 pl-6">
+                    <h3 className="text-2xl font-bold text-adinos-navy mb-4">Rovonix – Group II (SN 500)</h3>
+                    
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Applications</h4>
+                        <ul className="text-gray-700 space-y-1">
+                          <li>• Premium lubricant blending for automotive and industrial use</li>
+                          <li>• Ideal for high performance formulations demanding purity and stability</li>
+                        </ul>
+                      </div>
+                      
+                      <div>
+                        <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
+                        <ul className="text-gray-700 space-y-1">
+                          <li>• Enhanced purity and color stability for consistent quality</li>
+                          <li>• Lower sulphur content ensuring improved performance</li>
+                          <li>• Sustainable choice supporting circular economy initiatives</li>
+                        </ul>
+                      </div>
+                    </div>
                   </div>
-                  
-                  <div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Key Benefits</h4>
-                    <ul className="text-gray-700 space-y-1">
-                      <li>• Enhanced purity and color stability for consistent quality</li>
-                      <li>• Lower sulphur content ensuring improved performance</li>
-                      <li>• Sustainable choice supporting circular economy initiatives</li>
-                    </ul>
+                </div>
+                
+                <div className="lg:col-span-1 order-1 lg:order-2">
+                  <div className="relative group">
+                    <img 
+                      src="/lovable-uploads/cbe13211-d6a8-49b9-8585-ae6c52eb50f6.png"
+                      alt="Rovonix Group II base oil laboratory testing and quality control"
+                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
                   </div>
                 </div>
               </div>
