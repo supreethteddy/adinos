@@ -85,7 +85,8 @@ const LubricantSolutions = () => {
         <div className="relative h-full flex items-center z-10">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl">
-              <div className="mb-8">
+              <div className="flex items-center justify-center min-h-[60vh]">
+                <div className="w-full max-w-lg">
                 {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
                 <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
                   <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
@@ -113,6 +114,7 @@ const LubricantSolutions = () => {
                     Learn More
                     <ArrowLeft className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4 rotate-180" />
                   </Button>
+                </div>
                 </div>
               </div>
             </div>
