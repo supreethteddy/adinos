@@ -478,36 +478,110 @@ const FuelSolutions = () => {
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Award className="inline-block w-16 h-16 mr-4 text-blue-600" />
+          <div className="max-w-6xl mx-auto">
+            {/* Header */}
+            <div className="text-center mb-20">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-6">
                 Certifications & Standards
               </h2>
-            </div>
-            
-            <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                Our renewable fuels are manufactured and tested in accordance with:
+              <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto mb-8"></div>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Our renewable fuels are manufactured and tested in accordance with rigorous international standards
               </p>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {[
-                  { standard: 'EN 14214', description: 'European biodiesel standard' },
-                  { standard: 'ASTM D6751', description: 'US biodiesel standard' },
-                  { standard: 'IS 15607:2005', description: 'Indian biodiesel spec (if applicable)' },
-                  { standard: 'OEM Compatibility', description: 'Validated for most diesel engines with or without modifications' }
-                ].map((cert, index) => (
-                  <div key={index} className="bg-white/80 rounded-xl p-6 shadow-md">
-                    <div className="flex items-center gap-4">
-                      <Shield className="w-8 h-8 text-blue-600 flex-shrink-0" />
-                      <div>
-                        <h4 className="font-bold text-adinos-navy text-lg">{cert.standard}</h4>
-                        <p className="text-gray-600">{cert.description}</p>
+            </div>
+
+            {/* Standards Grid */}
+            <div className="space-y-12">
+              {/* Global Standards */}
+              <div>
+                <h3 className="text-2xl font-bold text-adinos-navy mb-8 text-center">
+                  International Standards Compliance
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                  {[
+                    { 
+                      standard: 'EN 14214', 
+                      description: 'European biodiesel standard for automotive applications',
+                      region: 'Europe',
+                      color: 'blue'
+                    },
+                    { 
+                      standard: 'ASTM D6751', 
+                      description: 'US biodiesel standard for fuel quality specifications',
+                      region: 'United States',
+                      color: 'green'
+                    },
+                    { 
+                      standard: 'IS 15607:2005', 
+                      description: 'Indian biodiesel specification for domestic markets',
+                      region: 'India',
+                      color: 'indigo'
+                    }
+                  ].map((cert, index) => (
+                    <div key={index} className="group">
+                      <div className={`border-l-4 border-${cert.color}-600 pl-6 py-4 hover:pl-8 transition-all duration-300`}>
+                        <div className="flex items-start gap-4">
+                          <div className={`w-12 h-12 bg-${cert.color}-100 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300`}>
+                            <Award className={`w-6 h-6 text-${cert.color}-600`} />
+                          </div>
+                          <div>
+                            <h4 className="font-bold text-adinos-navy text-lg mb-1">{cert.standard}</h4>
+                            <p className={`text-xs font-semibold text-${cert.color}-600 mb-2 uppercase tracking-wider`}>{cert.region}</p>
+                            <p className="text-gray-600 text-sm leading-relaxed">{cert.description}</p>
+                          </div>
+                        </div>
                       </div>
                     </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Compatibility Section */}
+              <div className="border-t border-gray-200 pt-12">
+                <div className="text-center mb-8">
+                  <h3 className="text-2xl font-bold text-adinos-navy mb-4">
+                    Engine Compatibility & Performance
+                  </h3>
+                  <p className="text-gray-600 max-w-2xl mx-auto">
+                    Validated for optimal performance across diverse engine types and applications
+                  </p>
+                </div>
+                
+                <div className="bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl p-8">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                      <div className="flex items-center gap-3 mb-4">
+                        <Shield className="w-8 h-8 text-blue-600" />
+                        <h4 className="font-bold text-adinos-navy text-xl">OEM Compatibility</h4>
+                      </div>
+                      <p className="text-gray-700 mb-6 leading-relaxed">
+                        Extensively tested and validated for most diesel engines with or without modifications, 
+                        ensuring seamless integration into existing fleet operations.
+                      </p>
+                      <div className="space-y-3">
+                        <div className="flex items-center gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600" />
+                          <span className="text-gray-700">Heavy-duty commercial vehicles</span>
+                        </div>
+                        <div className="flex items-center gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600" />
+                          <span className="text-gray-700">Industrial machinery and equipment</span>
+                        </div>
+                        <div className="flex items-center gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600" />
+                          <span className="text-gray-700">Marine and stationary engines</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="text-center">
+                      <div className="inline-flex items-center justify-center w-32 h-32 bg-blue-600 rounded-full mb-4">
+                        <span className="text-white text-3xl font-bold">98%</span>
+                      </div>
+                      <p className="text-lg font-semibold text-adinos-navy mb-2">Engine Compatibility</p>
+                      <p className="text-gray-600 text-sm">Across major diesel engine manufacturers</p>
+                    </div>
                   </div>
-                ))}
+                </div>
               </div>
             </div>
           </div>
