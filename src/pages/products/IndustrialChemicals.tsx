@@ -529,12 +529,6 @@ const IndustrialChemicals = () => {
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center animate-pulse">
-                <Beaker className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Specialty Additives</span>
-            </div>
             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
               <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">🧪 Specialty Additives</span>
             </h2>
