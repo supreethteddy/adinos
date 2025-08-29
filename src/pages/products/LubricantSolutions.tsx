@@ -94,12 +94,6 @@ const LubricantSolutions = () => {
             <div className="animate-fade-in">
               {/* Card Container */}
               <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
-                  <span className="bg-gradient-to-r from-blue-500 via-cyan-500 to-teal-500 bg-clip-text text-transparent">
-                    Lubricant Solutions
-                  </span>
-                </h1>
-                
                 <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
                   Maximum Protection & Performance
                 </h2>
@@ -161,10 +155,33 @@ const LubricantSolutions = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-6xl mx-auto space-y-20">
             
+            {/* Engine Protection Visual */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+              <div>
+                <img 
+                  src="/lovable-uploads/3e90c834-95ab-4571-823f-f17b776692b0.png"
+                  alt="Constant protection for heavy-duty engines with Adinos lubricants"
+                  className="w-full h-auto rounded-3xl shadow-xl hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <div>
+                <h2 className="text-4xl font-bold text-adinos-navy mb-6">
+                  <Truck className="inline-block w-12 h-12 mr-4 text-orange-600" />
+                  Constant Protection
+                </h2>
+                <h3 className="text-2xl font-semibold text-gray-800 mb-4">
+                  For Heavy-Duty Engines
+                </h3>
+                <p className="text-xl text-gray-700 leading-relaxed">
+                  Engineered for maximum protection and performance across all automotive applications, from heavy-duty diesel engines to precision transmission systems. Our lubricants deliver reliable protection that keeps your fleet moving.
+                </p>
+              </div>
+            </div>
+
             {/* HDDO - Heavy Duty Diesel Engine Oils */}
             <div className="relative overflow-hidden">
               {/* Header Card */}
-              <div className="bg-white rounded-2xl shadow-2xl border border-orange-200/50 mb-6">
+              <div className="bg-white rounded-2xl shadow-2xl border border-orange-200/50">
                 <div className="bg-gradient-to-r from-orange-600 to-red-600 p-6 rounded-t-2xl">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-4">
@@ -172,8 +189,8 @@ const LubricantSolutions = () => {
                         <Truck className="w-8 h-8 text-white" />
                       </div>
                       <div>
-                        <h3 className="text-3xl font-bold text-white">HDDO – Heavy Duty Diesel Engine Oils</h3>
-                        <p className="text-white/90 text-lg">Premium Protection Series</p>
+                        <h3 className="text-3xl font-bold text-white">HDDO</h3>
+                        <p className="text-white/90 text-lg">Heavy Duty Diesel Engine Oils</p>
                       </div>
                     </div>
                     <div className="hidden lg:block">
@@ -184,104 +201,99 @@ const LubricantSolutions = () => {
                   </div>
                 </div>
                 
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
-                  {/* Content Section */}
-                  <div className="lg:col-span-2 p-8">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                      {/* Applications & Benefits */}
-                      <div className="space-y-6">
-                        <div>
-                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
-                            <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                            Applications
-                          </h4>
-                          <div className="space-y-3">
-                            <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
-                              <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
-                              <span className="text-gray-700 text-sm">Designed for on road and off road diesel engines, heavy trucks, construction equipment, agricultural machinery, and gensets</span>
-                            </div>
-                            <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
-                              <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
-                              <span className="text-gray-700 text-sm">Suitable for fleets operating under high loads, long drain intervals, and varying climates</span>
-                            </div>
+                <div className="p-8">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    {/* Applications & Benefits */}
+                    <div className="space-y-6">
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                          <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
+                          Applications
+                        </h4>
+                        <div className="space-y-3">
+                          <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                            <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
+                            <span className="text-gray-700 text-sm">On/off road diesel engines, heavy trucks, construction equipment, agricultural machinery, and gensets</span>
                           </div>
-                        </div>
-                        
-                        <div>
-                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
-                            <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                            Key Benefits
-                          </h4>
-                          <div className="grid grid-cols-1 gap-2">
-                            {[
-                              'Superior wear protection for extended engine life',
-                              'High thermal and oxidation stability for longer oil life',
-                              'Maintains engine cleanliness and reduces deposits',
-                              'Helps reduce emissions and improves fuel economy'
-                            ].map((benefit, index) => (
-                              <div key={index} className="flex items-center gap-3 p-2 hover:bg-orange-50 rounded-lg transition-colors">
-                                <CheckCircle className="w-4 h-4 text-orange-600 flex-shrink-0" />
-                                <span className="text-gray-700 text-sm">{benefit}</span>
-                              </div>
-                            ))}
+                          <div className="flex items-start gap-3 p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                            <CheckCircle className="w-5 h-5 text-orange-600 flex-shrink-0 mt-0.5" />
+                            <span className="text-gray-700 text-sm">Fleets operating under high loads, long drain intervals, and varying climates</span>
                           </div>
                         </div>
                       </div>
                       
-                      {/* Grades Available */}
                       <div>
                         <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
                           <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
-                          Grades Available
+                          Key Benefits
                         </h4>
-                        <div className="bg-gradient-to-br from-gray-50 to-orange-50 rounded-xl p-6 border border-orange-100">
-                          <div className="space-y-3">
-                            <div className="bg-white rounded-lg p-3 shadow-sm border border-orange-100">
-                              <div className="flex justify-between items-center">
-                                <span className="font-bold text-adinos-navy">Engenova CKX / Powerdrive</span>
-                                <span className="text-orange-600 font-medium">CK 4, 10W 40</span>
-                              </div>
+                        <div className="grid grid-cols-1 gap-2">
+                          {[
+                            'Superior wear protection for extended engine life',
+                            'High thermal and oxidation stability',
+                            'Maintains engine cleanliness',
+                            'Reduces emissions & improves fuel economy'
+                          ].map((benefit, index) => (
+                            <div key={index} className="flex items-center gap-3 p-2 hover:bg-orange-50 rounded-lg transition-colors">
+                              <CheckCircle className="w-4 h-4 text-orange-600 flex-shrink-0" />
+                              <span className="text-gray-700 text-sm">{benefit}</span>
                             </div>
-                            <div className="bg-white rounded-lg p-3 shadow-sm border border-orange-100">
-                              <div className="flex justify-between items-center">
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                    
+                    {/* Grades Available */}
+                    <div>
+                      <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                        <div className="w-2 h-2 bg-orange-500 rounded-full"></div>
+                        Grades Available
+                      </h4>
+                      <div className="bg-gradient-to-br from-gray-50 to-orange-50 rounded-xl p-6 border border-orange-100">
+                        <div className="space-y-4">
+                          <div className="bg-white rounded-lg p-4 shadow-sm border border-orange-100">
+                            <div className="flex justify-between items-center">
+                              <div>
                                 <span className="font-bold text-adinos-navy">Engenova CKX</span>
-                                <span className="text-orange-600 font-medium">CK 4, 15W 40</span>
+                                <span className="text-orange-600 ml-2">/ Powerdrive</span>
+                              </div>
+                              <div className="text-right">
+                                <div className="text-sm text-gray-600">CK 4</div>
+                                <div className="font-semibold text-adinos-navy">10W 40</div>
                               </div>
                             </div>
-                            <div className="bg-white rounded-lg p-3 shadow-sm border border-orange-100">
-                              <div className="flex justify-between items-center">
-                                <span className="font-bold text-adinos-navy">Engenova CIX</span>
-                                <span className="text-orange-600 font-medium">CI 4+, 10W 40</span>
+                          </div>
+                          
+                          <div className="bg-white rounded-lg p-4 shadow-sm border border-orange-100">
+                            <div className="flex justify-between items-center">
+                              <span className="font-bold text-adinos-navy">Engenova CKX</span>
+                              <div className="text-right">
+                                <div className="text-sm text-gray-600">CK 4</div>
+                                <div className="font-semibold text-adinos-navy">15W 40</div>
                               </div>
                             </div>
-                            <div className="bg-white rounded-lg p-3 shadow-sm border border-orange-100">
-                              <div className="flex justify-between items-center">
-                                <span className="font-bold text-adinos-navy">Engenova CIX</span>
-                                <span className="text-orange-600 font-medium">CI 4+, 15W 40</span>
+                          </div>
+                          
+                          <div className="bg-white rounded-lg p-4 shadow-sm border border-orange-100">
+                            <div className="flex justify-between items-center">
+                              <span className="font-bold text-adinos-navy">Engenova CIX</span>
+                              <div className="text-right">
+                                <div className="text-sm text-gray-600">CI 4+</div>
+                                <div className="font-semibold text-adinos-navy">10W 40</div>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          <div className="bg-white rounded-lg p-4 shadow-sm border border-orange-100">
+                            <div className="flex justify-between items-center">
+                              <span className="font-bold text-adinos-navy">Engenova CIX</span>
+                              <div className="text-right">
+                                <div className="text-sm text-gray-600">CI 4+</div>
+                                <div className="font-semibold text-adinos-navy">15W 40</div>
                               </div>
                             </div>
                           </div>
                         </div>
-                      </div>
-                    </div>
-                  </div>
-                  
-                  {/* Image Section - Full Visibility */}
-                  <div className="lg:col-span-1 relative min-h-[420px] lg:min-h-full group">
-                    <div className="absolute inset-0 lg:rounded-r-2xl overflow-hidden ring-1 ring-border/50 shadow-2xl">
-                      <img 
-                        src="/lovable-uploads/296f6e02-75c0-41cd-a502-fa2e1718035c.png"
-                        alt="Constant protection for heavy-duty engines with ADINOS lubricants"
-                        className="w-full h-full object-cover object-center transition-transform duration-700 ease-out will-change-transform saturate-110 contrast-105 group-hover:scale-105 group-hover:saturate-125 group-hover:brightness-105"
-                        loading="lazy"
-                      />
-                      <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-background/40 via-transparent to-transparent lg:bg-gradient-to-l lg:from-background/40 lg:via-transparent lg:to-transparent"></div>
-                      <div className="absolute top-0 right-0 h-full w-24 bg-gradient-to-l from-primary/30 to-transparent"></div>
-                    </div>
-                    <div className="absolute bottom-4 left-4 right-4 lg:bottom-8 lg:left-8 lg:right-8">
-                      <div className="bg-background/80 backdrop-blur-md rounded-xl p-4 border border-border/60 shadow-lg">
-                        <h5 className="font-bold text-adinos-navy text-sm mb-1">Heavy Duty Performance</h5>
-                        <p className="text-xs text-muted-foreground">Engineered for demanding diesel applications</p>
                       </div>
                     </div>
                   </div>
@@ -409,13 +421,13 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-3xl p-8 shadow-xl border border-cyan-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Droplets className="w-10 h-10 text-cyan-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h4>
+                  <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Torquon)</h4>
                 </div>
                 
                 <div className="mb-6">
                   <img 
-                    src="/lovable-uploads/b33a7642-327f-4dd3-af35-736f50aed380.png"
-                    alt="Industrial hydraulic equipment and systems"
+                    src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
+                    alt="Construction equipment using hydraulic oils"
                     className="w-full h-40 object-cover rounded-xl"
                   />
                 </div>
@@ -423,26 +435,26 @@ const LubricantSolutions = () => {
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Hydraulic systems in factories, presses, injection molding, and construction equipment.</p>
+                    <p className="text-sm text-gray-700">Hydraulic systems in construction, mining, and industrial equipment. Designed for high load and high temperature environments.</p>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grades:</p>
-                    <p className="text-sm text-gray-700">Hydrranex EPZ – HLP 46/68<br />Hydrranex HVZ – HVLP 46/68</p>
+                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
+                    <p className="text-sm text-gray-700">TO 4, 10W</p>
                   </div>
                 </div>
               </div>
 
-              {/* Gear Oils */}
+              {/* UTTO */}
               <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
                 <div className="flex items-center gap-3 mb-6">
-                  <Cog className="w-10 h-10 text-green-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h4>
+                  <Settings className="w-10 h-10 text-green-600" />
+                  <h4 className="text-2xl font-bold text-adinos-navy">UTTO (Trionex)</h4>
                 </div>
                 
                 <div className="mb-6">
                   <img 
-                    src="/lovable-uploads/dd1c05dc-3c8b-41c2-ac40-c4fd5cc79e38.png"
-                    alt="Precision gear assembly and transmission components"
+                    src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
+                    alt="Agricultural tractor for UTTO applications"
                     className="w-full h-40 object-cover rounded-xl"
                   />
                 </div>
@@ -450,11 +462,11 @@ const LubricantSolutions = () => {
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</p>
+                    <p className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</p>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grades:</p>
-                    <p className="text-sm text-gray-700">Gearon XP – CLP 320<br />Gearon XP – CLP 150</p>
+                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
+                    <p className="text-sm text-gray-700">GL 4, 10W 30 / 80W</p>
                   </div>
                 </div>
               </div>
@@ -494,226 +506,89 @@ const LubricantSolutions = () => {
       <section 
         id="industrial"
         data-animate
-        className={`py-32 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-24 bg-gradient-to-br from-gray-50 via-slate-50 to-blue-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.industrial ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
-        {/* Animated Background Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-3xl animate-pulse"></div>
-          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-gradient-to-r from-indigo-400/20 to-purple-400/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }}></div>
-          <div className="absolute top-1/2 right-1/3 w-64 h-64 bg-gradient-to-r from-cyan-400/15 to-blue-400/15 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '2s' }}></div>
-        </div>
-
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-7xl mx-auto">
-            
-            {/* Enhanced Section Header */}
-            <div className="text-center mb-20">
-              <div className="flex justify-center items-center gap-4 mb-8">
-                <div className="w-16 h-0.5 bg-gradient-to-r from-transparent to-cyan-400 rounded-full"></div>
-                <div className="bg-gradient-to-r from-cyan-400 to-blue-400 p-4 rounded-2xl shadow-2xl">
-                  <Factory className="w-12 h-12 text-white" />
-                </div>
-                <div className="w-16 h-0.5 bg-gradient-to-l from-transparent to-cyan-400 rounded-full"></div>
-              </div>
-              <h2 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6 tracking-tight">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
+                <Factory className="inline-block w-16 h-16 mr-4 text-slate-600" />
                 Industrial Lubricants
               </h2>
-              <div className="max-w-3xl mx-auto">
-                <p className="text-xl md:text-2xl text-blue-100 leading-relaxed font-light">
-                  Advanced formulations engineered for the most demanding industrial applications, 
-                  delivering unmatched performance and reliability.
-                </p>
-              </div>
             </div>
-
-            {/* Product Cards Grid */}
-            <div className="grid grid-cols-1 xl:grid-cols-2 gap-12">
-              
-              {/* Hydraulic Oils Card */}
-              <div className="group relative">
-                <div className="bg-gradient-to-br from-white/95 to-white/90 backdrop-blur-lg rounded-3xl shadow-2xl border border-white/20 overflow-hidden transition-all duration-700 hover:shadow-cyan-500/25 hover:scale-[1.02] hover:border-cyan-300/30">
-                  
-                  {/* Card Header with Image */}
-                  <div className="relative h-80 overflow-hidden">
-                    <img 
-                      src="/lovable-uploads/d84231fc-2aa6-437f-ab93-ff74c9668a98.png"
-                      alt="Industrial hydraulic equipment and systems"
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
-                    
-                    {/* Floating Icon */}
-                    <div className="absolute top-6 left-6">
-                      <div className="bg-cyan-500/90 backdrop-blur-lg p-3 rounded-2xl shadow-xl">
-                        <Droplets className="w-8 h-8 text-white" />
-                      </div>
-                    </div>
-                    
-                    {/* Title Overlay */}
-                    <div className="absolute bottom-6 left-6 right-6">
-                      <h3 className="text-3xl lg:text-4xl font-bold text-white mb-2 leading-tight">
-                        Hydraulic Oils
-                      </h3>
-                      <p className="text-cyan-100 text-lg font-medium">Hydrranex Series</p>
+            
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+              {/* Hydraulic Oils */}
+              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
+                <div className="flex items-center gap-4 mb-6">
+                  <Droplets className="w-10 h-10 text-blue-600" />
+                  <h3 className="text-3xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h3>
+                </div>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="flex items-start gap-3 bg-blue-50 rounded-xl p-4">
+                      <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Hydraulic systems in factories, presses, injection molding, and construction equipment.</span>
                     </div>
                   </div>
-                  
-                  {/* Card Content */}
-                  <div className="p-8 space-y-8">
-                    
-                    {/* Applications */}
-                    <div className="space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
-                        <div className="w-2 h-8 bg-gradient-to-b from-cyan-400 to-blue-500 rounded-full"></div>
-                        Applications
-                      </h4>
-                      <div className="bg-gradient-to-r from-cyan-50 to-blue-50 rounded-2xl p-6 border border-cyan-200/50">
-                        <div className="flex items-start gap-4">
-                          <div className="bg-cyan-500 p-2 rounded-full flex-shrink-0 mt-1">
-                            <CheckCircle className="w-5 h-5 text-white" />
-                          </div>
-                          <p className="text-gray-700 leading-relaxed">
-                            Hydraulic systems in factories, presses, injection molding, and construction equipment.
-                          </p>
-                        </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3 bg-blue-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">Excellent wear protection and thermal stability</span>
+                      </div>
+                      <div className="flex items-center gap-3 bg-blue-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">Maintains performance under heavy loads and high temperatures</span>
                       </div>
                     </div>
-                    
-                    {/* Key Benefits */}
-                    <div className="space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
-                        <div className="w-2 h-8 bg-gradient-to-b from-cyan-400 to-blue-500 rounded-full"></div>
-                        Key Benefits
-                      </h4>
-                      <div className="space-y-3">
-                        {[
-                          'Excellent wear protection and thermal stability',
-                          'Maintains performance under heavy loads and high temperatures'
-                        ].map((benefit, index) => (
-                          <div key={index} className="flex items-start gap-4 bg-gradient-to-r from-cyan-50/70 to-blue-50/70 rounded-xl p-4 border border-cyan-100/50 hover:border-cyan-200 transition-colors">
-                            <div className="bg-cyan-500 p-1.5 rounded-full flex-shrink-0 mt-0.5">
-                              <CheckCircle className="w-4 h-4 text-white" />
-                            </div>
-                            <span className="text-gray-700 leading-relaxed">{benefit}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                    
-                    {/* Grades */}
-                    <div className="space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
-                        <div className="w-2 h-8 bg-gradient-to-b from-cyan-400 to-blue-500 rounded-full"></div>
-                        Grades Available
-                      </h4>
-                      <div className="bg-gradient-to-br from-cyan-50 to-blue-100 rounded-2xl p-6 border border-cyan-200/50">
-                        <div className="space-y-3">
-                          <div className="flex justify-between items-center bg-white/80 rounded-lg p-3 shadow-sm">
-                            <span className="font-semibold text-adinos-navy">Hydrranex EPZ</span>
-                            <span className="text-cyan-600 font-medium">HLP 46/68</span>
-                          </div>
-                          <div className="flex justify-between items-center bg-white/80 rounded-lg p-3 shadow-sm">
-                            <span className="font-semibold text-adinos-navy">Hydrranex HVZ</span>
-                            <span className="text-cyan-600 font-medium">HVLP 46/68</span>
-                          </div>
-                        </div>
-                      </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
+                    <div className="bg-blue-50 rounded-xl p-4 space-y-2">
+                      <div className="text-sm">Hydrranex EPZ – HLP 46/68</div>
+                      <div className="text-sm">Hydrranex HVZ – HVLP 46/68</div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              {/* Gear Oils Card */}
-              <div className="group relative">
-                <div className="bg-gradient-to-br from-white/95 to-white/90 backdrop-blur-lg rounded-3xl shadow-2xl border border-white/20 overflow-hidden transition-all duration-700 hover:shadow-orange-500/25 hover:scale-[1.02] hover:border-orange-300/30">
-                  
-                  {/* Card Header with Image */}
-                  <div className="relative h-80 overflow-hidden">
-                    <img 
-                      src="/lovable-uploads/e9e3f5bf-9597-4e10-be53-96fe5ea1eb75.png"
-                      alt="Precision gear assembly and transmission components"
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
-                    
-                    {/* Floating Icon */}
-                    <div className="absolute top-6 left-6">
-                      <div className="bg-orange-500/90 backdrop-blur-lg p-3 rounded-2xl shadow-xl">
-                        <Cog className="w-8 h-8 text-white" />
-                      </div>
-                    </div>
-                    
-                    {/* Title Overlay */}
-                    <div className="absolute bottom-6 left-6 right-6">
-                      <h3 className="text-3xl lg:text-4xl font-bold text-white mb-2 leading-tight">
-                        Gear Oils
-                      </h3>
-                      <p className="text-orange-100 text-lg font-medium">Gearon XP Series</p>
+              {/* Gear Oils */}
+              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
+                <div className="flex items-center gap-4 mb-6">
+                  <Cog className="w-10 h-10 text-slate-600" />
+                  <h3 className="text-3xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
+                </div>
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
+                    <div className="flex items-start gap-3 bg-slate-50 rounded-xl p-4">
+                      <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
+                      <span className="text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</span>
                     </div>
                   </div>
-                  
-                  {/* Card Content */}
-                  <div className="p-8 space-y-8">
-                    
-                    {/* Applications */}
-                    <div className="space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
-                        <div className="w-2 h-8 bg-gradient-to-b from-orange-400 to-red-500 rounded-full"></div>
-                        Applications
-                      </h4>
-                      <div className="bg-gradient-to-r from-orange-50 to-red-50 rounded-2xl p-6 border border-orange-200/50">
-                        <div className="flex items-start gap-4">
-                          <div className="bg-orange-500 p-2 rounded-full flex-shrink-0 mt-1">
-                            <CheckCircle className="w-5 h-5 text-white" />
-                          </div>
-                          <p className="text-gray-700 leading-relaxed">
-                            Industrial gearboxes, enclosed gears, and circulating systems.
-                          </p>
-                        </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">High load carrying capacity and anti scuff protection</span>
+                      </div>
+                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
+                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
+                        <span className="text-gray-700 text-sm">Resists oxidation and sludge formation for extended drain intervals</span>
                       </div>
                     </div>
-                    
-                    {/* Key Benefits */}
-                    <div className="space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
-                        <div className="w-2 h-8 bg-gradient-to-b from-orange-400 to-red-500 rounded-full"></div>
-                        Key Benefits
-                      </h4>
-                      <div className="space-y-3">
-                        {[
-                          'High load carrying capacity and anti scuff protection',
-                          'Resists oxidation and sludge formation for extended drain intervals'
-                        ].map((benefit, index) => (
-                          <div key={index} className="flex items-start gap-4 bg-gradient-to-r from-orange-50/70 to-red-50/70 rounded-xl p-4 border border-orange-100/50 hover:border-orange-200 transition-colors">
-                            <div className="bg-orange-500 p-1.5 rounded-full flex-shrink-0 mt-0.5">
-                              <CheckCircle className="w-4 h-4 text-white" />
-                            </div>
-                            <span className="text-gray-700 leading-relaxed">{benefit}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                    
-                    {/* Grades */}
-                    <div className="space-y-4">
-                      <h4 className="text-2xl font-bold text-adinos-navy flex items-center gap-3">
-                        <div className="w-2 h-8 bg-gradient-to-b from-orange-400 to-red-500 rounded-full"></div>
-                        Grades Available
-                      </h4>
-                      <div className="bg-gradient-to-br from-orange-50 to-red-100 rounded-2xl p-6 border border-orange-200/50">
-                        <div className="space-y-3">
-                          <div className="flex justify-between items-center bg-white/80 rounded-lg p-3 shadow-sm">
-                            <span className="font-semibold text-adinos-navy">Gearon XP</span>
-                            <span className="text-orange-600 font-medium">CLP 320</span>
-                          </div>
-                          <div className="flex justify-between items-center bg-white/80 rounded-lg p-3 shadow-sm">
-                            <span className="font-semibold text-adinos-navy">Gearon XP</span>
-                            <span className="text-orange-600 font-medium">CLP 150</span>
-                          </div>
-                        </div>
-                      </div>
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
+                    <div className="bg-slate-50 rounded-xl p-4 space-y-2">
+                      <div className="text-sm">Gearon XP – CLP 320</div>
+                      <div className="text-sm">Gearon XP – CLP 150</div>
                     </div>
                   </div>
                 </div>
@@ -744,15 +619,6 @@ const LubricantSolutions = () => {
               {/* Machinex ZM */}
               <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl p-8 shadow-xl border border-emerald-100">
                 <h3 className="text-3xl font-bold text-adinos-navy mb-6">Machinex ZM – Semi Synthetic Coolant</h3>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/a1349930-f0b6-49b2-9fbd-235c262e68fc.png"
-                    alt="CNC machining operation with semi-synthetic coolant"
-                    className="w-full h-48 object-cover rounded-xl"
-                  />
-                </div>
-                
                 <div className="space-y-6">
                   <div>
                     <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
@@ -782,15 +648,6 @@ const LubricantSolutions = () => {
               {/* Cutnex SS */}
               <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-8 shadow-xl border border-amber-100">
                 <h3 className="text-3xl font-bold text-adinos-navy mb-6">Cutnex SS – Straight Cutting Oil</h3>
-                
-                <div className="mb-6">
-                  <img 
-                    src="/lovable-uploads/1a031b7e-02d4-456f-a643-f04f7eabc5d1.png"
-                    alt="Precision gear cutting with straight cutting oil"
-                    className="w-full h-48 object-cover rounded-xl"
-                  />
-                </div>
-                
                 <div className="space-y-6">
                   <div>
                     <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
