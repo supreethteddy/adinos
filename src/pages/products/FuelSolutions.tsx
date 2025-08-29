@@ -454,29 +454,44 @@ const FuelSolutions = () => {
                   Our biodiesels are produced using carefully selected sustainable feedstocks that ensure optimal performance while minimizing environmental impact.
                 </p>
                 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
-                  <div className="text-center">
-                    <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                      <Leaf className="w-12 h-12 text-green-600" />
+                <div className="space-y-8">
+                  <div className="border-l-4 border-green-600 pl-6">
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <Leaf className="w-6 h-6 text-green-600" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-adinos-navy text-lg mb-2">Used Cooking Oil</h4>
+                        <p className="text-gray-600 font-medium">(UCO) - Waste-to-fuel conversion</p>
+                        <p className="text-gray-500 text-sm mt-1">Transforming waste into clean energy solutions</p>
+                      </div>
                     </div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Used Cooking Oil</h4>
-                    <p className="text-gray-600 text-sm">(UCO) - Waste-to-fuel conversion</p>
                   </div>
                   
-                  <div className="text-center">
-                    <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                      <Leaf className="w-12 h-12 text-green-600" />
+                  <div className="border-l-4 border-emerald-600 pl-6">
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <Leaf className="w-6 h-6 text-emerald-600" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-adinos-navy text-lg mb-2">Vegetable Oils</h4>
+                        <p className="text-gray-600 font-medium">Responsibly sourced materials</p>
+                        <p className="text-gray-500 text-sm mt-1">Sustainable plant-based feedstock selection</p>
+                      </div>
                     </div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Vegetable Oils</h4>
-                    <p className="text-gray-600 text-sm">Responsibly sourced materials</p>
                   </div>
                   
-                  <div className="text-center">
-                    <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                      <Leaf className="w-12 h-12 text-green-600" />
+                  <div className="border-l-4 border-teal-600 pl-6">
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <Leaf className="w-6 h-6 text-teal-600" />
+                      </div>
+                      <div>
+                        <h4 className="font-bold text-adinos-navy text-lg mb-2">Animal Fats</h4>
+                        <p className="text-gray-600 font-medium">Renewable feedstock sources</p>
+                        <p className="text-gray-500 text-sm mt-1">Ethically sourced organic materials</p>
+                      </div>
                     </div>
-                    <h4 className="font-semibold text-adinos-navy mb-2">Animal Fats</h4>
-                    <p className="text-gray-600 text-sm">Renewable feedstock sources</p>
                   </div>
                 </div>
               </div>
