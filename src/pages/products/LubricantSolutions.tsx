@@ -63,7 +63,7 @@ const LubricantSolutions = () => {
         {/* Banner Image Background */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/bd84488b-2911-40a0-9919-62b6e1d25703.png"
+            src="/lovable-uploads/d728b6d9-fa57-42dd-bc3a-ec93bf8d0680.png"
             alt="Adinos lubricant products - Pure Grit. Pure Performance."
             className="w-full h-full object-cover"
           />
