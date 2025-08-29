@@ -948,32 +948,22 @@ const LubricantSolutions = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-32 bg-gradient-to-br from-adinos-navy via-blue-900 to-orange-900 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2EpIi8+PC9zdmc+')] opacity-30"></div>
-        
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center text-white">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
-              <span className="bg-gradient-to-r from-orange-400 to-amber-400 bg-clip-text text-transparent">
-                Maximize Equipment Life
-              </span>
-              <br />
-              <span className="text-white">
-                with Adinos Lubricants
-              </span>
+      <section className="py-16 bg-adinos-navy">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-2xl font-bold text-white mb-4">
+              Need Technical Support?
             </h2>
-            
-            <p className="text-xl text-gray-300 leading-relaxed mb-12">
-              Partner with Adinos for comprehensive lubricant solutions that deliver superior protection, enhanced performance, and sustainable operations. Contact our experts to find the right products for your applications.
+            <p className="text-gray-300 mb-8">
+              Our technical experts are ready to help you select the right lubricant solutions for your specific applications.
             </p>
             
             <Button 
-              size="lg" 
               onClick={() => navigate('/contact')}
-              className="bg-gradient-to-r from-orange-600 to-amber-600 hover:from-amber-600 hover:to-orange-600 text-white px-12 py-4 rounded-full text-lg font-semibold transform hover:scale-105 transition-all duration-300 shadow-xl"
+              className="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-medium"
             >
-              Get Expert Consultation
-              <ArrowRight className="ml-3 w-6 h-6" />
+              Contact Our Experts
+              <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
           </div>
         </div>
