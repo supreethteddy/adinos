@@ -817,6 +817,306 @@ const LubricantSolutions = () => {
         </div>
       </section>
 
+      {/* Hydraulic Oils (Torquon) */}
+      <section 
+        id="hydraulic"
+        data-animate
+        className="py-24 bg-gradient-to-br from-yellow-50 via-amber-50 to-orange-50 relative overflow-hidden"
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto">
+            <div className="relative overflow-hidden">
+              {/* Header Card */}
+              <div className="bg-white rounded-2xl shadow-2xl border border-yellow-200/50">
+                <div className="bg-gradient-to-r from-yellow-600 to-orange-600 p-6 rounded-t-2xl">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                        <Settings className="w-8 h-8 text-white" />
+                      </div>
+                      <div>
+                        <h3 className="text-3xl font-bold text-white">Hydraulic Oils (Torquon)</h3>
+                        <p className="text-white/90 text-lg">High Performance Hydraulic Solutions</p>
+                      </div>
+                    </div>
+                    <div className="hidden lg:block">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2">
+                        <span className="text-white/90 text-sm font-medium">Industrial Grade</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+                  {/* Image Section */}
+                  <div className="lg:col-span-1">
+                    <img 
+                      src="/lovable-uploads/55f8e421-fc06-4377-91ff-2e78278e2ec9.png"
+                      alt="Heavy construction equipment requiring hydraulic oils"
+                      className="w-full h-full object-cover min-h-[300px] lg:min-h-[400px]"
+                    />
+                  </div>
+                  
+                  {/* Content Section */}
+                  <div className="lg:col-span-2 p-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      {/* Applications */}
+                      <div className="space-y-6">
+                        <div>
+                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                            <div className="w-2 h-2 bg-yellow-500 rounded-full"></div>
+                            Applications
+                          </h4>
+                          <div className="space-y-3">
+                            <div className="flex items-start gap-3 p-3 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                              <CheckCircle className="w-5 h-5 text-yellow-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Hydraulic systems in construction, mining, and industrial equipment</span>
+                            </div>
+                            <div className="flex items-start gap-3 p-3 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                              <CheckCircle className="w-5 h-5 text-yellow-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Designed for high load and high temperature environments</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Grade Available */}
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                          <div className="w-2 h-2 bg-yellow-500 rounded-full"></div>
+                          Grade Available
+                        </h4>
+                        <div className="bg-gradient-to-br from-gray-50 to-yellow-50 rounded-xl p-6 border border-yellow-100">
+                          <div className="space-y-4">
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-yellow-100">
+                              <div className="flex justify-between items-center">
+                                <span className="font-bold text-adinos-navy">Torquon</span>
+                                <div className="text-right">
+                                  <div className="text-sm text-gray-600">TO 4</div>
+                                  <div className="font-semibold text-adinos-navy">10W</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* UTTO (Trionex) */}
+      <section 
+        id="utto"
+        data-animate
+        className="py-24 bg-white relative overflow-hidden"
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto">
+            <div className="relative overflow-hidden">
+              {/* Header Card */}
+              <div className="bg-white rounded-2xl shadow-2xl border border-green-200/50">
+                <div className="bg-gradient-to-r from-green-600 to-emerald-600 p-6 rounded-t-2xl">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                        <Truck className="w-8 h-8 text-white" />
+                      </div>
+                      <div>
+                        <h3 className="text-3xl font-bold text-white">UTTO (Trionex)</h3>
+                        <p className="text-white/90 text-lg">Universal Tractor Transmission Oil</p>
+                      </div>
+                    </div>
+                    <div className="hidden lg:block">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2">
+                        <span className="text-white/90 text-sm font-medium">Agricultural</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+                  {/* Image Section */}
+                  <div className="lg:col-span-1">
+                    <img 
+                      src="/lovable-uploads/db70bc2d-1d84-460a-8e23-f90da9cf964c.png"
+                      alt="Agricultural tractor for UTTO applications"
+                      className="w-full h-full object-cover min-h-[300px] lg:min-h-[400px]"
+                    />
+                  </div>
+                  
+                  {/* Content Section */}
+                  <div className="lg:col-span-2 p-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      {/* Applications */}
+                      <div className="space-y-6">
+                        <div>
+                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                            <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                            Applications
+                          </h4>
+                          <div className="space-y-3">
+                            <div className="flex items-start gap-3 p-3 bg-green-50 rounded-lg border-l-4 border-green-500">
+                              <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Agricultural tractors and off highway equipment</span>
+                            </div>
+                            <div className="flex items-start gap-3 p-3 bg-green-50 rounded-lg border-l-4 border-green-500">
+                              <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Combined transmission, hydraulics, and wet brake systems</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Grades Available */}
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                          <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                          Grades Available
+                        </h4>
+                        <div className="bg-gradient-to-br from-gray-50 to-green-50 rounded-xl p-6 border border-green-100">
+                          <div className="space-y-4">
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-green-100">
+                              <div className="flex justify-between items-center">
+                                <span className="font-bold text-adinos-navy">Trionex</span>
+                                <div className="text-right">
+                                  <div className="text-sm text-gray-600">GL 4</div>
+                                  <div className="font-semibold text-adinos-navy">10W 30</div>
+                                </div>
+                              </div>
+                            </div>
+                            
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-green-100">
+                              <div className="flex justify-between items-center">
+                                <span className="font-bold text-adinos-navy">Trionex</span>
+                                <div className="text-right">
+                                  <div className="text-sm text-gray-600">GL 4</div>
+                                  <div className="font-semibold text-adinos-navy">80W</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ATF (Tranzion Series) */}
+      <section 
+        id="atf"
+        data-animate
+        className="py-24 bg-gradient-to-br from-red-50 via-rose-50 to-pink-50 relative overflow-hidden"
+      >
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-6xl mx-auto">
+            <div className="relative overflow-hidden">
+              {/* Header Card */}
+              <div className="bg-white rounded-2xl shadow-2xl border border-red-200/50">
+                <div className="bg-gradient-to-r from-red-600 to-rose-600 p-6 rounded-t-2xl">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-4">
+                      <div className="bg-white/20 backdrop-blur-sm rounded-xl p-3">
+                        <Cog className="w-8 h-8 text-white" />
+                      </div>
+                      <div>
+                        <h3 className="text-3xl font-bold text-white">ATF (Tranzion Series)</h3>
+                        <p className="text-white/90 text-lg">Automatic Transmission Fluid</p>
+                      </div>
+                    </div>
+                    <div className="hidden lg:block">
+                      <div className="bg-white/10 backdrop-blur-sm rounded-xl px-4 py-2">
+                        <span className="text-white/90 text-sm font-medium">Automotive</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+                  {/* Image Section */}
+                  <div className="lg:col-span-1">
+                    <img 
+                      src="/lovable-uploads/5549258e-19a8-454e-9480-45906047bf1d.png"
+                      alt="Transmission components and automotive parts"
+                      className="w-full h-full object-cover min-h-[300px] lg:min-h-[400px]"
+                    />
+                  </div>
+                  
+                  {/* Content Section */}
+                  <div className="lg:col-span-2 p-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      {/* Applications */}
+                      <div className="space-y-6">
+                        <div>
+                          <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                            <div className="w-2 h-2 bg-red-500 rounded-full"></div>
+                            Applications
+                          </h4>
+                          <div className="space-y-3">
+                            <div className="flex items-start gap-3 p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
+                              <CheckCircle className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Automatic transmissions in commercial vehicles</span>
+                            </div>
+                            <div className="flex items-start gap-3 p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
+                              <CheckCircle className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
+                              <span className="text-gray-700 text-sm">Passenger cars and equipment</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Grades Available */}
+                      <div>
+                        <h4 className="text-xl font-bold text-adinos-navy mb-4 flex items-center gap-2">
+                          <div className="w-2 h-2 bg-red-500 rounded-full"></div>
+                          Grades Available
+                        </h4>
+                        <div className="bg-gradient-to-br from-gray-50 to-red-50 rounded-xl p-6 border border-red-100">
+                          <div className="space-y-4">
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-red-100">
+                              <div className="flex justify-between items-center">
+                                <div>
+                                  <span className="font-bold text-adinos-navy">Tranzion DX III</span>
+                                  <div className="text-sm text-gray-600 mt-1">DEX III</div>
+                                </div>
+                                <div className="text-right">
+                                  <div className="font-semibold text-adinos-navy">ATF</div>
+                                </div>
+                              </div>
+                            </div>
+                            
+                            <div className="bg-white rounded-lg p-4 shadow-sm border border-red-100">
+                              <div className="flex justify-between items-center">
+                                <div>
+                                  <span className="font-bold text-adinos-navy">Tranzion DX IV</span>
+                                  <div className="text-sm text-gray-600 mt-1">DEX IV</div>
+                                </div>
+                                <div className="text-right">
+                                  <div className="font-semibold text-adinos-navy">ATF</div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-32 bg-gradient-to-br from-adinos-navy via-blue-900 to-orange-900 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xIi8+PC9wYXR0ZXJuPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2EpIi8+PC9zdmc+')] opacity-30"></div>
