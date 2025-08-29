@@ -113,24 +113,127 @@ const FuelSolutions = () => {
       <section 
         id="intro"
         data-animate
-        className={`py-24 bg-gradient-to-br from-green-50 via-emerald-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
+          <div className="max-w-6xl mx-auto">
+            {/* Header */}
             <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <span className="bg-gradient-to-r from-adinos-green to-emerald-600 bg-clip-text text-transparent">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-6">
+                <span className="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
                   Renewable Fuels
                 </span>
               </h2>
-              <p className="text-xl text-gray-700 leading-relaxed">
-                At Adinos, we craft biofuels that serve more than energy — they serve the planet. Designed to lower emissions and reduce carbon footprint, our renewable fuels help industries move forward sustainably, without compromising on performance, reliability, or compliance.
+              <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-emerald-600 mx-auto mb-8"></div>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Crafting biofuels that serve more than energy — they serve the planet
               </p>
-              <p className="text-lg text-gray-600 mt-6">
-                We offer two specialized biodiesel products that meet stringent global standards and are tailored for diverse industrial and commercial applications.
-              </p>
+            </div>
+
+            {/* Main Content Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+              {/* Left Content */}
+              <div className="space-y-8">
+                <Card className="border-0 shadow-xl bg-gradient-to-br from-green-50 to-emerald-50">
+                  <CardContent className="p-8">
+                    <div className="flex items-start gap-4 mb-6">
+                      <div className="bg-green-600 rounded-xl p-3">
+                        <Leaf className="w-8 h-8 text-white" />
+                      </div>
+                      <div>
+                        <h3 className="text-2xl font-bold text-adinos-navy mb-2">Sustainable Innovation</h3>
+                        <p className="text-gray-700 leading-relaxed">
+                          At Adinos, we craft biofuels that serve more than energy — they serve the planet. Designed to lower emissions and reduce carbon footprint, our renewable fuels help industries move forward sustainably.
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+
+                <Card className="border-0 shadow-xl bg-gradient-to-br from-blue-50 to-cyan-50">
+                  <CardContent className="p-8">
+                    <div className="flex items-start gap-4 mb-6">
+                      <div className="bg-blue-600 rounded-xl p-3">
+                        <Shield className="w-8 h-8 text-white" />
+                      </div>
+                      <div>
+                        <h3 className="text-2xl font-bold text-adinos-navy mb-2">Performance & Compliance</h3>
+                        <p className="text-gray-700 leading-relaxed">
+                          Without compromising on performance, reliability, or compliance. Our specialized biodiesel products meet stringent global standards.
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </div>
+
+              {/* Right Content - Key Stats */}
+              <div className="space-y-6">
+                <div className="bg-gradient-to-br from-green-600 to-emerald-600 rounded-2xl p-8 text-white">
+                  <h3 className="text-3xl font-bold mb-6">Our Impact</h3>
+                  <div className="grid grid-cols-2 gap-6">
+                    <div className="text-center">
+                      <div className="text-4xl font-bold mb-2">2</div>
+                      <p className="text-green-100">Specialized Products</p>
+                    </div>
+                    <div className="text-center">
+                      <div className="text-4xl font-bold mb-2">100%</div>
+                      <p className="text-green-100">Renewable Sources</p>
+                    </div>
+                    <div className="text-center">
+                      <div className="text-4xl font-bold mb-2">Global</div>
+                      <p className="text-green-100">Standards</p>
+                    </div>
+                    <div className="text-center">
+                      <div className="text-4xl font-bold mb-2">Clean</div>
+                      <p className="text-green-100">Emissions</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Product Types Preview */}
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-white border border-green-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+                      <Zap className="w-6 h-6 text-green-600" />
+                    </div>
+                    <h4 className="font-semibold text-adinos-navy">NeoFuel</h4>
+                    <p className="text-sm text-gray-600">B100 Biodiesel</p>
+                  </div>
+                  <div className="bg-white border border-blue-200 rounded-xl p-4 text-center hover:shadow-lg transition-shadow">
+                    <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-3">
+                      <Snowflake className="w-6 h-6 text-blue-600" />
+                    </div>
+                    <h4 className="font-semibold text-adinos-navy">NeuDiesel</h4>
+                    <p className="text-sm text-gray-600">Premium Distilled</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Applications Banner */}
+            <div className="bg-gradient-to-r from-adinos-navy to-emerald-900 rounded-2xl p-8 text-white text-center">
+              <h3 className="text-2xl font-bold mb-4">Tailored for Diverse Applications</h3>
+              <div className="flex flex-wrap justify-center gap-6">
+                <div className="flex items-center gap-2">
+                  <Factory className="w-5 h-5" />
+                  <span>Industrial</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Truck className="w-5 h-5" />
+                  <span>Transportation</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Globe className="w-5 h-5" />
+                  <span>Marine</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Zap className="w-5 h-5" />
+                  <span>Power Generation</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
