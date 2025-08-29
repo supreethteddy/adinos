@@ -154,24 +154,50 @@ const IndustrialChemicals = () => {
 
   const reasons = [
     {
-      icon: '✔',
-      title: 'Proven Formulations',
-      description: 'Aligned with API, ASTM, and ISO standards'
+      icon: '🏆',
+      title: 'International Standards',
+      description: 'API, ASTM, and ISO certified formulations with proven performance across global markets'
     },
     {
-      icon: '✔',
-      title: 'Technical Expertise',
-      description: 'For custom blending and solution design'
+      icon: '🔬',
+      title: 'Technical Excellence',
+      description: 'Advanced chemistry expertise with custom blending and solution design capabilities'
     },
     {
-      icon: '✔',
-      title: 'Multi-sector Applicability',
-      description: 'Across automotive, industrial, energy, and manufacturing'
+      icon: '🌱',
+      title: 'Sustainable Innovation',
+      description: 'Environmentally responsible additives supporting performance and operational longevity'
+    }
+  ];
+
+  const featuredProducts = [
+    {
+      name: 'Viscora Series',
+      type: 'Viscosity Index Improvers',
+      description: 'OCP-based VI improvers enhancing viscosity-temperature performance for multi-grade lubricants',
+      icon: '⚙️',
+      benefits: ['Enhanced Performance', 'Temperature Stability', 'Multi-Grade Compatibility']
     },
     {
-      icon: '✔',
-      title: 'Sustainably Developed',
-      description: 'To support performance, protection, and operational longevity'
+      name: 'Antioxidant Suite',
+      type: 'Fuel & Lube Stabilizers',
+      description: 'Advanced oxidation prevention systems extending fluid life and resisting sludge formation',
+      icon: '🛡️',
+      benefits: ['Extended Life', 'Oxidation Resistance', 'Sludge Prevention']
+    },
+    {
+      name: 'CorroShield Pro',
+      type: 'Protection Additives',
+      description: 'Comprehensive corrosion inhibition for fuel, oil, and storage systems with metal protection',
+      icon: '🔒',
+      benefits: ['Corrosion Protection', 'Metal Safety', 'System Integrity']
+    },
+    {
+      name: 'FricShield Advanced',
+      type: 'Anti-wear Technology',
+      description: 'Next-generation friction modifiers minimizing wear and extending component life under extreme loads',
+      icon: '⚡',
+      benefits: ['Wear Reduction', 'Extended Life', 'High Load Performance']
     }
   ];
 
@@ -493,11 +519,11 @@ const IndustrialChemicals = () => {
         </div>
       </section>
 
-      {/* Key Product Portfolio Section */}
+      {/* Featured Specialty Additives Section */}
       <section 
         id="products"
         data-animate
-        className={`py-12 bg-gradient-to-br from-gray-50 via-white to-indigo-50/30 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
+        className={`py-20 bg-gradient-to-br from-gray-50 via-white to-indigo-50/30 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
           isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -508,74 +534,45 @@ const IndustrialChemicals = () => {
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-8">
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg flex items-center justify-center">
-                <Beaker className="w-4 h-4 text-white" />
+          <div className="text-center mb-16">
+            <div className="flex items-center justify-center gap-3 mb-6">
+              <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center animate-pulse">
+                <Beaker className="w-6 h-6 text-white" />
               </div>
-              <span className="text-sm font-semibold text-adinos-green uppercase tracking-wide">Product Portfolio</span>
+              <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Specialty Additives</span>
             </div>
-            <h2 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-4">
-              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">Key Product Portfolio</span>
+            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
+              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">🧪 Specialty Additives</span>
             </h2>
-            <div className="w-16 h-0.5 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto animate-pulse"></div>
           </div>
 
-          {/* Compact Products Table */}
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-white/50">
-            <div className="overflow-x-auto">
-              <table className="w-full">
-                <thead className="bg-gradient-to-r from-adinos-navy via-blue-800 to-indigo-800 text-white">
-                  <tr>
-                    <th className="text-left p-4 font-semibold text-base">
-                      <div className="flex items-center gap-2">
-                        <TestTube className="w-4 h-4" />
-                        Product
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {featuredProducts.map((product, index) => (
+              <div key={index} className="group bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-white/50 hover:border-indigo-200 hover:-translate-y-2 relative overflow-hidden">
+                {/* Background Glow */}
+                <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/0 via-purple-500/0 to-blue-500/0 group-hover:from-indigo-500/5 group-hover:via-purple-500/5 group-hover:to-blue-500/5 transition-all duration-500 rounded-3xl"></div>
+                
+                <div className="relative z-10">
+                  <div className="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300">{product.icon}</div>
+                  <h3 className="text-xl font-bold text-adinos-navy mb-2 group-hover:text-indigo-700 transition-colors duration-300">{product.name}</h3>
+                  <div className="text-sm text-indigo-600 font-medium mb-4 bg-indigo-50 px-3 py-1 rounded-full inline-block">{product.type}</div>
+                  <p className="text-gray-600 text-sm leading-relaxed mb-6 group-hover:text-gray-700 transition-colors duration-300">{product.description}</p>
+                  
+                  <div className="space-y-2">
+                    {product.benefits.map((benefit, idx) => (
+                      <div key={idx} className="flex items-center gap-2">
+                        <div className="w-1.5 h-1.5 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full"></div>
+                        <span className="text-xs text-gray-600 font-medium">{benefit}</span>
                       </div>
-                    </th>
-                    <th className="text-left p-4 font-semibold text-base">
-                      <div className="flex items-center gap-2">
-                        <Droplets className="w-4 h-4" />
-                        Type
-                      </div>
-                    </th>
-                    <th className="text-left p-4 font-semibold text-base">
-                      <div className="flex items-center gap-2">
-                        <Zap className="w-4 h-4" />
-                        Key Benefits
-                      </div>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {products.map((product, index) => (
-                    <tr key={index} className={`border-b border-gray-100 hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300 group ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50/50'}`}>
-                      <td className="p-4">
-                        <div className="flex items-center gap-3">
-                          <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                            <span className="text-white font-bold text-xs">{product.name.charAt(0)}</span>
-                          </div>
-                          <div>
-                            <div className="font-semibold text-adinos-navy group-hover:text-blue-700 transition-colors duration-300">{product.name}</div>
-                            <div className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mt-1">{product.category}</div>
-                          </div>
-                        </div>
-                      </td>
-                      <td className="p-4">
-                        <div className="bg-indigo-50 border border-indigo-100 rounded-xl px-3 py-1 inline-block">
-                          <span className="text-indigo-700 font-medium text-sm">{product.type}</span>
-                        </div>
-                      </td>
-                      <td className="p-4">
-                        <div className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
-                          {product.benefits}
-                        </div>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+                    ))}
+                  </div>
+                </div>
+                
+                {/* Corner Accent */}
+                <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-indigo-400/10 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -614,20 +611,20 @@ const IndustrialChemicals = () => {
             <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto animate-pulse"></div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
             {reasons.map((reason, index) => (
-              <div key={index} className="group bg-white/10 backdrop-blur-sm rounded-3xl p-8 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 text-center hover:-translate-y-2 relative overflow-hidden">
-                {/* Glow Effect */}
-                <div className="absolute inset-0 bg-gradient-to-r from-yellow-400/0 via-orange-400/0 to-purple-400/0 group-hover:from-yellow-400/10 group-hover:via-orange-400/10 group-hover:to-purple-400/10 transition-all duration-500 rounded-3xl"></div>
+              <div key={index} className="group bg-white/10 backdrop-blur-sm rounded-3xl p-10 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 text-center hover:-translate-y-2 relative overflow-hidden">
+                {/* Enhanced Glow Effect */}
+                <div className="absolute inset-0 bg-gradient-to-r from-yellow-400/0 via-orange-400/0 to-purple-400/0 group-hover:from-yellow-400/15 group-hover:via-orange-400/15 group-hover:to-purple-400/15 transition-all duration-500 rounded-3xl"></div>
                 
                 <div className="relative z-10">
-                  <div className="text-6xl mb-6 text-green-400 group-hover:scale-110 transition-transform duration-300">{reason.icon}</div>
-                  <h4 className="text-xl font-bold text-white mb-4 group-hover:text-yellow-200 transition-colors duration-300">{reason.title}</h4>
-                  <p className="text-gray-300 leading-relaxed group-hover:text-gray-200 transition-colors duration-300">{reason.description}</p>
+                  <div className="text-7xl mb-8 group-hover:scale-110 transition-transform duration-300">{reason.icon}</div>
+                  <h4 className="text-2xl font-bold text-white mb-6 group-hover:text-yellow-200 transition-colors duration-300">{reason.title}</h4>
+                  <p className="text-gray-300 leading-relaxed text-lg group-hover:text-gray-200 transition-colors duration-300">{reason.description}</p>
                 </div>
                 
-                {/* Corner Accent */}
-                <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-yellow-400/20 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                {/* Enhanced Corner Accent */}
+                <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-yellow-400/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               </div>
             ))}
           </div>
