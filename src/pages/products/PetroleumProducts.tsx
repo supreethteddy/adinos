@@ -418,35 +418,35 @@ const PetroleumProducts = () => {
       </section>
 
       {/* Enhanced Closing Statement Section */}
-      <section className="py-24 bg-gradient-to-br from-gray-50 via-white to-blue-50 relative overflow-hidden">
+      <section className="py-16 bg-gradient-to-br from-gray-50 via-white to-blue-50 relative overflow-hidden">
         {/* Enhanced Background Pattern */}
         <div className="absolute inset-0">
-          <div className="absolute top-20 left-20 w-48 h-48 bg-gradient-to-r from-orange-400/25 to-red-400/25 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-20 w-64 h-64 bg-gradient-to-r from-blue-400/25 to-indigo-400/25 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-gradient-to-r from-green-400/20 to-emerald-400/20 rounded-full blur-2xl animate-float" style={{ animationDelay: '1s' }}></div>
+          <div className="absolute top-16 left-16 w-32 h-32 bg-gradient-to-r from-orange-400/25 to-red-400/25 rounded-full blur-2xl animate-float"></div>
+          <div className="absolute bottom-16 right-16 w-40 h-40 bg-gradient-to-r from-blue-400/25 to-indigo-400/25 rounded-full blur-2xl animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-28 h-28 bg-gradient-to-r from-green-400/20 to-emerald-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '1s' }}></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto text-center">
-            <div className="relative bg-white rounded-3xl p-12 md:p-16 shadow-2xl hover:shadow-3xl transition-all duration-700 border border-gray-100 overflow-hidden group">
+          <div className="max-w-4xl mx-auto text-center">
+            <div className="relative bg-white rounded-2xl p-8 md:p-12 shadow-xl hover:shadow-2xl transition-all duration-700 border border-gray-100 overflow-hidden group">
               {/* Enhanced Inner Effects */}
-              <div className="absolute inset-0 bg-gradient-to-br from-orange-100/30 via-blue-100/30 to-green-100/30 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
-              <div className="absolute top-0 left-0 w-32 h-32 bg-gradient-to-br from-orange-400/20 to-red-400/20 rounded-full -translate-x-16 -translate-y-16 group-hover:scale-150 transition-transform duration-700"></div>
-              <div className="absolute bottom-0 right-0 w-40 h-40 bg-gradient-to-br from-blue-400/20 to-indigo-400/20 rounded-full translate-x-20 translate-y-20 group-hover:scale-125 transition-transform duration-700"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-orange-100/30 via-blue-100/30 to-green-100/30 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+              <div className="absolute top-0 left-0 w-24 h-24 bg-gradient-to-br from-orange-400/20 to-red-400/20 rounded-full -translate-x-12 -translate-y-12 group-hover:scale-125 transition-transform duration-700"></div>
+              <div className="absolute bottom-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-400/20 to-indigo-400/20 rounded-full translate-x-16 translate-y-16 group-hover:scale-110 transition-transform duration-700"></div>
               
               <div className="relative z-10">
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-adinos-navy mb-10 leading-tight">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-adinos-navy mb-6 leading-tight">
                   At Adinos, our petroleum products underpin your success by delivering uncompromising quality and sustainability, fueling performance at every level.
                 </h2>
                 
                 {/* Enhanced Decorative Elements */}
-                <div className="flex justify-center items-center gap-6 mb-8">
-                  <div className="w-12 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full shadow-lg"></div>
-                  <div className="w-4 h-4 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full shadow-lg animate-pulse"></div>
-                  <div className="w-12 h-2 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full shadow-lg"></div>
+                <div className="flex justify-center items-center gap-4 mb-6">
+                  <div className="w-8 h-1.5 bg-gradient-to-r from-orange-400 to-red-500 rounded-full shadow-md"></div>
+                  <div className="w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full shadow-md animate-pulse"></div>
+                  <div className="w-8 h-1.5 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full shadow-md"></div>
                 </div>
                 
-                <div className="text-gray-600 text-xl font-bold tracking-wider">
+                <div className="text-gray-600 text-lg font-bold tracking-wider">
                   <span className="text-orange-500">Excellence</span> • <span className="text-blue-500">Quality</span> • <span className="text-green-500">Sustainability</span>
                 </div>
               </div>
