@@ -350,46 +350,46 @@ const PetroleumProducts = () => {
       <section 
         id="commitment"
         data-animate
-        className={`py-24 bg-gradient-to-br from-green-50 via-emerald-50 to-white transition-all duration-1000 delay-400 transform ${
+        className={`py-16 bg-gradient-to-br from-green-50 via-emerald-50 to-white transition-all duration-1000 delay-400 transform ${
           isVisible.commitment ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             {/* Left Column - Content Cards */}
             <div className="flex flex-col h-full">
-              <div className="inline-flex items-center gap-3 mb-8">
-                <div className="w-3 h-3 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
-                <span className="text-sm font-semibold text-adinos-green uppercase tracking-wider">Excellence Promise</span>
-                <div className="w-3 h-3 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
+              <div className="inline-flex items-center gap-3 mb-6">
+                <div className="w-2 h-2 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
+                <span className="text-xs font-semibold text-adinos-green uppercase tracking-wider">Excellence Promise</span>
+                <div className="w-2 h-2 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-pulse"></div>
               </div>
               
-              <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-adinos-navy mb-10 leading-tight">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6 leading-tight">
                 <span className="text-adinos-navy">Our</span>
                 <span className="bg-gradient-to-r from-green-500 to-emerald-500 bg-clip-text text-transparent"> Commitment</span>
               </h2>
               
-              <div className="space-y-6 flex-1 flex flex-col justify-center">
+              <div className="space-y-4 flex-1 flex flex-col justify-center">
                 {commitments.map((commitment, index) => (
                   <div 
                     key={index} 
-                    className="group relative flex items-start gap-6 p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100"
+                    className="group relative flex items-start gap-4 p-4 bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-500 transform hover:-translate-y-1 border border-gray-100"
                     style={{ animationDelay: `${index * 200}ms` }}
                   >
-                    <div className={`w-16 h-16 bg-gradient-to-r ${commitment.gradient} rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg`}>
-                      <commitment.icon className="w-8 h-8 text-white" />
+                    <div className={`w-12 h-12 bg-gradient-to-r ${commitment.gradient} rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-md`}>
+                      <commitment.icon className="w-6 h-6 text-white" />
                     </div>
                     <div className="flex-1">
-                      <h4 className="text-lg font-bold text-adinos-navy mb-3 group-hover:text-opacity-90 transition-colors duration-300">
+                      <h4 className="text-base font-bold text-adinos-navy mb-2 group-hover:text-opacity-90 transition-colors duration-300">
                         {commitment.title}
                       </h4>
-                      <p className="text-gray-600 leading-relaxed font-medium group-hover:text-gray-700 transition-colors duration-300">
+                      <p className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
                         {commitment.description}
                       </p>
                     </div>
                     
                     {/* Decorative Elements */}
-                    <div className="absolute top-4 right-4 w-2 h-2 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-60 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500"></div>
+                    <div className="absolute top-3 right-3 w-1.5 h-1.5 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-60 group-hover:opacity-100 group-hover:scale-150 transition-all duration-500"></div>
                   </div>
                 ))}
               </div>
@@ -397,19 +397,19 @@ const PetroleumProducts = () => {
             
             {/* Right Column - Enhanced Sustainability Image */}
             <div className="relative group flex items-center justify-center h-full">
-              <div className="relative w-full">
-                <div className="absolute inset-0 bg-gradient-to-br from-green-400/20 to-emerald-600/20 rounded-3xl transform -rotate-1 group-hover:rotate-2 transition-transform duration-700"></div>
+              <div className="relative w-full max-w-md">
+                <div className="absolute inset-0 bg-gradient-to-br from-green-400/20 to-emerald-600/20 rounded-2xl transform -rotate-1 group-hover:rotate-2 transition-transform duration-700"></div>
                 <img 
                   src="/lovable-uploads/5d4bf951-a97a-4dbc-8e41-3c7d5158501e.png"
                   alt="Sustainability and Environmental Commitment"
-                  className="relative w-full h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                  className="relative w-full h-auto rounded-2xl shadow-xl group-hover:shadow-2xl transition-all duration-700 transform group-hover:scale-105"
                 />
-                <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
-                <div className="absolute -top-8 -left-8 w-32 h-32 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-15 blur-xl group-hover:opacity-25 transition-opacity duration-700"></div>
+                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-20 blur-2xl group-hover:opacity-35 transition-opacity duration-700"></div>
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full opacity-15 blur-xl group-hover:opacity-25 transition-opacity duration-700"></div>
                 
                 {/* Sustainability Badge */}
-                <div className="absolute top-6 right-6 bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-xl transform group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-sm font-bold text-adinos-navy">Sustainable Future</span>
+                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1.5 shadow-lg transform group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-xs font-bold text-adinos-navy">Sustainable Future</span>
                 </div>
               </div>
             </div>
