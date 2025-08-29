@@ -647,7 +647,7 @@ const IndustrialChemicals = () => {
               
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-2xl">🏆</span>
+                  <img src="/lovable-uploads/267ba85f-3e4b-49c9-9a91-4a4926faf977.png" alt="International Standards" className="w-10 h-10" />
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-yellow-200 transition-colors duration-300">
                   International Standards
@@ -666,7 +666,7 @@ const IndustrialChemicals = () => {
               
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-2xl">🔬</span>
+                  <img src="/lovable-uploads/3a4df97e-3758-4b33-82a3-005e640520d4.png" alt="Technical Expertise" className="w-10 h-10" />
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-cyan-200 transition-colors duration-300">
                   Technical Expertise
@@ -685,7 +685,7 @@ const IndustrialChemicals = () => {
               
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-r from-purple-400 to-pink-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-2xl">🌐</span>
+                  <img src="/lovable-uploads/375ae607-9b03-4607-8f5f-777c6f236f9c.png" alt="Multi-Sector Reach" className="w-10 h-10" />
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-pink-200 transition-colors duration-300">
                   Multi-Sector Reach
@@ -704,7 +704,7 @@ const IndustrialChemicals = () => {
               
               <div className="relative z-10">
                 <div className="w-16 h-16 bg-gradient-to-r from-green-400 to-emerald-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-2xl">🌱</span>
+                  <img src="/lovable-uploads/da19d9d5-f0bf-4591-874c-5ea03ff7264d.png" alt="Sustainable Innovation" className="w-10 h-10" />
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-4 group-hover:text-emerald-200 transition-colors duration-300">
                   Sustainable Innovation
