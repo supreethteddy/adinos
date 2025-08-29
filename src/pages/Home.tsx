@@ -25,7 +25,7 @@ interface VisibilityState {
 const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, slidesToScroll: 1 }, [Autoplay({ delay: 5000 })]);
   const [currentSlide, setCurrentSlide] = useState(0);
-  const isMobile = useIsMobile(); // Add mobile hook here
+  const isMobile = useIsMobile(); // Mobile hook for responsive behavior
   
   const bannerSlides = [
     {
