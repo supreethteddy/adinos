@@ -116,7 +116,6 @@ const PetroleumProducts = () => {
             alt="Modern Petroleum Refinery Complex - Industrial Excellence"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/60 via-blue-900/50 to-purple-900/60"></div>
         </div>
         
         {/* Back to Products Button */}
