@@ -94,12 +94,6 @@ const LubricantSolutions = () => {
             <div className="animate-fade-in">
               {/* Card Container */}
               <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
-                  <span className="bg-gradient-to-r from-orange-400 via-yellow-400 to-amber-400 bg-clip-text text-transparent">
-                    Lubricant Solutions
-                  </span>
-                </h1>
-                
                 <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
                   Maximum Protection & Performance
                 </h2>
@@ -119,11 +113,6 @@ const LubricantSolutions = () => {
       >
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto text-center">
-            <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-              <span className="bg-gradient-to-r from-orange-600 to-amber-600 bg-clip-text text-transparent">
-                Lubricant Solutions
-              </span>
-            </h2>
             <p className="text-xl text-gray-700 leading-relaxed">
               Adinos offers a full spectrum of lubricant solutions designed to maximize equipment life, improve operational efficiency, and support sustainability across industries. Our products meet rigorous standards for performance and reliability.
             </p>
