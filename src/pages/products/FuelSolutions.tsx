@@ -425,45 +425,128 @@ const FuelSolutions = () => {
       <section 
         id="technical"
         data-animate
-        className={`py-24 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.technical ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <FlaskConical className="inline-block w-16 h-16 mr-4 text-blue-600" />
-                Technical Overview
-              </h2>
+          <div className="max-w-6xl mx-auto">
+            {/* Header */}
+            <div className="text-center mb-20">
+              <div className="inline-flex items-center gap-4 mb-6">
+                <FlaskConical className="w-8 h-8 text-blue-600" />
+                <h2 className="text-4xl sm:text-5xl font-bold text-adinos-navy">
+                  Technical Overview
+                </h2>
+              </div>
+              <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-green-600 mx-auto mb-6"></div>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                Advanced biodiesel production using sustainable feedstocks and rigorous quality standards
+              </p>
             </div>
             
-            <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                Our biodiesels are produced using sustainable feedstocks like:
-              </p>
-              
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-                <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 text-center">
-                  <Leaf className="w-12 h-12 text-adinos-green mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy mb-2">Used Cooking Oil</h4>
-                  <p className="text-gray-600">(UCO)</p>
-                </div>
-                <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 text-center">
-                  <Leaf className="w-12 h-12 text-adinos-green mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy mb-2">Vegetable Oils</h4>
-                  <p className="text-gray-600">Sustainable sources</p>
-                </div>
-                <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 text-center">
-                  <Leaf className="w-12 h-12 text-adinos-green mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy mb-2">Animal Fats</h4>
-                  <p className="text-gray-600">Renewable feedstock</p>
+            {/* Content */}
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-16 items-start">
+              {/* Feedstocks */}
+              <div className="lg:col-span-2">
+                <h3 className="text-2xl font-bold text-adinos-navy mb-8">Sustainable Feedstocks</h3>
+                <p className="text-lg text-gray-700 mb-12 leading-relaxed">
+                  Our biodiesels are produced using carefully selected sustainable feedstocks that ensure optimal performance while minimizing environmental impact.
+                </p>
+                
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
+                  <div className="text-center">
+                    <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                      <Leaf className="w-12 h-12 text-green-600" />
+                    </div>
+                    <h4 className="font-semibold text-adinos-navy mb-2">Used Cooking Oil</h4>
+                    <p className="text-gray-600 text-sm">(UCO) - Waste-to-fuel conversion</p>
+                  </div>
+                  
+                  <div className="text-center">
+                    <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                      <Leaf className="w-12 h-12 text-green-600" />
+                    </div>
+                    <h4 className="font-semibold text-adinos-navy mb-2">Vegetable Oils</h4>
+                    <p className="text-gray-600 text-sm">Responsibly sourced materials</p>
+                  </div>
+                  
+                  <div className="text-center">
+                    <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                      <Leaf className="w-12 h-12 text-green-600" />
+                    </div>
+                    <h4 className="font-semibold text-adinos-navy mb-2">Animal Fats</h4>
+                    <p className="text-gray-600 text-sm">Renewable feedstock sources</p>
+                  </div>
                 </div>
               </div>
+
+              {/* Production Process */}
+              <div className="border-l border-gray-200 pl-8 lg:pl-12">
+                <h3 className="text-2xl font-bold text-adinos-navy mb-8">Production Process</h3>
+                
+                <div className="space-y-8">
+                  <div className="flex items-start gap-4">
+                    <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <span className="text-blue-600 font-bold text-sm">1</span>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">Transesterification</h4>
+                      <p className="text-gray-600 text-sm">Advanced chemical conversion process</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-4">
+                    <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <span className="text-blue-600 font-bold text-sm">2</span>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">Multi-stage Distillation</h4>
+                      <p className="text-gray-600 text-sm">Purification and quality enhancement</p>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start gap-4">
+                    <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <span className="text-green-600 font-bold text-sm">3</span>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-2">Quality Assurance</h4>
+                      <p className="text-gray-600 text-sm">Rigorous testing and compliance verification</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Key Results */}
+            <div className="mt-20 pt-16 border-t border-gray-200">
+              <div className="text-center mb-12">
+                <h3 className="text-2xl font-bold text-adinos-navy mb-4">Quality Outcomes</h3>
+                <p className="text-gray-600 max-w-2xl mx-auto">
+                  Our advanced production process ensures consistent quality and compliance with international fuel specifications
+                </p>
+              </div>
               
-              <p className="text-lg text-gray-700 leading-relaxed">
-                Through advanced transesterification and multi-stage distillation, we ensure consistent quality and compliance with international fuel specifications, resulting in low sulfur content, better ignition quality, and cleaner emissions.
-              </p>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-blue-600 mb-2">Low</div>
+                  <p className="font-semibold text-adinos-navy mb-1">Sulfur Content</p>
+                  <p className="text-gray-600 text-sm">Cleaner combustion</p>
+                </div>
+                
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-green-600 mb-2">High</div>
+                  <p className="font-semibold text-adinos-navy mb-1">Ignition Quality</p>
+                  <p className="text-gray-600 text-sm">Optimal performance</p>
+                </div>
+                
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-emerald-600 mb-2">Reduced</div>
+                  <p className="font-semibold text-adinos-navy mb-1">Emissions</p>
+                  <p className="text-gray-600 text-sm">Environmental benefits</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
