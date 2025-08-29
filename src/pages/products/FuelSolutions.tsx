@@ -121,7 +121,7 @@ const FuelSolutions = () => {
           <div className="max-w-6xl mx-auto">
             {/* Header */}
             <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-6">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
                 <span className="bg-gradient-to-r from-green-600 to-emerald-600 bg-clip-text text-transparent">
                   Renewable Fuels
                 </span>
@@ -252,7 +252,7 @@ const FuelSolutions = () => {
             
             {/* Section Header */}
             <div className="text-center mb-20">
-              <h2 className="text-4xl sm:text-5xl font-bold text-adinos-navy mb-6">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
                 Our Fuel Solutions
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-blue-600 mx-auto mb-6"></div>
@@ -432,8 +432,8 @@ const FuelSolutions = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <FlaskConical className="inline-block w-16 h-16 mr-4 text-blue-600" />
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-8">
+                <FlaskConical className="inline-block w-12 h-12 mr-4 text-blue-600" />
                 Technical Overview
               </h2>
             </div>
@@ -481,7 +481,7 @@ const FuelSolutions = () => {
           <div className="max-w-6xl mx-auto">
             {/* Header */}
             <div className="text-center mb-20">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-6">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
                 Certifications & Standards
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto mb-8"></div>
@@ -599,8 +599,8 @@ const FuelSolutions = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Globe className="inline-block w-16 h-16 mr-4 text-adinos-green" />
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-8">
+                <Globe className="inline-block w-12 h-12 mr-4 text-adinos-green" />
                 Sustainability Impact
               </h2>
             </div>
@@ -666,7 +666,7 @@ const FuelSolutions = () => {
           <div className="max-w-6xl mx-auto">
             {/* Header */}
             <div className="text-center mb-20">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-6">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
                 Use Cases by Industry
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto mb-8"></div>
