@@ -637,16 +637,6 @@ const Sustainability = () => {
                   Your partnership with us means joining a movement that prioritizes environmental stewardship, 
                   social responsibility, and sustainable innovation at every step of our journey.
                 </p>
-                
-                {/* Call to action buttons */}
-                <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                  <button className="px-8 py-4 bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 border border-green-400/30">
-                    Partner With Us
-                  </button>
-                  <button className="px-8 py-4 bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white font-semibold rounded-xl border border-white/20 hover:border-white/40 transition-all duration-300">
-                    Learn More
-                  </button>
-                </div>
               </div>
               
             </div>
