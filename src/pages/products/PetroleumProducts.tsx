@@ -139,25 +139,19 @@ const PetroleumProducts = () => {
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-6xl mx-auto text-center text-white px-4">
+          <div className="max-w-4xl mx-auto text-center px-4">
             <div className="animate-fade-in">
-              <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight drop-shadow-2xl">
-                <span className="bg-gradient-to-r from-orange-300 via-red-300 to-yellow-300 bg-clip-text text-transparent drop-shadow-lg animate-pulse">
-                  Petroleum Products
-                </span>
-              </h1>
-              
-              <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold mb-8 md:mb-10 text-white/95 drop-shadow-xl">
-                The Foundation Behind Every High-Performance Fuel & Lubricant
-              </h2>
-              
-              <div className="relative">
-                <p className="text-base md:text-xl lg:text-2xl text-white font-medium leading-relaxed max-w-5xl mx-auto mb-12 md:mb-16 px-4 drop-shadow-lg">
-                  At Adinos, we provide carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals. With rigorous quality control and global supply chain expertise, our petroleum products deliver the reliability and consistency required to drive your operations forward sustainably.
-                </p>
+              {/* Card Container */}
+              <div className="bg-white/95 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
+                  <span className="bg-gradient-to-r from-orange-500 via-red-500 to-yellow-500 bg-clip-text text-transparent">
+                    Petroleum Products
+                  </span>
+                </h1>
                 
-                {/* Decorative line */}
-                <div className="w-32 h-1 bg-gradient-to-r from-orange-400 via-red-400 to-yellow-400 mx-auto mb-8 rounded-full shadow-lg"></div>
+                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
+                  The Foundation Behind Every High-Performance Fuel & Lubricant
+                </h2>
               </div>
             </div>
           </div>
