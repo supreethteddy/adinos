@@ -189,16 +189,16 @@ const PetroleumProducts = () => {
             </p>
           </div>
           
-          {/* Redesigned Layout with Central Image */}
+          {/* Redesigned Layout with Image Left and Cards Right */}
           <div className="relative max-w-7xl mx-auto">
-            {/* Central Image */}
-            <div className="flex justify-center mb-16">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              {/* Left Column - Image */}
               <div className="relative group">
                 <div className="absolute inset-0 bg-gradient-to-br from-orange-400/30 to-blue-600/30 rounded-3xl transform rotate-1 group-hover:-rotate-1 transition-transform duration-700"></div>
                 <img 
                   src="/lovable-uploads/6d6f600a-74ca-4527-9a99-be1522f91a5a.png"
                   alt="Industrial Processing Facility - Petroleum Products Applications"
-                  className="relative w-full max-w-2xl h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
+                  className="relative w-full h-auto rounded-3xl shadow-2xl group-hover:shadow-3xl transition-all duration-700 transform group-hover:scale-105"
                 />
                 <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-r from-orange-400 to-red-500 rounded-full opacity-30 blur-2xl group-hover:opacity-40 transition-opacity duration-700"></div>
                 <div className="absolute -top-6 -left-6 w-24 h-24 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-full opacity-20 blur-xl group-hover:opacity-30 transition-opacity duration-700"></div>
@@ -208,11 +208,10 @@ const PetroleumProducts = () => {
                   <span className="text-sm font-bold text-adinos-navy">Industrial Excellence</span>
                 </div>
               </div>
-            </div>
-            
-            {/* Redesigned Application Cards in Aligned Layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
-              {applications.map((app, index) => {
+              
+              {/* Right Column - Application Cards */}
+              <div className="space-y-6">
+                {applications.map((app, index) => {
                 const Icon = app.icon;
                 
                 return (
@@ -249,7 +248,8 @@ const PetroleumProducts = () => {
                     <div className={`absolute bottom-0 left-0 w-full h-3 bg-gradient-to-r ${app.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-b-3xl`}></div>
                   </div>
                 );
-              })}
+                })}
+              </div>
             </div>
           </div>
         </div>
