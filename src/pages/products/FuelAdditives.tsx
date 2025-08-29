@@ -107,7 +107,7 @@ const FuelAdditives = () => {
       <section 
         id="intro"
         data-animate
-        className={`py-16 bg-white relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -121,13 +121,21 @@ const FuelAdditives = () => {
                 </span>
               </h2>
               <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-8"></div>
-              <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-                At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
-              </p>
-              <p className="text-lg text-gray-500 max-w-4xl mx-auto mt-4 leading-relaxed">
-                From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
-              </p>
             </div>
+
+            {/* Main Content Card */}
+            <Card className="border-0 shadow-xl bg-white/90 backdrop-blur-sm">
+              <CardContent className="p-8 md:p-12">
+                <div className="text-center space-y-6">
+                  <p className="text-xl text-gray-700 leading-relaxed">
+                    At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
+                  </p>
+                  <p className="text-lg text-gray-600 leading-relaxed">
+                    From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
