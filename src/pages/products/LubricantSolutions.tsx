@@ -526,6 +526,15 @@ const LubricantSolutions = () => {
                   <Droplets className="w-10 h-10 text-blue-600" />
                   <h3 className="text-3xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h3>
                 </div>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/d84231fc-2aa6-437f-ab93-ff74c9668a98.png"
+                    alt="Industrial hydraulic equipment and systems"
+                    className="w-full h-48 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-6">
                   <div>
                     <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
@@ -563,6 +572,15 @@ const LubricantSolutions = () => {
                   <Cog className="w-10 h-10 text-slate-600" />
                   <h3 className="text-3xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
                 </div>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/e9e3f5bf-9597-4e10-be53-96fe5ea1eb75.png"
+                    alt="Precision gear assembly and transmission components"
+                    className="w-full h-48 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-6">
                   <div>
                     <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
