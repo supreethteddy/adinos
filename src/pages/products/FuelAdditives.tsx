@@ -354,33 +354,37 @@ const FuelAdditives = () => {
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-20">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
                 <Award className="inline-block w-16 h-16 mr-4 text-adinos-green" />
                 Why Choose Adinos Fuel Additives
               </h2>
             </div>
             
-            <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-xl border border-white/50">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-2xl p-8 text-center">
-                  <Zap className="w-12 h-12 text-emerald-600 mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy text-xl mb-4">Enhanced Performance</h4>
-                  <p className="text-gray-700">Improved power, efficiency, and reliability</p>
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-16 lg:gap-20">
+              <div className="text-center group">
+                <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
+                  <Zap className="w-20 h-20 text-emerald-600 mx-auto mb-6" />
                 </div>
-                
-                <div className="bg-gradient-to-br from-blue-100 to-cyan-100 rounded-2xl p-8 text-center">
-                  <Shield className="w-12 h-12 text-blue-600 mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy text-xl mb-4">Equipment Protection</h4>
-                  <p className="text-gray-700">Extended engine life and reduced maintenance</p>
+                <h4 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6">Enhanced Performance</h4>
+                <p className="text-lg text-gray-700 leading-relaxed">Improved power, efficiency, and reliability across all operational conditions</p>
+              </div>
+              
+              <div className="text-center group">
+                <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
+                  <Shield className="w-20 h-20 text-blue-600 mx-auto mb-6" />
                 </div>
-                
-                <div className="bg-gradient-to-br from-purple-100 to-indigo-100 rounded-2xl p-8 text-center">
-                  <Cog className="w-12 h-12 text-purple-600 mx-auto mb-4" />
-                  <h4 className="font-bold text-adinos-navy text-xl mb-4">Cost Savings</h4>
-                  <p className="text-gray-700">Lower fuel consumption and maintenance costs</p>
+                <h4 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6">Equipment Protection</h4>
+                <p className="text-lg text-gray-700 leading-relaxed">Extended engine life and reduced maintenance with superior system protection</p>
+              </div>
+              
+              <div className="text-center group">
+                <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
+                  <Cog className="w-20 h-20 text-purple-600 mx-auto mb-6" />
                 </div>
+                <h4 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-6">Cost Savings</h4>
+                <p className="text-lg text-gray-700 leading-relaxed">Lower fuel consumption and maintenance costs for optimal operational efficiency</p>
               </div>
             </div>
           </div>
