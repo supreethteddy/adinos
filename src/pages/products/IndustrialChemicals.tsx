@@ -497,7 +497,7 @@ const IndustrialChemicals = () => {
       <section 
         id="products"
         data-animate
-        className={`py-20 bg-gradient-to-br from-gray-50 via-white to-indigo-50/30 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
+        className={`py-12 bg-gradient-to-br from-gray-50 via-white to-indigo-50/30 relative overflow-hidden transition-all duration-1000 delay-200 transform ${
           isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
@@ -508,68 +508,66 @@ const IndustrialChemicals = () => {
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center">
-                <Beaker className="w-6 h-6 text-white" />
+          <div className="text-center mb-8">
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg flex items-center justify-center">
+                <Beaker className="w-4 h-4 text-white" />
               </div>
-              <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Product Portfolio</span>
+              <span className="text-sm font-semibold text-adinos-green uppercase tracking-wide">Product Portfolio</span>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
-              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">🧪 Key Product Portfolio</span>
+            <h2 className="text-2xl lg:text-3xl font-bold text-adinos-navy mb-4">
+              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">Key Product Portfolio</span>
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto"></div>
+            <div className="w-16 h-0.5 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto"></div>
           </div>
 
-          {/* Enhanced Products Table */}
-          <div className="bg-white/80 backdrop-blur-sm rounded-3xl overflow-hidden shadow-2xl mb-16 border border-white/50">
+          {/* Compact Products Table */}
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl overflow-hidden shadow-xl border border-white/50">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-gradient-to-r from-adinos-navy via-blue-800 to-indigo-800 text-white relative">
+                <thead className="bg-gradient-to-r from-adinos-navy via-blue-800 to-indigo-800 text-white">
                   <tr>
-                    <th className="text-left p-6 font-semibold text-lg relative">
+                    <th className="text-left p-4 font-semibold text-base">
                       <div className="flex items-center gap-2">
-                        <TestTube className="w-5 h-5" />
+                        <TestTube className="w-4 h-4" />
                         Product
                       </div>
                     </th>
-                    <th className="text-left p-6 font-semibold text-lg relative">
+                    <th className="text-left p-4 font-semibold text-base">
                       <div className="flex items-center gap-2">
-                        <Droplets className="w-5 h-5" />
+                        <Droplets className="w-4 h-4" />
                         Type
                       </div>
                     </th>
-                    <th className="text-left p-6 font-semibold text-lg relative">
+                    <th className="text-left p-4 font-semibold text-base">
                       <div className="flex items-center gap-2">
-                        <Zap className="w-5 h-5" />
+                        <Zap className="w-4 h-4" />
                         Key Benefits
                       </div>
                     </th>
                   </tr>
-                  {/* Animated Border */}
-                  <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 animate-pulse"></div>
                 </thead>
                 <tbody>
                   {products.map((product, index) => (
                     <tr key={index} className={`border-b border-gray-100 hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300 group ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50/50'}`}>
-                      <td className="p-6">
+                      <td className="p-4">
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                            <span className="text-white font-bold text-sm">{product.name.charAt(0)}</span>
+                          <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-purple-500 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                            <span className="text-white font-bold text-xs">{product.name.charAt(0)}</span>
                           </div>
                           <div>
-                            <div className="font-semibold text-adinos-navy text-lg group-hover:text-blue-700 transition-colors duration-300">{product.name}</div>
-                            <div className="text-sm text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mt-1">{product.category}</div>
+                            <div className="font-semibold text-adinos-navy group-hover:text-blue-700 transition-colors duration-300">{product.name}</div>
+                            <div className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full inline-block mt-1">{product.category}</div>
                           </div>
                         </div>
                       </td>
-                      <td className="p-6">
-                        <div className="bg-indigo-50 border border-indigo-100 rounded-2xl px-4 py-2 inline-block">
-                          <span className="text-indigo-700 font-medium">{product.type}</span>
+                      <td className="p-4">
+                        <div className="bg-indigo-50 border border-indigo-100 rounded-xl px-3 py-1 inline-block">
+                          <span className="text-indigo-700 font-medium text-sm">{product.type}</span>
                         </div>
                       </td>
-                      <td className="p-6">
-                        <div className="text-gray-600 leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
+                      <td className="p-4">
+                        <div className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-800 transition-colors duration-300">
                           {product.benefits}
                         </div>
                       </td>
