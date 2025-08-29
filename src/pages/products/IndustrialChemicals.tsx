@@ -479,16 +479,11 @@ const IndustrialChemicals = () => {
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-indigo-500 rounded-xl flex items-center justify-center animate-pulse">
-                <Beaker className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Applications</span>
-            </div>
-            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
-              <span className="bg-gradient-to-r from-purple-500 to-indigo-500 bg-clip-text text-transparent">🔬 Applications</span>
+            <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Applications</span>
+            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6 mt-6">
+              Applications
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-indigo-500 mx-auto animate-pulse"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-indigo-500 mx-auto"></div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -535,16 +530,11 @@ const IndustrialChemicals = () => {
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-xl flex items-center justify-center animate-pulse">
-                <Beaker className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Specialty Additives</span>
-            </div>
-            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
-              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">🧪 Specialty Additives</span>
+            <span className="text-lg font-semibold text-adinos-green uppercase tracking-wide">Specialty Additives</span>
+            <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6 mt-6">
+              Specialty Additives
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto animate-pulse"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto"></div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -598,17 +588,12 @@ const IndustrialChemicals = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-xl flex items-center justify-center animate-pulse">
-                <Award className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-lg font-semibold text-cyan-300 uppercase tracking-wide">Why Choose Adinos</span>
-            </div>
-            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-              <span className="bg-gradient-to-r from-yellow-300 to-orange-300 bg-clip-text text-transparent">✅ Why Choose Adinos</span>
+            <span className="text-lg font-semibold text-cyan-300 uppercase tracking-wide">Why Choose Adinos</span>
+            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6 mt-6">
+              Why Choose Adinos
               <br />Specialty Additives
             </h2>
-            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto animate-pulse"></div>
+            <div className="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-500 mx-auto"></div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
