@@ -243,130 +243,175 @@ const FuelSolutions = () => {
       <section 
         id="products"
         data-animate
-        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-24 bg-gray-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.products ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto space-y-20">
+          <div className="max-w-7xl mx-auto">
             
-            {/* NeoFuel - B100 Biodiesel */}
-            <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-white rounded-3xl p-12 shadow-xl border border-green-100">
-              <div className="flex items-center gap-4 mb-8">
-                <h3 className="text-4xl font-bold text-adinos-navy">1. NeoFuel — B100 Biodiesel</h3>
-              </div>
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                A clean-burning, 100% renewable biodiesel that significantly reduces harmful emissions and supports carbon-conscious operations.
+            {/* Section Header */}
+            <div className="text-center mb-20">
+              <h2 className="text-4xl sm:text-5xl font-bold text-adinos-navy mb-6">
+                Our Fuel Solutions
+              </h2>
+              <div className="w-24 h-1 bg-gradient-to-r from-green-600 to-blue-600 mx-auto mb-6"></div>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                Professional-grade biodiesel solutions designed for optimal performance and environmental responsibility
               </p>
-              
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
-                <div className="lg:col-span-2">
-                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
-                  <div className="space-y-4">
-                    {[
-                      'Helps lower overall carbon footprint',
-                      'Reduces NOx, CO₂, and particulate matter',
-                      'Compatible with most diesel engines',
-                      'Ideal for transport, mining, and power generation'
-                    ].map((benefit, index) => (
-                      <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
-                        <CheckCircle className="w-6 h-6 text-adinos-green flex-shrink-0" />
-                        <span className="text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
+            </div>
+
+            {/* NeoFuel - B100 Biodiesel */}
+            <div className="mb-24">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                {/* Content */}
+                <div className="order-2 lg:order-1">
+                  <div className="mb-8">
+                    <div className="inline-flex items-center gap-3 mb-4">
+                      <span className="bg-green-600 text-white text-sm font-bold px-3 py-1 rounded-full">01</span>
+                      <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">B100 Biodiesel</span>
+                    </div>
+                    <h3 className="text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">NeoFuel</h3>
+                    <p className="text-lg text-gray-700 leading-relaxed mb-8">
+                      A clean-burning, 100% renewable biodiesel that significantly reduces harmful emissions and supports carbon-conscious operations across diverse industrial applications.
+                    </p>
                   </div>
-                </div>
-                
+
+                  {/* Benefits Grid */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
                     <div>
-                      <h4 className="text-2xl font-bold text-adinos-navy mb-6">Typical Applications:</h4>
-                      <div className="space-y-4">
-                        {[
-                          'Fleet vehicles and transportation',
-                          'Heavy equipment and machinery',
-                          'Stationary engines and power systems',
-                          'Gensets in warmer climates'
-                        ].map((application, index) => (
-                          <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
-                            <CheckCircle className="w-6 h-6 text-adinos-green flex-shrink-0" />
-                            <span className="text-gray-700">{application}</span>
-                          </div>
-                        ))}
-                      </div>
+                      <h4 className="font-semibold text-adinos-navy mb-4">Key Benefits</h4>
+                      <ul className="space-y-3">
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Helps lower overall carbon footprint</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Reduces NOx, CO₂, and particulate matter</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Compatible with most diesel engines</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Ideal for transport, mining, and power generation</span>
+                        </li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-4">Applications</h4>
+                      <ul className="space-y-3">
+                        <li className="flex items-start gap-3">
+                          <Truck className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Fleet vehicles and transportation</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <Factory className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Heavy equipment and machinery</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <Zap className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Stationary engines and power systems</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <Zap className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Gensets in warmer climates</span>
+                        </li>
+                      </ul>
                     </div>
                   </div>
                 </div>
-                <div className="bg-white rounded-xl shadow-lg p-6 border border-green-100 flex items-center justify-center">
-                  <img 
-                    src="/lovable-uploads/4a08d18a-5b37-42d4-a094-d999cb0d66fb.png"
-                    alt="Bio fuel storage barrels and sustainable materials"
-                    className="block w-full h-auto rounded-lg hover:scale-105 transition-transform duration-300"
-                  />
+
+                {/* Image */}
+                <div className="order-1 lg:order-2">
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/biodiesel-truck-station.png"
+                      alt="NeoFuel B100 Biodiesel truck refueling at sustainable fuel station"
+                      className="w-full h-auto rounded-2xl shadow-2xl"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-green-900/20 to-transparent rounded-2xl"></div>
+                  </div>
                 </div>
               </div>
             </div>
 
+            {/* Separator */}
+            <div className="w-full h-px bg-gradient-to-r from-transparent via-gray-300 to-transparent mb-24"></div>
+
             {/* NeuDiesel - Distilled Premium Biodiesel */}
-            <div className="bg-gradient-to-br from-blue-50 via-cyan-50 to-white rounded-3xl p-12 shadow-xl border border-blue-100">
-              <div className="flex items-center gap-4 mb-8">
-                <h3 className="text-4xl font-bold text-adinos-navy">2. NeuDiesel — Distilled Premium Biodiesel</h3>
-              </div>
-              <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-                A high-purity, distilled biodiesel developed for optimal combustion and superior performance — even in cold or demanding environments.
-              </p>
-              
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Key Benefits:</h4>
-                  <div className="space-y-4">
-                    {[
-                      'Lower moisture content, cleaner burn',
-                      'Excellent cold flow properties',
-                      'Extended shelf life and storage stability',
-                      'Suitable for high-performance applications'
-                    ].map((benefit, index) => (
-                      <div key={index} className="flex items-center gap-4 bg-white/80 rounded-xl p-4">
-                        <CheckCircle className="w-6 h-6 text-blue-600 flex-shrink-0" />
-                        <span className="text-gray-700">{benefit}</span>
-                      </div>
-                    ))}
+            <div className="mb-24">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                {/* Image */}
+                <div className="order-1">
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/distilled-biodiesel-engine.png"
+                      alt="NeuDiesel premium distilled biodiesel engine in cold conditions"
+                      className="w-full h-auto rounded-2xl shadow-2xl"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-blue-900/20 to-transparent rounded-2xl"></div>
                   </div>
                 </div>
-                
-                <div>
-                  <h4 className="text-2xl font-bold text-adinos-navy mb-6">Typical Applications:</h4>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
-                      <div className="flex items-center gap-3 mb-2">
-                        <Zap className="w-5 h-5 text-blue-600 flex-shrink-0" />
-                        <h5 className="font-semibold text-adinos-navy">Remote Power Stations</h5>
-                      </div>
-                      <p className="text-sm text-gray-600">Reliable fuel for off-grid power generation</p>
+
+                {/* Content */}
+                <div className="order-2">
+                  <div className="mb-8">
+                    <div className="inline-flex items-center gap-3 mb-4">
+                      <span className="bg-blue-600 text-white text-sm font-bold px-3 py-1 rounded-full">02</span>
+                      <span className="text-blue-600 font-semibold text-sm uppercase tracking-wide">Premium Distilled</span>
                     </div>
-                    
-                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
-                      <div className="flex items-center gap-3 mb-2">
-                        <Snowflake className="w-5 h-5 text-blue-600 flex-shrink-0" />
-                        <h5 className="font-semibold text-adinos-navy">Colder Geographies</h5>
-                      </div>
-                      <p className="text-sm text-gray-600">Excellent cold flow performance</p>
+                    <h3 className="text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">NeuDiesel</h3>
+                    <p className="text-lg text-gray-700 leading-relaxed mb-8">
+                      A high-purity, distilled biodiesel developed for optimal combustion and superior performance — even in cold or demanding environments where reliability is critical.
+                    </p>
+                  </div>
+
+                  {/* Benefits Grid */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-4">Key Benefits</h4>
+                      <ul className="space-y-3">
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Lower moisture content, cleaner burn</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Excellent cold flow properties</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Extended shelf life and storage stability</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Suitable for high-performance applications</span>
+                        </li>
+                      </ul>
                     </div>
-                    
-                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
-                      <div className="flex items-center gap-3 mb-2">
-                        <Globe className="w-5 h-5 text-blue-600 flex-shrink-0" />
-                        <h5 className="font-semibold text-adinos-navy">Marine Applications</h5>
-                      </div>
-                      <p className="text-sm text-gray-600">Marine engines and vessel operations</p>
-                    </div>
-                    
-                    <div className="bg-white/80 rounded-xl p-4 shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300">
-                      <div className="flex items-center gap-3 mb-2">
-                        <Shield className="w-5 h-5 text-blue-600 flex-shrink-0" />
-                        <h5 className="font-semibold text-adinos-navy">Critical Backup Power</h5>
-                      </div>
-                      <p className="text-sm text-gray-600">Emergency and backup power systems</p>
+                    <div>
+                      <h4 className="font-semibold text-adinos-navy mb-4">Applications</h4>
+                      <ul className="space-y-3">
+                        <li className="flex items-start gap-3">
+                          <Zap className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Remote power stations</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <Snowflake className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Colder geographies</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <Globe className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Marine applications</span>
+                        </li>
+                        <li className="flex items-start gap-3">
+                          <Shield className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
+                          <span className="text-gray-700 text-sm">Critical backup power</span>
+                        </li>
+                      </ul>
                     </div>
                   </div>
                 </div>
