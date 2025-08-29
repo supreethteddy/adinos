@@ -94,8 +94,14 @@ const LubricantSolutions = () => {
             <div className="animate-fade-in">
               {/* Card Container */}
               <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
+                  <span className="bg-gradient-to-r from-blue-500 via-cyan-500 to-teal-500 bg-clip-text text-transparent">
+                    Lubricant Solutions
+                  </span>
+                </h1>
+                
                 <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
-                  Lubricant Solutions
+                  Maximum Protection & Performance
                 </h2>
               </div>
             </div>
