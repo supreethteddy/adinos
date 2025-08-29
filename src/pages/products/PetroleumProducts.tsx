@@ -112,11 +112,11 @@ const PetroleumProducts = () => {
         {/* Banner Image Background */}
         <div className="absolute inset-0">
           <img 
-            src="/lovable-uploads/8335ff78-ff60-47bf-b2c0-9fc80f573d3f.png"
-            alt="Premium Petroleum Products - Global Industrial Network"
+            src="/lovable-uploads/cacc0571-91f5-4dcf-91ba-e068539171eb.png"
+            alt="Modern Petroleum Refinery Complex - Industrial Excellence"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/80 via-blue-900/75 to-purple-900/80"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/60 via-blue-900/50 to-purple-900/60"></div>
         </div>
         
         {/* Back to Products Button */}
