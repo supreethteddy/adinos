@@ -109,45 +109,6 @@ const LubricantSolutions = () => {
         </div>
       </section>
 
-      {/* Enhanced Description Section */}
-      <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-gray-100 relative overflow-hidden">
-        
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto text-center">
-            {/* Decorative top element */}
-            <div className="flex justify-center items-center gap-3 mb-8">
-              <div className="w-12 h-0.5 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full"></div>
-              <div className="w-3 h-3 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full animate-pulse"></div>
-              <div className="w-12 h-0.5 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full"></div>
-            </div>
-            
-            {/* Enhanced text container */}
-            <div className="relative bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-xl border border-gray-200/50 group hover:shadow-2xl transition-all duration-700">
-              {/* Inner decorative elements */}
-              <div className="absolute top-0 left-0 w-20 h-20 bg-gradient-to-br from-orange-100/50 to-amber-100/50 rounded-full -translate-x-10 -translate-y-10 group-hover:scale-125 transition-transform duration-700"></div>
-              <div className="absolute bottom-0 right-0 w-24 h-24 bg-gradient-to-br from-yellow-100/50 to-orange-100/50 rounded-full translate-x-12 translate-y-12 group-hover:scale-110 transition-transform duration-700"></div>
-              
-              <div className="relative z-10">
-                <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-medium mb-6">
-                  <span className="text-adinos-navy font-bold">Adinos</span> delivers a comprehensive range of lubricant solutions engineered to maximize equipment life, improve operational efficiency, and support sustainability across diverse industries.
-                </p>
-                
-                <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                  Our advanced formulations meet rigorous performance standards, ensuring optimal protection and reliability for automotive, industrial, and specialized applications worldwide.
-                </p>
-              </div>
-            </div>
-            
-            {/* Decorative bottom element */}
-            <div className="flex justify-center items-center gap-3 mt-8">
-              <div className="w-8 h-0.5 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full"></div>
-              <div className="w-2 h-2 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full"></div>
-              <div className="w-8 h-0.5 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Automotive Lubricants */}
       <section 
         id="automotive"
