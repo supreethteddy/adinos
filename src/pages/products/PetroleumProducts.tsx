@@ -318,17 +318,10 @@ const PetroleumProducts = () => {
                     {/* Background Effects */}
                     <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-8 translate-x-8 group-hover:scale-125 transition-all duration-500"></div>
                     
-                    {/* Number at Top */}
-                    <div className="flex justify-between items-start mb-3">
-                      <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                        <span className="text-xs font-bold text-white">{index + 1}</span>
-                      </div>
-                    </div>
-                    
                     {/* Product Content */}
                     <div>
                       <h3 className="text-base font-bold text-adinos-navy mb-1 group-hover:text-blue-600 transition-colors duration-300">
-                        {product.name}
+                        {index + 1} - {product.name}
                       </h3>
                       
                       <div className="flex items-center gap-2 mb-2">
