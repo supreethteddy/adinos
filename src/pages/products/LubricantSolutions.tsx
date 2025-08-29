@@ -621,11 +621,14 @@ const LubricantSolutions = () => {
             <div className="mb-16">
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
                 <div className="lg:col-span-1">
-                  <img 
-                    src="/lovable-uploads/ef15d7e6-c332-4e0c-917f-08b5492a030b.png"
-                    alt="Industrial hydraulic systems"
-                    className="w-full h-64 object-cover"
-                  />
+                  <div className="relative group">
+                    <img 
+                      src="/lovable-uploads/ef15d7e6-c332-4e0c-917f-08b5492a030b.png"
+                      alt="Industrial hydraulic systems"
+                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
+                  </div>
                 </div>
                 
                 <div className="lg:col-span-2 space-y-6">
@@ -686,11 +689,14 @@ const LubricantSolutions = () => {
                 </div>
                 
                 <div className="lg:col-span-1 order-1 lg:order-2">
-                  <img 
-                    src="/lovable-uploads/ce85cf69-9b6f-41b9-9a41-ca8aa8bb30f2.png"
-                    alt="Transparent gear transmission system"
-                    className="w-full h-64 object-cover"
-                  />
+                  <div className="relative group">
+                    <img 
+                      src="/lovable-uploads/ce85cf69-9b6f-41b9-9a41-ca8aa8bb30f2.png"
+                      alt="Transparent gear transmission system"
+                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -719,11 +725,14 @@ const LubricantSolutions = () => {
             <div className="mb-16">
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
                 <div className="lg:col-span-1">
-                  <img 
-                    src="/lovable-uploads/1eb4904d-e675-4b69-83f5-47145de701b7.png"
-                    alt="CNC machining with coolant fluid"
-                    className="w-full h-64 object-cover"
-                  />
+                  <div className="relative group">
+                    <img 
+                      src="/lovable-uploads/1eb4904d-e675-4b69-83f5-47145de701b7.png"
+                      alt="CNC machining with coolant fluid"
+                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
+                  </div>
                 </div>
                 
                 <div className="lg:col-span-2 space-y-6">
@@ -776,11 +785,14 @@ const LubricantSolutions = () => {
                 </div>
                 
                 <div className="lg:col-span-1 order-1 lg:order-2">
-                  <img 
-                    src="/lovable-uploads/6b49db42-d857-43ea-a05e-d7ca082537a3.png"
-                    alt="Precision gear cutting with lubricant oil"
-                    className="w-full h-64 object-cover"
-                  />
+                  <div className="relative group">
+                    <img 
+                      src="/lovable-uploads/6b49db42-d857-43ea-a05e-d7ca082537a3.png"
+                      alt="Precision gear cutting with lubricant oil"
+                      className="w-full h-64 object-cover rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-xl"></div>
+                  </div>
                 </div>
               </div>
             </div>
