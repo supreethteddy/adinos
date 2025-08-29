@@ -69,7 +69,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className={`w-full h-full object-contain ${
+                className={`w-full h-full object-cover ${
                   index === 1 ? 'object-[center_25%]' : 'object-center'
                 } brightness-110 contrast-105`}
               />

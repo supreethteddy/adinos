@@ -98,7 +98,7 @@ const Sustainability = () => {
           <img 
             src="/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png"
             alt="Sustainability and environmental protection"
-            className="w-full h-full object-contain"
+            className="w-full h-full object-cover"
           />
           {/* Gradient overlay for text readability - no color cast */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>

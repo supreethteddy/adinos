@@ -90,7 +90,7 @@ const Products = () => {
           <img 
             src="/lovable-uploads/68f8c3fa-c31b-4fd2-a7c8-c87a18c4426e.png"
             alt="Adinos solutions overview"
-            className="w-full h-full object-contain brightness-110 contrast-105"
+            className="w-full h-full object-cover object-[center_25%] brightness-110 contrast-105"
           />
           {/* Gradient overlay for text readability - no blue hue */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
@@ -158,7 +158,7 @@ const Products = () => {
                   <img 
                     src={product.image}
                     alt={product.title}
-                    className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                   <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors duration-300"></div>
                   
