@@ -513,7 +513,7 @@ const IndustrialChemicals = () => {
         </div>
       </section>
 
-      {/* Featured Specialty Additives Section */}
+      {/* Key Product Portfolio Section */}
       <section 
         id="products"
         data-animate
@@ -530,37 +530,85 @@ const IndustrialChemicals = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-adinos-navy mb-6">
-              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">🧪 Specialty Additives</span>
+              <span className="bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">Key Product Portfolio</span>
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto animate-pulse"></div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {featuredProducts.map((product, index) => (
-              <div key={index} className="group bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-white/50 hover:border-indigo-200 hover:-translate-y-2 relative overflow-hidden">
-                {/* Background Glow */}
-                <div className="absolute inset-0 bg-gradient-to-r from-indigo-500/0 via-purple-500/0 to-blue-500/0 group-hover:from-indigo-500/5 group-hover:via-purple-500/5 group-hover:to-blue-500/5 transition-all duration-500 rounded-3xl"></div>
-                
-                <div className="relative z-10">
-                  <div className="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300">{product.icon}</div>
-                  <h3 className="text-xl font-bold text-adinos-navy mb-2 group-hover:text-indigo-700 transition-colors duration-300">{product.name}</h3>
-                  <div className="text-sm text-indigo-600 font-medium mb-4 bg-indigo-50 px-3 py-1 rounded-full inline-block">{product.type}</div>
-                  <p className="text-gray-600 text-sm leading-relaxed mb-6 group-hover:text-gray-700 transition-colors duration-300">{product.description}</p>
-                  
-                  <div className="space-y-2">
-                    {product.benefits.map((benefit, idx) => (
-                      <div key={idx} className="flex items-center gap-2">
-                        <div className="w-1.5 h-1.5 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full"></div>
-                        <span className="text-xs text-gray-600 font-medium">{benefit}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                
-                {/* Corner Accent */}
-                <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-indigo-400/10 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              </div>
-            ))}
+          <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50 overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="w-full">
+                <thead>
+                  <tr className="border-b-2 border-indigo-100">
+                    <th className="text-left py-4 px-6 text-lg font-bold text-adinos-navy">Product</th>
+                    <th className="text-left py-4 px-6 text-lg font-bold text-adinos-navy">Type</th>
+                    <th className="text-left py-4 px-6 text-lg font-bold text-adinos-navy">Key Benefits</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">Viscora</td>
+                    <td className="py-4 px-6 text-gray-700">VI Improver (OCP-based)</td>
+                    <td className="py-4 px-6 text-gray-600">Enhances viscosity-temperature performance for multi-grade lubricants</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">Viscotec</td>
+                    <td className="py-4 px-6 text-gray-700">VI Improver (PMA-based)</td>
+                    <td className="py-4 px-6 text-gray-600">Offers shear stability and cold flow performance under extreme conditions</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">LABSA</td>
+                    <td className="py-4 px-6 text-gray-700">Detergent / Surfactant</td>
+                    <td className="py-4 px-6 text-gray-600">Maintains system cleanliness and improves emulsification in formulations</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">Antioxidant Series</td>
+                    <td className="py-4 px-6 text-gray-700">Fuel & Lube Stabilizers</td>
+                    <td className="py-4 px-6 text-gray-600">Prevents oxidation, extends fluid life, and resists sludge formation</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">PourFlow</td>
+                    <td className="py-4 px-6 text-gray-700">Pour Point Depressant (PPD)</td>
+                    <td className="py-4 px-6 text-gray-600">Enables smooth flow at low temperatures; critical for winter-grade formulations</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">TBNmax</td>
+                    <td className="py-4 px-6 text-gray-700">TBN Booster</td>
+                    <td className="py-4 px-6 text-gray-600">Reinforces base number in engine oils; prolongs oil drain intervals</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">CorroShield</td>
+                    <td className="py-4 px-6 text-gray-700">Corrosion Inhibitor</td>
+                    <td className="py-4 px-6 text-gray-600">Protects metal components in fuel, oil, and storage systems</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">Foam-X</td>
+                    <td className="py-4 px-6 text-gray-700">Defoamer</td>
+                    <td className="py-4 px-6 text-gray-600">Eliminates foam in lubricants and hydraulics; ensures consistent performance</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">MetalBlock</td>
+                    <td className="py-4 px-6 text-gray-700">Metal Deactivator</td>
+                    <td className="py-4 px-6 text-gray-600">Inhibits catalytic oxidation by neutralizing reactive metals</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">FricShield</td>
+                    <td className="py-4 px-6 text-gray-700">Anti-wear Additive</td>
+                    <td className="py-4 px-6 text-gray-600">Minimizes friction and wear; extends component life under high load</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">DetroClean</td>
+                    <td className="py-4 px-6 text-gray-700">Deposit Control Agent</td>
+                    <td className="py-4 px-6 text-gray-600">Prevents deposit and varnish formation in high-performance diesel applications</td>
+                  </tr>
+                  <tr className="hover:bg-indigo-50/50 transition-colors duration-300">
+                    <td className="py-4 px-6 font-semibold text-adinos-navy">SealSaver</td>
+                    <td className="py-4 px-6 text-gray-700">Seal Conditioner</td>
+                    <td className="py-4 px-6 text-gray-600">Maintains elasticity and longevity of seals and gaskets in mechanical systems</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </section>
