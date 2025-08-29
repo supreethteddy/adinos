@@ -609,84 +609,136 @@ const LubricantSolutions = () => {
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-16">
+          <div className="max-w-7xl mx-auto">
+            <div className="text-center mb-20">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
                 <Factory className="inline-block w-16 h-16 mr-4 text-slate-600" />
                 Industrial Lubricants
               </h2>
             </div>
             
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-              {/* Hydraulic Oils */}
-              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
-                <div className="flex items-center gap-4 mb-6">
-                  <Droplets className="w-10 h-10 text-blue-600" />
-                  <h3 className="text-3xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h3>
+            {/* Hydraulic Oils Section */}
+            <div className="mb-24">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div className="order-2 lg:order-1">
+                  <div className="flex items-center gap-4 mb-8">
+                    <Droplets className="w-12 h-12 text-blue-600" />
+                    <h3 className="text-4xl font-bold text-adinos-navy">Hydraulic Oils (Hydrranex Series)</h3>
+                  </div>
+                  
+                  <div className="space-y-8">
+                    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-blue-100">
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <div className="w-3 h-3 bg-blue-500 rounded-full"></div>
+                        Applications:
+                      </h4>
+                      <div className="flex items-start gap-3">
+                        <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700 text-lg">Hydraulic systems in factories, presses, injection molding, and construction equipment.</span>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-blue-100">
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <div className="w-3 h-3 bg-blue-500 rounded-full"></div>
+                        Key Benefits:
+                      </h4>
+                      <div className="space-y-4">
+                        <div className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-lg">Excellent wear protection and thermal stability</span>
+                        </div>
+                        <div className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-lg">Maintains performance under heavy loads and high temperatures</span>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-blue-100">
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <div className="w-3 h-3 bg-blue-500 rounded-full"></div>
+                        Grades Available:
+                      </h4>
+                      <div className="space-y-2">
+                        <div className="text-gray-700 text-lg">• Hydrranex EPZ – HLP 46/68</div>
+                        <div className="text-gray-700 text-lg">• Hydrranex HVZ – HVLP 46/68</div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div className="space-y-6">
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
-                    <div className="flex items-start gap-3 bg-blue-50 rounded-xl p-4">
-                      <CheckCircle className="w-5 h-5 text-blue-600 flex-shrink-0 mt-1" />
-                      <span className="text-gray-700">Hydraulic systems in factories, presses, injection molding, and construction equipment.</span>
-                    </div>
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-3 bg-blue-50 rounded-xl p-3">
-                        <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
-                        <span className="text-gray-700 text-sm">Excellent wear protection and thermal stability</span>
-                      </div>
-                      <div className="flex items-center gap-3 bg-blue-50 rounded-xl p-3">
-                        <CheckCircle className="w-4 h-4 text-blue-600 flex-shrink-0" />
-                        <span className="text-gray-700 text-sm">Maintains performance under heavy loads and high temperatures</span>
-                      </div>
-                    </div>
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
-                    <div className="bg-blue-50 rounded-xl p-4 space-y-2">
-                      <div className="text-sm">Hydrranex EPZ – HLP 46/68</div>
-                      <div className="text-sm">Hydrranex HVZ – HVLP 46/68</div>
-                    </div>
+                
+                <div className="order-1 lg:order-2">
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/ef15d7e6-c332-4e0c-917f-08b5492a030b.png"
+                      alt="Industrial hydraulic systems and cylinders"
+                      className="w-full h-[600px] object-cover rounded-3xl shadow-2xl"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-blue-900/20 to-transparent rounded-3xl"></div>
                   </div>
                 </div>
               </div>
+            </div>
 
-              {/* Gear Oils */}
-              <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-xl border border-white/50">
-                <div className="flex items-center gap-4 mb-6">
-                  <Cog className="w-10 h-10 text-slate-600" />
-                  <h3 className="text-3xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
+            {/* Gear Oils Section */}
+            <div>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div className="order-1">
+                  <div className="relative">
+                    <img 
+                      src="/lovable-uploads/ce85cf69-9b6f-41b9-9a41-ca8aa8bb30f2.png"
+                      alt="Transparent gear transmission system"
+                      className="w-full h-[600px] object-cover rounded-3xl shadow-2xl"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 to-transparent rounded-3xl"></div>
+                  </div>
                 </div>
-                <div className="space-y-6">
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
-                    <div className="flex items-start gap-3 bg-slate-50 rounded-xl p-4">
-                      <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
-                      <span className="text-gray-700">Industrial gearboxes, enclosed gears, and circulating systems.</span>
-                    </div>
+                
+                <div className="order-2">
+                  <div className="flex items-center gap-4 mb-8">
+                    <Cog className="w-12 h-12 text-slate-600" />
+                    <h3 className="text-4xl font-bold text-adinos-navy">Gear Oils (Gearon XP Series)</h3>
                   </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Key Benefits:</h4>
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
-                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
-                        <span className="text-gray-700 text-sm">High load carrying capacity and anti scuff protection</span>
-                      </div>
-                      <div className="flex items-center gap-3 bg-slate-50 rounded-xl p-3">
-                        <CheckCircle className="w-4 h-4 text-slate-600 flex-shrink-0" />
-                        <span className="text-gray-700 text-sm">Resists oxidation and sludge formation for extended drain intervals</span>
+                  
+                  <div className="space-y-8">
+                    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-slate-200">
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <div className="w-3 h-3 bg-slate-500 rounded-full"></div>
+                        Applications:
+                      </h4>
+                      <div className="flex items-start gap-3">
+                        <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700 text-lg">Industrial gearboxes, enclosed gears, and circulating systems.</span>
                       </div>
                     </div>
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-adinos-navy mb-3">Grades Available:</h4>
-                    <div className="bg-slate-50 rounded-xl p-4 space-y-2">
-                      <div className="text-sm">Gearon XP – CLP 320</div>
-                      <div className="text-sm">Gearon XP – CLP 150</div>
+                    
+                    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-slate-200">
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <div className="w-3 h-3 bg-slate-500 rounded-full"></div>
+                        Key Benefits:
+                      </h4>
+                      <div className="space-y-4">
+                        <div className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-lg">High load carrying capacity and anti scuff protection</span>
+                        </div>
+                        <div className="flex items-start gap-3">
+                          <CheckCircle className="w-5 h-5 text-slate-600 flex-shrink-0 mt-1" />
+                          <span className="text-gray-700 text-lg">Resists oxidation and sludge formation for extended drain intervals</span>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-slate-200">
+                      <h4 className="text-2xl font-bold text-adinos-navy mb-4 flex items-center gap-3">
+                        <div className="w-3 h-3 bg-slate-500 rounded-full"></div>
+                        Grades Available:
+                      </h4>
+                      <div className="space-y-2">
+                        <div className="text-gray-700 text-lg">• Gearon XP – CLP 320</div>
+                        <div className="text-gray-700 text-lg">• Gearon XP – CLP 150</div>
+                      </div>
                     </div>
                   </div>
                 </div>
