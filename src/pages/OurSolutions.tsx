@@ -19,7 +19,7 @@ const OurSolutions = () => {
           <img 
             src="/lovable-uploads/2b6d4d95-4df8-4102-a162-7634d0d767af.png"
             alt="Adinos solutions portfolio - Advanced chemical and fuel technologies"
-            className="w-full h-full object-cover brightness-110 contrast-105"
+            className="w-full h-full object-contain brightness-110 contrast-105"
           />
           {/* Gradient overlay for text readability - no blue hue */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>

@@ -84,7 +84,7 @@ const About = () => {
           <img
             src="/lovable-uploads/0a41acec-c575-480c-9193-5eb6d1a7b3e0.png"
             alt="Adinos team members holding a globe representing our global commitment to sustainability"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-contain"
           />
           {/* Gradient overlay for text readability - no blue hue */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>

@@ -55,7 +55,7 @@ const Career = () => {
           <img
             src="/lovable-uploads/7b696c02-a99a-4577-8299-9abbdb8f91ef.png"
             alt="Career Growth - Professional climbing steps to success with growth trajectory"
-            className="w-full h-full object-cover brightness-110 contrast-105"
+            className="w-full h-full object-contain brightness-110 contrast-105"
           />
           {/* Gradient overlay for text readability - no blue hue */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
