@@ -318,36 +318,29 @@ const PetroleumProducts = () => {
                     {/* Background Effects */}
                     <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-8 translate-x-8 group-hover:scale-125 transition-all duration-500"></div>
                     
-                    {/* Horizontal Layout */}
-                    <div className="flex items-center gap-4">
-                      {/* Number */}
-                      <div className="flex-shrink-0 flex flex-col items-center gap-2">
-                        <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                          <span className="text-xs font-bold text-white">{index + 1}</span>
-                        </div>
+                    {/* Number at Top */}
+                    <div className="flex justify-between items-start mb-3">
+                      <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <span className="text-xs font-bold text-white">{index + 1}</span>
+                      </div>
+                    </div>
+                    
+                    {/* Product Content */}
+                    <div>
+                      <h3 className="text-base font-bold text-adinos-navy mb-1 group-hover:text-blue-600 transition-colors duration-300">
+                        {product.name}
+                      </h3>
+                      
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-1.5 h-1.5 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
+                        <span className="text-xs font-semibold text-gray-700 uppercase">
+                          {product.type}
+                        </span>
                       </div>
                       
-                      {/* Product Content */}
-                      <div className="flex-1">
-                        <div className="flex items-start justify-between gap-3">
-                          <div>
-                            <h3 className="text-base font-bold text-adinos-navy mb-1 group-hover:text-blue-600 transition-colors duration-300">
-                              {product.name}
-                            </h3>
-                            
-                            <div className="flex items-center gap-2 mb-2">
-                              <div className="w-1.5 h-1.5 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
-                              <span className="text-xs font-semibold text-gray-700 uppercase">
-                                {product.type}
-                              </span>
-                            </div>
-                            
-                            <p className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-700 transition-colors duration-300 line-clamp-2">
-                              {product.benefits}
-                            </p>
-                          </div>
-                        </div>
-                      </div>
+                      <p className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-700 transition-colors duration-300 line-clamp-2">
+                        {product.benefits}
+                      </p>
                     </div>
                     
                     {/* Bottom Accent Line */}
