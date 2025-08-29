@@ -52,25 +52,25 @@ const IndustrialChemicals = () => {
 
   const applications = [
     {
-      icon: TestTube,
+      image: '/lovable-uploads/1cba356f-dbbc-4ba1-bf40-daf6989d160c.png',
       title: 'Formulation of Lubricants',
       description: 'Engine oils, hydraulic fluids, greases, and transmission oils',
       gradient: 'from-blue-600 to-indigo-600'
     },
     {
-      icon: Zap,
-      title: 'Fuel Optimization',
+      image: '/lovable-uploads/91641a62-da20-4344-804b-8eefd93c2d87.png',
+      title: 'Fuel Optimization', 
       description: 'Additives for stability, detergency, cold flow, and corrosion protection',
       gradient: 'from-green-600 to-emerald-600'
     },
     {
-      icon: Shield,
+      image: '/lovable-uploads/46e23b2c-d182-4d3e-a990-98a8a18b7d87.png',
       title: 'Process Fluids',
       description: 'Inputs for metalworking, manufacturing, and high-performance operations',
       gradient: 'from-purple-600 to-violet-600'
     },
     {
-      icon: Factory,
+      image: '/lovable-uploads/1bdcf0f9-403f-40bb-a070-b2d32def1d9e.png',
       title: 'OEM & Industrial Systems',
       description: 'Tailored solutions for demanding operational environments',
       gradient: 'from-orange-600 to-red-600'
@@ -471,8 +471,13 @@ const IndustrialChemicals = () => {
                 {/* Background Gradient Animation */}
                 <div className={`absolute inset-0 bg-gradient-to-r ${app.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-3xl`}></div>
                 
-                <div className={`w-16 h-16 bg-gradient-to-r ${app.gradient} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 relative z-10`}>
-                  <app.icon className="w-8 h-8 text-white" />
+                <div className="w-full h-48 mb-6 rounded-2xl overflow-hidden relative group-hover:scale-105 transition-all duration-500">
+                  <img 
+                    src={app.image} 
+                    alt={app.title}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className={`absolute inset-0 bg-gradient-to-t ${app.gradient} opacity-20 group-hover:opacity-30 transition-opacity duration-500`}></div>
                 </div>
                 
                 <h3 className="text-xl font-bold text-adinos-navy mb-4 relative z-10 group-hover:text-purple-700 transition-colors duration-300">{app.title}</h3>
