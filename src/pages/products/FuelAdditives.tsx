@@ -349,42 +349,42 @@ const FuelAdditives = () => {
       <section 
         id="benefits"
         data-animate
-        className={`py-24 bg-gradient-to-br from-green-50 via-emerald-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-16 bg-gradient-to-br from-green-50 via-emerald-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.benefits ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-20">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-adinos-navy mb-8">
-                <Award className="inline-block w-12 h-12 mr-4 text-adinos-green" />
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center mb-12">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
+                <Award className="inline-block w-10 h-10 mr-3 text-adinos-green" />
                 Why Choose Adinos Fuel Additives
               </h2>
             </div>
             
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-16 lg:gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
               <div className="text-center group">
-                <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
-                  <Zap className="w-20 h-20 text-emerald-600 mx-auto mb-6" />
+                <div className="mb-6 transform group-hover:scale-110 transition-transform duration-300">
+                  <Zap className="w-16 h-16 text-emerald-600 mx-auto mb-4" />
                 </div>
-                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-6">Enhanced Performance</h4>
-                <p className="text-lg text-gray-700 leading-relaxed">Improved power, efficiency, and reliability across all operational conditions</p>
+                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-4">Enhanced Performance</h4>
+                <p className="text-base text-gray-700 leading-relaxed">Improved power, efficiency, and reliability across all operational conditions</p>
               </div>
               
               <div className="text-center group">
-                <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
-                  <Shield className="w-20 h-20 text-blue-600 mx-auto mb-6" />
+                <div className="mb-6 transform group-hover:scale-110 transition-transform duration-300">
+                  <Shield className="w-16 h-16 text-blue-600 mx-auto mb-4" />
                 </div>
-                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-6">Equipment Protection</h4>
-                <p className="text-lg text-gray-700 leading-relaxed">Extended engine life and reduced maintenance with superior system protection</p>
+                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-4">Equipment Protection</h4>
+                <p className="text-base text-gray-700 leading-relaxed">Extended engine life and reduced maintenance with superior system protection</p>
               </div>
               
               <div className="text-center group">
-                <div className="mb-8 transform group-hover:scale-110 transition-transform duration-300">
-                  <Cog className="w-20 h-20 text-purple-600 mx-auto mb-6" />
+                <div className="mb-6 transform group-hover:scale-110 transition-transform duration-300">
+                  <Cog className="w-16 h-16 text-purple-600 mx-auto mb-4" />
                 </div>
-                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-6">Cost Savings</h4>
-                <p className="text-lg text-gray-700 leading-relaxed">Lower fuel consumption and maintenance costs for optimal operational efficiency</p>
+                <h4 className="text-xl lg:text-2xl font-bold text-adinos-navy mb-4">Cost Savings</h4>
+                <p className="text-base text-gray-700 leading-relaxed">Lower fuel consumption and maintenance costs for optimal operational efficiency</p>
               </div>
             </div>
           </div>
