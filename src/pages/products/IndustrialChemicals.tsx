@@ -186,7 +186,6 @@ const IndustrialChemicals = () => {
             alt="Industrial & Specialty Chemicals Banner"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-adinos-navy/70 via-blue-900/65 to-purple-900/70"></div>
         </div>
         
         {/* Back to Products Button - Top Left of Banner */}
@@ -209,34 +208,65 @@ const IndustrialChemicals = () => {
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
-              <span className="bg-gradient-to-r from-purple-300 via-pink-300 to-cyan-300 bg-clip-text text-transparent">
-                Advanced Additives for Performance & Reliability
-              </span>
-            </h1>
-            
-            <p className="text-xl text-purple-100 leading-relaxed max-w-4xl mx-auto mb-12">
-              Engineered and supplied high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids. Meeting and exceeding international standards for enhanced efficiency, protection, and sustainability.
-            </p>
+          <div className="max-w-4xl mx-auto text-center px-4">
+            <div className="animate-fade-in">
+              {/* Card Container */}
+              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
+                  <span className="bg-gradient-to-r from-purple-500 via-pink-500 to-cyan-500 bg-clip-text text-transparent">
+                    Industrial Chemicals
+                  </span>
+                </h1>
+                
+                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
+                  Advanced Additives for Performance & Reliability
+                </h2>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-            {/* Feature Highlights */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <TestTube className="w-12 h-12 text-cyan-300 mx-auto mb-3" />
-                <div className="text-lg font-semibold text-white mb-2">R&D Excellence</div>
-                <div className="text-purple-100 text-sm">Cutting-edge research facility</div>
+      {/* Enhanced Description Section */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-gray-100 relative overflow-hidden">
+        {/* Background decorative elements */}
+        <div className="absolute inset-0">
+          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-2xl"></div>
+          <div className="absolute bottom-10 right-10 w-40 h-40 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-2xl"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-gradient-to-r from-green-400/15 to-emerald-400/15 rounded-full blur-xl"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-5xl mx-auto text-center">
+            {/* Decorative top element */}
+            <div className="flex justify-center items-center gap-3 mb-8">
+              <div className="w-12 h-0.5 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full"></div>
+              <div className="w-3 h-3 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full animate-pulse"></div>
+              <div className="w-12 h-0.5 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full"></div>
+            </div>
+            
+            {/* Enhanced text container */}
+            <div className="relative bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-xl border border-gray-200/50 group hover:shadow-2xl transition-all duration-700">
+              {/* Inner decorative elements */}
+              <div className="absolute top-0 left-0 w-20 h-20 bg-gradient-to-br from-purple-100/50 to-pink-100/50 rounded-full -translate-x-10 -translate-y-10 group-hover:scale-125 transition-transform duration-700"></div>
+              <div className="absolute bottom-0 right-0 w-24 h-24 bg-gradient-to-br from-blue-100/50 to-cyan-100/50 rounded-full translate-x-12 translate-y-12 group-hover:scale-110 transition-transform duration-700"></div>
+              
+              <div className="relative z-10">
+                <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-medium mb-6">
+                  Engineered and supplied high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids.
+                </p>
+                
+                <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
+                  Meeting and exceeding international standards for enhanced efficiency, protection, and sustainability. Whether you're blending engine oils, stabilizing fuels, or optimizing process fluids, <span className="text-adinos-navy font-bold">Adinos</span> delivers cutting-edge chemistry you can trust.
+                </p>
               </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <Shield className="w-12 h-12 text-emerald-300 mx-auto mb-3" />
-                <div className="text-lg font-semibold text-white mb-2">Global Standards</div>
-                <div className="text-purple-100 text-sm">ISO certified quality systems</div>
-              </div>
-              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
-                <Zap className="w-12 h-12 text-yellow-300 mx-auto mb-3" />
-                <div className="text-lg font-semibold text-white mb-2">Performance</div>
-                <div className="text-purple-100 text-sm">Enhanced efficiency solutions</div>
-              </div>
+            </div>
+            
+            {/* Decorative bottom element */}
+            <div className="flex justify-center items-center gap-3 mt-8">
+              <div className="w-8 h-0.5 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full"></div>
+              <div className="w-2 h-2 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full"></div>
+              <div className="w-8 h-0.5 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full"></div>
             </div>
           </div>
         </div>
