@@ -221,7 +221,6 @@ const PetroleumProducts = () => {
             <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-adinos-navy mb-6 leading-tight">
               Core Applications
             </h2>
-            <div className="w-20 md:w-32 h-1.5 bg-gradient-to-r from-orange-400 via-red-500 to-yellow-400 mx-auto mb-8 rounded-full shadow-lg"></div>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
               Powering industries with precision-engineered petroleum solutions
             </p>
@@ -307,7 +306,6 @@ const PetroleumProducts = () => {
             <h2 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-adinos-navy mb-6 leading-tight">
               Key Offerings
             </h2>
-            <div className="w-20 md:w-32 h-1.5 bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-500 mx-auto mb-8 rounded-full shadow-lg"></div>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
               Premium petroleum solutions engineered for superior performance
             </p>
