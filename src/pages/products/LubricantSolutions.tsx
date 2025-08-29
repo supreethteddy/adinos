@@ -421,7 +421,7 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-cyan-50 to-blue-50 rounded-3xl p-8 shadow-xl border border-cyan-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Droplets className="w-10 h-10 text-cyan-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">Hydraulic Oils (Torquon)</h4>
+                  <h4 className="text-2xl font-bold text-adinos-navy">💧 Hydraulic Oils (Torquon)</h4>
                 </div>
                 
                 <div className="mb-6">
@@ -434,12 +434,38 @@ const LubricantSolutions = () => {
                 
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Hydraulic systems in construction, mining, and industrial equipment. Designed for high load and high temperature environments.</p>
+                    <p className="font-semibold text-adinos-navy mb-3">Applications:</p>
+                    <div className="space-y-2">
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Hydraulic systems in construction, mining, and industrial equipment.</span>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Designed for high load and high temperature environments.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-3">Key Benefits:</p>
+                    <div className="space-y-2">
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Excellent anti wear protection for pumps and components.</span>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">High oxidation stability to extend service intervals.</span>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-cyan-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Maintains viscosity and performance across temperature ranges.</span>
+                      </div>
+                    </div>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
                     <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
-                    <p className="text-sm text-gray-700">TO 4, 10W</p>
+                    <p className="text-sm text-gray-700">• TO 4, 10W</p>
                   </div>
                 </div>
               </div>
@@ -448,7 +474,7 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8 shadow-xl border border-green-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Settings className="w-10 h-10 text-green-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">UTTO (Trionex)</h4>
+                  <h4 className="text-2xl font-bold text-adinos-navy">🚜 UTTO – Universal Tractor Transmission Oils (Trionex)</h4>
                 </div>
                 
                 <div className="mb-6">
@@ -461,12 +487,32 @@ const LubricantSolutions = () => {
                 
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</p>
+                    <p className="font-semibold text-adinos-navy mb-3">Applications:</p>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-gray-700">Agricultural tractors and off highway equipment with combined transmission, hydraulics, and wet brake systems.</span>
+                    </div>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grade:</p>
-                    <p className="text-sm text-gray-700">GL 4, 10W 30 / 80W</p>
+                    <p className="font-semibold text-adinos-navy mb-3">Key Benefits:</p>
+                    <div className="space-y-2">
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Versatile multi purpose performance.</span>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Reduces brake chatter and noise.</span>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Protects components from wear and rust.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Grades Available:</p>
+                    <p className="text-sm text-gray-700">• GL 4, 10W 30 / 80W</p>
                   </div>
                 </div>
               </div>
@@ -475,7 +521,7 @@ const LubricantSolutions = () => {
               <div className="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8 shadow-xl border border-purple-100">
                 <div className="flex items-center gap-3 mb-6">
                   <Zap className="w-10 h-10 text-purple-600" />
-                  <h4 className="text-2xl font-bold text-adinos-navy">ATF (Tranzion Series)</h4>
+                  <h4 className="text-2xl font-bold text-adinos-navy">🔄 Automatic Transmission Fluids (Tranzion Series)</h4>
                 </div>
                 
                 <div className="mb-6">
@@ -488,12 +534,31 @@ const LubricantSolutions = () => {
                 
                 <div className="space-y-4">
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Applications:</p>
-                    <p className="text-sm text-gray-700">Automatic transmissions in commercial vehicles, passenger cars, and equipment.</p>
+                    <p className="font-semibold text-adinos-navy mb-3">Applications:</p>
+                    <div className="flex items-start gap-2">
+                      <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                      <span className="text-sm text-gray-700">Automatic transmissions in commercial vehicles, passenger cars, and equipment.</span>
+                    </div>
                   </div>
                   <div className="bg-white/80 rounded-xl p-4">
-                    <p className="font-semibold text-adinos-navy mb-2">Grades:</p>
-                    <p className="text-sm text-gray-700">DEX III – Tranzion DX III<br />DEX IV – Tranzion DX IV</p>
+                    <p className="font-semibold text-adinos-navy mb-3">Key Benefits:</p>
+                    <div className="space-y-2">
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Smooth shifting with excellent oxidation resistance.</span>
+                      </div>
+                      <div className="flex items-start gap-2">
+                        <CheckCircle className="w-4 h-4 text-purple-600 flex-shrink-0 mt-0.5" />
+                        <span className="text-sm text-gray-700">Protects seals and components for longer service life.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="bg-white/80 rounded-xl p-4">
+                    <p className="font-semibold text-adinos-navy mb-2">Grades Available:</p>
+                    <div className="space-y-1">
+                      <p className="text-sm text-gray-700">• DEX III – Tranzion DX III</p>
+                      <p className="text-sm text-gray-700">• DEX IV – Tranzion DX IV</p>
+                    </div>
                   </div>
                 </div>
               </div>
