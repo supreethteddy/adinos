@@ -210,43 +210,39 @@ const PetroleumProducts = () => {
               </div>
               
               {/* Right Column - Application Cards */}
-              <div className="space-y-6">
+              <div className="space-y-4">
                 {applications.map((app, index) => {
-                const Icon = app.icon;
-                
-                return (
-                  <div 
-                    key={index}
-                    className="group relative bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-700 transform hover:-translate-y-6 border border-gray-100 overflow-hidden h-full flex flex-col"
-                    style={{ animationDelay: `${index * 200}ms` }}
-                  >
-                    {/* Enhanced Background Effects */}
-                    <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-20 rounded-3xl transition-all duration-700`}></div>
-                    <div className="absolute inset-0 bg-gradient-to-t from-white/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
-                    
-                    {/* Number Badge */}
-                    <div className="absolute top-6 right-6 w-8 h-8 bg-gradient-to-r from-gray-200 to-gray-300 rounded-full flex items-center justify-center group-hover:scale-125 transition-transform duration-300">
-                      <span className="text-sm font-bold text-gray-600">{index + 1}</span>
+                  const Icon = app.icon;
+                  
+                  return (
+                    <div 
+                      key={index}
+                      className="group relative bg-white rounded-2xl p-5 shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100 overflow-hidden flex items-center gap-4"
+                      style={{ animationDelay: `${index * 200}ms` }}
+                    >
+                      {/* Enhanced Background Effects */}
+                      <div className={`absolute inset-0 bg-gradient-to-br ${app.gradient} opacity-0 group-hover:opacity-15 rounded-2xl transition-all duration-500`}></div>
+                      
+                      {/* Icon */}
+                      <div className={`w-12 h-12 bg-gradient-to-br ${app.gradient} rounded-xl flex items-center justify-center group-hover:scale-110 transition-all duration-300 shadow-md flex-shrink-0`}>
+                        <Icon className="w-6 h-6 text-white" />
+                      </div>
+                      
+                      {/* Content */}
+                      <div className="flex-1">
+                        <h3 className="text-lg font-bold text-adinos-navy mb-1 group-hover:text-opacity-90 transition-all duration-300">
+                          {app.title}
+                        </h3>
+                        <p className="text-sm text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
+                          {app.description}
+                        </p>
+                      </div>
+                      
+                      {/* Number Badge */}
+                      <div className="w-6 h-6 bg-gradient-to-r from-gray-200 to-gray-300 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 flex-shrink-0">
+                        <span className="text-xs font-bold text-gray-600">{index + 1}</span>
+                      </div>
                     </div>
-                    
-                    {/* Large Floating Icon */}
-                    <div className={`w-20 h-20 bg-gradient-to-br ${app.gradient} rounded-3xl flex items-center justify-center mb-8 group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-xl group-hover:shadow-2xl mx-auto`}>
-                      <Icon className="w-10 h-10 text-white" />
-                    </div>
-                    
-                    {/* Enhanced Content */}
-                    <div className="text-center flex-1">
-                      <h3 className="text-xl font-bold text-adinos-navy mb-4 group-hover:text-opacity-90 transition-all duration-300">
-                        {app.title}
-                      </h3>
-                      <p className="text-gray-600 leading-relaxed group-hover:text-gray-700 transition-colors duration-300 font-medium">
-                        {app.description}
-                      </p>
-                    </div>
-                    
-                    {/* Bottom Accent */}
-                    <div className={`absolute bottom-0 left-0 w-full h-3 bg-gradient-to-r ${app.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-b-3xl`}></div>
-                  </div>
                 );
                 })}
               </div>
