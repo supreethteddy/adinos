@@ -185,6 +185,15 @@ const LubricantSolutions = () => {
                 </div>
                 
                 <div className="p-8">
+                  {/* Featured Image */}
+                  <div className="mb-8">
+                    <img 
+                      src="/lovable-uploads/296f6e02-75c0-41cd-a502-fa2e1718035c.png"
+                      alt="Constant protection for heavy-duty engines with ADINOS lubricants"
+                      className="w-full h-64 md:h-80 object-cover rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+                  
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {/* Applications & Benefits */}
                     <div className="space-y-6">
