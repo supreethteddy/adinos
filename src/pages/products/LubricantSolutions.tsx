@@ -867,8 +867,8 @@ const LubricantSolutions = () => {
               <div className="lg:col-span-1">
                 <div className="relative group">
                   <img 
-                    src="/lovable-uploads/6cc9a5df-9184-4073-ac75-2157afffcf51.png"
-                    alt="Comparison between used oil and RRBO"
+                    src="/lovable-uploads/e1d80100-3f17-45ac-bef6-73b27ff2ccbd.png"
+                    alt="Re-refining process - from industrial processing to refined base oil"
                     className="w-full h-auto object-contain rounded-xl shadow-lg group-hover:shadow-xl transition-shadow duration-300"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/5 to-transparent rounded-xl"></div>
