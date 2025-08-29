@@ -208,39 +208,34 @@ const IndustrialChemicals = () => {
           <div className="absolute top-1/2 left-1/3 w-20 h-20 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
         </div>
         
-        {/* Content */}
-        <div className="relative h-full flex items-center z-10">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl">
-              <div className="mb-8">
-                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
-                    <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
-                    <span className="text-xs font-semibold text-white">Industrial Chemicals</span>
-                  </div>
-                  
-                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
-                    Advanced Additives
-                  </h1>
-                  
-                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    Performance & Reliability
-                  </h2>
-                  
-                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    Advanced additives for performance and reliability, engineered to meet stringent global standards.
-                  </p>
-                  
-                  <Button 
-                    size="lg"
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
-                    onClick={() => navigate('/contact')}
-                  >
-                    Learn More
-                    <ArrowLeft className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4 rotate-180" />
-                  </Button>
-                </div>
+        <div className="relative h-screen flex items-center justify-center z-10">
+          <div className="max-w-6xl mx-auto text-center text-white px-4">
+            <h1 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">
+              <span className="bg-gradient-to-r from-purple-300 via-pink-300 to-cyan-300 bg-clip-text text-transparent">
+                Advanced Additives for Performance & Reliability
+              </span>
+            </h1>
+            
+            <p className="text-xl text-purple-100 leading-relaxed max-w-4xl mx-auto mb-12">
+              Engineered and supplied high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids. Meeting and exceeding international standards for enhanced efficiency, protection, and sustainability.
+            </p>
+
+            {/* Feature Highlights */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <TestTube className="w-12 h-12 text-cyan-300 mx-auto mb-3" />
+                <div className="text-lg font-semibold text-white mb-2">R&D Excellence</div>
+                <div className="text-purple-100 text-sm">Cutting-edge research facility</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Shield className="w-12 h-12 text-emerald-300 mx-auto mb-3" />
+                <div className="text-lg font-semibold text-white mb-2">Global Standards</div>
+                <div className="text-purple-100 text-sm">ISO certified quality systems</div>
+              </div>
+              <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                <Zap className="w-12 h-12 text-yellow-300 mx-auto mb-3" />
+                <div className="text-lg font-semibold text-white mb-2">Performance</div>
+                <div className="text-purple-100 text-sm">Enhanced efficiency solutions</div>
               </div>
             </div>
           </div>
