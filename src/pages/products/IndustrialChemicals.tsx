@@ -207,7 +207,7 @@ const IndustrialChemicals = () => {
           <div className="absolute top-1/2 left-1/3 w-20 h-20 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
         </div>
         
-        <div className="relative h-screen flex items-end justify-center z-10 pb-24">
+        <div className="relative h-screen flex items-center justify-center z-10">
           <div className="max-w-4xl mx-auto text-center px-4">
             <div className="animate-fade-in">
               {/* Card Container */}
