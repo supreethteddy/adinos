@@ -658,62 +658,146 @@ const FuelSolutions = () => {
       <section 
         id="useCases"
         data-animate
-        className={`py-24 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-24 bg-white relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.useCases ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-8">
-                <Factory className="inline-block w-16 h-16 mr-4 text-blue-600" />
+          <div className="max-w-6xl mx-auto">
+            {/* Header */}
+            <div className="text-center mb-20">
+              <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-adinos-navy mb-6">
                 Use Cases by Industry
               </h2>
+              <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto mb-8"></div>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Transforming operations across diverse sectors with sustainable fuel solutions
+              </p>
             </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {[
-                {
-                  icon: Truck,
-                  title: 'Logistics & Transport',
-                  description: 'Cleaner fleets, better ESG scores',
-                  color: 'from-blue-500 to-cyan-500'
-                },
-                {
-                  icon: Zap,
-                  title: 'Power & Utilities',
-                  description: 'Reliable energy for remote or off-grid sites',
-                  color: 'from-yellow-500 to-orange-500'
-                },
-                {
-                  icon: Factory,
-                  title: 'Mining & Construction',
-                  description: 'Lower emissions, reduced maintenance',
-                  color: 'from-gray-500 to-slate-600'
-                },
-                {
-                  icon: Globe,
-                  title: 'Marine & Backup Power',
-                  description: 'Consistent cold flow & storage stability',
-                  color: 'from-blue-600 to-indigo-600'
-                }
-              ].map((useCase, index) => (
-                <div key={index} className="group relative">
-                  <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-30 group-hover:opacity-100 transition duration-300"></div>
-                  <div className="relative bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/50 hover:shadow-2xl transition-all duration-300">
-                    <div className="flex items-center gap-4 mb-6">
-                      <div className={`w-16 h-16 rounded-xl bg-gradient-to-r ${useCase.color} flex items-center justify-center`}>
-                        <useCase.icon className="w-8 h-8 text-white" />
+
+            {/* Industries Grid */}
+            <div className="space-y-16">
+              {/* Transportation & Logistics */}
+              <div className="group">
+                <div className="border-l-4 border-blue-600 pl-8 py-6 hover:pl-12 transition-all duration-300">
+                  <div className="flex flex-col lg:flex-row lg:items-center gap-8">
+                    <div className="flex items-center gap-6">
+                      <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Truck className="w-8 h-8 text-blue-600" />
                       </div>
                       <div>
-                        <CheckCircle className="w-6 h-6 text-adinos-green mb-2" />
-                        <h4 className="font-bold text-adinos-navy text-xl">{useCase.title}</h4>
+                        <h3 className="text-2xl font-bold text-adinos-navy mb-2">Logistics & Transport</h3>
+                        <p className="text-blue-600 font-semibold text-sm uppercase tracking-wider">Fleet Operations</p>
                       </div>
                     </div>
-                    <p className="text-gray-700 leading-relaxed">{useCase.description}</p>
+                    <div className="flex-1 lg:text-right">
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        Cleaner fleets, better ESG scores, and reduced operational costs through sustainable fuel adoption.
+                      </p>
+                      <div className="flex flex-wrap gap-3 lg:justify-end">
+                        <span className="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Commercial Vehicles</span>
+                        <span className="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Long-haul Transportation</span>
+                        <span className="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">Last-mile Delivery</span>
+                      </div>
+                    </div>
                   </div>
                 </div>
-              ))}
+              </div>
+
+              {/* Power & Utilities */}
+              <div className="group">
+                <div className="border-l-4 border-orange-600 pl-8 py-6 hover:pl-12 transition-all duration-300">
+                  <div className="flex flex-col lg:flex-row lg:items-center gap-8">
+                    <div className="flex items-center gap-6">
+                      <div className="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Zap className="w-8 h-8 text-orange-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-2xl font-bold text-adinos-navy mb-2">Power & Utilities</h3>
+                        <p className="text-orange-600 font-semibold text-sm uppercase tracking-wider">Energy Generation</p>
+                      </div>
+                    </div>
+                    <div className="flex-1 lg:text-right">
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        Reliable energy for remote or off-grid sites with consistent performance and reduced emissions.
+                      </p>
+                      <div className="flex flex-wrap gap-3 lg:justify-end">
+                        <span className="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Generator Sets</span>
+                        <span className="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Backup Power</span>
+                        <span className="bg-orange-50 text-orange-700 px-3 py-1 rounded-full text-sm font-medium">Remote Operations</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Mining & Construction */}
+              <div className="group">
+                <div className="border-l-4 border-gray-600 pl-8 py-6 hover:pl-12 transition-all duration-300">
+                  <div className="flex flex-col lg:flex-row lg:items-center gap-8">
+                    <div className="flex items-center gap-6">
+                      <div className="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Factory className="w-8 h-8 text-gray-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-2xl font-bold text-adinos-navy mb-2">Mining & Construction</h3>
+                        <p className="text-gray-600 font-semibold text-sm uppercase tracking-wider">Heavy Industry</p>
+                      </div>
+                    </div>
+                    <div className="flex-1 lg:text-right">
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        Lower emissions and reduced maintenance costs for heavy machinery and equipment operations.
+                      </p>
+                      <div className="flex flex-wrap gap-3 lg:justify-end">
+                        <span className="bg-gray-50 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">Heavy Machinery</span>
+                        <span className="bg-gray-50 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">Excavators</span>
+                        <span className="bg-gray-50 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">Industrial Equipment</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Marine & Backup Power */}
+              <div className="group">
+                <div className="border-l-4 border-indigo-600 pl-8 py-6 hover:pl-12 transition-all duration-300">
+                  <div className="flex flex-col lg:flex-row lg:items-center gap-8">
+                    <div className="flex items-center gap-6">
+                      <div className="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Globe className="w-8 h-8 text-indigo-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-2xl font-bold text-adinos-navy mb-2">Marine & Backup Power</h3>
+                        <p className="text-indigo-600 font-semibold text-sm uppercase tracking-wider">Maritime Operations</p>
+                      </div>
+                    </div>
+                    <div className="flex-1 lg:text-right">
+                      <p className="text-gray-700 leading-relaxed mb-4">
+                        Consistent cold flow properties and excellent storage stability for marine and backup applications.
+                      </p>
+                      <div className="flex flex-wrap gap-3 lg:justify-end">
+                        <span className="bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">Marine Vessels</span>
+                        <span className="bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">Emergency Systems</span>
+                        <span className="bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">Offshore Operations</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom CTA */}
+            <div className="mt-20 text-center bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl p-12">
+              <h3 className="text-2xl font-bold text-adinos-navy mb-4">
+                Industry-Specific Solutions
+              </h3>
+              <p className="text-gray-600 max-w-2xl mx-auto mb-6">
+                Each application requires tailored fuel specifications. Our experts work with you to optimize performance for your specific operational requirements.
+              </p>
+              <div className="inline-flex items-center gap-2 text-blue-600 font-semibold">
+                <CheckCircle className="w-5 h-5" />
+                <span>Custom formulations available for specialized applications</span>
+              </div>
             </div>
           </div>
         </div>
