@@ -103,39 +103,53 @@ const FuelAdditives = () => {
         </div>
       </section>
 
-      {/* Fuel Additives Introduction */}
+      {/* Enhanced Description Section */}
       <section 
         id="intro"
         data-animate
-        className={`py-16 bg-gradient-to-br from-blue-50 via-purple-50 to-cyan-50 relative overflow-hidden transition-all duration-1000 transform ${
+        className={`py-20 bg-gradient-to-br from-blue-50 via-white to-purple-50 relative overflow-hidden transition-all duration-1000 transform ${
           isVisible.intro ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
         }`}
       >
+        {/* Background decorative elements */}
+        <div className="absolute inset-0">
+          <div className="absolute top-10 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-2xl"></div>
+          <div className="absolute bottom-10 right-10 w-40 h-40 bg-gradient-to-r from-purple-400/20 to-cyan-400/20 rounded-full blur-2xl"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-gradient-to-r from-cyan-400/15 to-blue-400/15 rounded-full blur-xl"></div>
+        </div>
+        
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-6xl mx-auto">
-            {/* Header */}
-            <div className="text-center mb-16">
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">
-                <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                  Fuel Additives
-                </span>
-              </h2>
-              <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-8"></div>
+          <div className="max-w-5xl mx-auto text-center">
+            {/* Decorative top element */}
+            <div className="flex justify-center items-center gap-3 mb-8">
+              <div className="w-12 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full"></div>
+              <div className="w-3 h-3 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full animate-pulse"></div>
+              <div className="w-12 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full"></div>
             </div>
-
-            {/* Main Content Card */}
-            <Card className="border-0 shadow-xl bg-white/90 backdrop-blur-sm">
-              <CardContent className="p-8 md:p-12">
-                <div className="text-center space-y-6">
-                  <p className="text-xl text-gray-700 leading-relaxed">
-                    At Adinos, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency. Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion.
-                  </p>
-                  <p className="text-lg text-gray-600 leading-relaxed">
-                    From cetane and octane boosters to cold flow improvers and system protection additives, our products ensure your fuel performs at its peak under all conditions.
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
+            
+            {/* Enhanced text container */}
+            <div className="relative bg-white/80 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-xl border border-gray-200/50 group hover:shadow-2xl transition-all duration-700">
+              {/* Inner decorative elements */}
+              <div className="absolute top-0 left-0 w-20 h-20 bg-gradient-to-br from-blue-100/50 to-purple-100/50 rounded-full -translate-x-10 -translate-y-10 group-hover:scale-125 transition-transform duration-700"></div>
+              <div className="absolute bottom-0 right-0 w-24 h-24 bg-gradient-to-br from-purple-100/50 to-cyan-100/50 rounded-full translate-x-12 translate-y-12 group-hover:scale-110 transition-transform duration-700"></div>
+              
+              <div className="relative z-10">
+                <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-medium mb-6">
+                  At <span className="text-adinos-navy font-bold">Adinos</span>, our fuel additives are precision-engineered solutions that enhance fuel performance, protect engines, and optimize operational efficiency.
+                </p>
+                
+                <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
+                  Our comprehensive range of additives addresses every aspect of fuel quality from storage to combustion, ensuring your fuel performs at its peak under all conditions.
+                </p>
+              </div>
+            </div>
+            
+            {/* Decorative bottom element */}
+            <div className="flex justify-center items-center gap-3 mt-8">
+              <div className="w-8 h-0.5 bg-gradient-to-r from-purple-400 to-cyan-500 rounded-full"></div>
+              <div className="w-2 h-2 bg-gradient-to-r from-purple-400 to-cyan-500 rounded-full"></div>
+              <div className="w-8 h-0.5 bg-gradient-to-r from-purple-400 to-cyan-500 rounded-full"></div>
+            </div>
           </div>
         </div>
       </section>
