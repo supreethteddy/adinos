@@ -88,13 +88,13 @@ const FuelAdditives = () => {
             <div className="animate-fade-in">
               {/* Card Container */}
               <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
-                <h1 className="text-2xl md:text-4xl lg:text-5xl font-bold mb-6 md:mb-8 leading-tight">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
                   <span className="bg-gradient-to-r from-blue-500 via-purple-500 to-cyan-500 bg-clip-text text-transparent">
                     Fuel Additives
                   </span>
                 </h1>
                 
-                <h2 className="text-lg md:text-2xl lg:text-3xl font-semibold text-adinos-navy">
+                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
                   Performance Enhancement Solutions
                 </h2>
               </div>
