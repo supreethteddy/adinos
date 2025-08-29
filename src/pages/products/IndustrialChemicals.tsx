@@ -634,26 +634,43 @@ const IndustrialChemicals = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+            <h2 className="text-4xl lg:text-5xl font-bold text-white mb-8">
+              Why Choose Adinos Specialty Additives
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
-            {reasons.map((reason, index) => (
-              <div key={index} className="group bg-white/10 backdrop-blur-sm rounded-3xl p-10 border border-white/20 hover:bg-white/20 hover:border-white/40 transition-all duration-500 text-center hover:-translate-y-2 relative overflow-hidden">
-                {/* Enhanced Glow Effect */}
-                <div className="absolute inset-0 bg-gradient-to-r from-yellow-400/0 via-orange-400/0 to-purple-400/0 group-hover:from-yellow-400/15 group-hover:via-orange-400/15 group-hover:to-purple-400/15 transition-all duration-500 rounded-3xl"></div>
-                
-                <div className="relative z-10">
-                  <div className="text-7xl mb-8 group-hover:scale-110 transition-transform duration-300">{reason.icon}</div>
-                  <h4 className="text-2xl font-bold text-white mb-6 group-hover:text-yellow-200 transition-colors duration-300">{reason.title}</h4>
-                  <p className="text-gray-300 leading-relaxed text-lg group-hover:text-gray-200 transition-colors duration-300">{reason.description}</p>
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-12 border border-white/20 shadow-2xl">
+              <div className="space-y-8">
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <p className="text-xl text-white leading-relaxed">
+                    <span className="font-semibold text-yellow-300">Proven formulations</span> aligned with API, ASTM, and ISO standards
+                  </p>
                 </div>
                 
-                {/* Enhanced Corner Accent */}
-                <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-yellow-400/30 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <p className="text-xl text-white leading-relaxed">
+                    <span className="font-semibold text-yellow-300">Technical expertise</span> for custom blending and solution design
+                  </p>
+                </div>
+                
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <p className="text-xl text-white leading-relaxed">
+                    <span className="font-semibold text-yellow-300">Multi-sector applicability</span> across automotive, industrial, energy, and manufacturing
+                  </p>
+                </div>
+                
+                <div className="flex items-start gap-6">
+                  <div className="w-3 h-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full mt-2 flex-shrink-0"></div>
+                  <p className="text-xl text-white leading-relaxed">
+                    <span className="font-semibold text-yellow-300">Sustainably developed</span> to support performance, protection, and operational longevity
+                  </p>
+                </div>
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </section>
