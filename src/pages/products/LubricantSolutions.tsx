@@ -90,16 +90,21 @@ const LubricantSolutions = () => {
         </div>
         
         <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-6xl mx-auto text-center text-white px-4">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-8xl font-bold mb-12 leading-tight">
-              <span className="bg-gradient-to-r from-orange-400 via-amber-400 to-yellow-400 bg-clip-text text-transparent animate-fade-in">
-                Lubricant Solutions
-              </span>
-              <br />
-              <span className="text-white/90 text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl">
-                Maximum Protection & Performance
-              </span>
-            </h1>
+          <div className="max-w-4xl mx-auto text-center px-4">
+            <div className="animate-fade-in">
+              {/* Card Container */}
+              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
+                  <span className="bg-gradient-to-r from-orange-400 via-amber-400 to-yellow-400 bg-clip-text text-transparent">
+                    Lubricant Solutions
+                  </span>
+                </h1>
+                
+                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
+                  Maximum Protection & Performance
+                </h2>
+              </div>
+            </div>
           </div>
         </div>
       </section>
