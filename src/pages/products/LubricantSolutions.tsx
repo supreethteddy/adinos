@@ -637,6 +637,15 @@ const LubricantSolutions = () => {
               {/* Machinex ZM */}
               <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-3xl p-8 shadow-xl border border-emerald-100">
                 <h3 className="text-3xl font-bold text-adinos-navy mb-6">Machinex ZM – Semi Synthetic Coolant</h3>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/a1349930-f0b6-49b2-9fbd-235c262e68fc.png"
+                    alt="CNC machining operation with semi-synthetic coolant"
+                    className="w-full h-48 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-6">
                   <div>
                     <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
@@ -666,6 +675,15 @@ const LubricantSolutions = () => {
               {/* Cutnex SS */}
               <div className="bg-gradient-to-br from-amber-50 to-orange-50 rounded-3xl p-8 shadow-xl border border-amber-100">
                 <h3 className="text-3xl font-bold text-adinos-navy mb-6">Cutnex SS – Straight Cutting Oil</h3>
+                
+                <div className="mb-6">
+                  <img 
+                    src="/lovable-uploads/1a031b7e-02d4-456f-a643-f04f7eabc5d1.png"
+                    alt="Precision gear cutting with straight cutting oil"
+                    className="w-full h-48 object-cover rounded-xl"
+                  />
+                </div>
+                
                 <div className="space-y-6">
                   <div>
                     <h4 className="text-xl font-bold text-adinos-navy mb-3">Applications:</h4>
