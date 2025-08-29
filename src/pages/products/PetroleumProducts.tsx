@@ -158,6 +158,17 @@ const PetroleumProducts = () => {
         </div>
       </section>
 
+      {/* Description Section */}
+      <section className="py-16 bg-gradient-to-br from-slate-50 via-white to-gray-100">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <p className="text-lg md:text-xl text-gray-700 leading-relaxed font-medium">
+              At Adinos, we provide carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals. With rigorous quality control and global supply chain expertise, our petroleum products deliver the reliability and consistency required to drive your operations forward sustainably.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Core Applications Section */}
       <section 
         id="applications"
