@@ -587,7 +587,6 @@ const IndustrialChemicals = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-              <span className="bg-gradient-to-r from-yellow-300 to-orange-300 bg-clip-text text-transparent">✅ Why Choose Adinos Specialty Additives</span>
             </h2>
           </div>
 
