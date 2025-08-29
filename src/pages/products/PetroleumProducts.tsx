@@ -307,44 +307,49 @@ const PetroleumProducts = () => {
                 </div>
               </div>
               
-              {/* Right Column - Stacked Product Cards */}
-              <div className="order-1 lg:order-2 space-y-6">
+              {/* Right Column - Compact Product Cards */}
+              <div className="order-1 lg:order-2 space-y-4">
                 {products.map((product, index) => (
                   <div 
                     key={index}
-                    className="group relative bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-3 border border-gray-100 overflow-hidden"
+                    className="group relative bg-white rounded-2xl p-4 shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100 overflow-hidden"
                     style={{ animationDelay: `${index * 100}ms` }}
                   >
-                    {/* Simplified Background Effects */}
-                    <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-10 translate-x-10 group-hover:scale-125 transition-all duration-500"></div>
+                    {/* Background Effects */}
+                    <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-blue-100/50 to-indigo-100/50 rounded-full -translate-y-8 translate-x-8 group-hover:scale-125 transition-all duration-500"></div>
                     
-                    {/* Category Badge */}
-                    <div className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-blue-500 to-indigo-500 text-white mb-4 shadow-md">
-                      {product.category}
-                    </div>
-                    
-                    {/* Product Info in Row Layout */}
-                    <div className="flex items-start justify-between gap-4">
-                      <div className="flex-1">
-                        <h3 className="text-lg font-bold text-adinos-navy mb-2 group-hover:text-blue-600 transition-colors duration-300">
-                          {product.name}
-                        </h3>
-                        
-                        <div className="flex items-center gap-2 mb-3">
-                          <div className="w-2 h-2 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
-                          <span className="text-xs font-semibold text-gray-700 uppercase">
-                            {product.type}
-                          </span>
+                    {/* Horizontal Layout */}
+                    <div className="flex items-center gap-4">
+                      {/* Category Badge & Number */}
+                      <div className="flex-shrink-0 flex flex-col items-center gap-2">
+                        <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                          <span className="text-xs font-bold text-white">{index + 1}</span>
                         </div>
-                        
-                        <p className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-700 transition-colors duration-300">
-                          {product.benefits}
-                        </p>
+                        <div className="px-2 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md">
+                          {product.category}
+                        </div>
                       </div>
                       
-                      {/* Product Number */}
-                      <div className="flex-shrink-0 w-10 h-10 bg-gradient-to-r from-gray-100 to-gray-200 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                        <span className="text-sm font-bold text-gray-600">{index + 1}</span>
+                      {/* Product Content */}
+                      <div className="flex-1">
+                        <div className="flex items-start justify-between gap-3">
+                          <div>
+                            <h3 className="text-base font-bold text-adinos-navy mb-1 group-hover:text-blue-600 transition-colors duration-300">
+                              {product.name}
+                            </h3>
+                            
+                            <div className="flex items-center gap-2 mb-2">
+                              <div className="w-1.5 h-1.5 bg-gradient-to-r from-orange-400 to-red-500 rounded-full"></div>
+                              <span className="text-xs font-semibold text-gray-700 uppercase">
+                                {product.type}
+                              </span>
+                            </div>
+                            
+                            <p className="text-gray-600 text-sm leading-relaxed group-hover:text-gray-700 transition-colors duration-300 line-clamp-2">
+                              {product.benefits}
+                            </p>
+                          </div>
+                        </div>
                       </div>
                     </div>
                     
