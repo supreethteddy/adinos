@@ -95,7 +95,7 @@ const LubricantSolutions = () => {
               {/* Card Container */}
               <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
                 <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
-                  Maximum Protection & Performance
+                  Lubricant Solutions
                 </h2>
               </div>
             </div>
