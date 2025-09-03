@@ -123,7 +123,12 @@ const Products = () => {
                   <Button 
                     size={isMobile ? "default" : "lg"}
                     className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
-                    onClick={() => navigate('/products')}
+                    onClick={() => {
+                      const solutionsSection = document.getElementById('solutions');
+                      if (solutionsSection) {
+                        solutionsSection.scrollIntoView({ behavior: 'smooth' });
+                      }
+                    }}
                   >
                     Discover Our Solutions
                     <ArrowRight className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4" />

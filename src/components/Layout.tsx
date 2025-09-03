@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Menu, X, ChevronDown } from 'lucide-react';
+import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Menu, X, ChevronDown, MessageCircle } from 'lucide-react';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -343,8 +343,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-5 h-5 mr-3 text-blue-400" />
-                  <a href="tel:+919820386287" className="text-gray-300 hover:text-white transition-colors">
-                    +91 98203 86287
+                  <a href="tel:+919321015655" className="text-gray-300 hover:text-white transition-colors">
+                    +91 9321015655
+                  </a>
+                </div>
+                <div className="flex items-center">
+                  <MessageCircle className="w-5 h-5 mr-3 text-green-400" />
+                  <a href="https://wa.me/919321015655" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition-colors">
+                    WhatsApp
                   </a>
                 </div>
                 <div className="flex items-center">
