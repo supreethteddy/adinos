@@ -220,7 +220,6 @@ const LubricantSolutions = () => {
                             <div className="flex justify-between items-center">
                               <div>
                                 <span className="font-bold text-adinos-navy">Engenova CKX</span>
-                                <span className="text-orange-600 ml-2">/ Powerdrive</span>
                               </div>
                               <div className="text-right">
                                 <div className="text-sm text-gray-600">CK 4</div>
