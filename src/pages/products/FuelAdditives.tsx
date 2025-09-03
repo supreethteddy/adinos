@@ -312,8 +312,8 @@ const FuelAdditives = () => {
                 </div>
               </div>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
+              {/* First row - 3 items */}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
                 {/* CorroShield */}
                 <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
                   <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
@@ -346,9 +346,12 @@ const FuelAdditives = () => {
                     Restores electrical conductivity in ultra-low sulfur fuels to prevent static discharge during fuel transfer and storage.
                   </p>
                 </div>
+              </div>
 
+              {/* Second row - 2 items centered */}
+              <div className="flex flex-wrap justify-center gap-6">
                 {/* Bioguard */}
-                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200 w-full md:w-80 lg:w-96">
                   <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
                     <CheckCircle className="w-5 h-5 text-emerald-600" />
                     Bioguard – Fuel Microbicide
@@ -359,7 +362,7 @@ const FuelAdditives = () => {
                 </div>
 
                 {/* CleanFuel */}
-                <div className="bg-white/80 rounded-2xl p-6 border border-green-200">
+                <div className="bg-white/80 rounded-2xl p-6 border border-green-200 w-full md:w-80 lg:w-96">
                   <h4 className="text-xl font-bold text-adinos-navy mb-3 flex items-center gap-3">
                     <CheckCircle className="w-5 h-5 text-emerald-600" />
                     CleanFuel – Deposit Control Additive
