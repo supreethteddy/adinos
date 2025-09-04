@@ -50,17 +50,6 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
     setIsMobileMenuOpen(false);
   };
 
-  // Open WhatsApp using deep links on mobile and web URL on desktop
-  const openWhatsApp = (e?: React.MouseEvent) => {
-    e?.preventDefault();
-    const phone = '919321015655';
-    const text = encodeURIComponent('Hello Adinos Newgen LLP');
-    const isMobile = /Android|iPhone|iPad|iPod|IEMobile|Opera Mini/i.test(navigator.userAgent);
-    const url = isMobile
-      ? `whatsapp://send?phone=${phone}&text=${text}`
-      : `https://web.whatsapp.com/send?phone=${phone}&text=${text}`;
-    window.open(url, '_blank', 'noopener,noreferrer');
-  };
   return (
     <div className="min-h-screen flex flex-col">
       {/* Header */}
@@ -267,16 +256,15 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
 
       {/* Floating WhatsApp Button */}
       <div className="fixed bottom-6 right-6 z-50">
-        <button
-          onClick={openWhatsApp}
+        <a
+          href="https://wa.me/919321015655"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 animate-pulse"
           aria-label="Contact us on WhatsApp"
-          className="relative"
         >
-          <span className="absolute -inset-1 rounded-full bg-green-500/50 animate-ping" />
-          <span className="relative bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-transform duration-300 hover:scale-110">
-            <MessageCircle className="w-6 h-6" />
-          </span>
-        </button>
+          <MessageCircle className="w-6 h-6" />
+        </a>
       </div>
 
       {/* Footer */}
@@ -375,13 +363,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 </div>
                 <div className="flex items-center">
                   <MessageCircle className="w-5 h-5 mr-3 text-green-400" />
-                  <a
-                    href="https://web.whatsapp.com/send?phone=919321015655"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={openWhatsApp}
-                    className="text-gray-300 hover:text-white transition-colors"
-                  >
+                  <a href="https://wa.me/919321015655" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition-colors">
                     WhatsApp
                   </a>
                 </div>
