@@ -254,6 +254,19 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {children}
       </main>
 
+      {/* Floating WhatsApp Button */}
+      <div className="fixed bottom-6 right-6 z-50">
+        <a
+          href="https://wa.me/919321015655"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 animate-pulse"
+          aria-label="Contact us on WhatsApp"
+        >
+          <MessageCircle className="w-6 h-6" />
+        </a>
+      </div>
+
       {/* Footer */}
       <footer className="bg-blue-900 text-white">
         <div className="container mx-auto px-4 py-12">
@@ -337,9 +350,10 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <div className="space-y-4">
                 <div className="flex items-start">
                   <MapPin className="w-5 h-5 mr-3 mt-0.5 text-blue-400 flex-shrink-0" />
-                  <span className="text-gray-300">
+                  <div className="text-gray-300">
+                    <div className="font-medium text-white mb-1">Biofuel Refinery</div>
                     E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
-                  </span>
+                  </div>
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-5 h-5 mr-3 text-blue-400" />
