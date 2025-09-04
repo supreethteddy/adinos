@@ -101,12 +101,25 @@ export default {
 						opacity: "1",
 						transform: "translateY(0)"
 					}
+				},
+				'whatsapp-blink': {
+					"0%, 100%": {
+						opacity: "1",
+						transform: "scale(1)",
+						boxShadow: "0 4px 20px rgba(34, 197, 94, 0.4)"
+					},
+					"50%": {
+						opacity: "0.7",
+						transform: "scale(1.1)",
+						boxShadow: "0 8px 30px rgba(34, 197, 94, 0.8)"
+					}
 				}
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
 				'accordion-up': 'accordion-up 0.2s ease-out',
-				'fade-in': 'fade-in 0.3s ease-out'
+				'fade-in': 'fade-in 0.3s ease-out',
+				'whatsapp-blink': 'whatsapp-blink 2s ease-in-out infinite'
 			}
 		}
 	},
