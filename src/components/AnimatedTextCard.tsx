@@ -34,26 +34,42 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
   useEffect(() => {
     console.log('Setting up animated text card with delay:', delay);
     
+    const timeouts: number[] = [];
+
     const animationCycle = () => {
       console.log('Starting text card animation cycle');
       
       // Initial delay: let background load first
-      setTimeout(() => {
+      timeouts.push(window.setTimeout(() => {
         console.log('Text card entering from right');
         setTextState('entering');
         
         // Enter phase: slide in from right (0.6s)  
-        setTimeout(() => {
+        timeouts.push(window.setTimeout(() => {
           console.log('Text card now visible');
           setTextState('visible');
-        }, 600);
+        }, 600));
         
-        // Stay visible indefinitely for static pages
+        // Visible phase: stay visible in center (3s total from enter start)
+        timeouts.push(window.setTimeout(() => {
+          console.log('Text card starting exit to left');
+          setTextState('exiting');
+        }, 3600));
         
-      }, delay);
+        // Exit phase: slide out to left (0.6s)
+        timeouts.push(window.setTimeout(() => {
+          console.log('Text card fully hidden');
+          setTextState('hidden');
+        }, 4200));
+        
+      }, delay));
     };
     
     animationCycle();
+
+    return () => {
+      timeouts.forEach((t) => clearTimeout(t));
+    };
   }, [delay]);
 
   const getBackgroundOpacity = () => {
