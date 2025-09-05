@@ -260,7 +260,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           href="https://wa.me/919321015655"
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg shadow-lg transition-all duration-300 hover:scale-110 animate-pulse flex items-center justify-center w-14 h-14"
+          className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg shadow-lg transition-all duration-300 hover:scale-110 animate-slow-pulse flex items-center justify-center w-14 h-14"
           aria-label="Contact us on WhatsApp"
         >
           <svg className="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
