@@ -23,9 +23,13 @@ interface VisibilityState {
 
 // Banner Carousel Component
 const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, slidesToScroll: 1 }, [Autoplay({ delay: 5000 })]);
+  const [emblaRef, emblaApi] = useEmblaCarousel({ 
+    loop: true, 
+    slidesToScroll: 1,
+    duration: 30
+  }, [Autoplay({ delay: 6000, stopOnInteraction: false })]);
   const [currentSlide, setCurrentSlide] = useState(0);
-  const isMobile = useIsMobile(); // Mobile hook for responsive behavior
+  const isMobile = useIsMobile();
   
   const bannerSlides = [
     {
@@ -72,38 +76,40 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-center scale-105 transition-transform duration-[8000ms] ease-out"
               />
-              {/* Chevron-style gradient overlay - dark gradient from bottom-left */}
-              <div className="absolute inset-0 bg-gradient-to-tr from-black/80 via-black/40 to-transparent"></div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+              {/* Chevron-style gradient overlay - optimized for text readability */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-black/20 lg:to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
             </div>
             
-            {/* Text Overlay - Bottom-left positioned like Chevron */}
-            <div className="absolute bottom-0 left-0 right-0 z-10">
-              <div className="container mx-auto px-6 lg:px-12 pb-20 lg:pb-24">
-                {/* Content positioned bottom-left, covering ~15-20% of banner */}
-                <div className="max-w-2xl lg:max-w-3xl animate-fade-in opacity-0 animate-[fade-in_1.5s_ease-out_0.8s_forwards]">
-                  
-                  {/* Main Title - Corporate style like Chevron */}
-                  <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 lg:mb-8 leading-[1.1] text-white">
-                    {slide.title}
-                  </h1>
-                  
-                  {/* Subtitle - Clean, professional */}
-                  <p className="text-lg sm:text-xl lg:text-2xl mb-8 lg:mb-12 text-white/90 font-light leading-relaxed max-w-4xl">
-                    {slide.subtitle}
-                  </p>
-                  
-                  {/* Call-to-Action Button - Chevron-style */}
-                  <Button 
-                    size="lg"
-                    className="bg-white text-black hover:bg-gray-100 px-8 py-4 text-lg font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-none uppercase tracking-wider group"
-                    onClick={slide.ctaAction}
-                  >
-                    {slide.cta}
-                    <ChevronRight className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
-                  </Button>
+            {/* Text Content - Chevron-style positioning */}
+            <div className="absolute inset-0 flex items-end z-10">
+              <div className="container mx-auto px-6 lg:px-12 pb-16 lg:pb-20">
+                <div className="max-w-2xl lg:max-w-4xl">
+                  {/* Animated content container */}
+                  <div className="animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.6s_forwards]">
+                    
+                    {/* Main Title - Chevron corporate style */}
+                    <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold mb-4 lg:mb-6 leading-[0.95] text-white tracking-tight">
+                      {slide.title}
+                    </h1>
+                    
+                    {/* Subtitle - Professional and readable */}
+                    <p className="text-base sm:text-lg lg:text-xl xl:text-2xl mb-6 lg:mb-8 text-white/95 font-normal leading-relaxed max-w-3xl">
+                      {slide.subtitle}
+                    </p>
+                    
+                    {/* CTA Button - Chevron corporate style */}
+                    <Button 
+                      size="lg"
+                      className="bg-white text-primary hover:bg-gray-50 px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl rounded-sm uppercase tracking-wide border-0 group min-w-[200px] lg:min-w-[240px]"
+                      onClick={slide.ctaAction}
+                    >
+                      {slide.cta}
+                      <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                    </Button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -111,14 +117,18 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
         ))}
       </div>
       
-      {/* Carousel indicators - Chevron style */}
-      <div className="absolute bottom-8 right-8 flex gap-2 z-20">
+      {/* Carousel Navigation Indicators - Chevron style */}
+      <div className="absolute bottom-6 lg:bottom-8 right-6 lg:right-8 flex gap-1 lg:gap-2 z-20">
         {bannerSlides.map((_, index) => (
-          <div 
+          <button
             key={index}
-            className={`w-8 h-1 transition-all duration-500 ${
-              currentSlide === index ? 'bg-white' : 'bg-white/40'
+            onClick={() => emblaApi?.scrollTo(index)}
+            className={`h-0.5 lg:h-1 transition-all duration-500 cursor-pointer ${
+              currentSlide === index 
+                ? 'w-8 lg:w-12 bg-white' 
+                : 'w-4 lg:w-6 bg-white/40 hover:bg-white/60'
             }`}
+            aria-label={`Go to slide ${index + 1}`}
           />
         ))}
       </div>
