@@ -95,7 +95,7 @@ const Sustainability = () => {
 
       {/* Hero Section - Animated Banner */}
       <AnimatedHeroBanner
-        backgroundImage="/lovable-uploads/5ed7a4b0-5e21-4ba0-8e1d-9a6db61f9d94.png"
+        backgroundImage="/lovable-uploads/862f1224-f251-4852-877a-16e6297983d8.png"
         backgroundAlt="Sustainability and environmental protection"
         icon={Leaf}
         iconText="Sustainability"
