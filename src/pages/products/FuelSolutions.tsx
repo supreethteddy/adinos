@@ -94,7 +94,7 @@ const FuelSolutions = () => {
           <div className="max-w-4xl mx-auto text-center px-4">
             <div className="animate-fade-in">
               {/* Card Container */}
-              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
+              <div className="bg-black/15 rounded-lg p-8 md:p-12 shadow-2xl border border-white/15 text-center">
                 <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
                   <span className="bg-gradient-to-r from-green-500 via-emerald-500 to-cyan-500 bg-clip-text text-transparent">
                     Fuel Solutions
