@@ -8,6 +8,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
+import AnimatedHeroBanner from '@/components/AnimatedHeroBanner';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 interface VisibilityState {
@@ -85,58 +86,20 @@ const Contact = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section - Full Width Banner like other pages */}
-      <section className="relative h-[95vh]">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img
-            src="/lovable-uploads/b8e8a41a-5832-4699-89a9-2453803b15c8.png"
-            alt="Contact Us - Professional digital communication with global connectivity"
-            className="w-full h-full object-cover brightness-110 contrast-105"
-          />
-          {/* Gradient overlay for text readability - no blue hue */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
-        </div>
-        
-        {/* Content with Professional Text Background */}
-        <div className="relative h-full flex items-center z-10">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl">
-              <div className="mb-8">
-                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
-                    <MessageSquare className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
-                    <span className="text-xs font-semibold text-white">Contact Us</span>
-                  </div>
-                  
-                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
-                    Let's Connect
-                  </h1>
-                  
-                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    Building Partnerships for a Sustainable Future
-                  </h2>
-                  
-                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    At Adinos, we believe every conversation is a step toward a cleaner, smarter, 
-                    and more sustainable future. Whether you're exploring partnerships, custom solutions, 
-                    or have questions — we're here to connect.
-                  </p>
-                  
-                  <Button 
-                    onClick={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
-                    size={isMobile ? "default" : "lg"}
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
-                  >
-                    Start the Conversation <ArrowRight className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4" />
-                  </Button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section - Animated Banner */}
+      <AnimatedHeroBanner
+        backgroundImage="/lovable-uploads/b8e8a41a-5832-4699-89a9-2453803b15c8.png"
+        backgroundAlt="Contact Us - Professional digital communication with global connectivity"
+        icon={MessageSquare}
+        iconText="Contact Us"
+        title="Let's Connect"
+        subtitle="Building Partnerships for a Sustainable Future"
+        description="At Adinos, we believe every conversation is a step toward a cleaner, smarter, and more sustainable future. Whether you're exploring partnerships, custom solutions, or have questions — we're here to connect."
+        ctaText="Start the Conversation"
+        ctaAction={() => document.getElementById('form')?.scrollIntoView({ behavior: 'smooth' })}
+        alignment="left"
+        backgroundOpacity="light"
+      />
 
 
       {/* Contact Form Section - Alternating layout like About page */}

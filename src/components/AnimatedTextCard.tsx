@@ -1,0 +1,145 @@
+import React, { useEffect, useState } from 'react';
+import { ChevronRight, LucideIcon } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+
+interface AnimatedTextCardProps {
+  icon?: LucideIcon;
+  iconText?: string;
+  title: string;
+  subtitle?: string;
+  description?: string;
+  ctaText?: string;
+  ctaAction?: () => void;
+  alignment?: 'left' | 'center' | 'right';
+  delay?: number;
+  textColor?: 'white' | 'dark';
+  backgroundOpacity?: 'light' | 'medium' | 'dark';
+}
+
+const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
+  icon: Icon,
+  iconText,
+  title,
+  subtitle,
+  description,
+  ctaText,
+  ctaAction,
+  alignment = 'center',
+  delay = 1500,
+  textColor = 'white',
+  backgroundOpacity = 'medium'
+}) => {
+  const [textState, setTextState] = useState<'entering' | 'visible' | 'exiting' | 'hidden'>('hidden');
+
+  useEffect(() => {
+    console.log('Setting up animated text card with delay:', delay);
+    
+    const animationCycle = () => {
+      console.log('Starting text card animation cycle');
+      
+      // Initial delay: let background load first
+      setTimeout(() => {
+        console.log('Text card entering from right');
+        setTextState('entering');
+        
+        // Enter phase: slide in from right (0.6s)  
+        setTimeout(() => {
+          console.log('Text card now visible');
+          setTextState('visible');
+        }, 600);
+        
+        // Stay visible indefinitely for static pages
+        
+      }, delay);
+    };
+    
+    animationCycle();
+  }, [delay]);
+
+  const getBackgroundOpacity = () => {
+    switch (backgroundOpacity) {
+      case 'light':
+        return 'bg-black/30';
+      case 'dark':
+        return 'bg-black/60';
+      default:
+        return 'bg-black/40';
+    }
+  };
+
+  const getTextColorClass = () => {
+    return textColor === 'white' ? 'text-white' : 'text-gray-900';
+  };
+
+  const getAlignmentClass = () => {
+    switch (alignment) {
+      case 'left':
+        return 'text-left justify-start';
+      case 'right':
+        return 'text-right justify-end';
+      default:
+        return 'text-center justify-center';
+    }
+  };
+
+  return (
+    <div className={`w-full flex ${getAlignmentClass()}`}>
+      <div className={`
+        relative w-full max-w-xl lg:max-w-2xl
+        transform transition-all duration-700 ease-in-out
+        ${textState === 'entering' ? 'translate-x-full opacity-0 scale-95' : 
+          textState === 'visible' ? 'translate-x-0 opacity-100 scale-100' :
+          textState === 'exiting' ? '-translate-x-full opacity-0 scale-95' : 
+          'translate-x-full opacity-0 scale-95'}
+      `}>
+        {/* Semi-transparent Card Background */}
+        <div className={`${getBackgroundOpacity()} backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl ${getAlignmentClass()}`}>
+          
+          {/* Icon Badge */}
+          {Icon && iconText && (
+            <div className="inline-flex items-center gap-2 bg-black/20 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/30 mb-4">
+              <Icon className="w-4 h-4 text-white" />
+              <span className="text-xs font-semibold text-white">{iconText}</span>
+            </div>
+          )}
+          
+          {/* Main Title */}
+          <h1 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight ${getTextColorClass()} tracking-tight`}>
+            {title}
+          </h1>
+          
+          {/* Subtitle */}
+          {subtitle && (
+            <h2 className={`text-lg sm:text-xl lg:text-2xl mb-4 lg:mb-6 ${getTextColorClass()} font-medium`}>
+              {subtitle}
+            </h2>
+          )}
+          
+          {/* Description */}
+          {description && (
+            <p className={`text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 ${textColor === 'white' ? 'text-white/95' : 'text-gray-700'} font-light leading-relaxed`}>
+              {description}
+            </p>
+          )}
+          
+          {/* CTA Button */}
+          {ctaText && ctaAction && (
+            <Button 
+              size="lg"
+              className={`${textColor === 'white' 
+                ? 'bg-white text-primary hover:bg-gray-50' 
+                : 'bg-primary text-white hover:bg-primary/90'
+              } px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-sm uppercase tracking-wide border-0 group`}
+              onClick={ctaAction}
+            >
+              {ctaText}
+              <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
+            </Button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default AnimatedTextCard;

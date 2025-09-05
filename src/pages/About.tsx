@@ -3,6 +3,7 @@ import { Target, Eye, Award, Recycle, Shield, Cog, Settings, Lightbulb, Globe, F
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useIsMobile } from '@/hooks/use-mobile';
+import AnimatedHeroBanner from '@/components/AnimatedHeroBanner';
 
 interface VisibilityState {
   story: boolean;
@@ -77,49 +78,18 @@ const About = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section - Redesigned with Team Image */}
-      <section className="relative h-[95vh]">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img
-            src="/lovable-uploads/0a41acec-c575-480c-9193-5eb6d1a7b3e0.png"
-            alt="Adinos team members holding a globe representing our global commitment to sustainability"
-            className="w-full h-full object-cover"
-          />
-          {/* Gradient overlay for text readability - no blue hue */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
-        </div>
-        
-        {/* Content */}
-        <div className="relative h-full flex items-center z-10">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl">
-              <div className="mb-8">
-                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
-                    <Factory className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
-                    <span className="text-xs font-semibold text-white">About Adinos</span>
-                  </div>
-                  
-                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
-                    Molecules in Momentum
-                  </h1>
-                  
-                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    Powering Industry with Purpose
-                  </h2>
-                  
-                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    Adinos was born from a simple belief: industry can grow without compromising the planet.
-                    What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section - Animated Banner */}
+      <AnimatedHeroBanner
+        backgroundImage="/lovable-uploads/0a41acec-c575-480c-9193-5eb6d1a7b3e0.png"
+        backgroundAlt="Adinos team members holding a globe representing our global commitment to sustainability"
+        icon={Factory}
+        iconText="About Adinos"
+        title="Molecules in Momentum"
+        subtitle="Powering Industry with Purpose"
+        description="Adinos was born from a simple belief: industry can grow without compromising the planet. What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step."
+        alignment="left"
+        backgroundOpacity="light"
+      />
 
       {/* Story Section - Alternating Image & Text Layout */}
       <section 
