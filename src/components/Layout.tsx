@@ -359,7 +359,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-5 h-5 mr-3 text-blue-400" />
-                  <a href="tel:+919321015655" className="text-gray-300 hover:text-white transition-colors">
+                  <a href="https://wa.me/919321015655" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition-colors">
                     +91 9321015655
                   </a>
                 </div>
