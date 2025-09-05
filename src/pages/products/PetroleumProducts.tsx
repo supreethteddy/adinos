@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ArrowLeft, Factory, Truck, Globe, Shield, Leaf } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
+import AnimatedHeroBanner from '@/components/AnimatedHeroBanner';
 
 interface VisibilityState {
   applications: boolean;
@@ -107,56 +108,21 @@ const PetroleumProducts = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section with Banner Image */}
-      <section className="relative min-h-screen">
-        {/* Banner Image Background */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/cacc0571-91f5-4dcf-91ba-e068539171eb.png"
-            alt="Modern Petroleum Refinery Complex - Industrial Excellence"
-            className="w-full h-full object-cover"
-          />
-        </div>
-        
-        {/* Back to Products Button */}
-        <div className="absolute top-6 left-6 z-20">
-          <Button 
-            onClick={() => navigate('/products')}
-            variant="outline"
-            className="border-white/30 text-white hover:bg-white hover:text-adinos-navy backdrop-blur-lg bg-white/10 transition-all duration-500 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105"
-          >
-            <ArrowLeft className="mr-2 w-4 h-4" />
-            Back to Products
-          </Button>
-        </div>
-        
-        {/* Enhanced Floating Animation Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-10 w-40 h-40 bg-gradient-to-r from-orange-400/30 to-red-400/30 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-1/4 right-10 w-64 h-64 bg-gradient-to-r from-yellow-400/25 to-orange-400/25 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/3 w-28 h-28 bg-gradient-to-r from-red-400/25 to-pink-400/25 rounded-full blur-2xl animate-float" style={{ animationDelay: '1s' }}></div>
-          <div className="absolute top-1/3 right-1/4 w-20 h-20 bg-gradient-to-r from-blue-400/20 to-indigo-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '3s' }}></div>
-        </div>
-        
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center px-4">
-            <div className="animate-fade-in">
-              {/* Card Container */}
-              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
-                  <span className="bg-gradient-to-r from-orange-500 via-red-500 to-yellow-500 bg-clip-text text-transparent">
-                    Petroleum Products
-                  </span>
-                </h1>
-                
-                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
-                  The Foundation Behind Every High-Performance Fuel & Lubricant
-                </h2>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section - Animated Banner */}
+      <AnimatedHeroBanner
+        backgroundImage="/lovable-uploads/cacc0571-91f5-4dcf-91ba-e068539171eb.png"
+        backgroundAlt="Modern Petroleum Refinery Complex - Industrial Excellence"
+        icon={Factory}
+        iconText="Petroleum Products"
+        title="Petroleum Products"
+        subtitle="The Foundation Behind Every High-Performance Fuel & Lubricant"
+        description="Carefully sourced, high-quality petroleum components that form the essential base for premium fuels, lubricants, and specialty chemicals with rigorous quality control."
+        showBackButton={true}
+        backAction={() => navigate('/products')}
+        backText="Back to Products"
+        alignment="center"
+        backgroundOpacity="light"
+      />
 
       {/* Enhanced Description Section */}
       <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-gray-100 relative overflow-hidden">

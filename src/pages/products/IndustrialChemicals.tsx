@@ -4,6 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useNavigate } from 'react-router-dom';
 import { useIsMobile } from '@/hooks/use-mobile';
+import AnimatedHeroBanner from '@/components/AnimatedHeroBanner';
 
 interface VisibilityState {
   applications: boolean;
@@ -203,55 +204,21 @@ const IndustrialChemicals = () => {
 
   return (
     <div className="overflow-hidden">
-      {/* Hero Section with Banner Image */}
-      <section className="relative min-h-screen">
-        {/* Banner Image Background */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/52b9cacc-7cd0-42de-96b1-7ee0cdd70c69.png"
-            alt="Industrial & Specialty Chemicals Banner"
-            className="w-full h-full object-cover"
-          />
-        </div>
-        
-        {/* Back to Products Button - Top Left of Banner */}
-        <div className="absolute top-6 left-6 z-20">
-          <Button 
-            onClick={() => navigate('/products')}
-            variant="outline"
-            className="border-white text-white hover:bg-white hover:text-black backdrop-blur-md bg-black/50 transition-all duration-300 font-semibold shadow-lg"
-          >
-            <ArrowLeft className="mr-2 w-4 h-4" />
-            Back to Products
-          </Button>
-        </div>
-        
-        {/* Floating Animation Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-10 w-32 h-32 bg-gradient-to-r from-blue-400/20 to-cyan-400/20 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-1/4 right-10 w-48 h-48 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/3 w-20 h-20 bg-gradient-to-r from-emerald-400/20 to-blue-400/20 rounded-full blur-lg animate-float" style={{ animationDelay: '1s' }}></div>
-        </div>
-        
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center px-4">
-            <div className="animate-fade-in">
-              {/* Card Container */}
-              <div className="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl border border-white/20">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
-                  <span className="bg-gradient-to-r from-purple-500 via-pink-500 to-cyan-500 bg-clip-text text-transparent">
-                    Industrial Chemicals
-                  </span>
-                </h1>
-                
-                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
-                  Advanced Additives for Performance & Reliability
-                </h2>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section - Animated Banner */}
+      <AnimatedHeroBanner
+        backgroundImage="/lovable-uploads/52b9cacc-7cd0-42de-96b1-7ee0cdd70c69.png"
+        backgroundAlt="Industrial & Specialty Chemicals Banner"
+        icon={Beaker}
+        iconText="Industrial Chemicals"
+        title="Industrial Chemicals"
+        subtitle="Advanced Additives for Performance & Reliability"
+        description="Engineered high-performance specialty additives that deliver tangible benefits across fuels, lubricants, and industrial fluids with cutting-edge chemistry you can trust."
+        showBackButton={true}
+        backAction={() => navigate('/products')}
+        backText="Back to Products"
+        alignment="center"
+        backgroundOpacity="light"
+      />
 
       {/* Enhanced Description Section */}
       <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-gray-100 relative overflow-hidden">
