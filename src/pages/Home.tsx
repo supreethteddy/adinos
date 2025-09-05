@@ -107,8 +107,8 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
         // Reset animation when slide changes
         setTextState('entering');
         setTimeout(() => setTextState('visible'), 100);
-        setTimeout(() => setTextState('exiting'), 4000);
-        setTimeout(() => setTextState('hidden'), 5000);
+        setTimeout(() => setTextState('exiting'), 2100);
+        setTimeout(() => setTextState('hidden'), 3100);
       });
     }
   }, [emblaApi]);
@@ -140,7 +140,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                     'translate-x-full opacity-0'}
                 `}>
                   {/* Semi-transparent Card Background */}
-                  <div className="bg-black/80 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/10 shadow-2xl">
+                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/10 shadow-2xl">
                     
                     {/* Main Title */}
                     <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight">
