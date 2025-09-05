@@ -88,7 +88,7 @@ const Contact = () => {
     <div className="overflow-hidden">
       {/* Hero Section - Animated Banner */}
       <AnimatedHeroBanner
-        backgroundImage="/lovable-uploads/b8e8a41a-5832-4699-89a9-2453803b15c8.png"
+        backgroundImage="/lovable-uploads/8174e11a-3814-468e-a63c-c58086474f85.png"
         backgroundAlt="Contact Us - Professional digital communication with global connectivity"
         icon={MessageSquare}
         iconText="Contact Us"
