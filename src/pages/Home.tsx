@@ -145,12 +145,12 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                   <div className="bg-black/15 rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl text-center">
                     
                     {/* Main Title */}
-                    <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight">
+                    <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 16px rgba(0,0,0,0.6)' }}>
                       {slide.title}
                     </h1>
                     
                     {/* Subtitle */}
-                    <p className="text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 text-white/95 font-light leading-relaxed">
+                    <p className="text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 text-white font-medium leading-relaxed" style={{ textShadow: '1px 1px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)' }}>
                       {slide.subtitle}
                     </p>
                     

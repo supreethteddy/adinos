@@ -125,20 +125,20 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
           )}
           
           {/* Main Title */}
-          <h1 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight ${getTextColorClass()} tracking-tight`}>
+          <h1 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight ${getTextColorClass()} tracking-tight`} style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 16px rgba(0,0,0,0.6)' }}>
             {title}
           </h1>
           
           {/* Subtitle */}
           {subtitle && (
-            <h2 className={`text-lg sm:text-xl lg:text-2xl mb-4 lg:mb-6 ${getTextColorClass()} font-medium`}>
+            <h2 className={`text-lg sm:text-xl lg:text-2xl mb-4 lg:mb-6 ${getTextColorClass()} font-medium`} style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.9), 0 0 12px rgba(0,0,0,0.7)' }}>
               {subtitle}
             </h2>
           )}
           
           {/* Description */}
           {description && (
-            <p className={`text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 ${textColor === 'white' ? 'text-white/95' : 'text-gray-700'} font-light leading-relaxed`}>
+            <p className={`text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 ${textColor === 'white' ? 'text-white font-medium' : 'text-gray-700'} leading-relaxed`} style={{ textShadow: '1px 1px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)' }}>
               {description}
             </p>
           )}
