@@ -263,6 +263,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           rel="noopener noreferrer"
           className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg shadow-lg transition-all duration-300 hover:scale-110 animate-pulse flex items-center justify-center w-14 h-14"
           aria-label="Contact us on WhatsApp"
+          onClick={(e) => { e.preventDefault(); window.open('https://wa.me/919321015655', '_blank', 'noopener,noreferrer'); }}
         >
           <MessageCircle className="w-8 h-8" />
         </a>
@@ -370,6 +371,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="text-gray-300 hover:text-white transition-colors"
+                    onClick={(e) => { e.preventDefault(); window.open('https://wa.me/919321015655', '_blank', 'noopener,noreferrer'); }}
                   >
                     WhatsApp
                   </a>
