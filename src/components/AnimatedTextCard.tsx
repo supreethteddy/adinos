@@ -34,41 +34,46 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
   useEffect(() => {
     console.log('Setting up animated text card with delay:', delay);
     
-    const timeouts: number[] = [];
-
     const animationCycle = () => {
       console.log('Starting text card animation cycle');
       
-      // Initial delay: let background load first
-      timeouts.push(window.setTimeout(() => {
+      // Initial delay: let background load first (1.5s)
+      setTimeout(() => {
         console.log('Text card entering from right');
         setTextState('entering');
         
         // Enter phase: slide in from right (0.6s)  
-        timeouts.push(window.setTimeout(() => {
+        setTimeout(() => {
           console.log('Text card now visible');
           setTextState('visible');
-        }, 600));
+        }, 600);
         
-        // Visible phase: stay visible in center (3s total from enter start)
-        timeouts.push(window.setTimeout(() => {
+        // Visible phase: stay visible in center (3s)
+        setTimeout(() => {
           console.log('Text card starting exit to left');
           setTextState('exiting');
-        }, 3600));
+        }, 3600);
         
         // Exit phase: slide out to left (0.6s)
-        timeouts.push(window.setTimeout(() => {
+        setTimeout(() => {
           console.log('Text card fully hidden');
           setTextState('hidden');
-        }, 4200));
+        }, 4200);
         
-      }, delay));
+        // Hidden phase: stay hidden for 2.3s before next cycle
+        
+      }, delay);
     };
     
+    // Start first cycle
     animationCycle();
-
+    
+    // Repeat every 8 seconds (matching home banner timing)
+    const interval = setInterval(animationCycle, 8000);
+    
     return () => {
-      timeouts.forEach((t) => clearTimeout(t));
+      console.log('Cleaning up animated text card');
+      clearInterval(interval);
     };
   }, [delay]);
 
