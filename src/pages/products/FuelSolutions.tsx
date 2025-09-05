@@ -82,32 +82,23 @@ const FuelSolutions = () => {
           </Button>
         </div>
         
-        {/* Enhanced Floating Animation Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-1/4 left-10 w-40 h-40 bg-gradient-to-r from-green-400/30 to-emerald-400/30 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-1/4 right-10 w-64 h-64 bg-gradient-to-r from-teal-400/25 to-cyan-400/25 rounded-full blur-3xl animate-float" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute top-1/2 left-1/3 w-28 h-28 bg-gradient-to-r from-emerald-400/25 to-green-400/25 rounded-full blur-2xl animate-float" style={{ animationDelay: '1s' }}></div>
-          <div className="absolute top-1/3 right-1/4 w-20 h-20 bg-gradient-to-r from-blue-400/20 to-indigo-400/20 rounded-full blur-xl animate-float" style={{ animationDelay: '3s' }}></div>
-        </div>
-        
-        <div className="relative h-screen flex items-center justify-center z-10">
-          <div className="max-w-4xl mx-auto text-center px-4">
-            <div className="animate-fade-in">
-              {/* Card Container */}
-              <div className="bg-black/15 rounded-lg p-8 md:p-12 shadow-2xl border border-white/15 text-center">
-                <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
-                  <span className="bg-gradient-to-r from-green-500 via-emerald-500 to-cyan-500 bg-clip-text text-transparent">
-                    Fuel Solutions
-                  </span>
-                </h1>
-                
-                <h2 className="text-xl md:text-3xl lg:text-4xl font-semibold text-adinos-navy">
-                  Renewable Fuels for a Sustainable Future
-                </h2>
-              </div>
-            </div>
-          </div>
-        </div>
+        {/* Use AnimatedHeroBanner like About Us */}
+        <AnimatedHeroBanner
+          backgroundImage="/lovable-uploads/3b5dfd05-6ff9-4c94-9cbf-4740f730d8cc.png"
+          backgroundAlt="Adinos eco-friendly fuel station"
+          icon={Leaf}
+          iconText="Fuel Solutions"
+          title="Fuel Solutions"
+          subtitle="Clean Energy for Tomorrow"
+          description="Advanced biofuels and high performance additives — engineered to reduce emissions, improve efficiency, and power cleaner energy for a sustainable future."
+          ctaText="Explore Our Products"
+          ctaAction={() => document.getElementById('products')?.scrollIntoView({ behavior: 'smooth' })}
+          showBackButton={true}
+          backAction={() => navigate('/products')}
+          backText="Back to Products"
+          alignment="center"
+          backgroundOpacity="light"
+        />
       </section>
 
       {/* Renewable Fuels - Animated Banner */}
