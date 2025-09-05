@@ -117,7 +117,7 @@ const About = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="bg-gradient-to-br from-blue-50 to-green-50 p-8 rounded-3xl">
-                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-adinos-navy mb-6">Excellence Through Innovation</h2>
+                <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold text-adinos-navy mb-4 sm:mb-6">Excellence Through Innovation</h2>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   Our processes are built on world class standards — <span className="font-semibold text-adinos-green">API, ISO, ASTM</span>, 
                   and leading European benchmarks — ensuring every solution we deliver meets the highest levels of safety, 
@@ -135,7 +135,7 @@ const About = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
             <div>
               <div className="bg-gradient-to-br from-green-50 to-blue-50 p-8 rounded-3xl">
-                <h3 className="text-3xl font-bold text-adinos-navy mb-6">Sustainable Innovation</h3>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-adinos-navy mb-4 sm:mb-6">Sustainable Innovation</h3>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   We focus on fuel efficiency, renewable energy, and circular production, creating innovations 
                   that not only drive progress but also protect resources for generations to come.
@@ -178,7 +178,7 @@ const About = () => {
             </div>
             <div className="order-1 lg:order-2">
               <div className="bg-gradient-to-br from-orange-50 to-red-50 p-8 rounded-3xl">
-                <h3 className="text-3xl font-bold text-adinos-navy mb-6">Building the Future</h3>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-adinos-navy mb-4 sm:mb-6">Building the Future</h3>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   With a state-of-the-art R&D and green manufacturing facility under the <span className="font-semibold text-orange-600">Make in India</span> 
                   initiative, Adinos stands today as more than a supplier — we are a partner in building a cleaner, smarter future.
@@ -383,7 +383,7 @@ const About = () => {
             <h3 className="text-2xl font-semibold text-adinos-green">Committed to Standards.</h3>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 max-w-6xl mx-auto px-4">
             {[
               { title: 'ISO 9001:2015', desc: 'Quality Management System', icon: Award, color: 'text-yellow-400' },
               { title: 'ISO 14001:2015', desc: 'Environmental Management System', icon: Leaf, color: 'text-green-400' },

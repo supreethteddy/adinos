@@ -13,39 +13,39 @@ const OurSolutions = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-[95vh]">
+      <section className="relative h-screen sm:h-[90vh] md:h-[95vh]">
         {/* Background Image */}
         <div className="absolute inset-0">
           <img 
             src="/lovable-uploads/2b6d4d95-4df8-4102-a162-7634d0d767af.png"
             alt="Adinos solutions portfolio - Advanced chemical and fuel technologies"
-            className="w-full h-full object-cover brightness-110 contrast-105"
+            className="w-full h-full object-cover object-center brightness-110 contrast-105"
           />
           {/* Gradient overlay for text readability - no blue hue */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
         </div>
         
         {/* Content */}
-        <div className="relative h-full flex items-center z-10">
-          <div className="container mx-auto px-4">
+        <div className="relative h-full flex items-center z-10 px-4 sm:px-6">
+          <div className="container mx-auto">
             <div className="max-w-4xl mx-auto">
               <div className="mb-8">
                 {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
+                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-full sm:max-w-2xl lg:max-w-3xl shadow-2xl mx-auto">
                   <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
                     <Cog className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
                     <span className="text-xs font-semibold text-white">Our Solutions</span>
                   </div>
                   
-                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
+                  <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
                     Advanced Solutions, Global Impact
                   </h1>
                   
-                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                  <h2 className="text-base sm:text-lg md:text-xl lg:text-2xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Advanced Products. Global Expertise. Sustainable Innovation.
                   </h2>
                   
-                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
+                  <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
                     Discover our comprehensive portfolio of fuels, lubricants, and specialty chemicals engineered for performance, sustainability, and innovation across diverse industries.
                   </p>
                 </div>
@@ -56,36 +56,36 @@ const OurSolutions = () => {
       </section>
 
       {/* Main Content with Tabs */}
-      <section className="py-20 bg-white">
+      <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="container mx-auto px-4">
           <Tabs defaultValue="fuel-solutions" className="max-w-7xl mx-auto">
-            <TabsList className="grid w-full grid-cols-2 lg:grid-cols-5 mb-8">
-              <TabsTrigger value="fuel-solutions">Fuel Solutions</TabsTrigger>
-              <TabsTrigger value="fuel-additives">Fuel Additives</TabsTrigger>
-              <TabsTrigger value="lubricants">Lubricants</TabsTrigger>
-              <TabsTrigger value="chemicals">Chemicals</TabsTrigger>
-              <TabsTrigger value="petroleum">Petroleum</TabsTrigger>
+            <TabsList className="grid w-full grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 mb-6 sm:mb-8 gap-2 sm:gap-0 h-auto sm:h-10">
+              <TabsTrigger value="fuel-solutions" className="text-xs sm:text-sm p-2 sm:p-3">Fuel Solutions</TabsTrigger>
+              <TabsTrigger value="fuel-additives" className="text-xs sm:text-sm p-2 sm:p-3">Fuel Additives</TabsTrigger>
+              <TabsTrigger value="lubricants" className="text-xs sm:text-sm p-2 sm:p-3">Lubricants</TabsTrigger>
+              <TabsTrigger value="chemicals" className="text-xs sm:text-sm p-2 sm:p-3">Chemicals</TabsTrigger>
+              <TabsTrigger value="petroleum" className="text-xs sm:text-sm p-2 sm:p-3">Petroleum</TabsTrigger>
             </TabsList>
 
             {/* Fuel Solutions Tab */}
-            <TabsContent value="fuel-solutions" className="space-y-12">
-              <div className="text-center mb-12">
-                <div className="w-20 h-20 rounded-lg bg-gradient-to-r from-green-500 to-emerald-500 flex items-center justify-center mx-auto mb-6">
-                  <Leaf className="h-10 w-10 text-white" />
+            <TabsContent value="fuel-solutions" className="space-y-8 sm:space-y-12">
+              <div className="text-center mb-8 sm:mb-12 px-4">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg bg-gradient-to-r from-green-500 to-emerald-500 flex items-center justify-center mx-auto mb-4 sm:mb-6">
+                  <Leaf className="h-8 w-8 sm:h-10 sm:w-10 text-white" />
                 </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-800 mb-4">🌱 Renewable Fuels</h2>
-                <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-800 mb-3 sm:mb-4">🌱 Renewable Fuels</h2>
+                <p className="text-base sm:text-lg lg:text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
                   At Adinos, we craft biofuels that serve more than energy — they serve the planet. Designed to lower emissions and reduce carbon footprint, our renewable fuels help industries move forward sustainably, without compromising on performance, reliability, or compliance.
                 </p>
               </div>
 
-              <div className="text-center mb-8">
-                <p className="text-lg text-slate-700">
+              <div className="text-center mb-6 sm:mb-8 px-4">
+                <p className="text-sm sm:text-base lg:text-lg text-slate-700 leading-relaxed">
                   We offer two specialized biodiesel products that meet stringent global standards and are tailored for diverse industrial and commercial applications.
                 </p>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-8 mb-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-8 sm:mb-12 px-4">
                 {/* NeoFuel Card */}
                 <Card className="border-l-4 border-l-green-500 hover:shadow-xl transition-all duration-300">
                   <CardHeader>
