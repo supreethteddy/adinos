@@ -118,18 +118,14 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
           <div key={index} className="embla__slide flex-none w-full h-full relative overflow-hidden">
-            {/* Background Image - Full coverage with subtle zoom */}
+            {/* Background Image - Full coverage with highest quality */}
             <div className="absolute inset-0">
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-center transform scale-105 animate-[zoom-in_15s_ease-in-out_infinite_alternate]"
+                className="w-full h-full object-cover object-center"
               />
             </div>
-            
-            {/* Chevron-style Left Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent lg:to-black/10"></div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
             
             {/* Text Card - Slides in from left, stays visible, slides out to right */}
             <div className="absolute inset-0 flex items-center z-10">
