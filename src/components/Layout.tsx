@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Menu, X, ChevronDown } from 'lucide-react';
+import { Facebook, Twitter, Linkedin, Instagram, Mail, Phone, MapPin, Menu, X, ChevronDown, MessageCircle } from 'lucide-react';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -255,6 +255,19 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {children}
       </main>
 
+      {/* Floating WhatsApp Button */}
+      <div className="fixed bottom-6 right-6 z-50">
+        <a
+          href="https://wa.me/919321015655"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg shadow-lg transition-all duration-300 hover:scale-110 animate-pulse flex items-center justify-center w-14 h-14"
+          aria-label="Contact us on WhatsApp"
+        >
+          <MessageCircle className="w-8 h-8" />
+        </a>
+      </div>
+
 
       {/* Footer */}
       <footer className="bg-blue-900 text-white">
@@ -349,6 +362,17 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   <span className="text-gray-300">
                     +91 9321015655
                   </span>
+                </div>
+                <div className="flex items-center">
+                  <MessageCircle className="w-5 h-5 mr-3 text-green-400" />
+                  <a 
+                    href="https://wa.me/919321015655" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="text-gray-300 hover:text-white transition-colors"
+                  >
+                    WhatsApp
+                  </a>
                 </div>
                 <div className="flex items-center">
                   <Mail className="w-5 h-5 mr-3 text-blue-400" />
