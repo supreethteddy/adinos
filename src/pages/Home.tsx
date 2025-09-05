@@ -42,12 +42,12 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
       alt: "Adinos industrial facility - Manufacturing excellence"
     },
     {
-      image: "/lovable-uploads/052a37aa-75fc-40f5-8ffb-4c25ae1bb162.png",
+      image: "/lovable-uploads/21792785-15be-44d8-9391-9f22ff5b7f2e.png",
       title: "Now is the time to take action — together.",
       subtitle: "From farm to fuel, our renewable biodiesel cuts emissions, reduces dependency on fossil fuels, and powers a cleaner tomorrow.",
       cta: "Explore Biodiesel",
       ctaAction: () => navigate('/products/fuel-solutions'),
-      alt: "Sustainability banner - Environmental protection and green solutions"
+      alt: "Sustainable energy transformation - connecting renewable sources, industry, and clean transportation"
     },
     {
       image: "/lovable-uploads/8b8aaaad-1a26-4e42-bd8e-11f247d101f7.png",
