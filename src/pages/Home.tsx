@@ -64,7 +64,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
           <div key={index} className="embla__slide flex-none w-full h-full relative">
-            {/* Background Image with Lighter Overlay for Brighter Images */}
+            {/* Background Image - Full screen coverage */}
             <div className="absolute inset-0">
               <img 
                 src={slide.image}
@@ -73,55 +73,66 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                   index === 1 ? 'object-[center_25%]' : 'object-center'
                 } brightness-110 contrast-105`}
               />
-              {/* Gradient overlay for text readability - no blue hue */}
-              <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
+              {/* Subtle gradient to enhance readability without blocking the image */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
             </div>
             
-        {/* Content with Clean Typography */}
-        <div className="relative z-10 h-full flex items-center">
-              <div className="container mx-auto px-4">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-                  {/* Text Content - Left Side with Compact Container */}
-                  <div className="relative space-y-8 animate-[slide-in-up_1.5s_ease-out]">
-                 {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
-                 <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
-                   <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
-                     <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
-                     <span className="text-xs font-semibold text-white">
-                       {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
-                     </span>
-                   </div>
-                   
-                   <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
-                     {slide.title}
-                   </h1>
-                   
-                   {slide.subtitle && (
-                     <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                       {slide.subtitle}
-                     </h2>
-                   )}
-                   
-                   {slide.description && (
-                     <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                       {slide.description}
-                     </p>
-                   )}
-                   
-                   <Button 
-                     size={isMobile ? "default" : "lg"}
-                     className="bg-adinos-green hover:bg-emerald-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-xs sm:text-sm w-full sm:w-auto"
-                     onClick={() => navigate('/products')}
-                   >
-                     Discover Our Solutions
-                     <ChevronRight className="ml-1 sm:ml-2 w-3 h-3 sm:w-4 sm:h-4" />
-                   </Button>
-                 </div>
-                  </div>
-                  
-                  {/* Right side for additional visual balance */}
-                  <div className="relative lg:block hidden">
-                    <div className="absolute inset-0 bg-gradient-to-l from-transparent via-black/20 to-black/40"></div>
+            {/* Text Overlay - Bottom positioned with fade-in animation */}
+            <div className="absolute bottom-0 left-0 right-0 z-10">
+              <div className="container mx-auto px-4 pb-16 md:pb-20">
+                {/* Semi-transparent overlay box - Bottom Left positioned */}
+                <div className="max-w-xl animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.5s_forwards]">
+                  <div className="bg-black/70 backdrop-blur-sm rounded-2xl p-4 sm:p-6 md:p-8 border border-white/10 shadow-2xl">
+                    
+                    {/* Category Badge */}
+                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                      <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                      <span className="text-xs font-semibold text-white">
+                        {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
+                      </span>
+                    </div>
+                    
+                    {/* Main Title with enhanced formatting for key phrases */}
+                    <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 leading-tight text-white">
+                      {index === 1 ? (
+                        <>
+                          Now is the time to{' '}
+                          <span className="relative inline-block">
+                            <span className="animate-pulse bg-gradient-to-r from-adinos-green to-emerald-400 bg-clip-text text-transparent font-extrabold">
+                              take action
+                            </span>
+                            <span className="absolute -inset-1 bg-gradient-to-r from-adinos-green/20 to-emerald-400/20 blur-sm animate-pulse"></span>
+                          </span>
+                          {' — together.'}
+                        </>
+                      ) : (
+                        slide.title
+                      )}
+                    </h1>
+                    
+                    {/* Subtitle */}
+                    {slide.subtitle && (
+                      <p className="text-sm sm:text-base md:text-lg mb-4 sm:mb-6 text-white/90 font-medium leading-relaxed">
+                        {slide.subtitle}
+                      </p>
+                    )}
+                    
+                    {/* Description */}
+                    {slide.description && (
+                      <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-6 text-white/80">
+                        {slide.description}
+                      </p>
+                    )}
+                    
+                    {/* Call-to-Action Button with enhanced styling */}
+                    <Button 
+                      size={isMobile ? "default" : "lg"}
+                      className="bg-gradient-to-r from-adinos-green to-emerald-600 hover:from-emerald-600 hover:to-adinos-green text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-adinos-green/25 font-bold text-sm border border-white/20 backdrop-blur-sm w-full sm:w-auto group"
+                      onClick={() => navigate('/products')}
+                    >
+                      Discover Our Solutions
+                      <ChevronRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
+                    </Button>
                   </div>
                 </div>
               </div>
