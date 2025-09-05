@@ -623,8 +623,8 @@ const FuelSolutions = () => {
                 </div>
                 <div className="relative">
                   <img 
-                    src="/lovable-uploads/460681bb-eb64-455f-a165-9087f06bac1a.png"
-                    alt="Sustainable fuel research and development ecosystem"
+                    src="/lovable-uploads/112d17c1-a616-4344-b410-0a9a1a2aa771.png"
+                    alt="Adinos Biodiesel sustainability ecosystem - Advanced biofuel research, renewable energy integration, and carbon footprint reduction"
                     className="block w-full max-w-md mx-auto rounded-xl shadow-lg hover:scale-105 transition-transform duration-300"
                   />
                 </div>
