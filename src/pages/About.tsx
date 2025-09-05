@@ -256,7 +256,7 @@ const About = () => {
                   <div className="w-20 h-20 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Globe className="w-10 h-10 text-white" />
                   </div>
-                  <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2">🌍 Vision</h3>
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2">Vision</h3>
                   <div className="w-16 h-1 bg-blue-400 mx-auto"></div>
                 </div>
                 <p className="text-xl text-gray-200 leading-relaxed">
@@ -274,7 +274,7 @@ const About = () => {
                   <div className="w-20 h-20 bg-gradient-to-r from-green-500 to-emerald-400 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Target className="w-10 h-10 text-white" />
                   </div>
-                  <h3 className="text-3xl font-bold text-white mb-2">🚀 Mission</h3>
+                  <h3 className="text-3xl font-bold text-white mb-2">Mission</h3>
                   <div className="w-16 h-1 bg-green-400 mx-auto"></div>
                 </div>
                 <p className="text-xl text-gray-200 leading-relaxed">
@@ -297,7 +297,7 @@ const About = () => {
       >
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-adinos-navy mb-4">🔷 Our Core Values</h2>
+            <h2 className="text-4xl sm:text-5xl font-bold text-adinos-navy mb-4">Our Core Values</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               These six principles guide how we think, act, and grow — across every molecule we move and every market we serve.
             </p>
@@ -306,78 +306,90 @@ const About = () => {
           {/* 6 Core Values Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {/* Integrity */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Shield className="w-8 h-8 text-white" />
+            <div className="relative bg-gradient-to-br from-blue-50 via-indigo-50 to-blue-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-3 overflow-hidden border border-blue-100">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-200/30 to-indigo-200/30 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-indigo-200/20 to-blue-200/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <div className="relative text-center">
+                <div className="w-18 h-18 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+                  <Shield className="w-9 h-9 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">🛡️ Integrity That Endures</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">Integrity That Endures</h3>
+                <p className="text-gray-700 leading-relaxed">
                   Building trust through honest, transparent, and ethical practices in every partnership and transaction.
                 </p>
               </div>
             </div>
 
             {/* Sustainability */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-green-600 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Leaf className="w-8 h-8 text-white" />
+            <div className="relative bg-gradient-to-br from-green-50 via-emerald-50 to-green-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-3 overflow-hidden border border-green-100">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-green-200/30 to-emerald-200/30 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-emerald-200/20 to-green-200/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <div className="relative text-center">
+                <div className="w-18 h-18 bg-gradient-to-r from-green-600 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+                  <Leaf className="w-9 h-9 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">🌱 Sustainability at the Core</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">Sustainability at the Core</h3>
+                <p className="text-gray-700 leading-relaxed">
                   Environmental responsibility drives every decision, creating solutions that protect our planet for future generations.
                 </p>
               </div>
             </div>
 
             {/* Excellence */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-purple-600 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Settings className="w-8 h-8 text-white" />
+            <div className="relative bg-gradient-to-br from-purple-50 via-violet-50 to-purple-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-3 overflow-hidden border border-purple-100">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-purple-200/30 to-violet-200/30 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-violet-200/20 to-purple-200/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <div className="relative text-center">
+                <div className="w-18 h-18 bg-gradient-to-r from-purple-600 to-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+                  <Settings className="w-9 h-9 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">⚙️ Excellence in Execution</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">Excellence in Execution</h3>
+                <p className="text-gray-700 leading-relaxed">
                   Delivering world-class quality and precision in manufacturing, sourcing, and service across all operations.
                 </p>
               </div>
             </div>
 
             {/* Innovation */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Lightbulb className="w-8 h-8 text-white" />
+            <div className="relative bg-gradient-to-br from-cyan-50 via-blue-50 to-cyan-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-3 overflow-hidden border border-cyan-100">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-cyan-200/30 to-blue-200/30 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-blue-200/20 to-cyan-200/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <div className="relative text-center">
+                <div className="w-18 h-18 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+                  <Lightbulb className="w-9 h-9 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">💡 Innovation That Matters</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">Innovation That Matters</h3>
+                <p className="text-gray-700 leading-relaxed">
                   Pioneering breakthrough technologies and processes that solve real-world challenges and drive industry progress.
                 </p>
               </div>
             </div>
 
             {/* HSE Culture */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Shield className="w-8 h-8 text-white" />
+            <div className="relative bg-gradient-to-br from-orange-50 via-red-50 to-orange-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-3 overflow-hidden border border-orange-100">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-orange-200/30 to-red-200/30 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-red-200/20 to-orange-200/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <div className="relative text-center">
+                <div className="w-18 h-18 bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+                  <Shield className="w-9 h-9 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">🧯 Uncompromising HSE Culture</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">Uncompromising HSE Culture</h3>
+                <p className="text-gray-700 leading-relaxed">
                   Health, Safety, and Environment are non-negotiable priorities embedded in every aspect of our operations.
                 </p>
               </div>
             </div>
 
             {/* World-Class Thinking */}
-            <div className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 group hover:-translate-y-2">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Globe className="w-8 h-8 text-white" />
+            <div className="relative bg-gradient-to-br from-teal-50 via-emerald-50 to-teal-100 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 group hover:-translate-y-3 overflow-hidden border border-teal-100">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-teal-200/30 to-emerald-200/30 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-emerald-200/20 to-teal-200/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <div className="relative text-center">
+                <div className="w-18 h-18 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300 shadow-lg">
+                  <Globe className="w-9 h-9 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-adinos-navy mb-4">🌍 World-Class Thinking</h3>
-                <p className="text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-adinos-navy mb-4">World-Class Thinking</h3>
+                <p className="text-gray-700 leading-relaxed">
                   Global standards and expertise combined with local understanding and seamless service delivery.
                 </p>
               </div>
@@ -412,7 +424,7 @@ const About = () => {
                 <div className={`w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300`}>
                   <cert.icon className={`w-8 h-8 ${cert.color}`} />
                 </div>
-                <h4 className="font-bold text-white text-lg mb-2">✔ {cert.title}</h4>
+                <h4 className="font-bold text-white text-lg mb-2">{cert.title}</h4>
                 <p className="text-gray-300 text-sm leading-relaxed">{cert.desc}</p>
               </div>
             ))}
