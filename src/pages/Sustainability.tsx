@@ -124,7 +124,7 @@ const Sustainability = () => {
 
           <div className="max-w-6xl mx-auto">
             {/* Top row - 3 cards */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-6 sm:mb-8 px-4">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
               {missionGoals.slice(0, 3).map((goal, index) => {
                 const cardStyles = [
                   // Energy & Climate - Gradient with glow (rectangular)
@@ -169,8 +169,8 @@ const Sustainability = () => {
             </div>
             
             {/* Bottom row - 2 cards centered */}
-            <div className="flex justify-center px-4">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 w-full max-w-4xl">
+            <div className="flex justify-center">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
                 {missionGoals.slice(3, 5).map((goal, index) => {
                   const cardStyles = [
                     // Waste - Hexagonal with pulse
@@ -224,33 +224,33 @@ const Sustainability = () => {
               <span className="text-lg font-medium text-adinos-green">Circular Innovation</span>
             </div>
             
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 leading-tight">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 leading-tight">
               <span className="bg-gradient-to-r from-adinos-navy via-adinos-green to-emerald-600 bg-clip-text text-transparent">
                 Adinos ReLoop — Circular Innovation in Motion
               </span>
             </h2>
             
-            <div className="max-w-4xl mx-auto px-4">
-              <p className="text-lg sm:text-xl text-gray-600 mb-4 sm:mb-6 font-light leading-relaxed">
+            <div className="max-w-4xl mx-auto">
+              <p className="text-xl text-gray-600 mb-6 font-light leading-relaxed">
                 Sustainability is more than a promise; it's a guiding mindset.
               </p>
               
               {/* Compact Image Container - No Blue Hue */}
-              <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-4 sm:p-6 rounded-2xl shadow-lg mb-4 sm:mb-6 inline-block">
+              <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-2xl shadow-lg mb-6 inline-block">
                 <img 
                   src="/lovable-uploads/e945a1bc-c70a-4d96-941e-74ea67afdccf.png" 
                   alt="ReLoop - Circular Innovation in Motion" 
-                  className="w-48 sm:w-64 h-32 sm:h-40 object-contain mx-auto"
+                  className="w-64 h-40 object-contain mx-auto"
                 />
               </div>
               
-              <p className="text-base sm:text-lg text-gray-700 leading-relaxed mb-4 sm:mb-6">
+              <p className="text-lg text-gray-700 leading-relaxed mb-6">
                 Adinos ReLoop is our circular economy platform designed to minimize waste, regenerate resources, 
                 and build a smarter, cleaner industrial future.
               </p>
               
-              <div className="bg-gradient-to-r from-adinos-navy/5 to-adinos-green/5 p-4 sm:p-5 rounded-2xl border border-adinos-green/20">
-                <p className="text-lg sm:text-xl font-semibold text-adinos-navy">
+              <div className="bg-gradient-to-r from-adinos-navy/5 to-adinos-green/5 p-5 rounded-2xl border border-adinos-green/20">
+                <p className="text-xl font-semibold text-adinos-navy">
                   This vision unfolds through two transformative pillars:
                 </p>
               </div>
@@ -265,42 +265,42 @@ const Sustainability = () => {
                 <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center font-bold text-lg">1</div>
                 <span className="text-xl font-bold">FIRST PILLAR</span>
               </div>
-              <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-adinos-navy mb-3 sm:mb-4">
+              <h3 className="text-4xl md:text-5xl font-bold text-adinos-navy mb-4">
                 Circular Packaging
               </h3>
-              <p className="text-lg sm:text-xl text-gray-600 font-light">Redefining Reuse</p>
+              <p className="text-xl text-gray-600 font-light">Redefining Reuse</p>
             </div>
 
             {/* Pillar Content */}
-            <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-green-50 p-6 sm:p-8 lg:p-12 rounded-3xl shadow-xl border border-green-100">
+            <div className="bg-gradient-to-br from-green-50 via-emerald-50 to-green-50 p-8 md:p-12 rounded-3xl shadow-xl border border-green-100">
               {/* Main Content */}
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 lg:gap-16 items-center mb-12 sm:mb-16">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-16">
                 <div className="order-2 lg:order-1">
                   <div className="relative">
                     <img 
                       src="/lovable-uploads/f1e60f2a-dbc8-44f4-8977-916eb51795ea.png"
                       alt="Modern manufacturing facility with automated packaging systems and industrial drums"
-                      className="rounded-3xl shadow-2xl w-full h-64 sm:h-80 lg:h-96 object-cover"
+                      className="rounded-3xl shadow-2xl w-full h-96 object-cover"
                     />
-                    <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 bg-adinos-green text-white p-4 sm:p-6 rounded-2xl shadow-xl">
-                      <Recycle className="w-6 h-6 sm:w-8 sm:h-8 mb-2" />
-                      <p className="font-semibold text-xs sm:text-sm">Circular Packaging</p>
+                    <div className="absolute -bottom-6 -right-6 bg-adinos-green text-white p-6 rounded-2xl shadow-xl">
+                      <Recycle className="w-8 h-8 mb-2" />
+                      <p className="font-semibold text-sm">Circular Packaging</p>
                     </div>
                   </div>
                 </div>
                 <div className="order-1 lg:order-2">
-                  <div className="space-y-4 sm:space-y-6">
-                    <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
+                  <div className="space-y-6">
+                    <p className="text-lg text-gray-700 leading-relaxed">
                       We recover, clean, inspect, and restore used MS and HDPE drums and IBCs from our customers 
                       to the highest safety and compliance standards.
                     </p>
-                    <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-medium">
+                    <p className="text-lg text-gray-700 leading-relaxed font-medium">
                       This simple yet powerful act diverts waste from landfills, reduces demand for virgin materials, 
                       and rewards customers who join us on this sustainable journey.
                     </p>
-                    <div className="flex items-center gap-3 sm:gap-4">
+                    <div className="flex items-center gap-4">
                       <div className="w-3 h-3 bg-adinos-green rounded-full"></div>
-                      <span className="text-adinos-green font-semibold text-base sm:text-lg">Earn While You Return</span>
+                      <span className="text-adinos-green font-semibold text-lg">Earn While You Return</span>
                     </div>
                   </div>
                 </div>
