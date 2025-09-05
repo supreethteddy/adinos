@@ -27,7 +27,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     loop: true, 
     slidesToScroll: 1,
     duration: 30
-  }, [Autoplay({ delay: 8000, stopOnInteraction: false })]);
+  }, [Autoplay({ delay: 7000, stopOnInteraction: false })]);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [textState, setTextState] = useState<'entering' | 'visible' | 'exiting' | 'hidden'>('entering');
   const isMobile = useIsMobile();
@@ -61,19 +61,30 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
 
   // Text card animation cycle - slide in from left, stay visible, slide out to right
   useEffect(() => {
+    console.log('Setting up text animation cycle');
     const animationCycle = () => {
+      console.log('Starting animation cycle');
       setTextState('entering');
       
-      // Enter phase: slide in from left (1s)
-      setTimeout(() => setTextState('visible'), 100);
+      // Enter phase: slide in from left (0.1s)  
+      setTimeout(() => {
+        console.log('Text entering');
+        setTextState('visible');
+      }, 100);
       
       // Visible phase: stay visible (4s)
-      setTimeout(() => setTextState('exiting'), 4000);
+      setTimeout(() => {
+        console.log('Text exiting');
+        setTextState('exiting');
+      }, 4000);
       
       // Exit phase: slide out to right (1s)
-      setTimeout(() => setTextState('hidden'), 5000);
+      setTimeout(() => {
+        console.log('Text hidden');
+        setTextState('hidden');
+      }, 5000);
       
-      // Hidden phase before next slide (0.5s)
+      // Hidden phase before next slide (2s)
     };
     
     // Start animation cycle
@@ -82,12 +93,16 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     // Repeat every 7 seconds (matching carousel timing)
     const interval = setInterval(animationCycle, 7000);
     
-    return () => clearInterval(interval);
+    return () => {
+      console.log('Cleaning up text animation');
+      clearInterval(interval);
+    };
   }, []);
 
   useEffect(() => {
     if (emblaApi) {
       emblaApi.on('select', () => {
+        console.log('Carousel slide changed');
         setCurrentSlide(emblaApi.selectedScrollSnap());
         // Reset animation when slide changes
         setTextState('entering');
