@@ -142,7 +142,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                     'translate-x-full opacity-0 scale-95'}
                 `}>
                   {/* Semi-transparent Card Background - More transparent */}
-                  <div className="bg-black/40 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl text-center">
+                  <div className="bg-black/15 rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl text-center">
                     
                     {/* Main Title */}
                     <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight">
