@@ -35,7 +35,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     {
       image: "/lovable-uploads/4a2a4bd3-524d-45c0-a5af-77f8070ec894.png",
       title: "Progress Meets Purpose",
-      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength. With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
+      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength.",
       cta: "Discover Our Solutions",
       ctaAction: () => navigate('/products'),
       alt: "Adinos industrial facility - Manufacturing excellence"
@@ -76,39 +76,37 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-center scale-105 transition-transform duration-[8000ms] ease-out"
+                className="w-full h-full object-cover object-center"
               />
-              {/* Chevron-style gradient overlay - optimized for text readability */}
-              <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-black/20 lg:to-transparent"></div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
             </div>
             
-            {/* Text Content - Chevron-style positioning */}
-            <div className="absolute inset-0 flex items-end z-10">
-              <div className="container mx-auto px-6 lg:px-12 pb-16 lg:pb-20">
-                <div className="max-w-2xl lg:max-w-4xl">
-                  {/* Animated content container */}
-                  <div className="animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.6s_forwards]">
+            {/* Chevron-style Content Overlay Card */}
+            <div className="absolute inset-0 flex items-center justify-center z-10">
+              <div className="container mx-auto px-6 lg:px-12">
+                <div className="max-w-4xl mx-auto">
+                  {/* Dark Blue Overlay Card - Like Chevron */}
+                  <div className="bg-primary/95 backdrop-blur-sm rounded-none px-8 lg:px-16 py-12 lg:py-20 animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.6s_forwards]">
                     
-                    {/* Main Title - Chevron corporate style */}
-                    <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold mb-4 lg:mb-6 leading-[0.95] text-white tracking-tight">
-                      {slide.title}
+                    {/* Main Title - Chevron style */}
+                    <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 lg:mb-8 leading-tight text-white text-center lg:text-left">
+                      {slide.title.toLowerCase()}
                     </h1>
                     
-                    {/* Subtitle - Professional and readable */}
-                    <p className="text-base sm:text-lg lg:text-xl xl:text-2xl mb-6 lg:mb-8 text-white/95 font-normal leading-relaxed max-w-3xl">
+                    {/* Subtitle */}
+                    <p className="text-lg lg:text-xl xl:text-2xl mb-8 lg:mb-10 text-white/90 leading-relaxed text-center lg:text-left max-w-3xl">
                       {slide.subtitle}
                     </p>
                     
-                    {/* CTA Button - Chevron corporate style */}
-                    <Button 
-                      size="lg"
-                      className="bg-white text-primary hover:bg-gray-50 px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl rounded-sm uppercase tracking-wide border-0 group min-w-[200px] lg:min-w-[240px]"
-                      onClick={slide.ctaAction}
-                    >
-                      {slide.cta}
-                      <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-1 transition-transform duration-300" />
-                    </Button>
+                    {/* CTA Link - Chevron arrow style */}
+                    <div className="flex justify-center lg:justify-start">
+                      <button 
+                        onClick={slide.ctaAction}
+                        className="group flex items-center gap-3 text-white hover:text-white/80 transition-colors duration-300 text-lg font-normal"
+                      >
+                        <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                        <span className="lowercase">{slide.cta.toLowerCase()}</span>
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -123,7 +121,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
           <button
             key={index}
             onClick={() => emblaApi?.scrollTo(index)}
-            className={`h-0.5 lg:h-1 transition-all duration-500 cursor-pointer ${
+            className={`h-1 transition-all duration-500 cursor-pointer rounded-full ${
               currentSlide === index 
                 ? 'w-8 lg:w-12 bg-white' 
                 : 'w-4 lg:w-6 bg-white/40 hover:bg-white/60'
