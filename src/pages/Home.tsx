@@ -31,23 +31,26 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     {
       image: "/lovable-uploads/4a2a4bd3-524d-45c0-a5af-77f8070ec894.png",
       title: "Progress Meets Purpose",
-      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength.",
-      description: "With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
+      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength. With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
+      cta: "Discover Our Solutions",
+      ctaAction: () => navigate('/products'),
       alt: "Adinos industrial facility - Manufacturing excellence"
     },
     {
       image: "/lovable-uploads/052a37aa-75fc-40f5-8ffb-4c25ae1bb162.png",
       title: "Now is the time to take action — together.",
       subtitle: "From farm to fuel, our renewable biodiesel cuts emissions, reduces dependency on fossil fuels, and powers a cleaner tomorrow.",
-      description: "",
+      cta: "Explore Biodiesel",
+      ctaAction: () => navigate('/products/fuel-solutions'),
       alt: "Sustainability banner - Environmental protection and green solutions"
     },
     {
       image: "/lovable-uploads/8b8aaaad-1a26-4e42-bd8e-11f247d101f7.png",
-      title: "Power That Wins The Fight",
-      subtitle: "Advanced lubricants engineered for superior performance and protection in the most demanding conditions.",
-      description: "",
-      alt: "Adinos Power That Wins The Fight - Premium lubricants with golden vs metallic arm wrestling concept"
+      title: "Performance that protects — for today and tomorrow.",
+      subtitle: "Engineered lubricants that deliver efficiency, durability, and sustainability for every industry.",
+      cta: "Learn More",
+      ctaAction: () => navigate('/products/lubricant-solutions'),
+      alt: "Premium lubricants - Performance and protection solutions"
     }
   ];
 
@@ -69,71 +72,38 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className={`w-full h-full object-cover ${
-                  index === 1 ? 'object-[center_25%]' : 'object-center'
-                } brightness-110 contrast-105`}
+                className="w-full h-full object-cover object-center"
               />
-              {/* Subtle gradient to enhance readability without blocking the image */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              {/* Chevron-style gradient overlay - dark gradient from bottom-left */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-black/80 via-black/40 to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
             </div>
             
-            {/* Text Overlay - Bottom positioned with fade-in animation */}
+            {/* Text Overlay - Bottom-left positioned like Chevron */}
             <div className="absolute bottom-0 left-0 right-0 z-10">
-              <div className="container mx-auto px-4 pb-16 md:pb-20">
-                {/* Semi-transparent overlay box - Bottom Left positioned */}
-                <div className="max-w-xl animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.5s_forwards]">
-                  <div className="bg-black/70 backdrop-blur-sm rounded-2xl p-4 sm:p-6 md:p-8 border border-white/10 shadow-2xl">
-                    
-                    {/* Category Badge */}
-                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
-                      <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
-                      <span className="text-xs font-semibold text-white">
-                        {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
-                      </span>
-                    </div>
-                    
-                    {/* Main Title with enhanced formatting for key phrases */}
-                    <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 leading-tight text-white">
-                      {index === 1 ? (
-                        <>
-                          Now is the time to{' '}
-                          <span className="relative inline-block">
-                            <span className="animate-pulse bg-gradient-to-r from-adinos-green to-emerald-400 bg-clip-text text-transparent font-extrabold">
-                              take action
-                            </span>
-                            <span className="absolute -inset-1 bg-gradient-to-r from-adinos-green/20 to-emerald-400/20 blur-sm animate-pulse"></span>
-                          </span>
-                          {' — together.'}
-                        </>
-                      ) : (
-                        slide.title
-                      )}
-                    </h1>
-                    
-                    {/* Subtitle */}
-                    {slide.subtitle && (
-                      <p className="text-sm sm:text-base md:text-lg mb-4 sm:mb-6 text-white/90 font-medium leading-relaxed">
-                        {slide.subtitle}
-                      </p>
-                    )}
-                    
-                    {/* Description */}
-                    {slide.description && (
-                      <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-6 text-white/80">
-                        {slide.description}
-                      </p>
-                    )}
-                    
-                    {/* Call-to-Action Button with enhanced styling */}
-                    <Button 
-                      size={isMobile ? "default" : "lg"}
-                      className="bg-gradient-to-r from-adinos-green to-emerald-600 hover:from-emerald-600 hover:to-adinos-green text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-adinos-green/25 font-bold text-sm border border-white/20 backdrop-blur-sm w-full sm:w-auto group"
-                      onClick={() => navigate('/products')}
-                    >
-                      Discover Our Solutions
-                      <ChevronRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                    </Button>
-                  </div>
+              <div className="container mx-auto px-6 lg:px-12 pb-20 lg:pb-24">
+                {/* Content positioned bottom-left, covering ~15-20% of banner */}
+                <div className="max-w-2xl lg:max-w-3xl animate-fade-in opacity-0 animate-[fade-in_1.5s_ease-out_0.8s_forwards]">
+                  
+                  {/* Main Title - Corporate style like Chevron */}
+                  <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 lg:mb-8 leading-[1.1] text-white">
+                    {slide.title}
+                  </h1>
+                  
+                  {/* Subtitle - Clean, professional */}
+                  <p className="text-lg sm:text-xl lg:text-2xl mb-8 lg:mb-12 text-white/90 font-light leading-relaxed max-w-4xl">
+                    {slide.subtitle}
+                  </p>
+                  
+                  {/* Call-to-Action Button - Chevron-style */}
+                  <Button 
+                    size="lg"
+                    className="bg-white text-black hover:bg-gray-100 px-8 py-4 text-lg font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-none uppercase tracking-wider group"
+                    onClick={slide.ctaAction}
+                  >
+                    {slide.cta}
+                    <ChevronRight className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                  </Button>
                 </div>
               </div>
             </div>
@@ -141,12 +111,12 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
         ))}
       </div>
       
-      {/* Carousel indicators */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex gap-3 z-20">
+      {/* Carousel indicators - Chevron style */}
+      <div className="absolute bottom-8 right-8 flex gap-2 z-20">
         {bannerSlides.map((_, index) => (
           <div 
             key={index}
-            className={`w-3 h-3 rounded-full border border-white/40 transition-all duration-300 ${
+            className={`w-8 h-1 transition-all duration-500 ${
               currentSlide === index ? 'bg-white' : 'bg-white/40'
             }`}
           />
@@ -340,10 +310,13 @@ const Home = () => {
         {/* Banner Carousel with integrated content */}
         <BannerCarousel navigate={navigate} />
 
-        {/* Floating Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce z-30">
-          <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-gradient-to-b from-adinos-green to-transparent rounded-full mt-2 animate-pulse"></div>
+        {/* Floating Scroll Indicator - Chevron style */}
+        <div className="absolute bottom-16 left-8 animate-bounce z-30">
+          <div className="flex flex-col items-center gap-2 text-white/80">
+            <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
+              <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+            </div>
+            <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
           </div>
         </div>
       </section>
