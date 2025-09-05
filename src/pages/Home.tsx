@@ -29,14 +29,14 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     duration: 30
   }, [Autoplay({ delay: 8000, stopOnInteraction: false })]);
   const [currentSlide, setCurrentSlide] = useState(0);
-  const [textVisible, setTextVisible] = useState(true);
+  const [textState, setTextState] = useState<'entering' | 'visible' | 'exiting' | 'hidden'>('entering');
   const isMobile = useIsMobile();
   
   const bannerSlides = [
     {
       image: "/lovable-uploads/4a2a4bd3-524d-45c0-a5af-77f8070ec894.png",
       title: "Progress Meets Purpose",
-      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength.",
+      subtitle: "Powering industries. Protecting our planet. We create the fuels, lubricants, and solutions that turn sustainability into strength. With Adinos Newgen, every journey becomes cleaner, every engine runs stronger, and every step moves us closer to a sustainable future.",
       cta: "Discover Our Solutions",
       ctaAction: () => navigate('/products'),
       alt: "Adinos industrial facility - Manufacturing excellence"
@@ -59,22 +59,41 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     }
   ];
 
-  // Text animation cycle - slide in, stay, slide out
+  // Text card animation cycle - slide in from left, stay visible, slide out to right
   useEffect(() => {
-    const textCycle = setInterval(() => {
-      setTextVisible(false);
-      setTimeout(() => setTextVisible(true), 1000);
-    }, 6000);
+    const animationCycle = () => {
+      setTextState('entering');
+      
+      // Enter phase: slide in from left (1s)
+      setTimeout(() => setTextState('visible'), 100);
+      
+      // Visible phase: stay visible (4s)
+      setTimeout(() => setTextState('exiting'), 4000);
+      
+      // Exit phase: slide out to right (1s)
+      setTimeout(() => setTextState('hidden'), 5000);
+      
+      // Hidden phase before next slide (0.5s)
+    };
     
-    return () => clearInterval(textCycle);
+    // Start animation cycle
+    animationCycle();
+    
+    // Repeat every 7 seconds (matching carousel timing)
+    const interval = setInterval(animationCycle, 7000);
+    
+    return () => clearInterval(interval);
   }, []);
 
   useEffect(() => {
     if (emblaApi) {
       emblaApi.on('select', () => {
         setCurrentSlide(emblaApi.selectedScrollSnap());
-        setTextVisible(false);
-        setTimeout(() => setTextVisible(true), 500);
+        // Reset animation when slide changes
+        setTextState('entering');
+        setTimeout(() => setTextState('visible'), 100);
+        setTimeout(() => setTextState('exiting'), 4000);
+        setTimeout(() => setTextState('hidden'), 5000);
       });
     }
   }, [emblaApi]);
@@ -97,56 +116,42 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
             <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent lg:to-black/10"></div>
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
             
-            {/* Dynamic Text Content - Slides in from left */}
+            {/* Text Card - Slides in from left, stays visible, slides out to right */}
             <div className="absolute inset-0 flex items-center z-10">
               <div className="container mx-auto px-6 lg:px-12">
-                <div className="max-w-2xl lg:max-w-3xl">
-                  
-                  {/* Text Content with Dynamic Animation */}
-                  <div className={`transition-all duration-1000 ease-out transform ${
-                    textVisible 
-                      ? 'translate-x-0 opacity-100' 
-                      : '-translate-x-full opacity-0'
-                  }`}>
+                {/* Text Card Container */}
+                <div className={`
+                  relative w-full max-w-xl lg:max-w-2xl
+                  transform transition-all duration-1000 ease-out
+                  ${textState === 'entering' ? '-translate-x-full opacity-0' : 
+                    textState === 'visible' ? 'translate-x-0 opacity-100' :
+                    textState === 'exiting' ? 'translate-x-full opacity-0' : 
+                    'translate-x-full opacity-0'}
+                `}>
+                  {/* Semi-transparent Card Background */}
+                  <div className="bg-black/80 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/10 shadow-2xl">
                     
-                    {/* Main Title - Chevron Corporate Style */}
-                    <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold mb-4 lg:mb-6 leading-[0.9] text-white tracking-tight">
-                      {slide.title.split(' ').map((word, i) => (
-                        <span key={i} className={i === 0 ? 'animate-pulse' : ''}>
-                          {word}{' '}
-                        </span>
-                      ))}
+                    {/* Main Title */}
+                    <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight">
+                      {slide.title}
                     </h1>
                     
-                    {/* Subtitle with Staggered Animation */}
-                    <p className="text-base sm:text-lg lg:text-xl xl:text-2xl mb-6 lg:mb-8 text-white/95 font-light leading-relaxed max-w-2xl animate-fade-in opacity-0 animate-[fade-in_1.5s_ease-out_0.8s_forwards]">
+                    {/* Subtitle */}
+                    <p className="text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 text-white/95 font-light leading-relaxed">
                       {slide.subtitle}
                     </p>
                     
-                    {/* CTA Button - Chevron Style with Hover Animation */}
-                    <div className="animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_1.2s_forwards]">
-                      <Button 
-                        size="lg"
-                        className="bg-white text-primary hover:bg-gray-50 px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-2xl rounded-sm uppercase tracking-wide border-0 group"
-                        onClick={slide.ctaAction}
-                      >
-                        {slide.cta}
-                        <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
-                      </Button>
-                    </div>
+                    {/* CTA Button */}
+                    <Button 
+                      size="lg"
+                      className="bg-white text-primary hover:bg-gray-50 px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-sm uppercase tracking-wide border-0 group"
+                      onClick={slide.ctaAction}
+                    >
+                      {slide.cta}
+                      <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
+                    </Button>
                   </div>
                 </div>
-              </div>
-            </div>
-            
-            {/* Floating Text Preview - Shows when main text is hidden */}
-            <div className={`absolute top-8 left-8 z-20 transition-all duration-500 ${
-              textVisible ? 'opacity-0 -translate-y-4' : 'opacity-100 translate-y-0'
-            }`}>
-              <div className="bg-white/10 backdrop-blur-md rounded-lg px-4 py-2 border border-white/20">
-                <p className="text-white text-sm font-medium tracking-wide uppercase">
-                  {slide.title.split(' ').slice(0, 2).join(' ')}
-                </p>
               </div>
             </div>
           </div>
