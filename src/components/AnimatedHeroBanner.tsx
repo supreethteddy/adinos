@@ -99,17 +99,8 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
         </div>
       </div>
 
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
-        <div className="flex flex-col items-center gap-2 text-white/80">
-          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
-            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
-          </div>
-          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
-        </div>
-      </div>
-    </section>
-  );
-};
-
-export default AnimatedHeroBanner;
+      </section>
+    );
+  };
+  
+  export default AnimatedHeroBanner;

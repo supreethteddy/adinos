@@ -197,8 +197,8 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
         </div>
       </div>
     </div>
-  );
-};
+    );
+  };
 
 const JeevanamCarousel = () => {
   const [emblaRef] = useEmblaCarousel({ loop: true, slidesToScroll: 1, containScroll: 'trimSnaps' }, [Autoplay({ delay: 4000 })]);
@@ -249,6 +249,26 @@ const JeevanamCarousel = () => {
             style={{ animationDelay: `${index * 0.2}s` }}
           />
         ))}
+      </div>
+      
+      {/* Scroll Indicator */}
+      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
+        <div className="flex flex-col items-center gap-2 text-white/80">
+          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
+            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+          </div>
+          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
+        </div>
+      </div>
+      
+      {/* Scroll Indicator */}
+      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
+        <div className="flex flex-col items-center gap-2 text-white/80">
+          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
+            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+          </div>
+          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
+        </div>
       </div>
     </div>
   );
@@ -383,16 +403,6 @@ const Home = () => {
       <section className="relative h-[95vh] overflow-hidden">
         {/* Banner Carousel with integrated content */}
         <BannerCarousel navigate={navigate} />
-
-        {/* Floating Scroll Indicator - Chevron style */}
-        <div className="absolute bottom-16 left-8 animate-bounce z-30">
-          <div className="flex flex-col items-center gap-2 text-white/80">
-            <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
-              <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
-            </div>
-            <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
-          </div>
-        </div>
       </section>
 
       {/* Company Intro with Modern Design */}
