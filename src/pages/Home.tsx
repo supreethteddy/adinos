@@ -72,17 +72,17 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
         setTextState('visible');
       }, 100);
       
-      // Visible phase: stay visible (4s)
+      // Visible phase: stay visible (2s)
       setTimeout(() => {
         console.log('Text exiting');
         setTextState('exiting');
-      }, 4000);
+      }, 2100);
       
-      // Exit phase: slide out to right (1s)
+      // Exit phase: slide out to left (1s)
       setTimeout(() => {
         console.log('Text hidden');
         setTextState('hidden');
-      }, 5000);
+      }, 3100);
       
       // Hidden phase before next slide (2s)
     };
