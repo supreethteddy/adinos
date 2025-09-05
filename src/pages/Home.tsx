@@ -130,9 +130,9 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
             </div>
             
             {/* Text Card - Slides in from right, stays visible, slides out to left */}
-            <div className="absolute inset-0 flex items-center z-10">
-              <div className="container mx-auto px-6 lg:px-12">
-                {/* Text Card Container */}
+            <div className="absolute inset-0 flex items-center justify-center z-10">
+              <div className="container mx-auto px-6 lg:px-12 flex justify-center">
+                {/* Text Card Container - Centered */}
                 <div className={`
                   relative w-full max-w-xl lg:max-w-2xl
                   transform transition-all duration-700 ease-in-out
@@ -141,8 +141,8 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                     textState === 'exiting' ? '-translate-x-full opacity-0 scale-95' : 
                     'translate-x-full opacity-0 scale-95'}
                 `}>
-                  {/* Semi-transparent Card Background */}
-                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/20 shadow-2xl">
+                  {/* Semi-transparent Card Background - More transparent */}
+                  <div className="bg-black/40 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl text-center">
                     
                     {/* Main Title */}
                     <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight">
