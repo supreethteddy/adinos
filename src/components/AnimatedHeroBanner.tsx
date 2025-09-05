@@ -49,7 +49,7 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
         <img 
           src={backgroundImage}
           alt={backgroundAlt}
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-center scale-110"
         />
         {/* Gradient overlay removed to maintain image clarity */}
       </div>
