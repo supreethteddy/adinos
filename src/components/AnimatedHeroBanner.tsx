@@ -51,8 +51,7 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
           alt={backgroundAlt}
           className="w-full h-full object-cover object-center"
         />
-        {/* Gradient overlay for better text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/30 via-black/20 to-black/30"></div>
+        {/* Gradient overlay removed to maintain image clarity */}
       </div>
 
       {/* Back Button */}
