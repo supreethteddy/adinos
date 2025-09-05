@@ -79,7 +79,7 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
       {/* Content */}
       <div className="relative h-full flex items-center z-10">
         <div className="container mx-auto px-6 lg:px-12">
-          <div className={`flex ${alignment === 'center' ? 'justify-center' : alignment === 'right' ? 'justify-end' : 'justify-start'}`}>
+          <div className="flex justify-center">
             <AnimatedTextCard
               icon={icon}
               iconText={iconText}
@@ -88,7 +88,7 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
               description={description}
               ctaText={ctaText}
               ctaAction={ctaAction}
-              alignment={alignment}
+              alignment="center"
               textColor={textColor}
               backgroundOpacity={backgroundOpacity}
               delay={1500}

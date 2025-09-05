@@ -93,7 +93,7 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
           'translate-x-full opacity-0 scale-95'}
       `}>
         {/* Semi-transparent Card Background */}
-        <div className={`${getBackgroundOpacity()} backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl ${getAlignmentClass()}`}>
+        <div className={`${getBackgroundOpacity()} backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl text-center`}>
           
           {/* Icon Badge */}
           {Icon && iconText && (

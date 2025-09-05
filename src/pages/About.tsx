@@ -87,7 +87,7 @@ const About = () => {
         title="Molecules in Momentum"
         subtitle="Powering Industry with Purpose"
         description="Adinos was born from a simple belief: industry can grow without compromising the planet. What began as a trusted name in global trading has transformed into a new age manufacturer, shaping the future of fuels, lubricants, and specialty chemicals with sustainability at the heart of every step."
-        alignment="left"
+        alignment="center"
         backgroundOpacity="light"
       />
 
