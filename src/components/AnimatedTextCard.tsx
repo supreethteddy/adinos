@@ -80,11 +80,11 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
   const getBackgroundOpacity = () => {
     switch (backgroundOpacity) {
       case 'light':
-        return 'bg-black/30';
+        return 'bg-black/15';
       case 'dark':
-        return 'bg-black/60';
+        return 'bg-black/50';
       default:
-        return 'bg-black/40';
+        return 'bg-black/25';
     }
   };
 
