@@ -261,9 +261,8 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           href="https://wa.me/919321015655"
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-lg shadow-lg transition-all duration-300 hover:scale-110 animate-pulse flex items-center justify-center w-14 h-14"
+          className="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 flex items-center justify-center w-16 h-16 animate-pulse"
           aria-label="Contact us on WhatsApp"
-          onClick={(e) => { e.preventDefault(); window.open('https://wa.me/919321015655', '_blank', 'noopener,noreferrer'); }}
         >
           <MessageCircle className="w-8 h-8" />
         </a>
@@ -360,18 +359,22 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 </div>
                 <div className="flex items-center">
                   <Phone className="w-5 h-5 mr-3 text-blue-400" />
-                  <span className="text-gray-300">
+                  <a 
+                    href="https://wa.me/919321015655" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-gray-300 hover:text-white transition-colors"
+                  >
                     +91 9321015655
-                  </span>
+                  </a>
                 </div>
                 <div className="flex items-center">
                   <MessageCircle className="w-5 h-5 mr-3 text-green-400" />
                   <a 
                     href="https://wa.me/919321015655" 
                     target="_blank" 
-                    rel="noopener noreferrer" 
+                    rel="noopener noreferrer"
                     className="text-gray-300 hover:text-white transition-colors"
-                    onClick={(e) => { e.preventDefault(); window.open('https://wa.me/919321015655', '_blank', 'noopener,noreferrer'); }}
                   >
                     WhatsApp
                   </a>
