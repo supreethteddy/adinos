@@ -27,7 +27,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     loop: true, 
     slidesToScroll: 1,
     duration: 30
-  }, [Autoplay({ delay: 7000, stopOnInteraction: false })]);
+  }, [Autoplay({ delay: 8000, stopOnInteraction: false })]);
   const [currentSlide, setCurrentSlide] = useState(0);
   const [textState, setTextState] = useState<'entering' | 'visible' | 'exiting' | 'hidden'>('entering');
   const isMobile = useIsMobile();
@@ -59,42 +59,42 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     }
   ];
 
-  // Text card animation cycle - slide in from left, stay visible, slide out to right
+  // Text card animation cycle - perfectly synchronized with carousel
   useEffect(() => {
-    console.log('Setting up text animation cycle');
+    console.log('Setting up synchronized text animation cycle');
     const animationCycle = () => {
-      console.log('Starting animation cycle');
+      console.log('Starting synchronized animation cycle');
       setTextState('entering');
       
-      // Enter phase: slide in from left (0.1s)  
+      // Enter phase: slide in from right (0.3s)  
       setTimeout(() => {
-        console.log('Text entering');
+        console.log('Text entering visible state');
         setTextState('visible');
-      }, 100);
+      }, 300);
       
-      // Visible phase: stay visible (2s)
+      // Visible phase: stay visible for 4 seconds
       setTimeout(() => {
-        console.log('Text exiting');
+        console.log('Text starting exit');
         setTextState('exiting');
-      }, 2100);
+      }, 4500);
       
-      // Exit phase: slide out to left (1s)
+      // Exit phase: slide out to left (0.8s)
       setTimeout(() => {
-        console.log('Text hidden');
+        console.log('Text fully hidden');
         setTextState('hidden');
-      }, 3100);
+      }, 5800);
       
-      // Hidden phase before next slide (2s)
+      // Hidden phase: 2.2s before next cycle (total 8s cycle)
     };
     
-    // Start animation cycle
+    // Start animation cycle immediately
     animationCycle();
     
-    // Repeat every 7 seconds (matching carousel timing)
-    const interval = setInterval(animationCycle, 7000);
+    // Repeat every 8 seconds (matching carousel timing exactly)
+    const interval = setInterval(animationCycle, 8000);
     
     return () => {
-      console.log('Cleaning up text animation');
+      console.log('Cleaning up synchronized text animation');
       clearInterval(interval);
     };
   }, []);
@@ -102,13 +102,9 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
   useEffect(() => {
     if (emblaApi) {
       emblaApi.on('select', () => {
-        console.log('Carousel slide changed');
+        console.log('Carousel slide changed to slide:', emblaApi.selectedScrollSnap());
         setCurrentSlide(emblaApi.selectedScrollSnap());
-        // Reset animation when slide changes
-        setTextState('entering');
-        setTimeout(() => setTextState('visible'), 100);
-        setTimeout(() => setTextState('exiting'), 2100);
-        setTimeout(() => setTextState('hidden'), 3100);
+        // Do not reset animation here - let it stay synchronized
       });
     }
   }, [emblaApi]);
@@ -133,14 +129,14 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                 {/* Text Card Container */}
                 <div className={`
                   relative w-full max-w-xl lg:max-w-2xl
-                  transform transition-all duration-1000 ease-out
-                  ${textState === 'entering' ? 'translate-x-full opacity-0' : 
-                    textState === 'visible' ? 'translate-x-0 opacity-100' :
-                    textState === 'exiting' ? '-translate-x-full opacity-0' : 
-                    'translate-x-full opacity-0'}
+                  transform transition-all duration-700 ease-in-out
+                  ${textState === 'entering' ? 'translate-x-full opacity-0 scale-95' : 
+                    textState === 'visible' ? 'translate-x-0 opacity-100 scale-100' :
+                    textState === 'exiting' ? '-translate-x-full opacity-0 scale-95' : 
+                    'translate-x-full opacity-0 scale-95'}
                 `}>
                   {/* Semi-transparent Card Background */}
-                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/10 shadow-2xl">
+                  <div className="bg-black/60 backdrop-blur-sm rounded-lg p-6 lg:p-8 border border-white/20 shadow-2xl">
                     
                     {/* Main Title */}
                     <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight">
