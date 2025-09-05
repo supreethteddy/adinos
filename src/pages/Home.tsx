@@ -127,16 +127,16 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
               />
             </div>
             
-            {/* Text Card - Slides in from left, stays visible, slides out to right */}
+            {/* Text Card - Slides in from right, stays visible, slides out to left */}
             <div className="absolute inset-0 flex items-center z-10">
               <div className="container mx-auto px-6 lg:px-12">
                 {/* Text Card Container */}
                 <div className={`
                   relative w-full max-w-xl lg:max-w-2xl
                   transform transition-all duration-1000 ease-out
-                  ${textState === 'entering' ? '-translate-x-full opacity-0' : 
+                  ${textState === 'entering' ? 'translate-x-full opacity-0' : 
                     textState === 'visible' ? 'translate-x-0 opacity-100' :
-                    textState === 'exiting' ? 'translate-x-full opacity-0' : 
+                    textState === 'exiting' ? '-translate-x-full opacity-0' : 
                     'translate-x-full opacity-0'}
                 `}>
                   {/* Semi-transparent Card Background */}
