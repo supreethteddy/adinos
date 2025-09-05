@@ -61,30 +61,36 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
 
   // Text card animation cycle - perfectly synchronized with carousel
   useEffect(() => {
-    console.log('Setting up synchronized text animation cycle');
+    console.log('Setting up synchronized text animation with initial delay');
     const animationCycle = () => {
-      console.log('Starting synchronized animation cycle');
-      setTextState('entering');
+      console.log('Starting animation cycle with image-first approach');
       
-      // Enter phase: slide in from right (0.3s)  
+      // Initial delay: let image load first (1.5s)
       setTimeout(() => {
-        console.log('Text entering visible state');
-        setTextState('visible');
-      }, 300);
+        console.log('Starting text entrance from right');
+        setTextState('entering');
+        
+        // Enter phase: slide in from right (0.6s)  
+        setTimeout(() => {
+          console.log('Text now visible in center');
+          setTextState('visible');
+        }, 600);
+        
+        // Visible phase: stay visible in center (3s)
+        setTimeout(() => {
+          console.log('Text starting exit to left');
+          setTextState('exiting');
+        }, 3600);
+        
+        // Exit phase: slide out to left (0.6s)
+        setTimeout(() => {
+          console.log('Text fully hidden, cycle complete');
+          setTextState('hidden');
+        }, 4200);
+        
+      }, 1500); // Initial 1.5 second delay for image to load
       
-      // Visible phase: stay visible for 4 seconds
-      setTimeout(() => {
-        console.log('Text starting exit');
-        setTextState('exiting');
-      }, 4500);
-      
-      // Exit phase: slide out to left (0.8s)
-      setTimeout(() => {
-        console.log('Text fully hidden');
-        setTextState('hidden');
-      }, 5800);
-      
-      // Hidden phase: 2.2s before next cycle (total 8s cycle)
+      // Hidden phase: 2.3s before next cycle (total 8s cycle)
     };
     
     // Start animation cycle immediately
