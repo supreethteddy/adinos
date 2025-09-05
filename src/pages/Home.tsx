@@ -63,7 +63,7 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     <div className="embla absolute inset-0" ref={emblaRef}>
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
-          <div key={index} className="embla__slide flex-none w-full h-full relative overflow-hidden">
+          <div key={index} className="embla__slide flex-none w-full h-full relative">
             {/* Background Image - Full screen coverage */}
             <div className="absolute inset-0">
               <img 
@@ -73,91 +73,70 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
                   index === 1 ? 'object-[center_25%]' : 'object-center'
                 } brightness-110 contrast-105`}
               />
-              {/* Minimal gradient only at edges for better text visibility */}
-              <div className="absolute inset-0 bg-gradient-to-r from-black/30 via-transparent to-black/30"></div>
+              {/* Subtle gradient to enhance readability without blocking the image */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
             </div>
             
-            {/* Scrolling Text Overlay - Marquee Style */}
-            <div className="absolute inset-0 flex items-center z-10 pointer-events-none">
-              {/* Main Scrolling Text Container */}
-              <div className="w-full overflow-hidden">
-                <div className="animate-[marquee_20s_linear_infinite] whitespace-nowrap">
-                  
-                  {/* Category Badge - Floating */}
-                  <div className="inline-flex items-center gap-2 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/30 mr-8 shadow-2xl">
-                    <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
-                    <span className="text-sm font-bold text-white">
-                      {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
-                    </span>
+            {/* Text Overlay - Bottom positioned with fade-in animation */}
+            <div className="absolute bottom-0 left-0 right-0 z-10">
+              <div className="container mx-auto px-4 pb-16 md:pb-20">
+                {/* Semi-transparent overlay box - Bottom Left positioned */}
+                <div className="max-w-xl animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.5s_forwards]">
+                  <div className="bg-black/70 backdrop-blur-sm rounded-2xl p-4 sm:p-6 md:p-8 border border-white/10 shadow-2xl">
+                    
+                    {/* Category Badge */}
+                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/20 mb-4">
+                      <div className="w-2 h-2 bg-adinos-green rounded-full animate-pulse"></div>
+                      <span className="text-xs font-semibold text-white">
+                        {index === 0 ? 'Manufacturing Excellence' : index === 1 ? 'Sustainability' : 'Premium Solutions'}
+                      </span>
+                    </div>
+                    
+                    {/* Main Title with enhanced formatting for key phrases */}
+                    <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 leading-tight text-white">
+                      {index === 1 ? (
+                        <>
+                          Now is the time to{' '}
+                          <span className="relative inline-block">
+                            <span className="animate-pulse bg-gradient-to-r from-adinos-green to-emerald-400 bg-clip-text text-transparent font-extrabold">
+                              take action
+                            </span>
+                            <span className="absolute -inset-1 bg-gradient-to-r from-adinos-green/20 to-emerald-400/20 blur-sm animate-pulse"></span>
+                          </span>
+                          {' — together.'}
+                        </>
+                      ) : (
+                        slide.title
+                      )}
+                    </h1>
+                    
+                    {/* Subtitle */}
+                    {slide.subtitle && (
+                      <p className="text-sm sm:text-base md:text-lg mb-4 sm:mb-6 text-white/90 font-medium leading-relaxed">
+                        {slide.subtitle}
+                      </p>
+                    )}
+                    
+                    {/* Description */}
+                    {slide.description && (
+                      <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-6 text-white/80">
+                        {slide.description}
+                      </p>
+                    )}
+                    
+                    {/* Call-to-Action Button with enhanced styling */}
+                    <Button 
+                      size={isMobile ? "default" : "lg"}
+                      className="bg-gradient-to-r from-adinos-green to-emerald-600 hover:from-emerald-600 hover:to-adinos-green text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-adinos-green/25 font-bold text-sm border border-white/20 backdrop-blur-sm w-full sm:w-auto group"
+                      onClick={() => navigate('/products')}
+                    >
+                      Discover Our Solutions
+                      <ChevronRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
+                    </Button>
                   </div>
-                  
-                  {/* Main Title with Marquee Animation */}
-                  <span className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mr-12 text-white inline-block">
-                    {index === 1 ? (
-                      <>
-                        Now is the time to{' '}
-                        <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-lime-400 bg-clip-text text-transparent animate-pulse font-black">
-                          TAKE ACTION
-                        </span>
-                        {' — together • '}
-                      </>
-                    ) : (
-                      <>{slide.title} • </>
-                    )}
-                  </span>
-                  
-                  {/* Subtitle in marquee */}
-                  {slide.subtitle && (
-                    <span className="text-lg sm:text-xl md:text-2xl text-white/90 font-semibold mr-16 inline-block">
-                      {slide.subtitle} • 
-                    </span>
-                  )}
-                  
-                  {/* Repeat for continuous scroll */}
-                  <span className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black mr-12 text-white inline-block">
-                    {index === 1 ? (
-                      <>
-                        Now is the time to{' '}
-                        <span className="bg-gradient-to-r from-adinos-green via-emerald-400 to-lime-400 bg-clip-text text-transparent animate-pulse font-black">
-                          TAKE ACTION
-                        </span>
-                        {' — together • '}
-                      </>
-                    ) : (
-                      <>{slide.title} • </>
-                    )}
-                  </span>
-                  
                 </div>
               </div>
             </div>
-            
-            {/* Fixed Call-to-Action in Corner - Outside scrolling area */}
-            <div className="absolute bottom-8 right-8 z-20 pointer-events-auto animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_1s_forwards]">
-              <div className="bg-black/70 backdrop-blur-md rounded-2xl p-4 border border-white/20 shadow-2xl">
-                <Button 
-                  size={isMobile ? "sm" : "default"}
-                  className="bg-gradient-to-r from-adinos-green to-emerald-600 hover:from-emerald-600 hover:to-adinos-green text-white px-4 py-2 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-adinos-green/25 font-bold text-xs sm:text-sm group whitespace-nowrap"
-                  onClick={() => navigate('/products')}
-                >
-                  Discover Solutions
-                  <ChevronRight className="ml-2 w-3 h-3 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform duration-300" />
-                </Button>
-              </div>
-            </div>
-
-            {/* Secondary Info Box - Bottom Left */}
-            {(slide.description || slide.subtitle) && (
-              <div className="absolute bottom-8 left-8 z-20 max-w-xs animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_1.5s_forwards]">
-                <div className="bg-black/60 backdrop-blur-md rounded-xl p-3 sm:p-4 border border-white/10 shadow-xl">
-                  {slide.description && (
-                    <p className="text-xs sm:text-sm text-white/90 leading-relaxed">
-                      {slide.description}
-                    </p>
-                  )}
-                </div>
-              </div>
-            )}
           </div>
         ))}
       </div>
