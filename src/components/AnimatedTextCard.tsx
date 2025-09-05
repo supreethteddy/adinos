@@ -80,11 +80,11 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
   const getBackgroundOpacity = () => {
     switch (backgroundOpacity) {
       case 'light':
-        return 'bg-black/15';
+        return 'bg-black/20 sm:bg-black/15';
       case 'dark':
-        return 'bg-black/50';
+        return 'bg-black/60 sm:bg-black/50';
       default:
-        return 'bg-black/25';
+        return 'bg-black/30 sm:bg-black/25';
     }
   };
 
@@ -104,9 +104,9 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
   };
 
   return (
-    <div className={`w-full flex ${getAlignmentClass()}`}>
+    <div className={`w-full flex ${getAlignmentClass()} px-4 sm:px-0`}>
       <div className={`
-        relative w-full max-w-sm sm:max-w-xl lg:max-w-2xl
+        relative w-full max-w-xs sm:max-w-lg md:max-w-xl lg:max-w-2xl
         transform transition-all duration-700 ease-in-out
         ${textState === 'entering' ? 'translate-x-full opacity-0 scale-95' : 
           textState === 'visible' ? 'translate-x-0 opacity-100 scale-100' :
@@ -114,7 +114,7 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
           'translate-x-full opacity-0 scale-95'}
       `}>
         {/* Semi-transparent Card Background - Mobile responsive */}
-        <div className={`${getBackgroundOpacity()} rounded-lg p-4 sm:p-6 lg:p-8 border border-white/15 shadow-2xl text-center`}>
+        <div className={`${getBackgroundOpacity()} rounded-lg p-3 sm:p-4 md:p-6 lg:p-8 border border-white/15 shadow-2xl text-center`}>
           
           {/* Icon Badge - Mobile responsive */}
           {Icon && iconText && (
@@ -125,20 +125,20 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
           )}
           
           {/* Main Title - Mobile responsive typography */}
-          <h1 className={`text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-3 sm:mb-4 lg:mb-6 leading-tight ${getTextColorClass()} tracking-tight`} style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 16px rgba(0,0,0,0.6)' }}>
+          <h1 className={`text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 md:mb-4 lg:mb-6 leading-tight ${getTextColorClass()} tracking-tight`} style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 16px rgba(0,0,0,0.6)' }}>
             {title}
           </h1>
           
           {/* Subtitle - Mobile responsive */}
           {subtitle && (
-            <h2 className={`text-base sm:text-lg md:text-xl lg:text-2xl mb-3 sm:mb-4 lg:mb-6 ${getTextColorClass()} font-medium`} style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.9), 0 0 12px rgba(0,0,0,0.7)' }}>
+            <h2 className={`text-sm sm:text-base md:text-lg lg:text-xl mb-2 sm:mb-3 md:mb-4 lg:mb-6 ${getTextColorClass()} font-medium`} style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.9), 0 0 12px rgba(0,0,0,0.7)' }}>
               {subtitle}
             </h2>
           )}
           
           {/* Description - Mobile responsive */}
           {description && (
-            <p className={`text-xs sm:text-sm md:text-base lg:text-lg mb-4 sm:mb-6 lg:mb-8 ${textColor === 'white' ? 'text-white font-medium' : 'text-gray-700'} leading-relaxed px-2 sm:px-0`} style={{ textShadow: '1px 1px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)' }}>
+            <p className={`text-xs sm:text-sm md:text-base lg:text-lg mb-3 sm:mb-4 md:mb-6 lg:mb-8 ${textColor === 'white' ? 'text-white font-medium' : 'text-gray-700'} leading-relaxed`} style={{ textShadow: '1px 1px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)' }}>
               {description}
             </p>
           )}
@@ -150,11 +150,11 @@ const AnimatedTextCard: React.FC<AnimatedTextCardProps> = ({
               className={`${textColor === 'white' 
                 ? 'bg-white text-primary hover:bg-gray-50' 
                 : 'bg-primary text-white hover:bg-primary/90'
-              } px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 text-xs sm:text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-sm uppercase tracking-wide border-0 group`}
+              } px-3 sm:px-4 md:px-6 lg:px-8 py-2 sm:py-2.5 md:py-3 lg:py-4 text-xs sm:text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-sm uppercase tracking-wide border-0 group`}
               onClick={ctaAction}
             >
               {ctaText}
-              <ChevronRight className="ml-1.5 sm:ml-2 lg:ml-3 w-3 h-3 sm:w-4 sm:h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
+              <ChevronRight className="ml-1 sm:ml-1.5 md:ml-2 lg:ml-3 w-3 h-3 sm:w-4 sm:h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
             </Button>
           )}
         </div>

@@ -49,9 +49,10 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
         <img 
           src={backgroundImage}
           alt={backgroundAlt}
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-center sm:object-center md:object-center"
         />
-        {/* Gradient overlay removed to maintain image clarity */}
+        {/* Gradient overlay for better text readability on mobile */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/20 sm:bg-gradient-to-r sm:from-black/10 sm:via-transparent sm:to-black/10"></div>
       </div>
 
       {/* Back Button */}
@@ -77,7 +78,7 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
 
       {/* Content */}
       <div className="relative h-full flex items-center z-10">
-        <div className="container mx-auto px-6 lg:px-12">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-12">
           <div className="flex justify-center">
             <AnimatedTextCard
               icon={icon}
