@@ -132,7 +132,7 @@ const Contact = () => {
               <Card className="shadow-2xl border-0 bg-white/90 backdrop-blur-sm">
                 <CardContent className="p-8">
                   <form onSubmit={handleSubmit} className="space-y-6">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className="grid grid-cols-1 gap-4 sm:gap-6">
                       <div className="space-y-2">
                         <Label htmlFor="name" className="text-sm font-semibold text-adinos-navy">
                           Full Name *
@@ -145,7 +145,7 @@ const Contact = () => {
                           value={formData.name}
                           onChange={handleInputChange}
                           placeholder="Enter your full name"
-                          className="h-12 border-gray-300 focus:border-adinos-green focus:ring-adinos-green"
+                          className="h-10 sm:h-12 border-gray-300 focus:border-adinos-green focus:ring-adinos-green"
                         />
                       </div>
 
@@ -161,7 +161,7 @@ const Contact = () => {
                           value={formData.email}
                           onChange={handleInputChange}
                           placeholder="Enter your email address"
-                          className="h-12 border-gray-300 focus:border-adinos-green focus:ring-adinos-green"
+                          className="h-10 sm:h-12 border-gray-300 focus:border-adinos-green focus:ring-adinos-green"
                         />
                       </div>
 

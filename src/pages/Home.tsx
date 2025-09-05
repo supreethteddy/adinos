@@ -120,48 +120,47 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
           <div key={index} className="embla__slide flex-none w-full h-full relative overflow-hidden">
-            {/* Background Image - Full coverage with highest quality */}
+            {/* Background Image - Mobile-responsive with proper scaling */}
             <div className="absolute inset-0">
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-center sm:object-cover"
               />
             </div>
             
-            {/* Text Card - Slides in from right, stays visible, slides out to left */}
-            <div className="absolute inset-0 flex items-center justify-center z-10">
-              <div className="container mx-auto px-6 lg:px-12 flex justify-center">
-                {/* Text Card Container - Centered */}
+            {/* Text Card - Responsive mobile-first design */}
+            <div className="absolute inset-0 flex items-center justify-center z-10 px-4 sm:px-6 lg:px-12">
+              <div className="w-full max-w-sm sm:max-w-xl lg:max-w-2xl">
+                {/* Text Card Container - Mobile responsive */}
                 <div className={`
-                  relative w-full max-w-xl lg:max-w-2xl
                   transform transition-all duration-700 ease-in-out
                   ${textState === 'entering' ? 'translate-x-full opacity-0 scale-95' : 
                     textState === 'visible' ? 'translate-x-0 opacity-100 scale-100' :
                     textState === 'exiting' ? '-translate-x-full opacity-0 scale-95' : 
                     'translate-x-full opacity-0 scale-95'}
                 `}>
-                  {/* Semi-transparent Card Background - More transparent */}
-                  <div className="bg-black/15 rounded-lg p-6 lg:p-8 border border-white/15 shadow-2xl text-center">
+                  {/* Semi-transparent Card Background - Mobile optimized */}
+                  <div className="bg-black/20 sm:bg-black/15 rounded-lg p-4 sm:p-6 lg:p-8 border border-white/15 shadow-2xl text-center">
                     
-                    {/* Main Title */}
-                    <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight text-white tracking-tight" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 16px rgba(0,0,0,0.6)' }}>
+                    {/* Main Title - Mobile responsive typography */}
+                    <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold mb-3 sm:mb-4 lg:mb-6 leading-tight text-white tracking-tight" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.8), 0 0 16px rgba(0,0,0,0.6)' }}>
                       {slide.title}
                     </h1>
                     
-                    {/* Subtitle */}
-                    <p className="text-sm sm:text-base lg:text-lg mb-6 lg:mb-8 text-white font-medium leading-relaxed" style={{ textShadow: '1px 1px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)' }}>
+                    {/* Subtitle - Mobile responsive */}
+                    <p className="text-xs sm:text-sm md:text-base lg:text-lg mb-4 sm:mb-6 lg:mb-8 text-white font-medium leading-relaxed px-2 sm:px-0" style={{ textShadow: '1px 1px 4px rgba(0,0,0,0.8), 0 0 8px rgba(0,0,0,0.6)' }}>
                       {slide.subtitle}
                     </p>
                     
-                    {/* CTA Button */}
+                    {/* CTA Button - Mobile responsive */}
                     <Button 
-                      size="lg"
-                      className="bg-white text-primary hover:bg-gray-50 px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-sm uppercase tracking-wide border-0 group"
+                      size={isMobile ? "default" : "lg"}
+                      className="bg-white text-primary hover:bg-gray-50 px-4 sm:px-6 lg:px-8 py-2.5 sm:py-3 lg:py-4 text-xs sm:text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl rounded-sm uppercase tracking-wide border-0 group"
                       onClick={slide.ctaAction}
                     >
                       {slide.cta}
-                      <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
+                      <ChevronRight className="ml-1.5 sm:ml-2 lg:ml-3 w-3 h-3 sm:w-4 sm:h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
                     </Button>
                   </div>
                 </div>
@@ -171,29 +170,29 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
         ))}
       </div>
       
-      {/* Chevron-style Navigation */}
-      <div className="absolute bottom-6 lg:bottom-8 left-6 lg:left-12 flex gap-3 z-20">
+      {/* Mobile-responsive Navigation */}
+      <div className="absolute bottom-4 sm:bottom-6 lg:bottom-8 left-4 sm:left-6 lg:left-12 flex gap-2 sm:gap-3 z-20">
         {bannerSlides.map((_, index) => (
           <button
             key={index}
             onClick={() => emblaApi?.scrollTo(index)}
-            className={`h-1 transition-all duration-500 cursor-pointer ${
+            className={`h-0.5 sm:h-1 transition-all duration-500 cursor-pointer ${
               currentSlide === index 
-                ? 'w-12 lg:w-16 bg-white shadow-lg' 
-                : 'w-6 lg:w-8 bg-white/50 hover:bg-white/80'
+                ? 'w-8 sm:w-12 lg:w-16 bg-white shadow-lg' 
+                : 'w-4 sm:w-6 lg:w-8 bg-white/50 hover:bg-white/80'
             }`}
             aria-label={`Go to slide ${index + 1}`}
           />
         ))}
       </div>
       
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
-        <div className="flex flex-col items-center gap-2 text-white/80">
-          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
-            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+      {/* Mobile-responsive Scroll Indicator */}
+      <div className="absolute bottom-4 sm:bottom-8 right-4 sm:right-8 lg:right-12 animate-bounce z-20">
+        <div className="flex flex-col items-center gap-1 sm:gap-2 text-white/80">
+          <div className="w-5 h-8 sm:w-6 sm:h-10 border border-white/50 rounded-full flex justify-center">
+            <div className="w-0.5 h-2 sm:h-3 bg-white rounded-full mt-1.5 sm:mt-2 animate-pulse"></div>
           </div>
-          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
+          <span className="text-xs uppercase tracking-wider font-light hidden sm:inline">Scroll</span>
         </div>
       </div>
     </div>
@@ -252,22 +251,12 @@ const JeevanamCarousel = () => {
       </div>
       
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
-        <div className="flex flex-col items-center gap-2 text-white/80">
-          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
-            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+      <div className="absolute bottom-4 sm:bottom-8 right-4 sm:right-8 lg:right-12 animate-bounce z-20">
+        <div className="flex flex-col items-center gap-1 sm:gap-2 text-white/80">
+          <div className="w-5 h-8 sm:w-6 sm:h-10 border border-white/50 rounded-full flex justify-center">
+            <div className="w-0.5 h-2 sm:h-3 bg-white rounded-full mt-1.5 sm:mt-2 animate-pulse"></div>
           </div>
-          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
-        </div>
-      </div>
-      
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
-        <div className="flex flex-col items-center gap-2 text-white/80">
-          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
-            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
-          </div>
-          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
+          <span className="text-xs uppercase tracking-wider font-light hidden sm:inline">Scroll</span>
         </div>
       </div>
     </div>
@@ -427,17 +416,17 @@ const Home = () => {
         <div className="absolute top-20 left-10 w-96 h-96 bg-gradient-to-br from-blue-200/20 to-indigo-200/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-20 right-10 w-80 h-80 bg-gradient-to-tl from-green-200/20 to-emerald-200/10 rounded-full blur-3xl"></div>
         
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            {/* Left Content */}
-            <div className="space-y-12 max-w-2xl">
+        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+            {/* Left Content - Mobile responsive */}
+            <div className="space-y-8 sm:space-y-12 max-w-2xl mx-auto lg:mx-0">
               {/* Header Section */}
-              <div className="space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 <div className="flex items-center gap-3">
-                  <div className="w-1 h-12 bg-gradient-to-b from-blue-600 to-green-600 rounded-full"></div>
+                  <div className="w-1 h-8 sm:h-12 bg-gradient-to-b from-blue-600 to-green-600 rounded-full"></div>
                   <div>
-                    <p className="text-sm font-semibold text-blue-600 uppercase tracking-wider">Company Overview</p>
-                    <h2 className="text-3xl lg:text-4xl font-bold leading-tight">
+                    <p className="text-xs sm:text-sm font-semibold text-blue-600 uppercase tracking-wider">Company Overview</p>
+                    <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight">
                       <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-adinos-green bg-clip-text text-transparent">
                         Shaping Tomorrow's Energy
                       </span>
@@ -445,90 +434,90 @@ const Home = () => {
                   </div>
                 </div>
                 
-                <p className="text-xl text-gray-600 leading-relaxed font-light">
+                <p className="text-lg sm:text-xl text-gray-600 leading-relaxed font-light">
                   With Sustainable Innovation
                 </p>
               </div>
 
-              {/* Main Content */}
-              <div className="space-y-8">
+              {/* Main Content - Mobile responsive */}
+              <div className="space-y-6 sm:space-y-8">
                 <div className="prose prose-lg max-w-none">
-                  <p className="text-gray-700 leading-relaxed mb-6">
+                  <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 sm:mb-6">
                     We deliver sustainable solutions for the industries that shape our world. From biofuels and advanced lubricants to specialty chemicals and circular recovery systems, every offering is crafted to balance high performance with environmental responsibility.
                   </p>
                   
-                  <p className="text-gray-700 leading-relaxed mb-6">
+                  <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 sm:mb-6">
                     With a global presence, in-house technical expertise, and our circular initiative — <span className="font-semibold text-green-600">Adinos ReLoop</span> — we go beyond product supply to build cleaner, smarter, and more resilient industrial ecosystems.
                   </p>
                 </div>
 
-                {/* Key Points */}
-                <div className="space-y-4">
-                  <div className="flex items-start gap-4">
-                    <div className="w-2 h-2 bg-blue-600 rounded-full mt-3 flex-shrink-0"></div>
-                    <p className="text-gray-700">
+                {/* Key Points - Mobile responsive */}
+                <div className="space-y-3 sm:space-y-4">
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 sm:mt-3 flex-shrink-0"></div>
+                    <p className="text-sm sm:text-base text-gray-700">
                       <span className="font-semibold">Advanced Solutions Portfolio:</span> Biofuels, lubricants, specialty chemicals, and circular recovery systems designed for performance and sustainability.
                     </p>
                   </div>
                   
-                  <div className="flex items-start gap-4">
-                    <div className="w-2 h-2 bg-green-600 rounded-full mt-3 flex-shrink-0"></div>
-                    <p className="text-gray-700">
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <div className="w-2 h-2 bg-green-600 rounded-full mt-2 sm:mt-3 flex-shrink-0"></div>
+                    <p className="text-sm sm:text-base text-gray-700">
                       <span className="font-semibold">Global Expertise:</span> In-house technical knowledge and worldwide reach to deliver solutions that meet local needs and global standards.
                     </p>
                   </div>
                   
-                  <div className="flex items-start gap-4">
-                    <div className="w-2 h-2 bg-purple-600 rounded-full mt-3 flex-shrink-0"></div>
-                    <p className="text-gray-700">
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <div className="w-2 h-2 bg-purple-600 rounded-full mt-2 sm:mt-3 flex-shrink-0"></div>
+                    <p className="text-sm sm:text-base text-gray-700">
                       <span className="font-semibold">Purpose-Driven Impact:</span> Building cleaner, smarter industrial ecosystems where progress respects the planet and protects our future.
                     </p>
                   </div>
                 </div>
 
-                {/* Mission Statement */}
-                <div className="border-l-4 border-blue-600 pl-6 py-4 bg-gray-50/50">
-                  <p className="text-lg font-medium text-gray-800 italic">
+                {/* Mission Statement - Mobile responsive */}
+                <div className="border-l-4 border-blue-600 pl-4 sm:pl-6 py-3 sm:py-4 bg-gray-50/50">
+                  <p className="text-base sm:text-lg font-medium text-gray-800 italic">
                     "Progress matters most when it respects the planet."
                   </p>
                 </div>
 
-                {/* Call to Action */}
-                <div className="pt-4">
+                {/* Call to Action - Mobile responsive */}
+                <div className="pt-2 sm:pt-4">
                   <Button 
                     onClick={() => navigate('/products')}
-                    size="lg"
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-8 py-3 rounded-full transition-all duration-300 hover:scale-105"
+                    size={isMobile ? "default" : "lg"}
+                    className="bg-adinos-green hover:bg-emerald-600 text-white px-6 sm:px-8 py-2.5 sm:py-3 rounded-full transition-all duration-300 hover:scale-105 text-sm sm:text-base"
                   >
                     Explore Our Solutions
-                    <ChevronRight className="ml-2 w-5 h-5" />
+                    <ChevronRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
                   </Button>
                 </div>
               </div>
             </div>
             
-            {/* Right Image - Keep as is */}
-            <div className="relative group mt-24">
-              {/* Enhanced floating decorative elements */}
-              <div className="absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-full blur-xl animate-float"></div>
-              <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-r from-blue-600/15 to-purple-500/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
+            {/* Right Image - Mobile responsive */}
+            <div className="relative group mt-8 sm:mt-16 lg:mt-24 order-first lg:order-last">
+              {/* Enhanced floating decorative elements - smaller on mobile */}
+              <div className="absolute -top-3 sm:-top-6 -right-3 sm:-right-6 w-16 h-16 sm:w-24 sm:h-24 bg-gradient-to-r from-adinos-green/20 to-blue-600/20 rounded-full blur-xl animate-float"></div>
+              <div className="absolute -bottom-3 sm:-bottom-6 -left-3 sm:-left-6 w-20 h-20 sm:w-32 sm:h-32 bg-gradient-to-r from-blue-600/15 to-purple-500/15 rounded-full blur-xl animate-float" style={{ animationDelay: '2s' }}></div>
               
-              <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
+              <div className="absolute inset-0 bg-gradient-to-r from-adinos-green to-blue-600 rounded-xl sm:rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
               
-              {/* Enhanced image frame with fixed aspect ratio */}
-              <div className="relative p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-3xl shadow-xl max-w-lg ml-0 lg:ml-8">
-                <div className="relative w-full aspect-square overflow-hidden rounded-2xl shadow-2xl">
+              {/* Enhanced image frame with responsive sizing */}
+              <div className="relative p-1.5 sm:p-2 bg-gradient-to-br from-white via-blue-50 to-green-50 rounded-2xl sm:rounded-3xl shadow-xl max-w-sm sm:max-w-lg mx-auto lg:ml-0 lg:ml-8">
+                <div className="relative w-full aspect-square overflow-hidden rounded-xl sm:rounded-2xl shadow-2xl">
                   <img 
                     src="/lovable-uploads/8adb8b8c-c349-402f-8569-6decce8d577e.png"
                     alt="Adinos comprehensive solutions - from manufacturing to sustainability"
                     className="absolute inset-0 w-full h-full object-contain object-center transform group-hover:scale-105 group-hover:rotate-1 transition-all duration-700"
                   />
                 </div>
-                {/* Corner decorations */}
-                <div className="absolute top-4 left-4 w-6 h-6 border-l-3 border-t-3 border-adinos-green rounded-tl-lg"></div>
-                <div className="absolute top-4 right-4 w-6 h-6 border-r-3 border-t-3 border-blue-600 rounded-tr-lg"></div>
-                <div className="absolute bottom-4 left-4 w-6 h-6 border-l-3 border-b-3 border-blue-600 rounded-bl-lg"></div>
-                <div className="absolute bottom-4 right-4 w-6 h-6 border-r-3 border-b-3 border-adinos-green rounded-br-lg"></div>
+                {/* Corner decorations - responsive sizing */}
+                <div className="absolute top-2 sm:top-4 left-2 sm:left-4 w-4 h-4 sm:w-6 sm:h-6 border-l-3 border-t-3 border-adinos-green rounded-tl-lg"></div>
+                <div className="absolute top-2 sm:top-4 right-2 sm:right-4 w-4 h-4 sm:w-6 sm:h-6 border-r-3 border-t-3 border-blue-600 rounded-tr-lg"></div>
+                <div className="absolute bottom-2 sm:bottom-4 left-2 sm:left-4 w-4 h-4 sm:w-6 sm:h-6 border-l-3 border-b-3 border-blue-600 rounded-bl-lg"></div>
+                <div className="absolute bottom-2 sm:bottom-4 right-2 sm:right-4 w-4 h-4 sm:w-6 sm:h-6 border-r-3 border-b-3 border-adinos-green rounded-br-lg"></div>
               </div>
             </div>
           </div>
@@ -557,22 +546,22 @@ const Home = () => {
         <div className="absolute top-32 right-20 w-72 h-72 bg-gradient-to-br from-indigo-300/15 to-purple-300/10 rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-32 left-20 w-64 h-64 bg-gradient-to-tr from-blue-300/15 to-cyan-300/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
         
-        <div className="container mx-auto px-4 relative z-10">
-          {/* Compact Header */}
-          <div className="text-center mb-12 relative">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-4 leading-tight">
+        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+          {/* Compact Header - Mobile responsive */}
+          <div className="text-center mb-8 sm:mb-12 relative">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 leading-tight">
               <span className="bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-500 bg-clip-text text-transparent">
                 Solutions Driving the Future
               </span>
             </h2>
             
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed px-4 sm:px-0">
               At Adinos, innovation meets global reach. We deliver advanced products and expertise that power industries forward.
             </p>
           </div>
 
-          {/* Compact Solutions Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          {/* Mobile-responsive Solutions Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-5xl mx-auto">
             {solutions.map((solution, index) => {
               const Icon = solution.icon;
               return (
@@ -582,13 +571,13 @@ const Home = () => {
                   className={`group relative transform transition-all duration-700 cursor-pointer animate-fade-in hover:scale-[1.02] hover:-translate-y-1`}
                   style={{ animationDelay: solution.delay }}
                 >
-                  {/* Compact Premium Card Design */}
-                  <div className="relative overflow-hidden rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-700 border border-gray-100 hover:border-gray-200 h-full">
+                  {/* Mobile-optimized Card Design */}
+                  <div className="relative overflow-hidden rounded-xl sm:rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-700 border border-gray-100 hover:border-gray-200 h-full">
                     {/* Gradient Top Strip */}
                     <div className={`h-1 bg-gradient-to-r ${solution.gradient}`}></div>
                     
-                    {/* Image Section */}
-                    <div className="relative h-48 overflow-hidden">
+                    {/* Image Section - Mobile responsive */}
+                    <div className="relative h-40 sm:h-48 overflow-hidden">
                       <img 
                         src={solution.image} 
                         alt={solution.title}
@@ -602,66 +591,66 @@ const Home = () => {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                       
-                      {/* Icon overlay on image */}
-                      <div className="absolute top-4 left-4">
-                        <div className={`w-12 h-12 bg-gradient-to-r ${solution.gradient} rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300`}>
-                          <Icon className="w-6 h-6 text-white" />
+                      {/* Icon overlay - Mobile responsive */}
+                      <div className="absolute top-3 sm:top-4 left-3 sm:left-4">
+                        <div className={`w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-r ${solution.gradient} rounded-lg sm:rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300`}>
+                          <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
                         </div>
                       </div>
                     </div>
                     
-                    {/* Card Content - Reduced padding */}
-                    <div className="p-6 h-full flex flex-col">
-                      {/* Content Section - Compact */}
+                    {/* Card Content - Mobile responsive padding */}
+                    <div className="p-4 sm:p-6 h-full flex flex-col">
+                      {/* Content Section - Mobile responsive */}
                       <div className="flex flex-col flex-grow">
-                        {/* Title - Smaller */}
-                        <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-gray-800 transition-colors duration-300 leading-tight">
+                        {/* Title - Mobile responsive text */}
+                        <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-2 sm:mb-3 group-hover:text-gray-800 transition-colors duration-300 leading-tight">
                           {solution.title}
                         </h3>
                         
-                        {/* Description - Smaller */}
-                        <p className="text-gray-600 leading-relaxed flex-grow text-sm group-hover:text-gray-700 transition-colors duration-300 mb-6">
+                        {/* Description - Mobile responsive text */}
+                        <p className="text-gray-600 leading-relaxed flex-grow text-xs sm:text-sm group-hover:text-gray-700 transition-colors duration-300 mb-4 sm:mb-6">
                           {solution.description}
                         </p>
                         
-                        {/* Enhanced CTA - Compact */}
-                        <div className="flex items-center justify-between pt-3 border-t border-gray-100">
+                        {/* Enhanced CTA - Mobile responsive */}
+                        <div className="flex items-center justify-between pt-2 sm:pt-3 border-t border-gray-100">
                           <div className="flex items-center gap-2 text-gray-800 font-semibold group-hover:gap-3 transition-all duration-300">
-                            <span className="group-hover:text-blue-600 transition-colors duration-300 text-sm">Explore Products</span>
-                            <div className={`w-8 h-8 bg-gradient-to-r ${solution.gradient} rounded-full flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110`}>
-                              <ChevronRight className="w-4 h-4 text-white group-hover:translate-x-0.5 transition-transform duration-300" />
+                            <span className="group-hover:text-blue-600 transition-colors duration-300 text-xs sm:text-sm">Explore Products</span>
+                            <div className={`w-6 h-6 sm:w-8 sm:h-8 bg-gradient-to-r ${solution.gradient} rounded-full flex items-center justify-center shadow-sm group-hover:shadow-md transition-all duration-300 group-hover:scale-110`}>
+                              <ChevronRight className="w-3 h-3 sm:w-4 sm:h-4 text-white group-hover:translate-x-0.5 transition-transform duration-300" />
                             </div>
                           </div>
                           
-                          {/* Progress Indicator - Smaller */}
-                          <div className="w-12 h-0.5 bg-gray-200 rounded-full overflow-hidden">
+                          {/* Progress Indicator - Mobile responsive */}
+                          <div className="w-8 sm:w-12 h-0.5 bg-gray-200 rounded-full overflow-hidden">
                             <div className={`w-0 group-hover:w-full h-full bg-gradient-to-r ${solution.gradient} transition-all duration-700 rounded-full`}></div>
                           </div>
                         </div>
                       </div>
                     </div>
                     
-                    {/* Decorative Elements - Smaller */}
-                    <div className={`absolute -top-6 -right-6 w-24 h-24 bg-gradient-to-br ${solution.gradient} rounded-full blur-2xl opacity-10 group-hover:opacity-20 transition-opacity duration-700`}></div>
-                    <div className="absolute bottom-4 left-4 w-16 h-16 bg-white/30 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    {/* Decorative Elements - Mobile responsive */}
+                    <div className={`absolute -top-4 sm:-top-6 -right-4 sm:-right-6 w-16 h-16 sm:w-24 sm:h-24 bg-gradient-to-br ${solution.gradient} rounded-full blur-2xl opacity-10 group-hover:opacity-20 transition-opacity duration-700`}></div>
+                    <div className="absolute bottom-2 sm:bottom-4 left-2 sm:left-4 w-12 h-12 sm:w-16 sm:h-16 bg-white/30 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                     
                     {/* Shine Effect */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-2xl"></div>
+                    <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 rounded-xl sm:rounded-2xl"></div>
                   </div>
                 </div>
               );
             })}
           </div>
           
-          {/* Compact CTA Button */}
-          <div className="text-center mt-12">
+          {/* Mobile-responsive CTA Button */}
+          <div className="text-center mt-8 sm:mt-12">
             <Button 
-              size="lg" 
+              size={isMobile ? "default" : "lg"}
               onClick={() => navigate('/products')}
-              className="bg-gradient-to-r from-blue-600 via-adinos-green to-purple-600 hover:from-blue-700 hover:via-green-700 hover:to-purple-700 text-white px-8 py-3 text-base font-semibold rounded-full transition-all duration-700 hover:scale-105 hover:shadow-lg transform hover:-translate-y-0.5 overflow-hidden border-0 shadow-md"
+              className="bg-gradient-to-r from-blue-600 via-adinos-green to-purple-600 hover:from-blue-700 hover:via-green-700 hover:to-purple-700 text-white px-6 sm:px-8 py-2.5 sm:py-3 text-sm sm:text-base font-semibold rounded-full transition-all duration-700 hover:scale-105 hover:shadow-lg transform hover:-translate-y-0.5 overflow-hidden border-0 shadow-md"
             >
               <span className="relative z-10">Explore All Solutions</span>
-              <ChevronRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+              <ChevronRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform duration-300" />
             </Button>
           </div>
         </div>
@@ -689,10 +678,10 @@ const Home = () => {
         <div className="absolute top-40 left-1/4 w-80 h-80 bg-gradient-to-br from-emerald-200/20 to-green-200/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-40 right-1/4 w-96 h-96 bg-gradient-to-tl from-blue-200/15 to-sky-200/10 rounded-full blur-3xl"></div>
         
-        <div className="container mx-auto px-6 relative z-10">
-          {/* Compact Header */}
-          <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-4 leading-tight">
+        <div className="container mx-auto px-4 sm:px-6 relative z-10">
+          {/* Mobile-responsive Header */}
+          <div className="text-center mb-8 sm:mb-12">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4 leading-tight px-4 sm:px-0">
               <span className="bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 bg-clip-text text-transparent">
                 🌐 One Roof. One Partner.
               </span>{" "}
@@ -702,9 +691,9 @@ const Home = () => {
             </h2>
           </div>
 
-          {/* Main Content */}
+          {/* Main Content - Mobile responsive */}
           <div className="max-w-6xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center mb-8 sm:mb-12">
               {/* Left - Simple Image */}
               <div className="relative">
                 <div className="relative overflow-hidden rounded-2xl shadow-xl">

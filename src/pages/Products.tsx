@@ -116,7 +116,7 @@ const Products = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
             {products.map((product, index) => (
               <div 
                 key={index}
@@ -159,7 +159,7 @@ const Products = () => {
                       navigate(product.route);
                     }}
                     size={isMobile ? "sm" : "default"}
-                    className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all duration-300 group-hover:shadow-lg w-full sm:w-auto text-xs sm:text-sm`}
+                    className={`bg-gradient-to-r ${product.gradient} hover:scale-105 text-white px-3 sm:px-4 md:px-6 py-2 sm:py-2.5 md:py-3 rounded-full transition-all duration-300 group-hover:shadow-lg w-full sm:w-auto text-xs sm:text-sm`}
                   >
                     <Eye className="mr-1 sm:mr-2 w-3 h-3 sm:w-4 sm:h-4" />
                     View Details
