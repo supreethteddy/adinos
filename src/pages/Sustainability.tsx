@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Recycle, Droplets, Heart, CheckCircle2, Gift, FileText, Truck, Sparkles, Leaf, Zap, Globe, Shield, Target, Trash, ArrowRight, Users, TreePine, Flower2 } from 'lucide-react';
+import AnimatedHeroBanner from '@/components/AnimatedHeroBanner';
 const Sustainability = () => {
   const [isVisible, setIsVisible] = useState({
     mission: false,
@@ -92,56 +93,20 @@ const Sustainability = () => {
       }}></div>
       </div>
 
-      {/* Hero Section */}
-      <section className="relative h-[95vh]">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img 
-            src="/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png"
-            alt="Sustainability and environmental protection"
-            className="w-full h-full object-cover"
-          />
-          {/* Gradient overlay for text readability - no color cast */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/30 to-transparent"></div>
-        </div>
-        
-        {/* Content with Professional Text Background */}
-        <div className="relative h-full flex items-center z-10">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl">
-              <div className="mb-8">
-                {/* Enhanced Text Container with Maximum Transparency - Mobile Optimized */}
-                <div className="bg-black/8 backdrop-blur-md rounded-xl p-4 sm:p-6 lg:p-8 border border-white/20 max-w-sm sm:max-w-xl shadow-2xl">
-                  <div className="inline-flex items-center gap-2 bg-black/15 backdrop-blur-sm px-2 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/30 mb-3 sm:mb-4">
-                    <Leaf className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
-                    <span className="text-xs font-semibold text-white">Sustainability</span>
-                  </div>
-                  
-                  <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl font-bold mb-2 sm:mb-3 leading-tight text-white" style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)' }}>
-                    Progress with Purpose
-                  </h1>
-                  
-                  <h2 className="text-sm sm:text-base md:text-lg lg:text-xl mb-3 sm:mb-4 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    Advancing Industry, Honoring Earth
-                  </h2>
-                  
-                  <p className="text-xs sm:text-sm md:text-base leading-relaxed mb-4 sm:mb-6 text-white font-medium" style={{ textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 15px rgba(0,0,0,0.4)' }}>
-                    At Adinos, we create lasting impact through sustainable fuel and chemical solutions, 
-                    driving circularity and clean energy innovation.
-                  </p>
-                  
-                  <Button 
-                    onClick={() => document.getElementById('mission')?.scrollIntoView({ behavior: 'smooth' })}
-                    className="bg-adinos-green hover:bg-emerald-600 text-white px-6 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-xl font-semibold shadow-lg text-sm"
-                  >
-                    Learn More <ArrowRight className="ml-2 w-4 h-4" />
-                  </Button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Hero Section - Animated Banner */}
+      <AnimatedHeroBanner
+        backgroundImage="/lovable-uploads/7e832e35-499d-4021-9b7d-96d7e87dbae7.png"
+        backgroundAlt="Sustainability and environmental protection"
+        icon={Leaf}
+        iconText="Sustainability"
+        title="Sustainable Initiatives"
+        subtitle="Building a Cleaner Tomorrow"
+        description="At Adinos, sustainability isn't just a goal—it's our foundation. From circular packaging solutions to renewable energy adoption, we're transforming how industry operates for a healthier planet."
+        ctaText="Learn More"
+        ctaAction={() => document.getElementById('mission')?.scrollIntoView({ behavior: 'smooth' })}
+        alignment="center"
+        backgroundOpacity="light"
+      />
 
       {/* Mission 2030 Section */}
       <section id="mission" data-animate className={`py-24 bg-gradient-to-br from-slate-50 via-white to-green-50/30 relative overflow-hidden transition-all duration-1000 transform ${isVisible.mission ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'}`}>
