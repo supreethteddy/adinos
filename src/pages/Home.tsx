@@ -21,14 +21,15 @@ interface VisibilityState {
   csr: boolean;
 }
 
-// Banner Carousel Component
+// Banner Carousel Component with Chevron-style Design
 const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
   const [emblaRef, emblaApi] = useEmblaCarousel({ 
     loop: true, 
     slidesToScroll: 1,
     duration: 30
-  }, [Autoplay({ delay: 6000, stopOnInteraction: false })]);
+  }, [Autoplay({ delay: 8000, stopOnInteraction: false })]);
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [textVisible, setTextVisible] = useState(true);
   const isMobile = useIsMobile();
   
   const bannerSlides = [
@@ -58,10 +59,22 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     }
   ];
 
+  // Text animation cycle - slide in, stay, slide out
+  useEffect(() => {
+    const textCycle = setInterval(() => {
+      setTextVisible(false);
+      setTimeout(() => setTextVisible(true), 1000);
+    }, 6000);
+    
+    return () => clearInterval(textCycle);
+  }, []);
+
   useEffect(() => {
     if (emblaApi) {
       emblaApi.on('select', () => {
         setCurrentSlide(emblaApi.selectedScrollSnap());
+        setTextVisible(false);
+        setTimeout(() => setTextVisible(true), 500);
       });
     }
   }, [emblaApi]);
@@ -70,65 +83,100 @@ const BannerCarousel = ({ navigate }: { navigate: (path: string) => void }) => {
     <div className="embla absolute inset-0" ref={emblaRef}>
       <div className="embla__container flex h-full">
         {bannerSlides.map((slide, index) => (
-          <div key={index} className="embla__slide flex-none w-full h-full relative">
-            {/* Background Image - Full screen coverage */}
+          <div key={index} className="embla__slide flex-none w-full h-full relative overflow-hidden">
+            {/* Background Image - Full coverage with subtle zoom */}
             <div className="absolute inset-0">
               <img 
                 src={slide.image}
                 alt={slide.alt}
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-center transform scale-105 animate-[zoom-in_15s_ease-in-out_infinite_alternate]"
               />
             </div>
             
-            {/* Chevron-style Content Overlay Card */}
-            <div className="absolute inset-0 flex items-center justify-center z-10">
+            {/* Chevron-style Left Gradient Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent lg:to-black/10"></div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            
+            {/* Dynamic Text Content - Slides in from left */}
+            <div className="absolute inset-0 flex items-center z-10">
               <div className="container mx-auto px-6 lg:px-12">
-                <div className="max-w-4xl mx-auto">
-                  {/* Dark Blue Overlay Card - Like Chevron */}
-                  <div className="bg-primary/95 backdrop-blur-sm rounded-none px-8 lg:px-16 py-12 lg:py-20 animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_0.6s_forwards]">
+                <div className="max-w-2xl lg:max-w-3xl">
+                  
+                  {/* Text Content with Dynamic Animation */}
+                  <div className={`transition-all duration-1000 ease-out transform ${
+                    textVisible 
+                      ? 'translate-x-0 opacity-100' 
+                      : '-translate-x-full opacity-0'
+                  }`}>
                     
-                    {/* Main Title - Chevron style */}
-                    <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 lg:mb-8 leading-tight text-white text-center lg:text-left">
-                      {slide.title.toLowerCase()}
+                    {/* Main Title - Chevron Corporate Style */}
+                    <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold mb-4 lg:mb-6 leading-[0.9] text-white tracking-tight">
+                      {slide.title.split(' ').map((word, i) => (
+                        <span key={i} className={i === 0 ? 'animate-pulse' : ''}>
+                          {word}{' '}
+                        </span>
+                      ))}
                     </h1>
                     
-                    {/* Subtitle */}
-                    <p className="text-lg lg:text-xl xl:text-2xl mb-8 lg:mb-10 text-white/90 leading-relaxed text-center lg:text-left max-w-3xl">
+                    {/* Subtitle with Staggered Animation */}
+                    <p className="text-base sm:text-lg lg:text-xl xl:text-2xl mb-6 lg:mb-8 text-white/95 font-light leading-relaxed max-w-2xl animate-fade-in opacity-0 animate-[fade-in_1.5s_ease-out_0.8s_forwards]">
                       {slide.subtitle}
                     </p>
                     
-                    {/* CTA Link - Chevron arrow style */}
-                    <div className="flex justify-center lg:justify-start">
-                      <button 
+                    {/* CTA Button - Chevron Style with Hover Animation */}
+                    <div className="animate-fade-in opacity-0 animate-[fade-in_1.2s_ease-out_1.2s_forwards]">
+                      <Button 
+                        size="lg"
+                        className="bg-white text-primary hover:bg-gray-50 px-6 lg:px-8 py-3 lg:py-4 text-sm lg:text-base font-semibold transition-all duration-300 hover:scale-105 hover:shadow-2xl rounded-sm uppercase tracking-wide border-0 group"
                         onClick={slide.ctaAction}
-                        className="group flex items-center gap-3 text-white hover:text-white/80 transition-colors duration-300 text-lg font-normal"
                       >
-                        <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
-                        <span className="lowercase">{slide.cta.toLowerCase()}</span>
-                      </button>
+                        {slide.cta}
+                        <ChevronRight className="ml-2 lg:ml-3 w-4 h-4 lg:w-5 lg:h-5 group-hover:translate-x-2 transition-transform duration-300" />
+                      </Button>
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
+            
+            {/* Floating Text Preview - Shows when main text is hidden */}
+            <div className={`absolute top-8 left-8 z-20 transition-all duration-500 ${
+              textVisible ? 'opacity-0 -translate-y-4' : 'opacity-100 translate-y-0'
+            }`}>
+              <div className="bg-white/10 backdrop-blur-md rounded-lg px-4 py-2 border border-white/20">
+                <p className="text-white text-sm font-medium tracking-wide uppercase">
+                  {slide.title.split(' ').slice(0, 2).join(' ')}
+                </p>
               </div>
             </div>
           </div>
         ))}
       </div>
       
-      {/* Carousel Navigation Indicators - Chevron style */}
-      <div className="absolute bottom-6 lg:bottom-8 right-6 lg:right-8 flex gap-1 lg:gap-2 z-20">
+      {/* Chevron-style Navigation */}
+      <div className="absolute bottom-6 lg:bottom-8 left-6 lg:left-12 flex gap-3 z-20">
         {bannerSlides.map((_, index) => (
           <button
             key={index}
             onClick={() => emblaApi?.scrollTo(index)}
-            className={`h-1 transition-all duration-500 cursor-pointer rounded-full ${
+            className={`h-1 transition-all duration-500 cursor-pointer ${
               currentSlide === index 
-                ? 'w-8 lg:w-12 bg-white' 
-                : 'w-4 lg:w-6 bg-white/40 hover:bg-white/60'
+                ? 'w-12 lg:w-16 bg-white shadow-lg' 
+                : 'w-6 lg:w-8 bg-white/50 hover:bg-white/80'
             }`}
             aria-label={`Go to slide ${index + 1}`}
           />
         ))}
+      </div>
+      
+      {/* Scroll Indicator */}
+      <div className="absolute bottom-8 right-8 lg:right-12 animate-bounce z-20">
+        <div className="flex flex-col items-center gap-2 text-white/80">
+          <div className="w-6 h-10 border border-white/50 rounded-full flex justify-center">
+            <div className="w-0.5 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+          </div>
+          <span className="text-xs uppercase tracking-wider font-light">Scroll</span>
+        </div>
       </div>
     </div>
   );
