@@ -354,7 +354,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   <MapPin className="w-5 h-5 mr-3 mt-0.5 text-blue-400 flex-shrink-0" />
                   <div className="text-gray-300">
                     <div className="font-medium text-white mb-1">Biofuel Refinery</div>
-                    E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
+                    E47, MIDC Industrial estate, Kurkumbh MIDC, Taluka Daund, Dist Pune-413802
                   </div>
                 </div>
                 <div className="flex items-center">
