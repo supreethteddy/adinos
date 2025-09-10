@@ -88,8 +88,8 @@ const Contact = () => {
     <div className="overflow-hidden">
       {/* Hero Section - Animated Banner */}
       <AnimatedHeroBanner
-        backgroundImage="/lovable-uploads/57282d6c-a997-47d4-b701-32c8a35d8ffc.png"
-        backgroundAlt="Contact Us - Hand holding vintage green telephone handset with retro rotary phone on colorful gradient background"
+        backgroundImage="/lovable-uploads/bdaafc99-3c60-4d3a-99e4-4b899c601b3c.png"
+        backgroundAlt="Contact Us - Wooden blocks with contact icons including phone, call, email and @ symbol stacked vertically"
         icon={MessageSquare}
         iconText="Contact Us"
         title="Let's Connect"
