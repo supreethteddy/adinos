@@ -264,7 +264,7 @@ const Contact = () => {
 
           <div className="max-w-6xl mx-auto">
             <LeafletMap 
-              address="E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802"
+              address="E47, MIDC Industrial estate, Kurkumbh MIDC, Taluka Daund, Dist Pune-413802"
               title="Adinos Newgen LLP"
               coordinates={{ lat: 18.6161, lng: 73.7286 }}
             />
@@ -278,7 +278,7 @@ const Contact = () => {
                   </div>
                   <h4 className="font-bold text-adinos-navy mb-2">Address</h4>
                   <p className="text-gray-600">
-                    E47, MIDC, Daund,<br />Kurkumbh MIDC, Pune – 413802
+                    E47, MIDC Industrial estate,<br />Kurkumbh MIDC, Taluka Daund,<br />Dist Pune-413802
                   </p>
                 </div>
                 <div className="text-center">
