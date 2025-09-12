@@ -57,11 +57,16 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <header className="bg-white shadow-lg sticky top-0 z-50">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center py-4">
-            <Link to="/" className="flex items-center">
+            <Link to="/" className="flex items-center space-x-4">
               <img 
                 src="/lovable-uploads/069a82d6-6aed-403f-8bd8-bf676d2fc06b.png" 
                 alt="Adinos Logo" 
                 className="h-16 w-auto"
+              />
+              <img 
+                src="/lovable-uploads/ef90562d-acd3-4252-9a90-a9f1abf5e959.png" 
+                alt="Adinos - Molecules in Momentum" 
+                className="h-12 w-auto"
               />
             </Link>
             
@@ -277,15 +282,24 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             {/* Company Info Section */}
             <div className="space-y-6">
               {/* Creative Logo Section */}
-              <div className="relative group max-w-44">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
-                <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
+              <div className="flex items-center space-x-4">
+                <div className="relative group max-w-44">
+                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                  <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
+                    <img 
+                      src="/lovable-uploads/069a82d6-6aed-403f-8bd8-bf676d2fc06b.png" 
+                      alt="Adinos Logo" 
+                      className="h-16 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-blue-600/10 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  </div>
+                </div>
+                <div className="hidden md:block">
                   <img 
-                    src="/lovable-uploads/069a82d6-6aed-403f-8bd8-bf676d2fc06b.png" 
-                    alt="Adinos Logo" 
-                    className="h-16 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
+                    src="/lovable-uploads/ef90562d-acd3-4252-9a90-a9f1abf5e959.png" 
+                    alt="Adinos - Molecules in Momentum" 
+                    className="h-12 w-auto filter brightness-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-blue-600/10 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
               </div>
               
