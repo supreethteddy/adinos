@@ -61,8 +61,8 @@ const LubricantSolutions = () => {
     <div className="overflow-hidden">
       {/* Hero Section - Animated Banner */}
       <AnimatedHeroBanner
-        backgroundImage="/lovable-uploads/11a1a9dc-2f9b-4c65-b580-883981107cd1.png"
-        backgroundAlt="Adinos lubricant products - Pure Grit. Pure Performance."
+        backgroundImage="/lovable-uploads/9dfbb0ad-ae0a-4242-8e31-2c52a6e58e12.png"
+        backgroundAlt="Adinos lubricant products including HYDRANEX EPZ46, GROOI 10W, GEARON XP320, and TRANSCORE 80W30 - Pure Grit. Pure Performance."
         icon={Wrench}
         iconText="Lubricant Solutions"
         title="Lubricant Solutions"
