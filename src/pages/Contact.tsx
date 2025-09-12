@@ -286,10 +286,23 @@ const Contact = () => {
                     <Mail className="w-6 h-6 text-white" />
                   </div>
                   <h4 className="font-bold text-adinos-navy mb-2">Contact</h4>
-                  <p className="text-gray-600">
-                    <a href="mailto:connect@adinosnewgen.com" className="hover:underline" aria-label="Email us at connect@adinosnewgen.com">
+                  <p className="text-gray-600 flex items-center gap-2">
+                    <a 
+                      href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@adinosnewgen.com" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="hover:underline" 
+                      aria-label="Email us via Gmail"
+                    >
                       connect@adinosnewgen.com
                     </a>
+                    <button 
+                      onClick={() => navigator.clipboard.writeText('connect@adinosnewgen.com')} 
+                      className="text-xs text-adinos-green hover:text-green-600"
+                      title="Copy email"
+                    >
+                      📋
+                    </button>
                   </p>
                 </div>
                 <div className="text-center">

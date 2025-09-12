@@ -176,7 +176,24 @@ const Career = () => {
                   </div>
                   <div className="text-left">
                     <p className="text-base text-gray-300 mb-1">👉 Send your CV and a short note about yourself to:</p>
-                    <p className="text-xl font-bold text-white">📩 <a href="mailto:connect@adinosnewgen.com" className="hover:underline" aria-label="Email us at connect@adinosnewgen.com">connect@adinosnewgen.com</a></p>
+                    <p className="text-xl font-bold text-white flex items-center gap-2">📩 
+                      <a 
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@adinosnewgen.com&su=Career%20Inquiry%20-%20Join%20the%20Momentum%20at%20Adinos" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="hover:underline" 
+                        aria-label="Email us via Gmail"
+                      >
+                        connect@adinosnewgen.com
+                      </a>
+                      <button 
+                        onClick={() => navigator.clipboard.writeText('connect@adinosnewgen.com')} 
+                        className="text-sm text-adinos-green hover:text-green-300"
+                        title="Copy email"
+                      >
+                        📋
+                      </button>
+                    </p>
                   </div>
                 </div>
               </div>
