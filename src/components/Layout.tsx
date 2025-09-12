@@ -59,9 +59,14 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           <div className="flex justify-between items-center py-4">
             <Link to="/" className="flex items-center">
               <img 
-                src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
+                src="/lovable-uploads/069a82d6-6aed-403f-8bd8-bf676d2fc06b.png" 
                 alt="Adinos Logo" 
                 className="h-16 w-auto"
+              />
+              <img 
+                src="/lovable-uploads/ef90562d-acd3-4252-9a90-a9f1abf5e959.png" 
+                alt="Adinos - Molecules in Momentum" 
+                className="h-14 w-auto"
               />
             </Link>
             
@@ -277,15 +282,17 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             {/* Company Info Section */}
             <div className="space-y-6">
               {/* Creative Logo Section */}
-              <div className="relative group max-w-44">
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
-                <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
-                  <img 
-                    src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
-                    alt="Adinos Logo" 
-                    className="h-16 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-blue-600/10 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="flex items-center justify-center md:justify-start">
+                <div className="relative group max-w-sm">
+                  <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                  <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
+                    <img 
+                      src="/lovable-uploads/c4b6fd40-615a-410e-b279-927d5efdcdab.png" 
+                      alt="Adinos - Molecules in Momentum" 
+                      className="h-16 w-auto mx-auto filter brightness-110 contrast-110 group-hover:brightness-125 transition-all duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-blue-600/10 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  </div>
                 </div>
               </div>
               
@@ -354,7 +361,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   <MapPin className="w-5 h-5 mr-3 mt-0.5 text-blue-400 flex-shrink-0" />
                   <div className="text-gray-300">
                     <div className="font-medium text-white mb-1">Biofuel Refinery</div>
-                    E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802
+                    E47, MIDC Industrial estate, Kurkumbh MIDC, Taluka Daund, Dist Pune-413802, Maharashtra, India
                   </div>
                 </div>
                 <div className="flex items-center">
@@ -381,7 +388,13 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 </div>
                 <div className="flex items-center">
                   <Mail className="w-5 h-5 mr-3 text-blue-400" />
-                  <a href="mailto:connect@adinosnewgen.com" className="text-gray-300 hover:text-white transition-colors">
+                  <a 
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@adinosnewgen.com" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-gray-300 hover:text-white transition-colors"
+                    aria-label="Email us via Gmail"
+                  >
                     connect@adinosnewgen.com
                   </a>
                 </div>

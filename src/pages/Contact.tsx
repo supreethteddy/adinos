@@ -88,8 +88,8 @@ const Contact = () => {
     <div className="overflow-hidden">
       {/* Hero Section - Animated Banner */}
       <AnimatedHeroBanner
-        backgroundImage="/lovable-uploads/57282d6c-a997-47d4-b701-32c8a35d8ffc.png"
-        backgroundAlt="Contact Us - Hand holding vintage green telephone handset with retro rotary phone on colorful gradient background"
+        backgroundImage="/lovable-uploads/0fac19cd-8deb-45cd-8024-9837ea974e53.png"
+        backgroundAlt="Contact Us - Wooden blocks with contact icons including phone, email, @ symbol, chat bubble, globe and envelope icons arranged on light surface"
         icon={MessageSquare}
         iconText="Contact Us"
         title="Let's Connect"
@@ -264,7 +264,7 @@ const Contact = () => {
 
           <div className="max-w-6xl mx-auto">
             <LeafletMap 
-              address="E47, MIDC, Daund, Kurkumbh MIDC, Pune – 413802"
+              address="E47, MIDC Industrial estate, Kurkumbh MIDC, Taluka Daund, Dist Pune-413802"
               title="Adinos Newgen LLP"
               coordinates={{ lat: 18.6161, lng: 73.7286 }}
             />
@@ -278,7 +278,7 @@ const Contact = () => {
                   </div>
                   <h4 className="font-bold text-adinos-navy mb-2">Address</h4>
                   <p className="text-gray-600">
-                    E47, MIDC, Daund,<br />Kurkumbh MIDC, Pune – 413802
+                    E47, MIDC Industrial estate,<br />Kurkumbh MIDC, Taluka Daund,<br />Dist Pune-413802
                   </p>
                 </div>
                 <div className="text-center">
@@ -287,7 +287,15 @@ const Contact = () => {
                   </div>
                   <h4 className="font-bold text-adinos-navy mb-2">Contact</h4>
                   <p className="text-gray-600">
-                    connect@adinosnewgen.com
+                    <a 
+                      href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@adinosnewgen.com" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="hover:underline" 
+                      aria-label="Email us via Gmail"
+                    >
+                      connect@adinosnewgen.com
+                    </a>
                   </p>
                 </div>
                 <div className="text-center">
