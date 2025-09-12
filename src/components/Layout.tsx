@@ -388,24 +388,15 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                 </div>
                 <div className="flex items-center">
                   <Mail className="w-5 h-5 mr-3 text-blue-400" />
-                  <div className="flex items-center gap-2">
-                    <a 
-                      href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@adinosnewgen.com" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="text-gray-300 hover:text-white transition-colors"
-                      aria-label="Email us via Gmail"
-                    >
-                      connect@adinosnewgen.com
-                    </a>
-                    <button 
-                      onClick={() => navigator.clipboard.writeText('connect@adinosnewgen.com')} 
-                      className="text-xs text-blue-400 hover:text-blue-300 ml-1"
-                      title="Copy email"
-                    >
-                      📋
-                    </button>
-                  </div>
+                  <a 
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@adinosnewgen.com" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-gray-300 hover:text-white transition-colors"
+                    aria-label="Email us via Gmail"
+                  >
+                    connect@adinosnewgen.com
+                  </a>
                 </div>
               </div>
             </div>
