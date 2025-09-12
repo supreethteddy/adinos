@@ -57,7 +57,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <header className="bg-white shadow-lg sticky top-0 z-50">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center py-4">
-            <Link to="/" className="flex items-center space-x-4">
+            <Link to="/" className="flex items-center">
               <img 
                 src="/lovable-uploads/069a82d6-6aed-403f-8bd8-bf676d2fc06b.png" 
                 alt="Adinos Logo" 
@@ -282,7 +282,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
             {/* Company Info Section */}
             <div className="space-y-6">
               {/* Creative Logo Section */}
-              <div className="flex items-center space-x-4">
+              <div className="flex items-center">
                 <div className="relative group max-w-44">
                   <div className="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-green-500/20 blur-xl rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
                   <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 hover:border-white/40 transition-all duration-300 group-hover:transform group-hover:scale-105">
