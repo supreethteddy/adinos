@@ -60,7 +60,7 @@ const AnimatedHeroBanner: React.FC<AnimatedHeroBannerProps> = ({
           <Button 
             onClick={backAction}
             variant="outline"
-            className="border-white/30 text-white hover:bg-white hover:text-primary backdrop-blur-lg bg-white/10 transition-all duration-500 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105"
+            className="border-black/30 text-black hover:bg-black hover:text-white backdrop-blur-lg bg-white/10 transition-all duration-500 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105"
           >
             <ArrowLeft className="mr-2 w-4 h-4" />
             {backText}
