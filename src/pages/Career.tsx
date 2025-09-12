@@ -176,7 +176,7 @@ const Career = () => {
                   </div>
                   <div className="text-left">
                     <p className="text-base text-gray-300 mb-1">👉 Send your CV and a short note about yourself to:</p>
-                    <p className="text-xl font-bold text-white">📩 connect@adinosnewgen.com</p>
+                    <p className="text-xl font-bold text-white">📩 <a href="mailto:connect@adinosnewgen.com" className="hover:underline" aria-label="Email us at connect@adinosnewgen.com">connect@adinosnewgen.com</a></p>
                   </div>
                 </div>
               </div>

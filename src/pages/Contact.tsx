@@ -287,7 +287,9 @@ const Contact = () => {
                   </div>
                   <h4 className="font-bold text-adinos-navy mb-2">Contact</h4>
                   <p className="text-gray-600">
-                    connect@adinosnewgen.com
+                    <a href="mailto:connect@adinosnewgen.com" className="hover:underline" aria-label="Email us at connect@adinosnewgen.com">
+                      connect@adinosnewgen.com
+                    </a>
                   </p>
                 </div>
                 <div className="text-center">
