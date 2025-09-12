@@ -66,7 +66,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <img 
                 src="/lovable-uploads/ef90562d-acd3-4252-9a90-a9f1abf5e959.png" 
                 alt="Adinos - Molecules in Momentum" 
-                className="h-12 w-auto"
+                className="h-14 w-auto"
               />
             </Link>
             
