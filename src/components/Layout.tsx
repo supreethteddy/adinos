@@ -61,7 +61,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
               <img 
                 src="/lovable-uploads/1da15550-059e-43b5-b703-7a04f8c6b10b.png" 
                 alt="Adinos Logo" 
-                className="h-24 w-auto"
+                className="h-16 w-auto"
               />
             </Link>
             
