@@ -59,7 +59,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           <div className="flex justify-between items-center py-4">
             <Link to="/" className="flex items-center">
               <img 
-                src="/lovable-uploads/f73bc7a8-c5e4-4bab-b41e-ea0cbd6e0f91.png" 
+                src="/lovable-uploads/1da15550-059e-43b5-b703-7a04f8c6b10b.png" 
                 alt="Adinos Logo" 
                 className="h-16 w-auto"
               />
